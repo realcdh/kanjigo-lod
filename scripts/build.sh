@@ -6,15 +6,16 @@
 set -eu
 cd "$(dirname "$0")/.."
 mkdir -p raw work data
-get() { [ -s "raw/$1" ] || { curl -fL --retry 5 --retry-all-errors -A "Mozilla/5.0" -o "raw/$1.part" "$2" && mv "raw/$1.part" "raw/$1"; }; }
-get JMdict_e.gz https://www.edrdg.org/pub/Nihongo/JMdict_e.gz
-get kanjidic2.xml.gz https://www.edrdg.org/kanjidic/kanjidic2.xml.gz
+get() { [ -s "raw/$1" ] || { curl -fL --connect-timeout 20 --retry 3 --retry-all-errors -A "Mozilla/5.0" -o "raw/$1.part" "$2" && mv "raw/$1.part" "raw/$1"; }; }
+# EDRDGはhttpsでつながらないことがあるので、だめなら同じファイルをhttpで取る
+get JMdict_e.gz https://www.edrdg.org/pub/Nihongo/JMdict_e.gz || get JMdict_e.gz http://www.edrdg.org/pub/Nihongo/JMdict_e.gz
+get kanjidic2.xml.gz https://www.edrdg.org/kanjidic/kanjidic2.xml.gz || get kanjidic2.xml.gz http://www.edrdg.org/kanjidic/kanjidic2.xml.gz
 get JPShinjitaiCharacters.txt https://raw.githubusercontent.com/BYVoid/OpenCC/master/data/dictionary/JPShinjitaiCharacters.txt
 get cs-items.ttl.gz https://jp-cos.github.io/cs-items-20220830.ttl.gz
 
 [ -d work/venv ] || { python3 -m venv work/venv && work/venv/bin/pip install -q -r scripts/requirements.txt; }
 py=work/venv/bin/python
-# 辞典のサーバーは海外(GitHub Actionsなど)からの接続に応じないので、抜き出した結果をリポジトリに置く
+# 辞典のサーバーにGitHub Actionsからつながらなかったので、抜き出した結果をリポジトリに置く
 if [ -n "${KRDICT:-}" ]; then
   get "krdict_$KRDICT.zip" "https://krdict.korean.go.kr/dicBatchDownload?seq=$KRDICT"
   $py scripts/01_extract_krdict.py "raw/krdict_$KRDICT.zip" work/krdict.jsonl

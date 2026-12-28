@@ -101,7 +101,7 @@ sh scripts/build.sh --links  # 外部リンクも取り直す
 
 ## 更新
 
-JMdictとKANJIDIC2は毎月、韓国語基礎辞典は年に2回更新します。毎月1日の自動処理([monthly.yml](.github/workflows/monthly.yml))が元データを取り直してつくり直し、検査にすべて通ったときだけ公開します。韓国語基礎辞典のサーバーは海外からの接続に応じないので、抜き出した結果を[data/krdict.jsonl.gz](data/krdict.jsonl.gz)に置き、3月と9月に`KRDICT=ダウンロード番号 sh scripts/build.sh`で新しい版に入れかえます。語のURIには同辞典の見出し番号を使っているので、語が増えても今あるURIは変わりません。まちがいを見つけたら、語のURIを添えて[Issues](https://github.com/realcdh/kanjigo-lod/issues)に書いてください。辞典側の誤りは国立国語院に、変換の誤りはこのリポジトリで直します。
+JMdictとKANJIDIC2は毎月、韓国語基礎辞典は年に2回更新します。毎月1日の自動処理([monthly.yml](.github/workflows/monthly.yml))が元データを取り直してつくり直し、検査にすべて通ったときだけ公開します。韓国語基礎辞典のサーバーにはGitHub Actionsからつながらなかったので、抜き出した結果を[data/krdict.jsonl.gz](data/krdict.jsonl.gz)に置き、3月と9月に`KRDICT=ダウンロード番号 sh scripts/build.sh`で新しい版に入れかえます。語のURIには同辞典の見出し番号を使っているので、語が増えても今あるURIは変わりません。まちがいを見つけたら、語のURIを添えて[Issues](https://github.com/realcdh/kanjigo-lod/issues)に書いてください。辞典側の誤りは国立国語院に、変換の誤りはこのリポジトリで直します。
 
 ## このデータを使ったもの
 
