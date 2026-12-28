@@ -1,0 +1,545 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FA9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji> a kg:Kanji ;
+    rdfs:label "復"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901635 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151690000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5FA9#r1>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#r1> a kg:SoundPair ;
+    kg:onyomi "フク"@ja-Kana ;
+    kg:hangul "복"@ko ;
+    kg:wordCount 28 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#r2> a kg:SoundPair ;
+    kg:onyomi "フク"@ja-Kana ;
+    kg:hangul "부"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailK ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w14544> a ontolex:Word ;
+    rdfs:label "복습"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f14544> ;
+    kg:japaneseForm "復習"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji> ;
+    kg:japaneseReading "ふくしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14544> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E7%BF%92> ;
+    kg:jmdictEntry "1500800" ;
+    kg:japaneseLexeme wd:L1036897 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s14544-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f14544> a ontolex:Form ;
+    ontolex:writtenRep "복습"@ko, "復習"@ko-Hani ;
+    ontolex:phoneticRep "복씁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s14544-1> a ontolex:LexicalSense ;
+    skos:definition "習ったことを繰り返し学習すること。"@ja ;
+    kg:japaneseEquivalent "復習"@ja ;
+    kg:englishEquivalent "review"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59571> a ontolex:Word ;
+    rdfs:label "복수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59571> ;
+    kg:japaneseForm "復讐"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B90#kanji> ;
+    kg:japaneseReading "ふくしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59571> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E8%AE%90> ;
+    kg:jmdictEntry "1500840" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563651> ;
+    kg:japaneseLexeme wd:L1036896 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59571-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59571> a ontolex:Form ;
+    ontolex:writtenRep "복수"@ko, "復讐"@ko-Hani ;
+    ontolex:phoneticRep "복쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59571-1> a ontolex:LexicalSense ;
+    skos:definition "自分や自分の家族などに危害を及ぼした人に報復をすること。"@ja ;
+    kg:japaneseEquivalent "復讐"@ja, "仕返し"@ja ;
+    kg:englishEquivalent "revenge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60047> a ontolex:Word ;
+    rdfs:label "복간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60047> ;
+    kg:japaneseForm "復刊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/520A#kanji> ;
+    kg:japaneseReading "ふっかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60047> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E5%88%8A> ;
+    kg:jmdictEntry "1500710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60047-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60047> a ontolex:Form ;
+    ontolex:writtenRep "복간"@ko, "復刊"@ko-Hani ;
+    ontolex:phoneticRep "복깐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60047-1> a ontolex:LexicalSense ;
+    skos:definition "発行を中止・廃止した出版物を再び刊行すること。"@ja ;
+    kg:japaneseEquivalent "復刊"@ja ;
+    kg:englishEquivalent "republication; reissuing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60054> a ontolex:Word ;
+    rdfs:label "복고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60054> ;
+    kg:japaneseForm "復古"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E4#kanji> ;
+    kg:japaneseReading "ふっこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60054> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E5%8F%A4> ;
+    kg:jmdictEntry "1500780" ;
+    kg:japaneseLexeme wd:L1478061 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60054-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60054> a ontolex:Form ;
+    ontolex:writtenRep "복고"@ko, "復古"@ko-Hani ;
+    ontolex:phoneticRep "복꼬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60054-1> a ontolex:LexicalSense ;
+    skos:definition "過去の状態・制度・思想・風習などに戻ること。"@ja ;
+    kg:japaneseEquivalent "復古"@ja ;
+    kg:englishEquivalent "retro; reverting to the past"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60067> a ontolex:Word ;
+    rdfs:label "복창"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60067> ;
+    kg:japaneseForm "復唱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5531#kanji> ;
+    kg:japaneseReading "ふくしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60067> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E5%94%B1> ;
+    kg:jmdictEntry "1608950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60067-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60067> a ontolex:Form ;
+    ontolex:writtenRep "복창"@ko, "復唱"@ko-Hani ;
+    ontolex:phoneticRep "복창"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60067-1> a ontolex:LexicalSense ;
+    skos:definition "人の命令や言葉を、言われたとおりに繰り返して言うこと。"@ja ;
+    kg:japaneseEquivalent "復唱"@ja ;
+    kg:englishEquivalent "repetition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60077> a ontolex:Word ;
+    rdfs:label "복학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60077> ;
+    kg:japaneseForm "復学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "ふくがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60077> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E5%AD%A6> ;
+    kg:jmdictEntry "1827630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60077-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60077> a ontolex:Form ;
+    ontolex:writtenRep "복학"@ko, "復學"@ko-Hani ;
+    ontolex:phoneticRep "보칵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60077-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間学校を休んでいた学生・生徒が再び学校に通うこと。"@ja ;
+    kg:japaneseEquivalent "復学"@ja ;
+    kg:englishEquivalent "returning to school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59532> a ontolex:Word ;
+    rdfs:label "복귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59532> ;
+    kg:japaneseForm "復帰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E30#kanji> ;
+    kg:japaneseReading "ふっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59532> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E5%B8%B0> ;
+    kg:jmdictEntry "1500720" ;
+    kg:japaneseLexeme wd:L1478063 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59532-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59532> a ontolex:Form ;
+    ontolex:writtenRep "복귀"@ko, "復歸"@ko-Hani ;
+    ontolex:phoneticRep "복뀌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59532-1> a ontolex:LexicalSense ;
+    skos:definition "もとの位置・状態に戻ること。"@ja ;
+    kg:japaneseEquivalent "復帰"@ja ;
+    kg:englishEquivalent "return"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60064> a ontolex:Word ;
+    rdfs:label "복구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60064> ;
+    kg:japaneseForm "復旧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E7#kanji> ;
+    kg:japaneseReading "ふっきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60064> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E6%97%A7> ;
+    kg:jmdictEntry "1500740" ;
+    kg:japaneseLexeme wd:L1478062 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60064-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60064> a ontolex:Form ;
+    ontolex:writtenRep "복구"@ko, "復舊"@ko-Hani ;
+    ontolex:phoneticRep "복꾸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60064-1> a ontolex:LexicalSense ;
+    skos:definition "故障したり破壊されたものを元の状態に戻すこと。"@ja ;
+    kg:japaneseEquivalent "復旧"@ja ;
+    kg:englishEquivalent "restoration; recovery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59789> a ontolex:Word ;
+    rdfs:label "복권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59789> ;
+    kg:japaneseForm "復権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "ふっけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59789> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E6%A8%A9> ;
+    kg:jmdictEntry "1500760" ;
+    kg:japaneseLexeme wd:L1478067 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59789-1>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59789-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59789> a ontolex:Form ;
+    ontolex:writtenRep "복권"@ko, "復權"@ko-Hani ;
+    ontolex:phoneticRep "복꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59789-1> a ontolex:LexicalSense ;
+    skos:definition "一度失った資格や権利などを回復すること。"@ja ;
+    kg:japaneseEquivalent "復権"@ja ;
+    kg:englishEquivalent "reinstatement; restoration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59789-2> a ontolex:LexicalSense ;
+    skos:definition "主に犯罪を犯して法的に失った資格や権利などを回復すること。"@ja ;
+    kg:japaneseEquivalent "復権"@ja ;
+    kg:englishEquivalent "reinstatement; restoration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59985> a ontolex:Word ;
+    rdfs:label "부활"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59985> ;
+    kg:japaneseForm "復活"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji> ;
+    kg:japaneseReading "ふっかつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59985> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E6%B4%BB> ;
+    kg:jmdictEntry "1500700" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563617> ;
+    kg:japaneseLexeme wd:L1248457 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59985-1>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59985-2>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59985-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59985> a ontolex:Form ;
+    ontolex:writtenRep "부활"@ko, "復活"@ko-Hani ;
+    ontolex:phoneticRep "부ː활"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59985-1> a ontolex:LexicalSense ;
+    skos:definition "死んだものが生き返ること。"@ja ;
+    kg:japaneseEquivalent "復活"@ja ;
+    kg:englishEquivalent "revival; resurrection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59985-2> a ontolex:LexicalSense ;
+    skos:definition "消えたり消えかけていたりしたものが回復して、昔の姿を取り戻すこと。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "復活"@ja ;
+    kg:englishEquivalent "revival; reinstatement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59985-3> a ontolex:LexicalSense ;
+    skos:definition "基督教で、十字架上で死んだイエスが三日後によみがえったこと。"@ja ;
+    kg:japaneseEquivalent "復活"@ja ;
+    kg:englishEquivalent "Resurrection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59615> a ontolex:Word ;
+    rdfs:label "복직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59615> ;
+    kg:japaneseForm "復職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "ふくしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59615> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E8%81%B7> ;
+    kg:jmdictEntry "1500850" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563649> ;
+    kg:japaneseLexeme wd:L1478066 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59615-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59615> a ontolex:Form ;
+    ontolex:writtenRep "복직"@ko, "復職"@ko-Hani ;
+    ontolex:phoneticRep "복찍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59615-1> a ontolex:LexicalSense ;
+    skos:definition "職場をやめたり解雇された人が、再びその職場にもどって業務を続けること。"@ja ;
+    kg:japaneseEquivalent "復職"@ja ;
+    kg:englishEquivalent "reinstatement; return"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59991> a ontolex:Word ;
+    rdfs:label "부흥"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59991> ;
+    kg:japaneseForm "復興"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8208#kanji> ;
+    kg:japaneseReading "ふっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59991> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E8%88%88> ;
+    kg:jmdictEntry "1500750" ;
+    kg:japaneseLexeme wd:L1248745 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59991-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59991> a ontolex:Form ;
+    ontolex:writtenRep "부흥"@ko, "復興"@ko-Hani ;
+    ontolex:phoneticRep "부ː흥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59991-1> a ontolex:LexicalSense ;
+    skos:definition "衰えたものが再び盛んな状態になること。また、盛んな状態にすること。"@ja ;
+    kg:japaneseEquivalent "復興"@ja ;
+    kg:englishEquivalent "revival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60059> a ontolex:Word ;
+    rdfs:label "복고적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60059> ;
+    kg:japaneseForm "復古的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ふっこてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60059> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60059-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60059> a ontolex:Form ;
+    ontolex:writtenRep "복고적"@ko, "復古的"@ko-Hani ;
+    ontolex:phoneticRep "복꼬적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60059-1> a ontolex:LexicalSense ;
+    skos:definition "過去の模様・制度・思想・風習などに戻ろうとすること。"@ja ;
+    kg:japaneseEquivalent "復古的"@ja ;
+    kg:englishEquivalent "being retro"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60058> a ontolex:Word ;
+    rdfs:label "복고적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60058> ;
+    kg:japaneseForm "復古的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ふっこてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60058> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60058-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60058> a ontolex:Form ;
+    ontolex:writtenRep "복고적"@ko, "復古的"@ko-Hani ;
+    ontolex:phoneticRep "복꼬적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60058-1> a ontolex:LexicalSense ;
+    skos:definition "過去の模様・制度・思想・風習などに戻ろうとするさま。"@ja ;
+    kg:japaneseEquivalent "復古的"@ja, "復古調の"@ja, "レトロな"@ja ;
+    kg:englishEquivalent "retro"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60063> a ontolex:Word ;
+    rdfs:label "복고풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60063> ;
+    kg:japaneseForm "復古風"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60063> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60063-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60063> a ontolex:Form ;
+    ontolex:writtenRep "복고풍"@ko, "復古風"@ko-Hani ;
+    ontolex:phoneticRep "복꼬풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60063-1> a ontolex:LexicalSense ;
+    skos:definition "過去の状態へもどる制度や思想。また、そのブーム。"@ja ;
+    kg:japaneseEquivalent "懐古的"@ja, "レトロ"@ja ;
+    kg:englishEquivalent "retro style"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60081> a ontolex:Word ;
+    rdfs:label "복학생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60081> ;
+    kg:japaneseForm "復学生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "ふくがくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60081> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60081> a ontolex:Form ;
+    ontolex:writtenRep "복학생"@ko, "復學生"@ko-Hani ;
+    ontolex:phoneticRep "보칵쌩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60081-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間学校を休んでいたが、再び学校に通う学生・生徒。"@ja ;
+    kg:japaneseEquivalent "復学生"@ja ;
+    kg:englishEquivalent "return student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59994> a ontolex:Word ;
+    rdfs:label "부흥회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59994> ;
+    kg:japaneseForm "復興会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8208#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "ふっこうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59994> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59994-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59994> a ontolex:Form ;
+    ontolex:writtenRep "부흥회"@ko, "復興會"@ko-Hani ;
+    ontolex:phoneticRep "부ː흥회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59994-1> a ontolex:LexicalSense ;
+    skos:definition "基督教で信徒の信仰をさらに深め、過ちを反省するために集まる礼拝。"@ja ;
+    kg:japaneseEquivalent "復興会"@ja ;
+    kg:englishEquivalent "revival meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59992> a ontolex:Word ;
+    rdfs:label "부흥기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59992> ;
+    kg:japaneseForm "復興期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8208#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "ふっこうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59992> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59992-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59992> a ontolex:Form ;
+    ontolex:writtenRep "부흥기"@ko, "復興期"@ko-Hani ;
+    ontolex:phoneticRep "부ː흥기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59992-1> a ontolex:LexicalSense ;
+    skos:definition "衰えたものが再び盛んになる時期。"@ja ;
+    kg:japaneseEquivalent "復興期"@ja ;
+    kg:englishEquivalent "period of revival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59575> a ontolex:Word ;
+    rdfs:label "복수심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59575> ;
+    kg:japaneseForm "復讐心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B90#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "ふくしゅうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59575> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E8%AE%90%E5%BF%83> ;
+    kg:jmdictEntry "1946250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59575-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59575> a ontolex:Form ;
+    ontolex:writtenRep "복수심"@ko, "復讐心"@ko-Hani ;
+    ontolex:phoneticRep "복쑤심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59575-1> a ontolex:LexicalSense ;
+    skos:definition "自分や自分の家族らに害を及ぼした人間に仇を討とうとする気持ち。"@ja ;
+    kg:japaneseEquivalent "復讐心"@ja ;
+    kg:englishEquivalent "desire for revenge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w60061> a ontolex:Word ;
+    rdfs:label "복고주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f60061> ;
+    kg:japaneseForm "復古主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "ふっこしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60061> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E5%8F%A4%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1827580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60061-1>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#s60061-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f60061> a ontolex:Form ;
+    ontolex:writtenRep "복고주의"@ko, "復古主義"@ko-Hani ;
+    ontolex:phoneticRep "복꼬주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60061-1> a ontolex:LexicalSense ;
+    skos:definition "過去の形や制度、思想、風習などへと立ち戻ろうとする態度。"@ja ;
+    kg:japaneseEquivalent "復古主義"@ja ;
+    kg:englishEquivalent "retro; revivalism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s60061-2> a ontolex:LexicalSense ;
+    skos:definition "自国の伝統文化だけを重視し、外国のものは拒否する考え方。"@ja ;
+    kg:englishEquivalent "reactionism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59762> a ontolex:Word ;
+    rdfs:label "복구공사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59762> ;
+    kg:japaneseForm "復旧工事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "ふっきゅうこうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59762> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59762-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59762> a ontolex:Form ;
+    ontolex:writtenRep "복구공사"@ko, "復舊工事"@ko-Hani ;
+    ontolex:phoneticRep "복꾸공사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59762-1> a ontolex:LexicalSense ;
+    skos:definition "破壊された道路や建築物などを元の状態に直すこと。"@ja ;
+    kg:japaneseEquivalent "復旧工事"@ja ;
+    kg:englishEquivalent "restoration work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59989> a ontolex:Word ;
+    rdfs:label "부활제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59989> ;
+    kg:japaneseForm "復活祭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/796D#kanji> ;
+    kg:japaneseReading "ふっかつさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59989> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%A9%E6%B4%BB%E7%A5%AD> ;
+    kg:jmdictEntry "1827640" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/032467716> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59989> a ontolex:Form ;
+    ontolex:writtenRep "부활제"@ko, "復活祭"@ko-Hani ;
+    ontolex:phoneticRep "부ː활쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59989-1> a ontolex:LexicalSense ;
+    skos:definition "基督教で、十字架で死んだイエス（キリスト）が3日ぶりに復活した日を記念するために行う祝祭。"@ja ;
+    kg:japaneseEquivalent "復活祭"@ja, "イースター"@ja ;
+    kg:englishEquivalent "Easter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#w59988> a ontolex:Word ;
+    rdfs:label "부활절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FA9#f59988> ;
+    kg:japaneseForm "復活節"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59988> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FA9#s59988-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#f59988> a ontolex:Form ;
+    ontolex:writtenRep "부활절"@ko, "復活節"@ko-Hani ;
+    ontolex:phoneticRep "부ː활쩔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FA9#s59988-1> a ontolex:LexicalSense ;
+    skos:definition "基督教で、十字架で死んだイエス（キリスト）が3日ぶりに復活した日を記念する日。"@ja ;
+    kg:japaneseEquivalent "復活祭"@ja, "イースター"@ja ;
+    kg:englishEquivalent "Easter"@en .

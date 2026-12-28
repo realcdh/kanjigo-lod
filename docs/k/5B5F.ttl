@@ -1,0 +1,46 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B5F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B5F#kanji> a kg:Kanji ;
+    rdfs:label "孟"@ja ;
+    skos:exactMatch wd:Q109741217 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B5F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B5F#r1> a kg:SoundPair ;
+    kg:onyomi "モウ"@ja-Kana ;
+    kg:hangul "맹"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B5F#w92063> a ontolex:Word ;
+    rdfs:label "맹자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B5F#f92063> ;
+    kg:japaneseForm "孟子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "もうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92063> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%9F%E5%AD%90> ;
+    kg:jmdictEntry "1912280" ;
+    ontolex:denotes wd:Q188903 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B5F#s92063-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B5F#f92063> a ontolex:Form ;
+    ontolex:writtenRep "맹자"@ko, "孟子"@ko-Hani ;
+    ontolex:phoneticRep "맹ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B5F#s92063-1> a ontolex:LexicalSense ;
+    skos:definition "中国戦国時代の思想家(紀元前372～紀元前289)。孔子の思想を発展させ、人間の本性は善良だという性善説を唱えた。母親が息子の良い教育環境を求めて3度引越しをした話が有名だ。"@ja ;
+    kg:japaneseEquivalent "孟子"@ja ;
+    kg:englishEquivalent "Mencius"@en .

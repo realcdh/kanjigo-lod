@@ -1,0 +1,623 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8077.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8077#kanji> a kg:Kanji ;
+    rdfs:label "職"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901458 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151100000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8077#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#r1> a kg:SoundPair ;
+    kg:onyomi "ショク"@ja-Kana ;
+    kg:hangul "직"@ko ;
+    kg:wordCount 73 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w62466> a ontolex:Word ;
+    rdfs:label "직원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f62466> ;
+    kg:japaneseForm "職員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "しょくいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62466> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%93%A1> ;
+    kg:jmdictEntry "1357490" ;
+    ontolex:denotes wd:Q703534 ;
+    kg:japaneseLexeme wd:L1344667 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s62466-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f62466> a ontolex:Form ;
+    ontolex:writtenRep "직원"@ko, "職員"@ko-Hani ;
+    ontolex:phoneticRep "지권"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s62466-1> a ontolex:LexicalSense ;
+    skos:definition "一定の職場に所属されて働く人。"@ja ;
+    kg:japaneseEquivalent "職員"@ja ;
+    kg:englishEquivalent "employee"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w58297> a ontolex:Word ;
+    rdfs:label "직장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f58297> ;
+    kg:japaneseForm "職場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "しょくば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58297> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%A0%B4> ;
+    kg:jmdictEntry "1357540" ;
+    kg:japaneseLexeme wd:L1557704 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s58297-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s58297-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f58297> a ontolex:Form ;
+    ontolex:writtenRep "직장"@ko, "職場"@ko-Hani ;
+    ontolex:phoneticRep "직짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s58297-1> a ontolex:LexicalSense ;
+    skos:definition "報酬をもらって働く場所。"@ja ;
+    kg:japaneseEquivalent "職場"@ja, "勤め先"@ja, "勤務先"@ja ;
+    kg:englishEquivalent "workplace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s58297-2> a ontolex:LexicalSense ;
+    skos:definition "報酬をもらってする仕事。"@ja ;
+    kg:japaneseEquivalent "職場"@ja, "職業"@ja, "仕事"@ja ;
+    kg:englishEquivalent "work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83966> a ontolex:Word ;
+    rdfs:label "직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83966> ;
+    kg:japaneseForm "職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "しょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83966> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7> ;
+    kg:jmdictEntry "1357480" ;
+    kg:japaneseLexeme wd:L1566005 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83966-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s83966-2>, <https://realcdh.github.io/kanjigo-lod/k/8077#s83966-3>, <https://realcdh.github.io/kanjigo-lod/k/8077#s83966-4> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83966> a ontolex:Form ;
+    ontolex:writtenRep "직"@ko, "職"@ko-Hani ;
+    ontolex:phoneticRep "직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83966-1> a ontolex:LexicalSense ;
+    skos:definition "公務員などが国家から割り当てられた一定の職務や職責。"@ja ;
+    kg:japaneseEquivalent "職"@ja, "官職"@ja ;
+    kg:englishEquivalent "office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83966-2> a ontolex:LexicalSense ;
+    skos:definition "生計のために一定の期間を通じてする仕事。"@ja ;
+    kg:japaneseEquivalent "職"@ja, "職業"@ja ;
+    kg:englishEquivalent "job; occupation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83966-3> a ontolex:LexicalSense ;
+    skos:definition "担当している職位や職務。"@ja ;
+    kg:japaneseEquivalent "職"@ja, "職位"@ja, "職務"@ja ;
+    kg:englishEquivalent "position"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83966-4> a ontolex:LexicalSense ;
+    skos:definition "職業や職位を表す言葉。"@ja ;
+    kg:japaneseEquivalent "職"@ja ;
+    kg:englishEquivalent "employment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w28956> a ontolex:Word ;
+    rdfs:label "직장인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f28956> ;
+    kg:japaneseForm "職場人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28956> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s28956-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f28956> a ontolex:Form ;
+    ontolex:writtenRep "직장인"@ko, "職場人"@ko-Hani ;
+    ontolex:phoneticRep "직짱인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s28956-1> a ontolex:LexicalSense ;
+    skos:definition "ある仕事を職業にして職場に通う人。"@ja ;
+    kg:japaneseEquivalent "サラリーマン"@ja, "勤め人"@ja, "会社員"@ja ;
+    kg:englishEquivalent "worker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76740> a ontolex:Word ;
+    rdfs:label "직업적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76740> ;
+    kg:japaneseForm "職業的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しょくぎょうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD%E7%9A%84> ;
+    kg:jmdictEntry "1832840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76740-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s76740-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76740> a ontolex:Form ;
+    ontolex:writtenRep "직업적"@ko, "職業的"@ko-Hani ;
+    ontolex:phoneticRep "지겁쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76740-1> a ontolex:LexicalSense ;
+    skos:definition "職業とすること。"@ja ;
+    kg:japaneseEquivalent "職業的"@ja ;
+    kg:englishEquivalent "professional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76740-2> a ontolex:LexicalSense ;
+    skos:definition "ある職業と関連があること。"@ja ;
+    kg:japaneseEquivalent "職業的"@ja ;
+    kg:englishEquivalent "occupational aspect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76741> a ontolex:Word ;
+    rdfs:label "직업적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76741> ;
+    kg:japaneseForm "職業的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しょくぎょうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76741> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD%E7%9A%84> ;
+    kg:jmdictEntry "1832840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76741-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s76741-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76741> a ontolex:Form ;
+    ontolex:writtenRep "직업적"@ko, "職業的"@ko-Hani ;
+    ontolex:phoneticRep "지겁쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76741-1> a ontolex:LexicalSense ;
+    skos:definition "職業とするさま。"@ja ;
+    kg:japaneseEquivalent "職業的"@ja ;
+    kg:englishEquivalent "professional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76741-2> a ontolex:LexicalSense ;
+    skos:definition "ある職業と関連があるさま。"@ja ;
+    kg:japaneseEquivalent "職業的"@ja ;
+    kg:englishEquivalent "occupational"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76800> a ontolex:Word ;
+    rdfs:label "직위"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76800> ;
+    kg:japaneseForm "職位"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F4D#kanji> ;
+    kg:japaneseReading "しょくい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76800> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E4%BD%8D> ;
+    kg:jmdictEntry "2020150" ;
+    kg:japaneseLexeme wd:L1023797 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76800-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76800> a ontolex:Form ;
+    ontolex:writtenRep "직위"@ko, "職位"@ko-Hani ;
+    ontolex:phoneticRep "지귀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76800-1> a ontolex:LexicalSense ;
+    skos:definition "職場で担当する業務によって与えられる社会的・行政的地位。"@ja ;
+    kg:japaneseEquivalent "職位"@ja ;
+    kg:englishEquivalent "post"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76421> a ontolex:Word ;
+    rdfs:label "직분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76421> ;
+    kg:japaneseForm "職分"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji> ;
+    kg:japaneseReading "しょくぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76421> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%88%86> ;
+    kg:jmdictEntry "1660300" ;
+    kg:japaneseLexeme wd:L1224648 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76421-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s76421-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76421> a ontolex:Form ;
+    ontolex:writtenRep "직분"@ko, "職分"@ko-Hani ;
+    ontolex:phoneticRep "직뿐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76421-1> a ontolex:LexicalSense ;
+    skos:definition "職場で責任を持って果たすべき基本的な役目とその地位。"@ja ;
+    kg:japaneseEquivalent "職分"@ja ;
+    kg:englishEquivalent "duty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76421-2> a ontolex:LexicalSense ;
+    skos:definition "それぞれの立場で果たすべき仕事や守るべき道理。"@ja ;
+    kg:japaneseEquivalent "職分"@ja, "本分"@ja ;
+    kg:englishEquivalent "duty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76806> a ontolex:Word ;
+    rdfs:label "직제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76806> ;
+    kg:japaneseForm "職制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "しょくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76806> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%88%B6> ;
+    kg:jmdictEntry "1832730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76806-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s76806-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76806> a ontolex:Form ;
+    ontolex:writtenRep "직제"@ko, "職制"@ko-Hani ;
+    ontolex:phoneticRep "직쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76806-1> a ontolex:LexicalSense ;
+    skos:definition "職務や職位に関する制度。"@ja ;
+    kg:japaneseEquivalent "職制"@ja ;
+    kg:englishEquivalent "office organization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76806-2> a ontolex:LexicalSense ;
+    skos:definition "国の行政組織と権限を定めた法規。"@ja ;
+    kg:japaneseEquivalent "官制"@ja ;
+    kg:englishEquivalent "administrative law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83968> a ontolex:Word ;
+    rdfs:label "직무"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83968> ;
+    kg:japaneseForm "職務"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji> ;
+    kg:japaneseReading "しょくむ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83968> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%8B%99> ;
+    kg:jmdictEntry "1357580" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572210> ;
+    kg:japaneseLexeme wd:L1529250 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83968-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83968> a ontolex:Form ;
+    ontolex:writtenRep "직무"@ko, "職務"@ko-Hani ;
+    ontolex:phoneticRep "징무"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83968-1> a ontolex:LexicalSense ;
+    skos:definition "職業上、務めとして受け持っている仕事。"@ja ;
+    kg:japaneseEquivalent "職務"@ja ;
+    kg:englishEquivalent "duty; job"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76802> a ontolex:Word ;
+    rdfs:label "직인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76802> ;
+    kg:japaneseForm "職印"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5370#kanji> ;
+    kg:japaneseReading "しょくいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76802> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%8D%B0> ;
+    kg:jmdictEntry "1832690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76802-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76802> a ontolex:Form ;
+    ontolex:writtenRep "직인"@ko, "職印"@ko-Hani ;
+    ontolex:phoneticRep "지긴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76802-1> a ontolex:LexicalSense ;
+    skos:definition "公共機関や企業で、責任者が職務上用いる印。"@ja ;
+    kg:japaneseEquivalent "職印"@ja ;
+    kg:englishEquivalent "seal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83691> a ontolex:Word ;
+    rdfs:label "직명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83691> ;
+    kg:japaneseForm "職名"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    kg:japaneseReading "しょくめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83691> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%90%8D> ;
+    kg:jmdictEntry "1832700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83691-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83691> a ontolex:Form ;
+    ontolex:writtenRep "직명"@ko, "職名"@ko-Hani ;
+    ontolex:phoneticRep "징명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83691-1> a ontolex:LexicalSense ;
+    skos:definition "職業・職務・職位などの名称。"@ja ;
+    kg:japaneseEquivalent "職名"@ja ;
+    kg:englishEquivalent "official title"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83529> a ontolex:Word ;
+    rdfs:label "직공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83529> ;
+    kg:japaneseForm "職工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "しょっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83529> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E5%B7%A5> ;
+    kg:jmdictEntry "1357530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83529-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s83529-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83529> a ontolex:Form ;
+    ontolex:writtenRep "직공"@ko, "職工"@ko-Hani ;
+    ontolex:phoneticRep "직꽁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83529-1> a ontolex:LexicalSense ;
+    skos:definition "器用な手先によって物を作ることを職業とする人。"@ja ;
+    kg:japaneseEquivalent "職工"@ja, "職人"@ja ;
+    kg:englishEquivalent "craftsman; artisan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83529-2> a ontolex:LexicalSense ;
+    skos:definition "工場で働く人。"@ja ;
+    kg:japaneseEquivalent "職工"@ja, "工員"@ja ;
+    kg:englishEquivalent "operator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83640> a ontolex:Word ;
+    rdfs:label "직권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83640> ;
+    kg:japaneseForm "職権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "しょっけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83640> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A8%A9> ;
+    kg:jmdictEntry "1357520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83640-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83640> a ontolex:Form ;
+    ontolex:writtenRep "직권"@ko, "職權"@ko-Hani ;
+    ontolex:phoneticRep "직꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83640-1> a ontolex:LexicalSense ;
+    skos:definition "職務を行う上で与えられる権限。"@ja ;
+    kg:japaneseEquivalent "職権"@ja ;
+    kg:englishEquivalent "official authority"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76809> a ontolex:Word ;
+    rdfs:label "직종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76809> ;
+    kg:japaneseForm "職種"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    kg:japaneseReading "しょくしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76809> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E7%A8%AE> ;
+    kg:jmdictEntry "1660370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76809-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76809> a ontolex:Form ;
+    ontolex:writtenRep "직종"@ko, "職種"@ko-Hani ;
+    ontolex:phoneticRep "직쫑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76809-1> a ontolex:LexicalSense ;
+    skos:definition "職業の種類。"@ja ;
+    kg:japaneseEquivalent "職種"@ja ;
+    kg:englishEquivalent "occupational category"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83646> a ontolex:Word ;
+    rdfs:label "직급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83646> ;
+    kg:japaneseForm "職級"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D1A#kanji> ;
+    kg:japaneseReading "しょっきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83646> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83646-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83646> a ontolex:Form ;
+    ontolex:writtenRep "직급"@ko, "職級"@ko-Hani ;
+    ontolex:phoneticRep "직끕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83646-1> a ontolex:LexicalSense ;
+    skos:definition "職場で、職務に応じて与えられる等級。"@ja ;
+    kg:japaneseEquivalent "職級"@ja ;
+    kg:englishEquivalent "position; title"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83715> a ontolex:Word ;
+    rdfs:label "직능"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83715> ;
+    kg:japaneseForm "職能"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji> ;
+    kg:japaneseReading "しょくのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83715> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E8%83%BD> ;
+    kg:jmdictEntry "1357560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83715-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s83715-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83715> a ontolex:Form ;
+    ontolex:writtenRep "직능"@ko, "職能"@ko-Hani ;
+    ontolex:phoneticRep "징능"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83715-1> a ontolex:LexicalSense ;
+    skos:definition "職務を巧みに果たす能力。"@ja ;
+    kg:japaneseEquivalent "職能"@ja ;
+    kg:englishEquivalent "capacity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83715-2> a ontolex:LexicalSense ;
+    skos:definition "職務に応じて必要な技能や役割。"@ja ;
+    kg:japaneseEquivalent "職能"@ja ;
+    kg:englishEquivalent "function"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w89298> a ontolex:Word ;
+    rdfs:label "직책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f89298> ;
+    kg:japaneseForm "職責"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CAC#kanji> ;
+    kg:japaneseReading "しょくせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89298> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E8%B2%AC> ;
+    kg:jmdictEntry "1660350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s89298-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f89298> a ontolex:Form ;
+    ontolex:writtenRep "직책"@ko, "職責"@ko-Hani ;
+    ontolex:phoneticRep "직책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s89298-1> a ontolex:LexicalSense ;
+    skos:definition "職業上、務めとして受け持っている仕事に伴う責任。"@ja ;
+    kg:japaneseEquivalent "職責"@ja ;
+    kg:englishEquivalent "duty; job"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76489> a ontolex:Word ;
+    rdfs:label "직함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76489> ;
+    kg:japaneseForm "職銜"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/929C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76489> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76489-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76489> a ontolex:Form ;
+    ontolex:writtenRep "직함"@ko, "職銜"@ko-Hani ;
+    ontolex:phoneticRep "지캄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76489-1> a ontolex:LexicalSense ;
+    skos:definition "職責や職務の名称。"@ja ;
+    kg:japaneseEquivalent "肩書き"@ja, "官職名"@ja, "職責名"@ja ;
+    kg:englishEquivalent "title"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76739> a ontolex:Word ;
+    rdfs:label "직업인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76739> ;
+    kg:japaneseForm "職業人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "しょくぎょうじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76739> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD%E4%BA%BA> ;
+    kg:jmdictEntry "2666610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76739-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76739> a ontolex:Form ;
+    ontolex:writtenRep "직업인"@ko, "職業人"@ko-Hani ;
+    ontolex:phoneticRep "지거빈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76739-1> a ontolex:LexicalSense ;
+    skos:definition "ある仕事を職業にして働く人。"@ja ;
+    kg:japaneseEquivalent "職業人"@ja ;
+    kg:englishEquivalent "careerist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76737> a ontolex:Word ;
+    rdfs:label "직업병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76737> ;
+    kg:japaneseForm "職業病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "しょくぎょうびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76737> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD%E7%97%85> ;
+    kg:jmdictEntry "1832860" ;
+    ontolex:denotes wd:Q637816 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572169> ;
+    kg:japaneseLexeme wd:L1234051 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76737-1>, <https://realcdh.github.io/kanjigo-lod/k/8077#s76737-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76737> a ontolex:Form ;
+    ontolex:writtenRep "직업병"@ko, "職業病"@ko-Hani ;
+    ontolex:phoneticRep "지겁뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76737-1> a ontolex:LexicalSense ;
+    skos:definition "一つの職業に長時間従事して、その職の特殊な職場環境により起こる疾病。"@ja ;
+    kg:japaneseEquivalent "職業病"@ja ;
+    kg:englishEquivalent "occupational disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76737-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）長時間特定の職に就くことで生じる職業上のくせや習慣。"@ja ;
+    kg:japaneseEquivalent "職業病"@ja ;
+    kg:englishEquivalent "occupational habit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76736> a ontolex:Word ;
+    rdfs:label "직업관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76736> ;
+    kg:japaneseForm "職業観"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji> ;
+    kg:japaneseReading "しょくぎょうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76736> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD%E8%A6%B3> ;
+    kg:jmdictEntry "2848425" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76736-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76736> a ontolex:Form ;
+    ontolex:writtenRep "직업관"@ko, "職業觀"@ko-Hani ;
+    ontolex:phoneticRep "지겁꽌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76736-1> a ontolex:LexicalSense ;
+    skos:definition "職業についての思考や態度。"@ja ;
+    kg:japaneseEquivalent "職業観"@ja ;
+    kg:englishEquivalent "work ethic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w601428> a ontolex:Word ;
+    rdfs:label "직업의식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f601428> ;
+    kg:japaneseForm "職業意識"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji> ;
+    kg:japaneseReading "しょくぎょういしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601428> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD%E6%84%8F%E8%AD%98> ;
+    kg:jmdictEntry "1832880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s601428-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f601428> a ontolex:Form ;
+    ontolex:writtenRep "직업의식"@ko, "職業意識"@ko-Hani ;
+    ontolex:phoneticRep "지거븨식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s601428-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの職業に携わる人々に現れる特有の態度や道徳観、価値観などをひっくるめて言う語。"@ja ;
+    kg:japaneseEquivalent "職業意識"@ja ;
+    kg:englishEquivalent "work ethic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w76738> a ontolex:Word ;
+    rdfs:label "직업소개소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f76738> ;
+    kg:japaneseForm "職業紹介所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D39#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ECB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "しょくぎょうしょうかいじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76738> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD%E7%B4%B9%E4%BB%8B%E6%89%80> ;
+    kg:jmdictEntry "2764780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s76738-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f76738> a ontolex:Form ;
+    ontolex:writtenRep "직업소개소"@ko, "職業紹介所"@ko-Hani ;
+    ontolex:phoneticRep "지겁쏘개소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s76738-1> a ontolex:LexicalSense ;
+    skos:definition "求職者には職業を紹介し、労働力を必要とする人には働く人を紹介する業務を行う所。"@ja ;
+    kg:japaneseEquivalent "職業紹介所"@ja, "公共職業安定所"@ja, "ハローワーク"@ja ;
+    kg:englishEquivalent "recruiting agency; job agency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8077#w83178> a ontolex:Word ;
+    rdfs:label "직업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8077#f83178> ;
+    kg:japaneseForm "職業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "しょくぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83178> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%B7%E6%A5%AD> ;
+    kg:jmdictEntry "1357510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572164> ;
+    kg:japaneseLexeme wd:L1315619 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8077#s83178-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8077#f83178> a ontolex:Form ;
+    ontolex:writtenRep "직업"@ko, "職業"@ko-Hani ;
+    ontolex:phoneticRep "지겁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8077#s83178-1> a ontolex:LexicalSense ;
+    skos:definition "報酬をもらって日常従事する仕事。"@ja ;
+    kg:japaneseEquivalent "職業"@ja, "生業"@ja, "職"@ja ;
+    kg:englishEquivalent "occupation; job"@en .

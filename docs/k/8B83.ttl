@@ -1,0 +1,66 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B83.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B83#kanji> a kg:Kanji ;
+    rdfs:label "讃"@ja ;
+    kg:koreanForm "讚"@ko-Hani ;
+    skos:exactMatch wd:Q109762876 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8B83#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B83#r1> a kg:SoundPair ;
+    kg:onyomi "サン"@ja-Kana ;
+    kg:hangul "찬"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8B83#w79229> a ontolex:Word ;
+    rdfs:label "찬가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B83#f79229> ;
+    kg:japaneseForm "讃歌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B83#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    kg:japaneseReading "さんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79229> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9B%E6%AD%8C> ;
+    kg:jmdictEntry "1304140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B83#s79229-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B83#f79229> a ontolex:Form ;
+    ontolex:writtenRep "찬가"@ko, "讚歌"@ko-Hani ;
+    ontolex:phoneticRep "찬ː가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B83#s79229-1> a ontolex:LexicalSense ;
+    skos:definition "美しいものや立派なものを褒め称える気持ちを表す歌や文章。"@ja ;
+    kg:japaneseEquivalent "讃歌"@ja ;
+    kg:englishEquivalent "anthem"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B83#w77663> a ontolex:Word ;
+    rdfs:label "찬불가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B83#f77663> ;
+    kg:japaneseForm "讃仏歌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B83#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ECF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    kg:japaneseReading "さんぶつか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77663> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B83#s77663-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B83#f77663> a ontolex:Form ;
+    ontolex:writtenRep "찬불가"@ko, "讚佛歌"@ko-Hani ;
+    ontolex:phoneticRep "찬ː불가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B83#s77663-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で、釈迦の立派な点を表現して褒め称える歌。"@ja ;
+    kg:japaneseEquivalent "讃仏歌"@ja ;
+    kg:englishEquivalent "Buddhist hymn"@en .

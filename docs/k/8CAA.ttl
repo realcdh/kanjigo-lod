@@ -1,0 +1,174 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CAA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji> a kg:Kanji ;
+    rdfs:label "貪"@ja ;
+    skos:exactMatch wd:Q55852110 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CAA#r1>, <https://realcdh.github.io/kanjigo-lod/k/8CAA#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#r1> a kg:SoundPair ;
+    kg:onyomi "ドン"@ja-Kana ;
+    kg:hangul "탐"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#r2> a kg:SoundPair ;
+    kg:onyomi "タン"@ja-Kana ;
+    kg:hangul "탐"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#w82626> a ontolex:Word ;
+    rdfs:label "탐"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAA#f82626> ;
+    kg:japaneseForm "貪"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji> ;
+    kg:japaneseReading "たん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82626> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AA> ;
+    kg:jmdictEntry "1585980" ;
+    kg:japaneseLexeme wd:L1225799 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAA#s82626-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#f82626> a ontolex:Form ;
+    ontolex:writtenRep "탐"@ko, "貪"@ko-Hani ;
+    ontolex:phoneticRep "탐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#s82626-1> a ontolex:LexicalSense ;
+    skos:definition "自分のものとして所有したい気持ち。"@ja ;
+    kg:japaneseEquivalent "欲"@ja, "貪欲"@ja ;
+    kg:englishEquivalent "covetousness; avarice; greed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#w82785> a ontolex:Word ;
+    rdfs:label "탐관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAA#f82785> ;
+    kg:japaneseForm "貪官"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji> ;
+    kg:japaneseReading "どんかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82785> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAA#s82785-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#f82785> a ontolex:Form ;
+    ontolex:writtenRep "탐관"@ko, "貪官"@ko-Hani ;
+    ontolex:phoneticRep "탐관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#s82785-1> a ontolex:LexicalSense ;
+    skos:definition "人々の財物を貪って奪い取る欲の深い官吏。"@ja ;
+    kg:japaneseEquivalent "貪吏"@ja, "貪官"@ja ;
+    kg:englishEquivalent "corrupt official; greedy official"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#w82738> a ontolex:Word ;
+    rdfs:label "탐욕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAA#f82738> ;
+    kg:japaneseForm "貪欲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji> ;
+    kg:japaneseReading "どんよく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82738> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AA%E6%AC%B2> ;
+    kg:jmdictEntry "1599350" ;
+    kg:japaneseLexeme wd:L1036411 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAA#s82738-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#f82738> a ontolex:Form ;
+    ontolex:writtenRep "탐욕"@ko, "貪慾"@ko-Hani ;
+    ontolex:phoneticRep "타묙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#s82738-1> a ontolex:LexicalSense ;
+    skos:definition "貪って過度に所有しようとする欲望。"@ja ;
+    kg:japaneseEquivalent "貪欲"@ja ;
+    kg:englishEquivalent "greed; covetousness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#w82736> a ontolex:Word ;
+    rdfs:label "탐식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAA#f82736> ;
+    kg:japaneseForm "貪食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "どんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82736> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AA%E9%A3%9F> ;
+    kg:jmdictEntry "1573110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAA#s82736-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#f82736> a ontolex:Form ;
+    ontolex:writtenRep "탐식"@ko, "貪食"@ko-Hani ;
+    ontolex:phoneticRep "탐식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#s82736-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物に欲を出すこと。また、欲を出して貪り食うこと。"@ja ;
+    kg:japaneseEquivalent "貪食"@ja ;
+    kg:englishEquivalent "voracity; edacity; gluttony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#w82741> a ontolex:Word ;
+    rdfs:label "탐욕적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAA#f82741> ;
+    kg:japaneseForm "貪欲的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "どんよくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82741> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAA#s82741-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#f82741> a ontolex:Form ;
+    ontolex:writtenRep "탐욕적"@ko, "貪慾的"@ko-Hani ;
+    ontolex:phoneticRep "타묙쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#s82741-1> a ontolex:LexicalSense ;
+    skos:definition "貪って過度に所有しようとする欲望があること。"@ja ;
+    kg:japaneseEquivalent "貪欲的"@ja ;
+    kg:englishEquivalent "being greedy; being covetous"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#w82740> a ontolex:Word ;
+    rdfs:label "탐욕적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAA#f82740> ;
+    kg:japaneseForm "貪欲的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "どんよくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82740> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAA#s82740-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#f82740> a ontolex:Form ;
+    ontolex:writtenRep "탐욕적"@ko, "貪慾的"@ko-Hani ;
+    ontolex:phoneticRep "타묙쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#s82740-1> a ontolex:LexicalSense ;
+    skos:definition "貪って過度に所有しようとする欲望があるさま。"@ja ;
+    kg:japaneseEquivalent "貪欲的"@ja ;
+    kg:englishEquivalent "greedy; covetous"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#w82630> a ontolex:Word ;
+    rdfs:label "탐관오리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAA#f82630> ;
+    kg:japaneseForm "貪官汚吏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540F#kanji> ;
+    kg:japaneseReading "たんかんおり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AA%E5%AE%98%E6%B1%9A%E5%90%8F> ;
+    kg:jmdictEntry "2040630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAA#s82630-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#f82630> a ontolex:Form ;
+    ontolex:writtenRep "탐관오리"@ko, "貪官汚吏"@ko-Hani ;
+    ontolex:phoneticRep "탐과노리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAA#s82630-1> a ontolex:LexicalSense ;
+    skos:definition "人々の財物を貪って奪い取り、不正を犯す官吏。"@ja ;
+    kg:japaneseEquivalent "貪吏"@ja, "貪官"@ja, "貪官汚吏"@ja ;
+    kg:englishEquivalent "corrupt official; greedy official"@en .

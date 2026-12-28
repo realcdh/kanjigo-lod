@@ -1,0 +1,106 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A80.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A80#kanji> a kg:Kanji ;
+    rdfs:label "檀"@ja ;
+    skos:exactMatch wd:Q109750880 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6A80#r1>, <https://realcdh.github.io/kanjigo-lod/k/6A80#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#r1> a kg:SoundPair ;
+    kg:onyomi "タン"@ja-Kana ;
+    kg:hangul "단"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#r2> a kg:SoundPair ;
+    kg:onyomi "ダン"@ja-Kana ;
+    kg:hangul "단"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#w24401> a ontolex:Word ;
+    rdfs:label "단기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A80#f24401> ;
+    kg:japaneseForm "檀紀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji> ;
+    kg:japaneseReading "たんぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24401> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A80#s24401-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#f24401> a ontolex:Form ;
+    ontolex:writtenRep "단기"@ko, "檀紀"@ko-Hani ;
+    ontolex:phoneticRep "단기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#s24401-1> a ontolex:LexicalSense ;
+    skos:definition "檀君王が即位した、紀元前2333年を元年とする韓国の紀元。"@ja ;
+    kg:japaneseEquivalent "檀君紀元"@ja, "檀紀"@ja ;
+    kg:englishEquivalent "the Dangun Era"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#w67881> a ontolex:Word ;
+    rdfs:label "단군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A80#f67881> ;
+    kg:japaneseForm "檀君"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/541B#kanji> ;
+    kg:japaneseReading "だんくん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67881> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AA%80%E5%90%9B> ;
+    kg:jmdictEntry "1419910" ;
+    ontolex:denotes wd:Q549567 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A80#s67881-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#f67881> a ontolex:Form ;
+    ontolex:writtenRep "단군"@ko, "檀君"@ko-Hani ;
+    ontolex:phoneticRep "단군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#s67881-1> a ontolex:LexicalSense ;
+    skos:definition "古朝鮮(コジョソン)を建てた王で韓民族の始祖。神話によると、天から降りてきた桓雄(ファヌン)と、熊から人に変身した熊女(ウンニョ)との間に生まれたと伝えられる。"@ja ;
+    kg:japaneseEquivalent "檀君"@ja ;
+    kg:englishEquivalent "Dangun"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#w600077> a ontolex:Word ;
+    rdfs:label "단군왕검"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A80#f600077> ;
+    kg:japaneseForm "檀君王倹"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/541B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/738B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5039#kanji> ;
+    kg:japaneseReading "たんぐんわんごむ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600077> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A80#s600077-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#f600077> a ontolex:Form ;
+    ontolex:writtenRep "단군왕검"@ko, "檀君王儉"@ko-Hani ;
+    ontolex:phoneticRep "단구놩검"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#s600077-1> a ontolex:LexicalSense ;
+    skos:definition "古朝鮮(コジョソン)を建てた王で韓民族の始祖。神話によると、天から降りてきた桓雄(ファヌン)と、熊から人に変身した熊女(ウンニョ)との間に生まれたと伝えられる。"@ja ;
+    kg:japaneseEquivalent "檀君王倹"@ja ;
+    kg:englishEquivalent "Dangunwanggeom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#w601861> a ontolex:MultiwordExpression ;
+    rdfs:label "단군 신화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A80#f601861> ;
+    kg:japaneseForm "檀君神話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/541B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/795E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "たんぐんしんわ"@ja-Hira ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601861> ;
+    ontolex:denotes wd:Q12584411 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A80#s601861-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#f601861> a ontolex:Form ;
+    ontolex:writtenRep "단군 신화"@ko, "檀君神話"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6A80#s601861-1> a ontolex:LexicalSense ;
+    skos:definition "古朝鮮(コジョソン)を建てた王で韓民族の始祖である「タングン(檀君)」の誕生と建国に関する神話。神話によると、天から降りてきた桓雄(ファヌン)と、熊から人に変身した熊女(ウンニョ)との間に生まれたと伝えられる。"@ja ;
+    kg:japaneseEquivalent "檀君神話"@ja ;
+    kg:englishEquivalent "Dangun myth"@en .

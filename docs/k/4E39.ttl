@@ -1,0 +1,128 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E39.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E39#kanji> a kg:Kanji ;
+    rdfs:label "丹"@ja ;
+    skos:exactMatch wd:Q12174403 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4E39#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#r1> a kg:SoundPair ;
+    kg:onyomi "タン"@ja-Kana ;
+    kg:hangul "단"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#w28378> a ontolex:Word ;
+    rdfs:label "단풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E39#f28378> ;
+    kg:japaneseForm "丹楓"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E39#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6953#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28378> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E39#s28378-1>, <https://realcdh.github.io/kanjigo-lod/k/4E39#s28378-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#f28378> a ontolex:Form ;
+    ontolex:writtenRep "단풍"@ko, "丹楓"@ko-Hani ;
+    ontolex:phoneticRep "단풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#s28378-1> a ontolex:LexicalSense ;
+    skos:definition "秋に木の葉が黄色や赤色に染まる現象。また、その葉。"@ja ;
+    kg:japaneseEquivalent "紅葉"@ja ;
+    kg:englishEquivalent "autumn foliage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#s28378-2> a ontolex:LexicalSense ;
+    skos:definition "手のひら模様の葉が秋に赤くなる木。"@ja ;
+    kg:japaneseEquivalent "紅葉"@ja ;
+    kg:englishEquivalent "maple tree"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#w19951> a ontolex:Word ;
+    rdfs:label "단전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E39#f19951> ;
+    kg:japaneseForm "丹田"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E39#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7530#kanji> ;
+    kg:japaneseReading "たんでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19951> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%B9%E7%94%B0> ;
+    kg:jmdictEntry "1416970" ;
+    ontolex:denotes wd:Q1165048 ;
+    kg:japaneseLexeme wd:L1410346 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E39#s19951-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#f19951> a ontolex:Form ;
+    ontolex:writtenRep "단전"@ko, "丹田"@ko-Hani ;
+    ontolex:phoneticRep "단전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#s19951-1> a ontolex:LexicalSense ;
+    skos:definition "へその下の部分。"@ja ;
+    kg:japaneseEquivalent "丹田"@ja ;
+    kg:englishEquivalent "lower abdomen"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#w19950> a ontolex:Word ;
+    rdfs:label "단장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E39#f19950> ;
+    kg:japaneseForm "丹粧"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E39#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CA7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19950> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E39#s19950-1>, <https://realcdh.github.io/kanjigo-lod/k/4E39#s19950-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#f19950> a ontolex:Form ;
+    ontolex:writtenRep "단장"@ko, "丹粧"@ko-Hani ;
+    ontolex:phoneticRep "단장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#s19950-1> a ontolex:LexicalSense ;
+    skos:definition "顔や、髪、服装などをきれいに装うこと。"@ja ;
+    kg:englishEquivalent "adorning oneself"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#s19950-2> a ontolex:LexicalSense ;
+    skos:definition "建物や施設などを繕って飾ること。"@ja ;
+    kg:englishEquivalent "decoration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#w41509> a ontolex:MultiwordExpression ;
+    rdfs:label "단전 호흡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E39#f41509> ;
+    kg:japaneseForm "丹田呼吸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E39#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7530#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5438#kanji> ;
+    kg:japaneseReading "たんでんこきゅう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41509> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E39#s41509-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#f41509> a ontolex:Form ;
+    ontolex:writtenRep "단전 호흡"@ko, "丹田呼吸"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#s41509-1> a ontolex:LexicalSense ;
+    skos:definition "へその下あたりの腹部を利用して呼吸をしながら精神を鍛錬する方法。"@ja ;
+    kg:japaneseEquivalent "丹田呼吸"@ja, "丹田呼吸法"@ja ;
+    kg:englishEquivalent "hypogastric breathing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#w19965> a ontolex:Word ;
+    rdfs:label "단청"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E39#f19965> ;
+    kg:japaneseForm "丹青"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E39#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9752#kanji> ;
+    kg:japaneseReading "たんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19965> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%B9%E9%9D%92> ;
+    kg:jmdictEntry "1416950" ;
+    ontolex:denotes wd:Q1073148 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E39#s19965-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#f19965> a ontolex:Form ;
+    ontolex:writtenRep "단청"@ko, "丹靑"@ko-Hani ;
+    ontolex:phoneticRep "단청"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E39#s19965-1> a ontolex:LexicalSense ;
+    skos:definition "宮殿や寺院のような古式の建物の壁、柱、天井などに様々な色で描いた絵、または文様。"@ja ;
+    kg:japaneseEquivalent "丹青"@ja ;
+    kg:englishEquivalent "dancheong; picture of various colors; pattern of many colors"@en .

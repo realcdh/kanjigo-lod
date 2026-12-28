@@ -1,0 +1,268 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/635C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/635C#kanji> a kg:Kanji ;
+    rdfs:label "捜"@ja ;
+    kg:koreanForm "搜"@ko-Hani ;
+    skos:exactMatch wd:Q55414620 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/635C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "수"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65510> a ontolex:Word ;
+    rdfs:label "수사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65510> ;
+    kg:japaneseForm "捜査"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji> ;
+    kg:japaneseReading "そうさ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65510> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%9C%E6%9F%BB> ;
+    kg:jmdictEntry "1399660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65510-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65510> a ontolex:Form ;
+    ontolex:writtenRep "수사"@ko, "搜査"@ko-Hani ;
+    ontolex:phoneticRep "수사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65510-1> a ontolex:LexicalSense ;
+    skos:definition "主に警察や検察で、犯人や容疑者を探し出して逮捕するために事件を取り調べること。"@ja ;
+    kg:japaneseEquivalent "捜査"@ja ;
+    kg:englishEquivalent "investigation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65271> a ontolex:Word ;
+    rdfs:label "수색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65271> ;
+    kg:japaneseForm "捜索"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D22#kanji> ;
+    kg:japaneseReading "そうさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65271> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%9C%E7%B4%A2> ;
+    kg:jmdictEntry "1399690" ;
+    ontolex:denotes wd:Q5369768 ;
+    kg:japaneseLexeme wd:L1222549 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65271-1>, <https://realcdh.github.io/kanjigo-lod/k/635C#s65271-2> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65271> a ontolex:Form ;
+    ontolex:writtenRep "수색"@ko, "搜索"@ko-Hani ;
+    ontolex:phoneticRep "수색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65271-1> a ontolex:LexicalSense ;
+    skos:definition "隈なく探して人や物などを発見すること。"@ja ;
+    kg:japaneseEquivalent "捜索"@ja ;
+    kg:englishEquivalent "search"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65271-2> a ontolex:LexicalSense ;
+    skos:definition "検事や警察が犯人や証拠物などを発見するために、住居・物件・人の身体などを強制的に調べること。"@ja ;
+    kg:japaneseEquivalent "捜索"@ja ;
+    kg:englishEquivalent "search"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65330> a ontolex:Word ;
+    rdfs:label "수소문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65330> ;
+    kg:japaneseForm "捜所聞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji>, <https://realcdh.github.io/kanjigo-lod/k/805E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65330> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65330-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65330> a ontolex:Form ;
+    ontolex:writtenRep "수소문"@ko, "搜所聞"@ko-Hani ;
+    ontolex:phoneticRep "수소문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65330-1> a ontolex:LexicalSense ;
+    skos:definition "必要とするものを求めて世間の風説などを辿りまわること。"@ja ;
+    kg:englishEquivalent "asking around"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65521> a ontolex:Word ;
+    rdfs:label "수사력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65521> ;
+    kg:japaneseForm "捜査力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "そうさりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65521> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65521-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65521> a ontolex:Form ;
+    ontolex:writtenRep "수사력"@ko, "搜査力"@ko-Hani ;
+    ontolex:phoneticRep "수사력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65521-1> a ontolex:LexicalSense ;
+    skos:definition "犯罪事件を調査し、犯人や容疑者を探し出して逮捕する活動に必要な能力。"@ja ;
+    kg:japaneseEquivalent "捜査力"@ja ;
+    kg:englishEquivalent "investigation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65519> a ontolex:Word ;
+    rdfs:label "수사관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65519> ;
+    kg:japaneseForm "捜査官"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji> ;
+    kg:japaneseReading "そうさかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65519> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%9C%E6%9F%BB%E5%AE%98> ;
+    kg:jmdictEntry "2134050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65519-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65519> a ontolex:Form ;
+    ontolex:writtenRep "수사관"@ko, "搜査官"@ko-Hani ;
+    ontolex:phoneticRep "수사관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65519-1> a ontolex:LexicalSense ;
+    skos:definition "犯罪捜査をする官吏。"@ja ;
+    kg:japaneseEquivalent "捜査官"@ja ;
+    kg:englishEquivalent "detective; investigator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65522> a ontolex:Word ;
+    rdfs:label "수사망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65522> ;
+    kg:japaneseForm "捜査網"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB2#kanji> ;
+    kg:japaneseReading "そうさもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65522> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%9C%E6%9F%BB%E7%B6%B2> ;
+    kg:jmdictEntry "2219310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65522-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65522> a ontolex:Form ;
+    ontolex:writtenRep "수사망"@ko, "搜査網"@ko-Hani ;
+    ontolex:phoneticRep "수사망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65522-1> a ontolex:LexicalSense ;
+    skos:definition "警察や検察で、犯罪事件を調査するために、網のように人を配置しておいた組織。"@ja ;
+    kg:japaneseEquivalent "捜査網"@ja ;
+    kg:englishEquivalent "dragnet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65525> a ontolex:Word ;
+    rdfs:label "수사진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65525> ;
+    kg:japaneseForm "捜査陣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9663#kanji> ;
+    kg:japaneseReading "そうさじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65525> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%9C%E6%9F%BB%E9%99%A3> ;
+    kg:jmdictEntry "1941310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65525-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65525> a ontolex:Form ;
+    ontolex:writtenRep "수사진"@ko, "搜査陣"@ko-Hani ;
+    ontolex:phoneticRep "수사진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65525-1> a ontolex:LexicalSense ;
+    skos:definition "犯罪事件の捜査という目的のもとに捜査官たちで構成された組織。"@ja ;
+    kg:japaneseEquivalent "捜査陣"@ja ;
+    kg:englishEquivalent "investigations unit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w600608> a ontolex:Word ;
+    rdfs:label "수사대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f600608> ;
+    kg:japaneseForm "捜査隊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/968A#kanji> ;
+    kg:japaneseReading "そうさたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600608> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s600608-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f600608> a ontolex:Form ;
+    ontolex:writtenRep "수사대"@ko, "搜査隊"@ko-Hani ;
+    ontolex:phoneticRep "수사대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s600608-1> a ontolex:LexicalSense ;
+    skos:definition "主に警察や検察で、犯人や容疑者を探し出して逮捕するために事件を取り調べることを担当する部隊。"@ja ;
+    kg:japaneseEquivalent "捜査隊"@ja ;
+    kg:englishEquivalent "investigation team"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65273> a ontolex:Word ;
+    rdfs:label "수색대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65273> ;
+    kg:japaneseForm "捜索隊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/968A#kanji> ;
+    kg:japaneseReading "そうさくたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65273> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%9C%E7%B4%A2%E9%9A%8A> ;
+    kg:jmdictEntry "1835310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65273-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65273> a ontolex:Form ;
+    ontolex:writtenRep "수색대"@ko, "搜索隊"@ko-Hani ;
+    ontolex:phoneticRep "수색때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65273-1> a ontolex:LexicalSense ;
+    skos:definition "敵の位置や人数、武器などの情報を入手するために派遣する軍隊の組織。"@ja ;
+    kg:japaneseEquivalent "捜索隊"@ja ;
+    kg:englishEquivalent "search party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65524> a ontolex:Word ;
+    rdfs:label "수사본부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65524> ;
+    kg:japaneseForm "捜査本部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "そうさほんぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65524> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%9C%E6%9F%BB%E6%9C%AC%E9%83%A8> ;
+    kg:jmdictEntry "1399680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65524-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65524> a ontolex:Form ;
+    ontolex:writtenRep "수사본부"@ko, "搜査本部"@ko-Hani ;
+    ontolex:phoneticRep "수사본부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65524-1> a ontolex:LexicalSense ;
+    skos:definition "重大な犯罪事件を解決するために、所轄警察署に臨時に設置された本部。"@ja ;
+    kg:japaneseEquivalent "捜査本部"@ja ;
+    kg:englishEquivalent "investigation headquarters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65520> a ontolex:MultiwordExpression ;
+    rdfs:label "수사 기관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65520> ;
+    kg:japaneseForm "捜査機関"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji> ;
+    kg:japaneseReading "そうさきかん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65520> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65520-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65520> a ontolex:Form ;
+    ontolex:writtenRep "수사 기관"@ko, "搜査機關"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65520-1> a ontolex:LexicalSense ;
+    skos:definition "司法警察や検察などのように、犯人や容疑者を探し出して逮捕できる権限を持つ国家機関。"@ja ;
+    kg:japaneseEquivalent "捜査機関"@ja ;
+    kg:englishEquivalent "investigation agency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/635C#w65278> a ontolex:MultiwordExpression ;
+    rdfs:label "수색 영장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/635C#f65278> ;
+    kg:japaneseForm "捜索令状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/635C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "そうさくれいじょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65278> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/635C#s65278-1> .
+<https://realcdh.github.io/kanjigo-lod/k/635C#f65278> a ontolex:Form ;
+    ontolex:writtenRep "수색 영장"@ko, "搜索令狀"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/635C#s65278-1> a ontolex:LexicalSense ;
+    skos:definition "検事や警察が犯人や証拠物などを発見するために、住居・物件・人の身体などを強制的に調べる際に必要な書類。"@ja ;
+    kg:japaneseEquivalent "捜索令状"@ja ;
+    kg:englishEquivalent "search warrant"@en .

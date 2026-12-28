@@ -1,0 +1,74 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8155.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8155#kanji> a kg:Kanji ;
+    rdfs:label "腕"@ja ;
+    skos:exactMatch wd:Q55814564 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8155#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8155#r1> a kg:SoundPair ;
+    kg:onyomi "ワン"@ja-Kana ;
+    kg:hangul "완"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8155#w68687> a ontolex:Word ;
+    rdfs:label "완력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8155#f68687> ;
+    kg:japaneseForm "腕力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8155#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "わんりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68687> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%85%95%E5%8A%9B> ;
+    kg:jmdictEntry "1562950" ;
+    kg:japaneseLexeme wd:L1291187 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8155#s68687-1>, <https://realcdh.github.io/kanjigo-lod/k/8155#s68687-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8155#f68687> a ontolex:Form ;
+    ontolex:writtenRep "완력"@ko, "腕力"@ko-Hani ;
+    ontolex:phoneticRep "왈ː력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8155#s68687-1> a ontolex:LexicalSense ;
+    skos:definition "腕の力。"@ja ;
+    kg:japaneseEquivalent "腕力"@ja ;
+    kg:englishEquivalent "strength of arms"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8155#s68687-2> a ontolex:LexicalSense ;
+    skos:definition "肉体的に押えつける力。"@ja ;
+    kg:japaneseEquivalent "腕力"@ja ;
+    kg:englishEquivalent "physical strength; force"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8155#w68542> a ontolex:Word ;
+    rdfs:label "완장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8155#f68542> ;
+    kg:japaneseForm "腕章"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8155#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AE0#kanji> ;
+    kg:japaneseReading "わんしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68542> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%85%95%E7%AB%A0> ;
+    kg:jmdictEntry "1562880" ;
+    ontolex:denotes wd:Q680343 ;
+    kg:japaneseLexeme wd:L1832199 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8155#s68542-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8155#f68542> a ontolex:Form ;
+    ontolex:writtenRep "완장"@ko, "腕章"@ko-Hani ;
+    ontolex:phoneticRep "완ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8155#s68542-1> a ontolex:LexicalSense ;
+    skos:definition "身分や地位などを表すために衣服の腕に巻きつけるバンド。"@ja ;
+    kg:japaneseEquivalent "腕章"@ja ;
+    kg:englishEquivalent "armband"@en .

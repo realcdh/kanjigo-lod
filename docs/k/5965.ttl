@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5965.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5965#kanji> a kg:Kanji ;
+    rdfs:label "奥"@ja ;
+    kg:koreanForm "奧"@ko-Hani ;
+    skos:exactMatch wd:Q55407997 .
+<https://realcdh.github.io/kanjigo-lod/k/5965#w68222> a ontolex:Word ;
+    rdfs:label "오지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5965#f68222> ;
+    kg:japaneseForm "奥地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5965#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "おくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68222> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%A5%E5%9C%B0> ;
+    kg:jmdictEntry "1576690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5965#s68222-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5965#f68222> a ontolex:Form ;
+    ontolex:writtenRep "오지"@ko, "奧地"@ko-Hani ;
+    ontolex:phoneticRep "오ː지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5965#s68222-1> a ontolex:LexicalSense ;
+    skos:definition "海岸や都市から遠く離れていて、外部との接触が殆どない地域。"@ja ;
+    kg:japaneseEquivalent "奥地"@ja ;
+    kg:englishEquivalent "backcountry area; remote area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5965#w68185> a ontolex:Word ;
+    rdfs:label "오밀조밀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5965#f68185> ;
+    kg:japaneseForm "奥密稠密"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5965#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BC6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A20#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68185> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5965#s68185-1>, <https://realcdh.github.io/kanjigo-lod/k/5965#s68185-2>, <https://realcdh.github.io/kanjigo-lod/k/5965#s68185-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5965#f68185> a ontolex:Form ;
+    ontolex:writtenRep "오밀조밀"@ko, "奧密稠密"@ko-Hani ;
+    ontolex:phoneticRep "오밀조밀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5965#s68185-1> a ontolex:LexicalSense ;
+    skos:definition "飾ったり片づけたりすることがきめこまかで精巧なさま。"@ja ;
+    kg:englishEquivalent "elaborately; delicately; exquisitely"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5965#s68185-2> a ontolex:LexicalSense ;
+    skos:definition "行動や態度がきめこまかで気配りが行き届いているさま。"@ja ;
+    kg:japaneseEquivalent "詳しく"@ja, "綿密に"@ja, "緻密に"@ja ;
+    kg:englishEquivalent "scrupulously; meticulously"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5965#s68185-3> a ontolex:LexicalSense ;
+    skos:definition "事物や建物などが隙間なく詰まっているさま。"@ja ;
+    kg:japaneseEquivalent "びっしり"@ja, "ぎっしり"@ja ;
+    kg:englishEquivalent "densely"@en .

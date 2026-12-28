@@ -1,0 +1,132 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65CB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65CB#kanji> a kg:Kanji ;
+    rdfs:label "旋"@ja ;
+    skos:exactMatch wd:Q55765802 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/65CB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "선"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#w63194> a ontolex:Word ;
+    rdfs:label "선회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65CB#f63194> ;
+    kg:japaneseForm "旋回"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji> ;
+    kg:japaneseReading "せんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63194> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%8B%E5%9B%9E> ;
+    kg:jmdictEntry "1391650" ;
+    kg:japaneseLexeme wd:L1032204 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65CB#s63194-1>, <https://realcdh.github.io/kanjigo-lod/k/65CB#s63194-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#f63194> a ontolex:Form ;
+    ontolex:writtenRep "선회"@ko, "旋回"@ko-Hani ;
+    ontolex:phoneticRep "선회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#s63194-1> a ontolex:LexicalSense ;
+    skos:definition "周りをぐるぐる回ること。"@ja ;
+    kg:japaneseEquivalent "旋回"@ja, "転回"@ja ;
+    kg:englishEquivalent "wheel; spinning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#s63194-2> a ontolex:LexicalSense ;
+    skos:definition "航空機が曲線を描くようにして進路を変えること。"@ja ;
+    kg:japaneseEquivalent "旋回"@ja, "転回"@ja ;
+    kg:englishEquivalent "circle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#w62609> a ontolex:Word ;
+    rdfs:label "선율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65CB#f62609> ;
+    kg:japaneseForm "旋律"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8B#kanji> ;
+    kg:japaneseReading "せんりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62609> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%8B%E5%BE%8B> ;
+    kg:jmdictEntry "1391730" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570738> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65CB#s62609-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#f62609> a ontolex:Form ;
+    ontolex:writtenRep "선율"@ko, "旋律"@ko-Hani ;
+    ontolex:phoneticRep "서뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#s62609-1> a ontolex:LexicalSense ;
+    skos:definition "音の高低・長短などが一つのまとまりとなった音の流れ。"@ja ;
+    kg:japaneseEquivalent "旋律"@ja, "節"@ja, "メロディー"@ja ;
+    kg:englishEquivalent "melody; tune"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#w63172> a ontolex:Word ;
+    rdfs:label "선풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65CB#f63172> ;
+    kg:japaneseForm "旋風"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    kg:japaneseReading "せんぷう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63172> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%8B%E9%A2%A8> ;
+    kg:jmdictEntry "1391700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65CB#s63172-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#f63172> a ontolex:Form ;
+    ontolex:writtenRep "선풍"@ko, "旋風"@ko-Hani ;
+    ontolex:phoneticRep "선풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#s63172-1> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）突然起こって社会に大きな影響を与えたり関心の対象になるほどの出来事。"@ja ;
+    kg:japaneseEquivalent "旋風"@ja ;
+    kg:englishEquivalent "sensation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#w63174> a ontolex:Word ;
+    rdfs:label "선풍적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65CB#f63174> ;
+    kg:japaneseForm "旋風的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんぷうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63174> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65CB#s63174-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#f63174> a ontolex:Form ;
+    ontolex:writtenRep "선풍적"@ko, "旋風的"@ko-Hani ;
+    ontolex:phoneticRep "선풍적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#s63174-1> a ontolex:LexicalSense ;
+    skos:definition "突然起こって、社会に大きな影響を与えたり関心の対象になったりするほどのこと。"@ja ;
+    kg:japaneseEquivalent "旋風的"@ja ;
+    kg:englishEquivalent "being sensational"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#w63173> a ontolex:Word ;
+    rdfs:label "선풍적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65CB#f63173> ;
+    kg:japaneseForm "旋風的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんぷうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63173> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65CB#s63173-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#f63173> a ontolex:Form ;
+    ontolex:writtenRep "선풍적"@ko, "旋風的"@ko-Hani ;
+    ontolex:phoneticRep "선풍적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65CB#s63173-1> a ontolex:LexicalSense ;
+    skos:definition "突然起こって社会に大きな影響を与えたり関心の対象になるほどであるさま。"@ja ;
+    kg:japaneseEquivalent "旋風的"@ja ;
+    kg:englishEquivalent "sensational"@en .

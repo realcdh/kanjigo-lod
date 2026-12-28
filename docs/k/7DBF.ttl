@@ -1,0 +1,115 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DBF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#kanji> a kg:Kanji ;
+    rdfs:label "綿"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901679 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151860000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7DBF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#r1> a kg:SoundPair ;
+    kg:onyomi "メン"@ja-Kana ;
+    kg:hangul "면"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#w54878> a ontolex:Word ;
+    rdfs:label "면장갑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DBF#f54878> ;
+    kg:japaneseForm "綿掌匣"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/638C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5323#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54878> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DBF#s54878-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#f54878> a ontolex:Form ;
+    ontolex:writtenRep "면장갑"@ko, "綿掌匣"@ko-Hani ;
+    ontolex:phoneticRep "면장갑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#s54878-1> a ontolex:LexicalSense ;
+    skos:definition "木綿糸で編んだ作業用の手袋。"@ja ;
+    kg:japaneseEquivalent "軍手"@ja ;
+    kg:englishEquivalent "cotton gloves"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#w16111> a ontolex:Word ;
+    rdfs:label "면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DBF#f16111> ;
+    kg:japaneseForm "綿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DBF#kanji> ;
+    kg:japaneseReading "めん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16111> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B6%BF> ;
+    kg:jmdictEntry "1533330" ;
+    kg:japaneseLexeme wd:L1450144 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DBF#s16111-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#f16111> a ontolex:Form ;
+    ontolex:writtenRep "면"@ko, "綿"@ko-Hani ;
+    ontolex:phoneticRep "면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#s16111-1> a ontolex:LexicalSense ;
+    skos:definition "コットン・わたなどを原料にした糸や布。"@ja ;
+    kg:japaneseEquivalent "綿"@ja, "木綿"@ja, "もめんわた"@ja ;
+    kg:englishEquivalent "cotton"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#w54832> a ontolex:Word ;
+    rdfs:label "면봉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DBF#f54832> ;
+    kg:japaneseForm "綿棒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/68D2#kanji> ;
+    kg:japaneseReading "めんぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54832> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B6%BF%E6%A3%92> ;
+    kg:jmdictEntry "1812830" ;
+    ontolex:denotes wd:Q12201 ;
+    kg:japaneseLexeme wd:L1476810 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DBF#s54832-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#f54832> a ontolex:Form ;
+    ontolex:writtenRep "면봉"@ko, "綿棒"@ko-Hani ;
+    ontolex:phoneticRep "면봉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#s54832-1> a ontolex:LexicalSense ;
+    skos:definition "先に脱脂綿を巻きつけた細い棒。"@ja ;
+    kg:japaneseEquivalent "綿棒"@ja ;
+    kg:englishEquivalent "cotton swab"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#w55078> a ontolex:Word ;
+    rdfs:label "면직물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DBF#f55078> ;
+    kg:japaneseForm "綿織物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "めんおりもの"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55078> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B6%BF%E7%B9%94%E7%89%A9> ;
+    kg:jmdictEntry "1533360" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567597> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DBF#s55078-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#f55078> a ontolex:Form ;
+    ontolex:writtenRep "면직물"@ko, "綿織物"@ko-Hani ;
+    ontolex:phoneticRep "면징물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DBF#s55078-1> a ontolex:LexicalSense ;
+    skos:definition "綿糸で織った布や衣服。"@ja ;
+    kg:japaneseEquivalent "綿織物"@ja ;
+    kg:englishEquivalent "cotton fabric; cotton clothes"@en .

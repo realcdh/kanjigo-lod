@@ -1,0 +1,63 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/916C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/916C#kanji> a kg:Kanji ;
+    rdfs:label "酬"@ja ;
+    skos:exactMatch wd:Q55814728 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/916C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/916C#r1> a kg:SoundPair ;
+    kg:onyomi "シュウ"@ja-Kana ;
+    kg:hangul "수"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/916C#w64015> a ontolex:Word ;
+    rdfs:label "수가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/916C#f64015> ;
+    kg:japaneseForm "酬価"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/916C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64015> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/916C#s64015-1> .
+<https://realcdh.github.io/kanjigo-lod/k/916C#f64015> a ontolex:Form ;
+    ontolex:writtenRep "수가"@ko, "酬價"@ko-Hani ;
+    ontolex:phoneticRep "수까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/916C#s64015-1> a ontolex:LexicalSense ;
+    skos:definition "主にサービス業で、働いたことに対する代価。"@ja ;
+    kg:japaneseEquivalent "報酬"@ja ;
+    kg:englishEquivalent "service charge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/916C#w91789> a ontolex:Word ;
+    rdfs:label "수작"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/916C#f91789> ;
+    kg:japaneseForm "酬酌"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/916C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/914C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91789> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/916C#s91789-1>, <https://realcdh.github.io/kanjigo-lod/k/916C#s91789-2> .
+<https://realcdh.github.io/kanjigo-lod/k/916C#f91789> a ontolex:Form ;
+    ontolex:writtenRep "수작"@ko, "酬酌"@ko-Hani ;
+    ontolex:phoneticRep "수작"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/916C#s91789-1> a ontolex:LexicalSense ;
+    skos:definition "互いに大して重要でない言葉を言い交わすこと。また、その言葉。"@ja ;
+    kg:englishEquivalent "exchanging words; chatting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/916C#s91789-2> a ontolex:LexicalSense ;
+    skos:definition "他人の言葉や行動、また計画を卑しめていう語。"@ja ;
+    kg:englishEquivalent "trick; maneuver"@en .

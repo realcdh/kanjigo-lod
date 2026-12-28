@@ -1,0 +1,84 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7AE3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#kanji> a kg:Kanji ;
+    rdfs:label "竣"@ja ;
+    skos:exactMatch wd:Q109756240 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7AE3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#r1> a kg:SoundPair ;
+    kg:onyomi "シュン"@ja-Kana ;
+    kg:hangul "준"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#w76744> a ontolex:Word ;
+    rdfs:label "준공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AE3#f76744> ;
+    kg:japaneseForm "竣工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "しゅんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76744> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%A3%E5%B7%A5> ;
+    kg:jmdictEntry "1341260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AE3#s76744-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#f76744> a ontolex:Form ;
+    ontolex:writtenRep "준공"@ko, "竣工"@ko-Hani ;
+    ontolex:phoneticRep "준ː공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#s76744-1> a ontolex:LexicalSense ;
+    skos:definition "工事を完了させること。"@ja ;
+    kg:japaneseEquivalent "竣工"@ja, "落成"@ja ;
+    kg:englishEquivalent "completion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#w76747> a ontolex:Word ;
+    rdfs:label "준공식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AE3#f76747> ;
+    kg:japaneseForm "竣工式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "しゅんこうしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76747> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%A3%E5%B7%A5%E5%BC%8F> ;
+    kg:jmdictEntry "1700120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AE3#s76747-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#f76747> a ontolex:Form ;
+    ontolex:writtenRep "준공식"@ko, "竣工式"@ko-Hani ;
+    ontolex:phoneticRep "준ː공식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#s76747-1> a ontolex:LexicalSense ;
+    skos:definition "工事が完了したことを祝う式典や行事。"@ja ;
+    kg:japaneseEquivalent "竣工式"@ja, "落成式"@ja ;
+    kg:englishEquivalent "completion ceremony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#w76745> a ontolex:MultiwordExpression ;
+    rdfs:label "준공 검사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AE3#f76745> ;
+    kg:japaneseForm "竣工検査"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/691C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji> ;
+    kg:japaneseReading "しゅんこうけんさ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76745> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AE3#s76745-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#f76745> a ontolex:Form ;
+    ontolex:writtenRep "준공 검사"@ko, "竣工檢査"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7AE3#s76745-1> a ontolex:LexicalSense ;
+    skos:definition "建物の工事が完了した後、設計通りに建てられたのかを検査すること。"@ja ;
+    kg:japaneseEquivalent "竣工検査"@ja, "落成"@ja ;
+    kg:englishEquivalent "inspection for completion"@en .

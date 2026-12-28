@@ -1,0 +1,196 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/89E6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/89E6#kanji> a kg:Kanji ;
+    rdfs:label "触"@ja ;
+    kg:koreanForm "觸"@ko-Hani ;
+    skos:exactMatch wd:Q55814864 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/89E6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#r1> a kg:SoundPair ;
+    kg:onyomi "ショク"@ja-Kana ;
+    kg:hangul "촉"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#w79886> a ontolex:Word ;
+    rdfs:label "촉매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89E6#f79886> ;
+    kg:japaneseForm "触媒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A92#kanji> ;
+    kg:japaneseReading "しょくばい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79886> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%A6%E5%AA%92> ;
+    kg:jmdictEntry "1358060" ;
+    ontolex:denotes wd:Q12385831 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572116> ;
+    kg:japaneseLexeme wd:L1832746 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89E6#s79886-1>, <https://realcdh.github.io/kanjigo-lod/k/89E6#s79886-2> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#f79886> a ontolex:Form ;
+    ontolex:writtenRep "촉매"@ko, "觸媒"@ko-Hani ;
+    ontolex:phoneticRep "총매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79886-1> a ontolex:LexicalSense ;
+    skos:definition "それ自身は変化しないが、他の物質が反応する速度を速くしたり遅くしたりすること。また、その物質。"@ja ;
+    kg:japaneseEquivalent "触媒"@ja ;
+    kg:englishEquivalent "catalyst"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79886-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）物事を自分が望む方向に仕向けたり早く進行されるようにすること。"@ja ;
+    kg:japaneseEquivalent "触媒"@ja ;
+    kg:englishEquivalent "leading; quickening"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#w83555> a ontolex:Word ;
+    rdfs:label "촉감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89E6#f83555> ;
+    kg:japaneseForm "触感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "しょっかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83555> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%A6%E6%84%9F> ;
+    kg:jmdictEntry "1358040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89E6#s83555-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#f83555> a ontolex:Form ;
+    ontolex:writtenRep "촉감"@ko, "觸感"@ko-Hani ;
+    ontolex:phoneticRep "촉깜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s83555-1> a ontolex:LexicalSense ;
+    skos:definition "何かが肌に触れた時に生じる感覚。"@ja ;
+    kg:japaneseEquivalent "触感"@ja, "感触"@ja, "触り"@ja, "肌触り"@ja ;
+    kg:englishEquivalent "touch; feel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#w80086> a ontolex:Word ;
+    rdfs:label "촉수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89E6#f80086> ;
+    kg:japaneseForm "触手"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    kg:japaneseReading "しょくしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80086> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%A6%E6%89%8B> ;
+    kg:jmdictEntry "1358050" ;
+    ontolex:denotes wd:Q660059 ;
+    kg:japaneseLexeme wd:L1832749 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89E6#s80086-1>, <https://realcdh.github.io/kanjigo-lod/k/89E6#s80086-2> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#f80086> a ontolex:Form ;
+    ontolex:writtenRep "촉수"@ko, "觸手"@ko-Hani ;
+    ontolex:phoneticRep "촉쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s80086-1> a ontolex:LexicalSense ;
+    skos:definition "下等無脊椎動物の身体の前の先端や口の周囲にある小突起状の器官。"@ja ;
+    kg:japaneseEquivalent "触手"@ja ;
+    kg:englishEquivalent "tentacle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s80086-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある作用や行動が及ぼす影響。"@ja ;
+    kg:japaneseEquivalent "触手"@ja ;
+    kg:englishEquivalent "influence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#w79917> a ontolex:Word ;
+    rdfs:label "촉발"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89E6#f79917> ;
+    kg:japaneseForm "触発"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767A#kanji> ;
+    kg:japaneseReading "しょくはつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79917> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%A6%E7%99%BA> ;
+    kg:jmdictEntry "1358080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89E6#s79917-1>, <https://realcdh.github.io/kanjigo-lod/k/89E6#s79917-2> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#f79917> a ontolex:Form ;
+    ontolex:writtenRep "촉발"@ko, "觸發"@ko-Hani ;
+    ontolex:phoneticRep "촉빨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79917-1> a ontolex:LexicalSense ;
+    skos:definition "何らかの事がきっかけになって感情や衝動などが起こる。また、その感情や衝動などを起こさせる。"@ja ;
+    kg:japaneseEquivalent "触発"@ja ;
+    kg:englishEquivalent "trigger; provocation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79917-2> a ontolex:LexicalSense ;
+    skos:definition "何かに触れたりぶつかったりして爆発すること。また、そのようにして爆発させること。"@ja ;
+    kg:japaneseEquivalent "触発"@ja ;
+    kg:englishEquivalent "detonation by contact"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#w79857> a ontolex:Word ;
+    rdfs:label "촉각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89E6#f79857> ;
+    kg:japaneseForm "触覚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/899A#kanji> ;
+    kg:japaneseReading "しょっかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%A6%E8%A6%9A> ;
+    kg:jmdictEntry "1358030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89E6#s79857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#f79857> a ontolex:Form ;
+    ontolex:writtenRep "촉각"@ko, "觸覺"@ko-Hani ;
+    ontolex:phoneticRep "촉깍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79857-1> a ontolex:LexicalSense ;
+    skos:definition "物が肌に触れた時に感じられる感覚。"@ja ;
+    kg:japaneseEquivalent "触覚"@ja ;
+    kg:englishEquivalent "sense of touch; tactile sensation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#w79854> a ontolex:Word ;
+    rdfs:label "촉각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89E6#f79854> ;
+    kg:japaneseForm "触角"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji> ;
+    kg:japaneseReading "しょっかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79854> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%A6%E8%A7%92> ;
+    kg:jmdictEntry "1652940" ;
+    kg:japaneseLexeme wd:L1832751 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89E6#s79854-1>, <https://realcdh.github.io/kanjigo-lod/k/89E6#s79854-2> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#f79854> a ontolex:Form ;
+    ontolex:writtenRep "촉각"@ko, "觸角"@ko-Hani ;
+    ontolex:phoneticRep "촉깍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79854-1> a ontolex:LexicalSense ;
+    skos:definition "昆虫の頭部にある、何かを感じ取る機関。"@ja ;
+    kg:japaneseEquivalent "触角"@ja ;
+    kg:englishEquivalent "antenna; feelers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79854-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)周りで起こるさまざまな変化を感じる能力。"@ja ;
+    kg:japaneseEquivalent "触角"@ja ;
+    kg:englishEquivalent "gut feeling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#w79888> a ontolex:Word ;
+    rdfs:label "촉매제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89E6#f79888> ;
+    kg:japaneseForm "触媒剤"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A92#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79888> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89E6#s79888-1>, <https://realcdh.github.io/kanjigo-lod/k/89E6#s79888-2> .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#f79888> a ontolex:Form ;
+    ontolex:writtenRep "촉매제"@ko, "觸媒劑"@ko-Hani ;
+    ontolex:phoneticRep "총매제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79888-1> a ontolex:LexicalSense ;
+    skos:definition "触媒に用いられる物質。"@ja ;
+    kg:japaneseEquivalent "触媒"@ja, "促進剤"@ja ;
+    kg:englishEquivalent "catalyst; accelerator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89E6#s79888-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）物事を自分が望む方向に仕向けたり早く進行されるようにする決定的な原因や機会。"@ja ;
+    kg:japaneseEquivalent "触媒"@ja, "促進剤"@ja ;
+    kg:englishEquivalent "catalyst; momentum"@en .

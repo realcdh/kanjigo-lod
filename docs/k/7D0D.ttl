@@ -1,0 +1,284 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D0D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji> a kg:Kanji ;
+    rdfs:label "納"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918649 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161460000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7D0D#r1>, <https://realcdh.github.io/kanjigo-lod/k/7D0D#r2>, <https://realcdh.github.io/kanjigo-lod/k/7D0D#r3> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#r1> a kg:SoundPair ;
+    kg:onyomi "ノウ"@ja-Kana ;
+    kg:hangul "납"@ko ;
+    kg:wordCount 26 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#r2> a kg:SoundPair ;
+    kg:onyomi "トウ"@ja-Kana ;
+    kg:hangul "납"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#r3> a kg:SoundPair ;
+    kg:onyomi "ナッ"@ja-Kana ;
+    kg:hangul "납"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w25754> a ontolex:Word ;
+    rdfs:label "납입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f25754> ;
+    kg:japaneseForm "納入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "のうにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25754> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E5%85%A5> ;
+    kg:jmdictEntry "1470090" ;
+    kg:japaneseLexeme wd:L1316620 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s25754-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f25754> a ontolex:Form ;
+    ontolex:writtenRep "납입"@ko, "納入"@ko-Hani ;
+    ontolex:phoneticRep "나빕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s25754-1> a ontolex:LexicalSense ;
+    skos:definition "税金や公課などを国や公共機関に出すこと。"@ja ;
+    kg:japaneseEquivalent "納入"@ja ;
+    kg:englishEquivalent "payment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w38518> a ontolex:Word ;
+    rdfs:label "납품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f38518> ;
+    kg:japaneseForm "納品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "のうひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38518> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E5%93%81> ;
+    kg:jmdictEntry "1470100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s38518-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f38518> a ontolex:Form ;
+    ontolex:writtenRep "납품"@ko, "納品"@ko-Hani ;
+    ontolex:phoneticRep "납품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s38518-1> a ontolex:LexicalSense ;
+    skos:definition "注文に従って品物を持っていくこと。また、その品物。"@ja ;
+    kg:japaneseEquivalent "納品"@ja ;
+    kg:englishEquivalent "delivery of goods; supply of goods"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w38001> a ontolex:Word ;
+    rdfs:label "납득"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f38001> ;
+    kg:japaneseForm "納得"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F97#kanji> ;
+    kg:japaneseReading "なっとく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38001> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E5%BE%97> ;
+    kg:jmdictEntry "1470080" ;
+    kg:japaneseLexeme wd:L1036421 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s38001-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f38001> a ontolex:Form ;
+    ontolex:writtenRep "납득"@ko, "納得"@ko-Hani ;
+    ontolex:phoneticRep "납뜩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s38001-1> a ontolex:LexicalSense ;
+    skos:definition "他人の言葉や行動などを受け入れて、理解すること。"@ja ;
+    kg:japaneseEquivalent "納得"@ja ;
+    kg:englishEquivalent "understanding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w25674> a ontolex:Word ;
+    rdfs:label "납기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f25674> ;
+    kg:japaneseForm "納期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "のうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25674> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E6%9C%9F> ;
+    kg:jmdictEntry "1470050" ;
+    kg:japaneseLexeme wd:L1410725 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s25674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f25674> a ontolex:Form ;
+    ontolex:writtenRep "납기"@ko, "納期"@ko-Hani ;
+    ontolex:phoneticRep "납끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s25674-1> a ontolex:LexicalSense ;
+    skos:definition "税金や公課などを出す時期や期限。"@ja ;
+    kg:japaneseEquivalent "納期"@ja ;
+    kg:englishEquivalent "payment period"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w38011> a ontolex:Word ;
+    rdfs:label "납량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f38011> ;
+    kg:japaneseForm "納涼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6DBC#kanji> ;
+    kg:japaneseReading "のうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38011> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E6%B6%BC> ;
+    kg:jmdictEntry "1792210" ;
+    kg:japaneseLexeme wd:L1316897 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s38011-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f38011> a ontolex:Form ;
+    ontolex:writtenRep "납량"@ko, "納涼"@ko-Hani ;
+    ontolex:phoneticRep "남냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s38011-1> a ontolex:LexicalSense ;
+    skos:definition "夏に暑さを忘れるため、怖いものによる涼しい気分を楽しむこと。"@ja ;
+    kg:japaneseEquivalent "納涼"@ja ;
+    kg:englishEquivalent "relishing cool air"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w38504> a ontolex:Word ;
+    rdfs:label "납세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f38504> ;
+    kg:japaneseForm "納税"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji> ;
+    kg:japaneseReading "のうぜい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38504> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E7%A8%8E> ;
+    kg:jmdictEntry "1470060" ;
+    kg:japaneseLexeme wd:L1315891 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s38504-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f38504> a ontolex:Form ;
+    ontolex:writtenRep "납세"@ko, "納稅"@ko-Hani ;
+    ontolex:phoneticRep "납쎄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s38504-1> a ontolex:LexicalSense ;
+    skos:definition "国・公共機関に税金を納めること。"@ja ;
+    kg:japaneseEquivalent "納税"@ja, "租税"@ja ;
+    kg:englishEquivalent "tax payment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w38492> a ontolex:Word ;
+    rdfs:label "납부금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f38492> ;
+    kg:japaneseForm "納付金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "のうふきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38492> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E4%BB%98%E9%87%91> ;
+    kg:jmdictEntry "1792140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s38492-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f38492> a ontolex:Form ;
+    ontolex:writtenRep "납부금"@ko, "納付金"@ko-Hani ;
+    ontolex:phoneticRep "납뿌금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s38492-1> a ontolex:LexicalSense ;
+    skos:definition "税金や登録金、保険金などのように関係機関に出す金。"@ja ;
+    kg:japaneseEquivalent "納付金"@ja ;
+    kg:englishEquivalent "payment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w38509> a ontolex:Word ;
+    rdfs:label "납입금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f38509> ;
+    kg:japaneseForm "納入金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "のうにゅうきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38509> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s38509-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f38509> a ontolex:Form ;
+    ontolex:writtenRep "납입금"@ko, "納入金"@ko-Hani ;
+    ontolex:phoneticRep "나빕끔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s38509-1> a ontolex:LexicalSense ;
+    skos:definition "税金・登録金・保険料などのように関係機関に納める金。"@ja ;
+    kg:japaneseEquivalent "納入金"@ja ;
+    kg:englishEquivalent "money paid; money due"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w37998> a ontolex:Word ;
+    rdfs:label "납기일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f37998> ;
+    kg:japaneseForm "納期日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "のうきひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37998> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s37998-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f37998> a ontolex:Form ;
+    ontolex:writtenRep "납기일"@ko, "納期日"@ko-Hani ;
+    ontolex:phoneticRep "납끼일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s37998-1> a ontolex:LexicalSense ;
+    skos:definition "税金や公課などを出す日または注文を受けた物を送ると約束した日。"@ja ;
+    kg:japaneseEquivalent "納期日"@ja ;
+    kg:englishEquivalent "due date"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w38506> a ontolex:Word ;
+    rdfs:label "납세자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f38506> ;
+    kg:japaneseForm "納税者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "のうぜいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38506> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E7%A8%8E%E8%80%85> ;
+    kg:jmdictEntry "1792240" ;
+    kg:japaneseLexeme wd:L1831708 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s38506-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f38506> a ontolex:Form ;
+    ontolex:writtenRep "납세자"@ko, "納稅者"@ko-Hani ;
+    ontolex:phoneticRep "납쎄자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s38506-1> a ontolex:LexicalSense ;
+    skos:definition "国や公共機関に税金を出す個人または団体。"@ja ;
+    kg:japaneseEquivalent "納税者"@ja, "タックスペイヤー"@ja ;
+    kg:englishEquivalent "taxpayer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#w37997> a ontolex:Word ;
+    rdfs:label "납골당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D0D#f37997> ;
+    kg:japaneseForm "納骨堂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AA8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5802#kanji> ;
+    kg:japaneseReading "のうこつどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37997> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%8D%E9%AA%A8%E5%A0%82> ;
+    kg:jmdictEntry "1792200" ;
+    ontolex:denotes wd:Q675824 ;
+    kg:japaneseLexeme wd:L1314707 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D0D#s37997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#f37997> a ontolex:Form ;
+    ontolex:writtenRep "납골당"@ko, "納骨堂"@ko-Hani ;
+    ontolex:phoneticRep "납꼴땅 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D0D#s37997-1> a ontolex:LexicalSense ;
+    skos:definition "死んだ人の死体を火葬して残った骨を祭る施設。"@ja ;
+    kg:japaneseEquivalent "納骨堂"@ja ;
+    kg:englishEquivalent "charnel house"@en .

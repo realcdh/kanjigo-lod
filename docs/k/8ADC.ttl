@@ -1,0 +1,108 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8ADC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#kanji> a kg:Kanji ;
+    rdfs:label "諜"@ja ;
+    skos:exactMatch wd:Q109762695 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8ADC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#r1> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "첩"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#w77529> a ontolex:Word ;
+    rdfs:label "첩보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ADC#f77529> ;
+    kg:japaneseForm "諜報"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji> ;
+    kg:japaneseReading "ちょうほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77529> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%9C%E5%A0%B1> ;
+    kg:jmdictEntry "1648670" ;
+    kg:japaneseLexeme wd:L1226487 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ADC#s77529-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#f77529> a ontolex:Form ;
+    ontolex:writtenRep "첩보"@ko, "諜報"@ko-Hani ;
+    ontolex:phoneticRep "첩뽀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#s77529-1> a ontolex:LexicalSense ;
+    skos:definition "相手方の情報や事情を密かに探ってうちの方に知らせること。また、その知らせ。"@ja ;
+    kg:japaneseEquivalent "諜報"@ja ;
+    kg:englishEquivalent "intelligence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#w77532> a ontolex:Word ;
+    rdfs:label "첩자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ADC#f77532> ;
+    kg:japaneseForm "諜者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ちょうじゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77532> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%9C%E8%80%85> ;
+    kg:jmdictEntry "2573580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ADC#s77532-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#f77532> a ontolex:Form ;
+    ontolex:writtenRep "첩자"@ko, "諜者"@ko-Hani ;
+    ontolex:phoneticRep "첩짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#s77532-1> a ontolex:LexicalSense ;
+    skos:definition "対立する国・団体の秘密情報を探って自分の国・団体にその情報を渡す事をする人。"@ja ;
+    kg:japaneseEquivalent "諜者"@ja, "スパイ"@ja, "間者"@ja ;
+    kg:englishEquivalent "spy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#w77531> a ontolex:Word ;
+    rdfs:label "첩보전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ADC#f77531> ;
+    kg:japaneseForm "諜報戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "ちょうほうせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77531> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ADC#s77531-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#f77531> a ontolex:Form ;
+    ontolex:writtenRep "첩보전"@ko, "諜報戰"@ko-Hani ;
+    ontolex:phoneticRep "첩뽀전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#s77531-1> a ontolex:LexicalSense ;
+    skos:definition "対立する国・団体間で、スパイを送って相手方の情報を探って収集すること。"@ja ;
+    kg:japaneseEquivalent "諜報戦"@ja, "スパイ戦"@ja ;
+    kg:englishEquivalent "intelligence war"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#w77530> a ontolex:Word ;
+    rdfs:label "첩보망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ADC#f77530> ;
+    kg:japaneseForm "諜報網"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB2#kanji> ;
+    kg:japaneseReading "ちょうほうもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77530> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%9C%E5%A0%B1%E7%B6%B2> ;
+    kg:jmdictEntry "2810860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ADC#s77530-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#f77530> a ontolex:Form ;
+    ontolex:writtenRep "첩보망"@ko, "諜報網"@ko-Hani ;
+    ontolex:phoneticRep "첩뽀망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ADC#s77530-1> a ontolex:LexicalSense ;
+    skos:definition "相手方の情報や事情を密かに探ってうちの方に知らせる活動のための組織。"@ja ;
+    kg:japaneseEquivalent "諜報網"@ja ;
+    kg:englishEquivalent "intelligence network"@en .

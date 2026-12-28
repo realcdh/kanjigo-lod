@@ -1,0 +1,131 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/58EB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> a kg:Kanji ;
+    rdfs:label "士"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q11429465 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150810000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/58EB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "사"@ko ;
+    kg:wordCount 55 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#w61084> a ontolex:Word ;
+    rdfs:label "사병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/58EB#f61084> ;
+    kg:japaneseForm "士兵"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:reorderedForm "兵士"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61084> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/58EB#s61084-1> .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#f61084> a ontolex:Form ;
+    ontolex:writtenRep "사병"@ko, "士兵"@ko-Hani ;
+    ontolex:phoneticRep "사ː병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#s61084-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊で将校ではない普通の軍人。"@ja ;
+    kg:japaneseEquivalent "兵卒"@ja, "軍兵"@ja, "兵士"@ja ;
+    kg:englishEquivalent "private; soldier; rank and file"@en .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#w15657> a ontolex:Word ;
+    rdfs:label "사기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/58EB#f15657> ;
+    kg:japaneseForm "士気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "しき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15657> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A3%AB%E6%B0%97> ;
+    kg:jmdictEntry "1307450" ;
+    kg:japaneseLexeme wd:L1827370 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/58EB#s15657-1> .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#f15657> a ontolex:Form ;
+    ontolex:writtenRep "사기"@ko, "士氣"@ko-Hani ;
+    ontolex:phoneticRep "사ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#s15657-1> a ontolex:LexicalSense ;
+    skos:definition "物事をやり遂げたり勝とうとする勇ましい気運。"@ja ;
+    kg:japaneseEquivalent "士気"@ja ;
+    kg:englishEquivalent "morale; fighting spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#w62028> a ontolex:MultiwordExpression ;
+    rdfs:label "사관 학교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/58EB#f62028> ;
+    kg:japaneseForm "士官学校"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6821#kanji> ;
+    kg:japaneseReading "しかんがっこう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62028> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A3%AB%E5%AE%98%E5%AD%A6%E6%A0%A1> ;
+    kg:jmdictEntry "1307440" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/58EB#s62028-1> .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#f62028> a ontolex:Form ;
+    ontolex:writtenRep "사관 학교"@ko, "士官學校"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#s62028-1> a ontolex:LexicalSense ;
+    skos:definition "陸軍・海軍・空軍の将校を養成するための4年制の軍事教育機関。"@ja ;
+    kg:japaneseEquivalent "士官学校"@ja ;
+    kg:englishEquivalent "military academy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#w62026> a ontolex:Word ;
+    rdfs:label "사관생도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/58EB#f62026> ;
+    kg:japaneseForm "士官生徒"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F92#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62026> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/58EB#s62026-1> .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#f62026> a ontolex:Form ;
+    ontolex:writtenRep "사관생도"@ko, "士官生徒"@ko-Hani ;
+    ontolex:phoneticRep "사ː관생도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#s62026-1> a ontolex:LexicalSense ;
+    skos:definition "将校になるため、陸軍・海軍・空軍の士官学校で教育・訓練を受ける生徒。"@ja ;
+    kg:japaneseEquivalent "士官候補生"@ja ;
+    kg:englishEquivalent "cadet; military trainee"@en .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#w61595> a ontolex:Word ;
+    rdfs:label "사대부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/58EB#f61595> ;
+    kg:japaneseForm "士大夫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    kg:japaneseReading "したいふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61595> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A3%AB%E5%A4%A7%E5%A4%AB> ;
+    kg:jmdictEntry "2538360" ;
+    ontolex:denotes wd:Q708299 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/58EB#s61595-1> .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#f61595> a ontolex:Form ;
+    ontolex:writtenRep "사대부"@ko, "士大夫"@ko-Hani ;
+    ontolex:phoneticRep "사ː대부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/58EB#s61595-1> a ontolex:LexicalSense ;
+    skos:definition "昔、一般の民を治める官吏。また、その家門の人。"@ja ;
+    kg:japaneseEquivalent "士大夫"@ja ;
+    kg:englishEquivalent "sadaebu"@en .

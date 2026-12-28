@@ -1,0 +1,195 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/535A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/535A#kanji> a kg:Kanji ;
+    rdfs:label "博"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884234 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141560000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/535A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#r1> a kg:SoundPair ;
+    kg:onyomi "ハク"@ja-Kana ;
+    kg:hangul "박"@ko ;
+    kg:wordCount 13 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/535A#w36677> a ontolex:Word ;
+    rdfs:label "박물관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/535A#f36677> ;
+    kg:japaneseForm "博物館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "はくぶつかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36677> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%9A%E7%89%A9%E9%A4%A8> ;
+    kg:jmdictEntry "1474720" ;
+    ontolex:denotes wd:Q33506 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562853> ;
+    kg:japaneseLexeme wd:L1117609 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/535A#s36677-1> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#f36677> a ontolex:Form ;
+    ontolex:writtenRep "박물관"@ko, "博物館"@ko-Hani ;
+    ontolex:phoneticRep "방물관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s36677-1> a ontolex:LexicalSense ;
+    skos:definition "遺物や芸術品を収集・保管・展示して、一般に公開し、研究できるようにした場所。"@ja ;
+    kg:japaneseEquivalent "博物館"@ja ;
+    kg:englishEquivalent "museum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/535A#w62479> a ontolex:Word ;
+    rdfs:label "박사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/535A#f62479> ;
+    kg:japaneseForm "博士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "はくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62479> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%9A%E5%A3%AB> ;
+    kg:jmdictEntry "2834601" ;
+    ontolex:denotes wd:Q849697 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562864> ;
+    kg:japaneseLexeme wd:L1412983 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/535A#s62479-1>, <https://realcdh.github.io/kanjigo-lod/k/535A#s62479-2> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#f62479> a ontolex:Form ;
+    ontolex:writtenRep "박사"@ko, "博士"@ko-Hani ;
+    ontolex:phoneticRep "박싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s62479-1> a ontolex:LexicalSense ;
+    skos:definition "大学で授与される最高学位。または、その学位を授与された人。"@ja ;
+    kg:japaneseEquivalent "博士"@ja ;
+    kg:englishEquivalent "doctoral degree; Ph.D."@en .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s62479-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 博識で、ある分野に詳しい人。"@ja ;
+    kg:japaneseEquivalent "博士"@ja, "物知り"@ja ;
+    kg:englishEquivalent "master; expert"@en .
+<https://realcdh.github.io/kanjigo-lod/k/535A#w57612> a ontolex:Word ;
+    rdfs:label "박학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/535A#f57612> ;
+    kg:japaneseForm "博学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "はくがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%9A%E5%AD%A6> ;
+    kg:jmdictEntry "1474580" ;
+    kg:japaneseLexeme wd:L1412990 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/535A#s57612-1> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#f57612> a ontolex:Form ;
+    ontolex:writtenRep "박학"@ko, "博學"@ko-Hani ;
+    ontolex:phoneticRep "바칵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s57612-1> a ontolex:LexicalSense ;
+    skos:definition "広く学び、学問の知識が広いこと。また、その知識。"@ja ;
+    kg:japaneseEquivalent "博学"@ja ;
+    kg:englishEquivalent "great learning; profound knowledge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/535A#w57335> a ontolex:Word ;
+    rdfs:label "박애"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/535A#f57335> ;
+    kg:japaneseForm "博愛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611B#kanji> ;
+    kg:japaneseReading "はくあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57335> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%9A%E6%84%9B> ;
+    kg:jmdictEntry "1474530" ;
+    kg:japaneseLexeme wd:L1412985 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/535A#s57335-1> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#f57335> a ontolex:Form ;
+    ontolex:writtenRep "박애"@ko, "博愛"@ko-Hani ;
+    ontolex:phoneticRep "바개"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s57335-1> a ontolex:LexicalSense ;
+    skos:definition "全ての人を平等に愛すること。"@ja ;
+    kg:japaneseEquivalent "博愛"@ja ;
+    kg:englishEquivalent "love of mankind; philanthropy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/535A#w57280> a ontolex:Word ;
+    rdfs:label "박람회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/535A#f57280> ;
+    kg:japaneseForm "博覧会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89A7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "はくらんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57280> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%9A%E8%A6%A7%E4%BC%9A> ;
+    kg:jmdictEntry "1474750" ;
+    ontolex:denotes wd:Q112298281 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562859> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/535A#s57280-1> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#f57280> a ontolex:Form ;
+    ontolex:writtenRep "박람회"@ko, "博覽會"@ko-Hani ;
+    ontolex:phoneticRep "방남회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s57280-1> a ontolex:LexicalSense ;
+    skos:definition "期限付きで広報や販売などを目的に、特定のテーマの下で数々の品物を一般に公開する催し。"@ja ;
+    kg:japaneseEquivalent "博覧会"@ja ;
+    kg:englishEquivalent "exposition; exhibition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/535A#w57616> a ontolex:Word ;
+    rdfs:label "박학다식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/535A#f57616> ;
+    kg:japaneseForm "博学多識"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/591A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji> ;
+    kg:japaneseReading "はくがくたしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57616> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%9A%E5%AD%A6%E5%A4%9A%E8%AD%98> ;
+    kg:jmdictEntry "2051930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/535A#s57616-1> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#f57616> a ontolex:Form ;
+    ontolex:writtenRep "박학다식"@ko, "博學多識"@ko-Hani ;
+    ontolex:phoneticRep "바칵따식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s57616-1> a ontolex:LexicalSense ;
+    skos:definition "学問の知識が広く、知識が豊富であること。"@ja ;
+    kg:japaneseEquivalent "博学多識"@ja ;
+    kg:englishEquivalent "being erudite; being knowledgeable"@en .
+<https://realcdh.github.io/kanjigo-lod/k/535A#w601913> a ontolex:Word ;
+    rdfs:label "박애주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/535A#f601913> ;
+    kg:japaneseForm "博愛主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "はくあいしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601913> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%9A%E6%84%9B%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1474550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/535A#s601913-1> .
+<https://realcdh.github.io/kanjigo-lod/k/535A#f601913> a ontolex:Form ;
+    ontolex:writtenRep "박애주의"@ko, "博愛主義"@ko-Hani ;
+    ontolex:phoneticRep "바개주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/535A#s601913-1> a ontolex:LexicalSense ;
+    skos:definition "すべての人を平等に愛さなければならないという主義。"@ja ;
+    kg:japaneseEquivalent "博愛主義"@ja ;
+    kg:englishEquivalent "philanthropy"@en .

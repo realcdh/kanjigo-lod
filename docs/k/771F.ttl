@@ -1,0 +1,598 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/771F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/771F#kanji> a kg:Kanji ;
+    rdfs:label "真"@ja ;
+    kg:koreanForm "眞"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874852 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131010000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/771F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#r1> a kg:SoundPair ;
+    kg:onyomi "シン"@ja-Kana ;
+    kg:hangul "진"@ko ;
+    kg:wordCount 36 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w28991> a ontolex:Word ;
+    rdfs:label "진실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f28991> ;
+    kg:japaneseForm "真実"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9F#kanji> ;
+    kg:japaneseReading "しんじつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28991> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%AE%9F> ;
+    kg:jmdictEntry "1363780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s28991-1>, <https://realcdh.github.io/kanjigo-lod/k/771F#s28991-2> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f28991> a ontolex:Form ;
+    ontolex:writtenRep "진실"@ko, "眞實"@ko-Hani ;
+    ontolex:phoneticRep "진실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s28991-1> a ontolex:LexicalSense ;
+    skos:definition "偽りのない事実。"@ja ;
+    kg:japaneseEquivalent "真実"@ja ;
+    kg:englishEquivalent "truth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s28991-2> a ontolex:LexicalSense ;
+    skos:definition "純粋で偽りのない心。"@ja ;
+    kg:japaneseEquivalent "真実"@ja, "誠"@ja, "真"@ja, "実"@ja, "真心"@ja ;
+    kg:englishEquivalent "truth; sincerity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w28997> a ontolex:Word ;
+    rdfs:label "진심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f28997> ;
+    kg:japaneseForm "真心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "まごころ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28997> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%BF%83> ;
+    kg:jmdictEntry "1363970" ;
+    ontolex:denotes wd:Q104553309 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s28997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f28997> a ontolex:Form ;
+    ontolex:writtenRep "진심"@ko, "眞心"@ko-Hani ;
+    ontolex:phoneticRep "진심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s28997-1> a ontolex:LexicalSense ;
+    skos:definition "偽りのない真実な心。"@ja ;
+    kg:japaneseEquivalent "真心"@ja ;
+    kg:englishEquivalent "truth; sincerity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w28989> a ontolex:Word ;
+    rdfs:label "진리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f28989> ;
+    kg:japaneseForm "真理"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji> ;
+    kg:japaneseReading "しんり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28989> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E7%90%86> ;
+    kg:jmdictEntry "1364400" ;
+    ontolex:denotes wd:Q7949 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00755604> ;
+    kg:japaneseLexeme wd:L1566655 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s28989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f28989> a ontolex:Form ;
+    ontolex:writtenRep "진리"@ko, "眞理"@ko-Hani ;
+    ontolex:phoneticRep "질리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s28989-1> a ontolex:LexicalSense ;
+    skos:definition "正しい物事の筋道。また、真の道理。"@ja ;
+    kg:japaneseEquivalent "真理"@ja ;
+    kg:englishEquivalent "truth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76519> a ontolex:Word ;
+    rdfs:label "진담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76519> ;
+    kg:japaneseForm "真談"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76519> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76519-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76519> a ontolex:Form ;
+    ontolex:writtenRep "진담"@ko, "眞談"@ko-Hani ;
+    ontolex:phoneticRep "진담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76519-1> a ontolex:LexicalSense ;
+    skos:definition "真心から生まれた偽りのない話。"@ja ;
+    kg:japaneseEquivalent "本当の話"@ja ;
+    kg:englishEquivalent "truth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76495> a ontolex:Word ;
+    rdfs:label "진가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76495> ;
+    kg:japaneseForm "真価"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    kg:japaneseReading "しんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76495> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E4%BE%A1> ;
+    kg:jmdictEntry "1363470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76495-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76495> a ontolex:Form ;
+    ontolex:writtenRep "진가"@ko, "眞價"@ko-Hani ;
+    ontolex:phoneticRep "진까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76495-1> a ontolex:LexicalSense ;
+    skos:definition "本当の値打ち。"@ja ;
+    kg:japaneseEquivalent "真価"@ja ;
+    kg:englishEquivalent "true value"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76307> a ontolex:Word ;
+    rdfs:label "진위"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76307> ;
+    kg:japaneseForm "真偽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/507D#kanji> ;
+    kg:japaneseReading "しんぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76307> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%81%BD> ;
+    kg:jmdictEntry "1363520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76307-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76307> a ontolex:Form ;
+    ontolex:writtenRep "진위"@ko, "眞僞"@ko-Hani ;
+    ontolex:phoneticRep "지뉘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76307-1> a ontolex:LexicalSense ;
+    skos:definition "真実と偽り。また、本物と偽物。"@ja ;
+    kg:japaneseEquivalent "真偽"@ja ;
+    kg:englishEquivalent "truth or falsehood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76688> a ontolex:Word ;
+    rdfs:label "진부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76688> ;
+    kg:japaneseForm "真否"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5426#kanji> ;
+    kg:japaneseReading "しんぴ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76688> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%90%A6> ;
+    kg:jmdictEntry "1364270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76688-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76688> a ontolex:Form ;
+    ontolex:writtenRep "진부"@ko, "眞否"@ko-Hani ;
+    ontolex:phoneticRep "진부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76688-1> a ontolex:LexicalSense ;
+    skos:definition "真実と噓。また本物と偽物。"@ja ;
+    kg:japaneseEquivalent "真否"@ja, "実否"@ja ;
+    kg:englishEquivalent "truth or falsehood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76261> a ontolex:Word ;
+    rdfs:label "진미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76261> ;
+    kg:japaneseForm "真味"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5473#kanji> ;
+    kg:japaneseReading "しんみ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76261> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%91%B3> ;
+    kg:jmdictEntry "1364330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76261-1>, <https://realcdh.github.io/kanjigo-lod/k/771F#s76261-2> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76261> a ontolex:Form ;
+    ontolex:writtenRep "진미"@ko, "眞味"@ko-Hani ;
+    ontolex:phoneticRep "진미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76261-1> a ontolex:LexicalSense ;
+    skos:definition "本来そのままの味。"@ja ;
+    kg:japaneseEquivalent "真味"@ja ;
+    kg:englishEquivalent "true flavor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76261-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）本当の意味や面白さ。"@ja ;
+    kg:japaneseEquivalent "真味"@ja, "醍醐味"@ja ;
+    kg:englishEquivalent "genuine meaning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76161> a ontolex:Word ;
+    rdfs:label "진품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76161> ;
+    kg:japaneseForm "真品"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76161> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76161-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76161> a ontolex:Form ;
+    ontolex:writtenRep "진품"@ko, "眞品"@ko-Hani ;
+    ontolex:phoneticRep "진품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76161-1> a ontolex:LexicalSense ;
+    skos:definition "偽物でない本当のもの。"@ja ;
+    kg:japaneseEquivalent "本物"@ja, "真物"@ja ;
+    kg:englishEquivalent "genuine thing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76326> a ontolex:Word ;
+    rdfs:label "진정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76326> ;
+    kg:japaneseForm "真情"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60C5#kanji> ;
+    kg:japaneseReading "しんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E6%83%85> ;
+    kg:jmdictEntry "1363950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76326-1>, <https://realcdh.github.io/kanjigo-lod/k/771F#s76326-2> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76326> a ontolex:Form ;
+    ontolex:writtenRep "진정"@ko, "眞情"@ko-Hani ;
+    ontolex:phoneticRep "진정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76326-1> a ontolex:LexicalSense ;
+    skos:definition "偽りのない本当の気持ち。"@ja ;
+    kg:japaneseEquivalent "真心"@ja, "真情"@ja ;
+    kg:englishEquivalent "truth; sincerity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76326-2> a ontolex:LexicalSense ;
+    skos:definition "本当の事情。"@ja ;
+    kg:japaneseEquivalent "実情"@ja, "実相"@ja ;
+    kg:englishEquivalent "true reasons"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76308> a ontolex:Word ;
+    rdfs:label "진의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76308> ;
+    kg:japaneseForm "真意"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji> ;
+    kg:japaneseReading "しんい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76308> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E6%84%8F> ;
+    kg:jmdictEntry "1363390" ;
+    kg:japaneseLexeme wd:L1291002 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76308-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76308> a ontolex:Form ;
+    ontolex:writtenRep "진의"@ko, "眞意"@ko-Hani ;
+    ontolex:phoneticRep "지늬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76308-1> a ontolex:LexicalSense ;
+    skos:definition "心の中に抱いている本当の意向や考え。"@ja ;
+    kg:japaneseEquivalent "真意"@ja, "本心"@ja, "本意"@ja, "本音"@ja ;
+    kg:englishEquivalent "real intention"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76324> a ontolex:Word ;
+    rdfs:label "진정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76324> ;
+    kg:japaneseForm "真正"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B63#kanji> ;
+    kg:japaneseReading "しんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76324> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E6%AD%A3> ;
+    kg:jmdictEntry "1364040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76324-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76324> a ontolex:Form ;
+    ontolex:writtenRep "진정"@ko, "眞正"@ko-Hani ;
+    ontolex:phoneticRep "진정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76324-1> a ontolex:LexicalSense ;
+    skos:definition "偽りのない本当の気持ちで。"@ja ;
+    kg:japaneseEquivalent "本当に"@ja, "心から"@ja, "本気で"@ja ;
+    kg:englishEquivalent "sincerely; truthfully"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76678> a ontolex:Word ;
+    rdfs:label "진범"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76678> ;
+    kg:japaneseForm "真犯"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72AF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76678> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76678-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76678> a ontolex:Form ;
+    ontolex:writtenRep "진범"@ko, "眞犯"@ko-Hani ;
+    ontolex:phoneticRep "진범"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76678-1> a ontolex:LexicalSense ;
+    skos:definition "実際に犯罪を犯した人。"@ja ;
+    kg:japaneseEquivalent "真犯人"@ja ;
+    kg:englishEquivalent "actual criminal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76163> a ontolex:Word ;
+    rdfs:label "진피"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76163> ;
+    kg:japaneseForm "真皮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76AE#kanji> ;
+    kg:japaneseReading "しんぴ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76163> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E7%9A%AE> ;
+    kg:jmdictEntry "1952810" ;
+    kg:japaneseLexeme wd:L1830630 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76163-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76163> a ontolex:Form ;
+    ontolex:writtenRep "진피"@ko, "眞皮"@ko-Hani ;
+    ontolex:phoneticRep "진피"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76163-1> a ontolex:LexicalSense ;
+    skos:definition "脊椎動物の皮膚の表皮の下で皮膚を形成し、毛細血管や神経が入っている組織。"@ja ;
+    kg:japaneseEquivalent "真皮"@ja ;
+    kg:englishEquivalent "derma; corium"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76815> a ontolex:Word ;
+    rdfs:label "진상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76815> ;
+    kg:japaneseForm "真相"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F8#kanji> ;
+    kg:japaneseReading "しんそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76815> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E7%9B%B8> ;
+    kg:jmdictEntry "1364110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76815-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76815> a ontolex:Form ;
+    ontolex:writtenRep "진상"@ko, "眞相"@ko-Hani ;
+    ontolex:phoneticRep "진상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76815-1> a ontolex:LexicalSense ;
+    skos:definition "物事や事件、現象の偽りのない真実の姿や内容。"@ja ;
+    kg:japaneseEquivalent "真相"@ja ;
+    kg:englishEquivalent "truth; reality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76504> a ontolex:Word ;
+    rdfs:label "진공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76504> ;
+    kg:japaneseForm "真空"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji> ;
+    kg:japaneseReading "しんくう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76504> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E7%A9%BA> ;
+    kg:jmdictEntry "1363600" ;
+    ontolex:denotes wd:Q11475 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571064> ;
+    kg:japaneseLexeme wd:L1830634 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76504-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76504> a ontolex:Form ;
+    ontolex:writtenRep "진공"@ko, "眞空"@ko-Hani ;
+    ontolex:phoneticRep "진공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76504-1> a ontolex:LexicalSense ;
+    skos:definition "空気がほとんどない状態。"@ja ;
+    kg:japaneseEquivalent "真空"@ja ;
+    kg:englishEquivalent "vacuum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76169> a ontolex:Word ;
+    rdfs:label "진홍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76169> ;
+    kg:japaneseForm "真紅"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D05#kanji> ;
+    kg:japaneseReading "しんく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76169> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E7%B4%85> ;
+    kg:jmdictEntry "1580580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76169-1>, <https://realcdh.github.io/kanjigo-lod/k/771F#s76169-2> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76169> a ontolex:Form ;
+    ontolex:writtenRep "진홍"@ko, "眞紅"@ko-Hani ;
+    ontolex:phoneticRep "진홍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76169-1> a ontolex:LexicalSense ;
+    skos:definition "爽やかな感じの濃い紅色。"@ja ;
+    kg:japaneseEquivalent "真紅"@ja, "深紅"@ja ;
+    kg:englishEquivalent "dark red"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76169-2> a ontolex:LexicalSense ;
+    skos:definition "爽やかな感じの濃い紅色。"@ja ;
+    kg:japaneseEquivalent "真紅"@ja, "深紅"@ja ;
+    kg:englishEquivalent "dark red light"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76822> a ontolex:Word ;
+    rdfs:label "진수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76822> ;
+    kg:japaneseForm "真髄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AC4#kanji> ;
+    kg:japaneseReading "しんずい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76822> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E9%AB%84> ;
+    kg:jmdictEntry "1364710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76822-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76822> a ontolex:Form ;
+    ontolex:writtenRep "진수"@ko, "眞髓"@ko-Hani ;
+    ontolex:phoneticRep "진수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76822-1> a ontolex:LexicalSense ;
+    skos:definition "物事や現象の最も重要で根本的な部分。"@ja ;
+    kg:japaneseEquivalent "真髄"@ja, "神髄"@ja ;
+    kg:englishEquivalent "essence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76813> a ontolex:Word ;
+    rdfs:label "진분수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76813> ;
+    kg:japaneseForm "真分数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "しんぶんすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76813> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%88%86%E6%95%B0> ;
+    kg:jmdictEntry "1705020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76813-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76813> a ontolex:Form ;
+    ontolex:writtenRep "진분수"@ko, "眞分數"@ko-Hani ;
+    ontolex:phoneticRep "진분쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76813-1> a ontolex:LexicalSense ;
+    skos:definition "分子が分母より小さい分数。"@ja ;
+    kg:japaneseEquivalent "真分数"@ja ;
+    kg:englishEquivalent "proper fraction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76819> a ontolex:Word ;
+    rdfs:label "진선미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76819> ;
+    kg:japaneseForm "真善美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5584#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "しんぜんび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76819> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%96%84%E7%BE%8E> ;
+    kg:jmdictEntry "1364100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76819-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76819> a ontolex:Form ;
+    ontolex:writtenRep "진선미"@ko, "眞善美"@ko-Hani ;
+    ontolex:phoneticRep "진선미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76819-1> a ontolex:LexicalSense ;
+    skos:definition "人間の追求する真実さと善良さと美しさ。"@ja ;
+    kg:japaneseEquivalent "真善美"@ja ;
+    kg:englishEquivalent "truth, goodness, and beauty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w78189> a ontolex:Word ;
+    rdfs:label "진실성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f78189> ;
+    kg:japaneseForm "真実性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "しんじつせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78189> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E5%AE%9F%E6%80%A7> ;
+    kg:jmdictEntry "1363800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s78189-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f78189> a ontolex:Form ;
+    ontolex:writtenRep "진실성"@ko, "眞實性"@ko-Hani ;
+    ontolex:phoneticRep "진실썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s78189-1> a ontolex:LexicalSense ;
+    skos:definition "真実で正しい性格や品性。"@ja ;
+    kg:japaneseEquivalent "真実"@ja, "真実性"@ja, "真実味"@ja ;
+    kg:englishEquivalent "honesty; integrity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w601432> a ontolex:Word ;
+    rdfs:label "진정성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f601432> ;
+    kg:japaneseForm "真正性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B63#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "しんせいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601432> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s601432-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f601432> a ontolex:Form ;
+    ontolex:writtenRep "진정성"@ko, "眞正性"@ko-Hani ;
+    ontolex:phoneticRep "진정썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s601432-1> a ontolex:LexicalSense ;
+    skos:definition "偽りのない正しい性質。"@ja ;
+    kg:japaneseEquivalent "真正性"@ja, "真実性"@ja ;
+    kg:englishEquivalent "authenticity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76258> a ontolex:Word ;
+    rdfs:label "진면목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76258> ;
+    kg:japaneseForm "真面目"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76EE#kanji> ;
+    kg:japaneseReading "しんめんもく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76258> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%9F%E9%9D%A2%E7%9B%AE> ;
+    kg:jmdictEntry "1364350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76258-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76258> a ontolex:Form ;
+    ontolex:writtenRep "진면목"@ko, "眞面目"@ko-Hani ;
+    ontolex:phoneticRep "진면목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76258-1> a ontolex:LexicalSense ;
+    skos:definition "本来そのままの状態。"@ja ;
+    kg:japaneseEquivalent "真面目"@ja, "真価"@ja ;
+    kg:englishEquivalent "true worth; innate state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76257> a ontolex:Word ;
+    rdfs:label "진면모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76257> ;
+    kg:japaneseForm "真面貌"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8C8C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76257> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76257-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76257> a ontolex:Form ;
+    ontolex:writtenRep "진면모"@ko, "眞面貌"@ko-Hani ;
+    ontolex:phoneticRep "진면모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76257-1> a ontolex:LexicalSense ;
+    skos:definition "本来そのままの姿。"@ja ;
+    kg:japaneseEquivalent "真面目"@ja ;
+    kg:englishEquivalent "true worth; innate state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w76505> a ontolex:Word ;
+    rdfs:label "진공청소기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f76505> ;
+    kg:japaneseForm "真空清掃機"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76505> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s76505-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f76505> a ontolex:Form ;
+    ontolex:writtenRep "진공청소기"@ko, "眞空淸掃機"@ko-Hani ;
+    ontolex:phoneticRep "진공청소기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s76505-1> a ontolex:LexicalSense ;
+    skos:definition "モーターの力で埃などを吸い込む掃除道具。"@ja ;
+    kg:japaneseEquivalent "真空掃除機"@ja, "電気掃除機"@ja, "バキュームクリーナー"@ja, "バキューム"@ja ;
+    kg:englishEquivalent "vacuum cleaner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/771F#w68763> a ontolex:MultiwordExpression ;
+    rdfs:label "진흥왕 순수비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/771F#f68763> ;
+    kg:japaneseForm "真興王巡狩碑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/771F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8208#kanji>, <https://realcdh.github.io/kanjigo-lod/k/738B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7891#kanji> ;
+    kg:japaneseReading "ちんふんおうじゅんしゅひ"@ja-Hira ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68763> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/771F#s68763-1> .
+<https://realcdh.github.io/kanjigo-lod/k/771F#f68763> a ontolex:Form ;
+    ontolex:writtenRep "진흥왕 순수비"@ko, "眞興王巡狩碑"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/771F#s68763-1> a ontolex:LexicalSense ;
+    skos:definition "新羅(シンラ)の真興(チンフン)王が領土を拡大した後で、国境周辺を巡回した時に建てた碑。現在まで残っているのは四つである。"@ja ;
+    kg:japaneseEquivalent "真興王巡狩碑"@ja ;
+    kg:englishEquivalent "Jinheungwang sunsubi"@en .

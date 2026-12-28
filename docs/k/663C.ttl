@@ -1,0 +1,97 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/663C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/663C#kanji> a kg:Kanji ;
+    rdfs:label "昼"@ja ;
+    kg:koreanForm "晝"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553220 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121080000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/663C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/663C#r1> a kg:SoundPair ;
+    kg:onyomi "チュウ"@ja-Kana ;
+    kg:hangul "주"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/663C#w75828> a ontolex:Word ;
+    rdfs:label "주간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/663C#f75828> ;
+    kg:japaneseForm "昼間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/663C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "ちゅうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75828> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%BC%E9%96%93> ;
+    kg:jmdictEntry "1581710" ;
+    kg:japaneseLexeme wd:L1412093 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/663C#s75828-1> .
+<https://realcdh.github.io/kanjigo-lod/k/663C#f75828> a ontolex:Form ;
+    ontolex:writtenRep "주간"@ko, "晝間"@ko-Hani ;
+    ontolex:phoneticRep "주간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/663C#s75828-1> a ontolex:LexicalSense ;
+    skos:definition "日の出から日没まで。"@ja ;
+    kg:japaneseEquivalent "昼間"@ja ;
+    kg:englishEquivalent "day"@en .
+<https://realcdh.github.io/kanjigo-lod/k/663C#w76975> a ontolex:Word ;
+    rdfs:label "주야"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/663C#f76975> ;
+    kg:japaneseForm "昼夜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/663C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/591C#kanji> ;
+    kg:japaneseReading "ちゅうや"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76975> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%BC%E5%A4%9C> ;
+    kg:jmdictEntry "1426430" ;
+    kg:japaneseLexeme wd:L1412092 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/663C#s76975-1>, <https://realcdh.github.io/kanjigo-lod/k/663C#s76975-2> .
+<https://realcdh.github.io/kanjigo-lod/k/663C#f76975> a ontolex:Form ;
+    ontolex:writtenRep "주야"@ko, "晝夜"@ko-Hani ;
+    ontolex:phoneticRep "주야"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/663C#s76975-1> a ontolex:LexicalSense ;
+    skos:definition "昼と夜。"@ja ;
+    kg:japaneseEquivalent "昼夜"@ja ;
+    kg:englishEquivalent "day and night"@en .
+<https://realcdh.github.io/kanjigo-lod/k/663C#s76975-2> a ontolex:LexicalSense ;
+    skos:definition "休まずに続けること。"@ja ;
+    kg:japaneseEquivalent "昼夜"@ja ;
+    kg:englishEquivalent "all day long; all the time"@en .
+<https://realcdh.github.io/kanjigo-lod/k/663C#w75847> a ontolex:Word ;
+    rdfs:label "주경야독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/663C#f75847> ;
+    kg:japaneseForm "昼耕夜読"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/663C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8015#kanji>, <https://realcdh.github.io/kanjigo-lod/k/591C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75847> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/663C#s75847-1> .
+<https://realcdh.github.io/kanjigo-lod/k/663C#f75847> a ontolex:Form ;
+    ontolex:writtenRep "주경야독"@ko, "晝耕夜讀"@ko-Hani ;
+    ontolex:phoneticRep "주경냐독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/663C#s75847-1> a ontolex:LexicalSense ;
+    skos:definition "貧しい生活をしながらも勉学に励むこと。"@ja ;
+    kg:japaneseEquivalent "昼耕夜誦"@ja ;
+    kg:englishEquivalent "working during the day and studying at night"@en .

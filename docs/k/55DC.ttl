@@ -1,0 +1,92 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/55DC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/55DC#kanji> a kg:Kanji ;
+    rdfs:label "嗜"@ja ;
+    skos:exactMatch wd:Q109739369 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/55DC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#w38505> a ontolex:Word ;
+    rdfs:label "기호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/55DC#f38505> ;
+    kg:japaneseForm "嗜好"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/55DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/597D#kanji> ;
+    kg:japaneseReading "しこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38505> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%97%9C%E5%A5%BD> ;
+    kg:jmdictEntry "1565500" ;
+    kg:japaneseLexeme wd:L1024032 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/55DC#s38505-1> .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#f38505> a ontolex:Form ;
+    ontolex:writtenRep "기호"@ko, "嗜好"@ko-Hani ;
+    ontolex:phoneticRep "기호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#s38505-1> a ontolex:LexicalSense ;
+    skos:definition "楽しんで好きなこと。"@ja ;
+    kg:japaneseEquivalent "好み"@ja, "嗜好"@ja ;
+    kg:englishEquivalent "taste"@en .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#w43835> a ontolex:Word ;
+    rdfs:label "기호품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/55DC#f43835> ;
+    kg:japaneseForm "嗜好品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/55DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/597D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "しこうひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43835> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%97%9C%E5%A5%BD%E5%93%81> ;
+    kg:jmdictEntry "1565510" ;
+    ontolex:denotes wd:Q1365365 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570972> ;
+    kg:japaneseLexeme wd:L1222997 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/55DC#s43835-1>, <https://realcdh.github.io/kanjigo-lod/k/55DC#s43835-2> .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#f43835> a ontolex:Form ;
+    ontolex:writtenRep "기호품"@ko, "嗜好品"@ko-Hani ;
+    ontolex:phoneticRep "기호품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#s43835-1> a ontolex:LexicalSense ;
+    skos:definition "酒、タバコ、コーヒーなどのように独特の味や香りがあって、親しまれ好まれるもの。"@ja ;
+    kg:japaneseEquivalent "嗜好品"@ja ;
+    kg:englishEquivalent "item of personal preference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#s43835-2> a ontolex:LexicalSense ;
+    skos:definition "人々が趣味で楽しんだり、好むもの。"@ja ;
+    kg:japaneseEquivalent "嗜好品"@ja ;
+    kg:englishEquivalent "item of personal preference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#w43833> a ontolex:MultiwordExpression ;
+    rdfs:label "기호 식품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/55DC#f43833> ;
+    kg:japaneseForm "嗜好食品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/55DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/597D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "しこうしょくひん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43833> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/55DC#s43833-1> .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#f43833> a ontolex:Form ;
+    ontolex:writtenRep "기호 식품"@ko, "嗜好食品"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/55DC#s43833-1> a ontolex:LexicalSense ;
+    skos:definition "酒・タバコ・コーヒーなどのように独特の風味や味があってそれを楽しむために飲食されるもの。"@ja ;
+    kg:japaneseEquivalent "嗜好品"@ja, "嗜好食品"@ja ;
+    kg:englishEquivalent "favorite food"@en .

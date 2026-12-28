@@ -1,0 +1,63 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/604D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/604D#kanji> a kg:Kanji ;
+    rdfs:label "恍"@ja ;
+    skos:exactMatch wd:Q109746853 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/604D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/604D#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "황"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/604D#w87893> a ontolex:Word ;
+    rdfs:label "황홀경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/604D#f87893> ;
+    kg:japaneseForm "恍惚境"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/604D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60DA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji> ;
+    kg:japaneseReading "こうこつきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87893> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/604D#s87893-1> .
+<https://realcdh.github.io/kanjigo-lod/k/604D#f87893> a ontolex:Form ;
+    ontolex:writtenRep "황홀경"@ko, "恍惚境"@ko-Hani ;
+    ontolex:phoneticRep "황홀경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/604D#s87893-1> a ontolex:LexicalSense ;
+    skos:definition "心や目を奪われて、興奮した境地や状況。"@ja ;
+    kg:japaneseEquivalent "恍惚境"@ja ;
+    kg:englishEquivalent "ecstasy; trance; rapture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/604D#w87892> a ontolex:Word ;
+    rdfs:label "황홀감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/604D#f87892> ;
+    kg:japaneseForm "恍惚感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/604D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60DA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "こうこつかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87892> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/604D#s87892-1> .
+<https://realcdh.github.io/kanjigo-lod/k/604D#f87892> a ontolex:Form ;
+    ontolex:writtenRep "황홀감"@ko, "恍惚感"@ko-Hani ;
+    ontolex:phoneticRep "황홀감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/604D#s87892-1> a ontolex:LexicalSense ;
+    skos:definition "心や目を奪われて、興奮した感覚。"@ja ;
+    kg:japaneseEquivalent "恍惚感"@ja ;
+    kg:englishEquivalent "ecstasy; trance; rapture"@en .

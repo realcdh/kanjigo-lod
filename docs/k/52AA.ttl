@@ -1,0 +1,51 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/52AA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/52AA#kanji> a kg:Kanji ;
+    rdfs:label "努"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54882126 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141440000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/52AA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/52AA#r1> a kg:SoundPair ;
+    kg:onyomi "ド"@ja-Kana ;
+    kg:hangul "노"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/52AA#w62400> a ontolex:Word ;
+    rdfs:label "노력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52AA#f62400> ;
+    kg:japaneseForm "努力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "どりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62400> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%AA%E5%8A%9B> ;
+    kg:jmdictEntry "1445130" ;
+    ontolex:denotes wd:Q5347517 ;
+    kg:japaneseLexeme wd:L1414569 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52AA#s62400-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52AA#f62400> a ontolex:Form ;
+    ontolex:writtenRep "노력"@ko, "努力"@ko-Hani ;
+    ontolex:phoneticRep "노력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52AA#s62400-1> a ontolex:LexicalSense ;
+    skos:definition "ある目的を成し遂げるために力を尽くして励むこと。"@ja ;
+    kg:japaneseEquivalent "努力"@ja, "取組"@ja, "尽力"@ja ;
+    kg:englishEquivalent "effort; endeavor; hard work"@en .

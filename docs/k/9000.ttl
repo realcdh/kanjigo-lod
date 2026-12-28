@@ -1,0 +1,714 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9000.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9000#kanji> a kg:Kanji ;
+    rdfs:label "退"@ja ;
+    kg:koreanForm "頹"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54901582 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161200000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9000#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#r1> a kg:SoundPair ;
+    kg:onyomi "タイ"@ja-Kana ;
+    kg:hangul "퇴"@ko ;
+    kg:wordCount 45 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w71296> a ontolex:Word ;
+    rdfs:label "퇴근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f71296> ;
+    kg:japaneseForm "退勤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E4#kanji> ;
+    kg:japaneseReading "たいきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71296> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%8B%A4> ;
+    kg:jmdictEntry "2219610" ;
+    ontolex:denotes wd:Q131912150 ;
+    kg:japaneseLexeme wd:L1557708 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s71296-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f71296> a ontolex:Form ;
+    ontolex:writtenRep "퇴근"@ko, "退勤"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː근"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s71296-1> a ontolex:LexicalSense ;
+    skos:definition "職場で勤務が終わって、勤め先から退出すること。"@ja ;
+    kg:japaneseEquivalent "退勤"@ja ;
+    kg:englishEquivalent "leaving work; arriving home from work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82873> a ontolex:Word ;
+    rdfs:label "퇴원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82873> ;
+    kg:japaneseForm "退院"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9662#kanji> ;
+    kg:japaneseReading "たいいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82873> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E9%99%A2> ;
+    kg:jmdictEntry "1411300" ;
+    kg:japaneseLexeme wd:L1317359 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82873-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82873> a ontolex:Form ;
+    ontolex:writtenRep "퇴원"@ko, "退院"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82873-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間入院して治療を受けていた患者が、病院から出ること。"@ja ;
+    kg:japaneseEquivalent "退院"@ja ;
+    kg:englishEquivalent "leaving the hospital; being discharged from the hospital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82117> a ontolex:Word ;
+    rdfs:label "퇴사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82117> ;
+    kg:japaneseForm "退社"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "たいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82117> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E7%A4%BE> ;
+    kg:jmdictEntry "1411400" ;
+    ontolex:denotes wd:Q11639310 ;
+    kg:japaneseLexeme wd:L1409890 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82117-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82117-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82117> a ontolex:Form ;
+    ontolex:writtenRep "퇴사"@ko, "退社"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82117-1> a ontolex:LexicalSense ;
+    skos:definition "会社でその日の勤めを終えて帰宅すること。"@ja ;
+    kg:japaneseEquivalent "退社"@ja ;
+    kg:englishEquivalent "leaving work; going home from work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82117-2> a ontolex:LexicalSense ;
+    skos:definition "会社を辞めること。"@ja ;
+    kg:japaneseEquivalent "退社"@ja ;
+    kg:englishEquivalent "resignation; quitting a job"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82890> a ontolex:Word ;
+    rdfs:label "퇴직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82890> ;
+    kg:japaneseForm "退職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "たいしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E8%81%B7> ;
+    kg:jmdictEntry "1411420" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572572> ;
+    kg:japaneseLexeme wd:L1409900 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82890> a ontolex:Form ;
+    ontolex:writtenRep "퇴직"@ko, "退職"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82890-1> a ontolex:LexicalSense ;
+    skos:definition "現在の職業や職務から退くこと。"@ja ;
+    kg:japaneseEquivalent "退職"@ja ;
+    kg:englishEquivalent "resignation; retirement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82877> a ontolex:Word ;
+    rdfs:label "퇴임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82877> ;
+    kg:japaneseForm "退任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "たいにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82877> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E4%BB%BB> ;
+    kg:jmdictEntry "1411440" ;
+    kg:japaneseLexeme wd:L1409888 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82877-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82877> a ontolex:Form ;
+    ontolex:writtenRep "퇴임"@ko, "退任"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː임"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82877-1> a ontolex:LexicalSense ;
+    skos:definition "役目・任務から退くこと。"@ja ;
+    kg:japaneseEquivalent "退任"@ja ;
+    kg:englishEquivalent "retirement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82875> a ontolex:Word ;
+    rdfs:label "퇴위"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82875> ;
+    kg:japaneseForm "退位"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F4D#kanji> ;
+    kg:japaneseReading "たいい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82875> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E4%BD%8D> ;
+    kg:jmdictEntry "1411290" ;
+    ontolex:denotes wd:Q207549 ;
+    kg:japaneseLexeme wd:L1561580 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82875-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82875-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82875> a ontolex:Form ;
+    ontolex:writtenRep "퇴위"@ko, "退位"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː위"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82875-1> a ontolex:LexicalSense ;
+    skos:definition "王位を退くこと。"@ja ;
+    kg:japaneseEquivalent "退位"@ja ;
+    kg:englishEquivalent "abdicating the throne"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82875-2> a ontolex:LexicalSense ;
+    skos:definition "官吏が職を退くこと。"@ja ;
+    kg:japaneseEquivalent "退官"@ja ;
+    kg:englishEquivalent "resignation; quitting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82896> a ontolex:Word ;
+    rdfs:label "퇴출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82896> ;
+    kg:japaneseForm "退出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "たいしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82896> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%87%BA> ;
+    kg:jmdictEntry "1411410" ;
+    kg:japaneseLexeme wd:L1409510 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82896-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82896> a ontolex:Form ;
+    ontolex:writtenRep "퇴출"@ko, "退出"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82896-1> a ontolex:LexicalSense ;
+    skos:definition "退いて出る、または追い出されて出ること。"@ja ;
+    kg:japaneseEquivalent "退出"@ja ;
+    kg:englishEquivalent "leaving; withdrawal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82910> a ontolex:Word ;
+    rdfs:label "퇴화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82910> ;
+    kg:japaneseForm "退化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "たいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82910> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%8C%96> ;
+    kg:jmdictEntry "1411320" ;
+    ontolex:denotes wd:Q559003 ;
+    kg:japaneseLexeme wd:L1234292 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82910-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82910-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82910> a ontolex:Form ;
+    ontolex:writtenRep "퇴화"@ko, "退化"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82910-1> a ontolex:LexicalSense ;
+    skos:definition "発展する前の状態へ戻ること。"@ja ;
+    kg:japaneseEquivalent "退化"@ja, "退行"@ja ;
+    kg:englishEquivalent "degeneration; moving back"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82910-2> a ontolex:LexicalSense ;
+    skos:definition "生物の器官・組織などが単純になったり縮小・衰退するなど、進化や発展以前の姿に変わること。また、その変化。"@ja ;
+    kg:japaneseEquivalent "退化"@ja, "退行"@ja ;
+    kg:englishEquivalent "atrophy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82076> a ontolex:Word ;
+    rdfs:label "퇴각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82076> ;
+    kg:japaneseForm "退却"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5374#kanji> ;
+    kg:japaneseReading "たいきゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82076> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%8D%B4> ;
+    kg:jmdictEntry "1411360" ;
+    kg:japaneseLexeme wd:L1409885 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82076-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82076> a ontolex:Form ;
+    ontolex:writtenRep "퇴각"@ko, "退却"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82076-1> a ontolex:LexicalSense ;
+    skos:definition "戦いや仕事などから後方に退くこと。"@ja ;
+    kg:japaneseEquivalent "退却"@ja ;
+    kg:englishEquivalent "withdrawal; retreat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82083> a ontolex:Word ;
+    rdfs:label "퇴거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82083> ;
+    kg:japaneseForm "退去"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji> ;
+    kg:japaneseReading "たいきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82083> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%8E%BB> ;
+    kg:jmdictEntry "1411370" ;
+    kg:japaneseLexeme wd:L1409501 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82083-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82083-2>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82083-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82083> a ontolex:Form ;
+    ontolex:writtenRep "퇴거"@ko, "退去"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82083-1> a ontolex:LexicalSense ;
+    skos:definition "今いる場所から立ち去ること。"@ja ;
+    kg:japaneseEquivalent "退去"@ja, "立退き"@ja ;
+    kg:englishEquivalent "leaving; resignation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82083-2> a ontolex:LexicalSense ;
+    skos:definition "住居を移転すること。"@ja ;
+    kg:japaneseEquivalent "退去"@ja, "立退き"@ja ;
+    kg:englishEquivalent "moving out; being evicted"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82083-3> a ontolex:LexicalSense ;
+    skos:definition "俗世を離れて、山野などに隠れ住むこと。"@ja ;
+    kg:japaneseEquivalent "隠居"@ja ;
+    kg:englishEquivalent "secluded life"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82879> a ontolex:Word ;
+    rdfs:label "퇴장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82879> ;
+    kg:japaneseForm "退場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "たいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82879> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%A0%B4> ;
+    kg:jmdictEntry "1619510" ;
+    ontolex:denotes wd:Q5350113 ;
+    kg:japaneseLexeme wd:L1833223 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82879-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82879-2>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82879-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82879> a ontolex:Form ;
+    ontolex:writtenRep "퇴장"@ko, "退場"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82879-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所から立ち去ったり出て行ったりすること。"@ja ;
+    kg:japaneseEquivalent "退場"@ja ;
+    kg:englishEquivalent "leaving; walkout"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82879-2> a ontolex:LexicalSense ;
+    skos:definition "演劇で、俳優が舞台から引き下がること。"@ja ;
+    kg:japaneseEquivalent "退場"@ja ;
+    kg:englishEquivalent "exit; leaving the stage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82879-3> a ontolex:LexicalSense ;
+    skos:definition "試合中に、選手が反則したり怪我をしたりして競技場から出て行くこと。"@ja ;
+    kg:japaneseEquivalent "退場"@ja ;
+    kg:englishEquivalent "being sent to the bench; being taken out"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82906> a ontolex:Word ;
+    rdfs:label "퇴학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82906> ;
+    kg:japaneseForm "退学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "たいがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82906> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%AD%A6> ;
+    kg:jmdictEntry "1411340" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572506> ;
+    kg:japaneseLexeme wd:L1530801 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82906-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82906-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82906> a ontolex:Form ;
+    ontolex:writtenRep "퇴학"@ko, "退學"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82906-1> a ontolex:LexicalSense ;
+    skos:definition "学生・生徒・児童が途中で学校をやめること。"@ja ;
+    kg:japaneseEquivalent "退学"@ja, "退校"@ja ;
+    kg:englishEquivalent "leaving school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82906-2> a ontolex:LexicalSense ;
+    skos:definition "校則違反など、過ちを犯した学生・生徒・児童が学校をやめさせられること。"@ja ;
+    kg:japaneseEquivalent "退学"@ja, "退校"@ja ;
+    kg:englishEquivalent "expulsion from school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82133> a ontolex:Word ;
+    rdfs:label "퇴실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82133> ;
+    kg:japaneseForm "退室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "たいしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82133> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%AE%A4> ;
+    kg:jmdictEntry "1953470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82133-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82133> a ontolex:Form ;
+    ontolex:writtenRep "퇴실"@ko, "退室"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82133-1> a ontolex:LexicalSense ;
+    skos:definition "部屋・教室・病室などから出て行くこと。"@ja ;
+    kg:japaneseEquivalent "退室"@ja ;
+    kg:englishEquivalent "leaving a room; checking out"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82901> a ontolex:Word ;
+    rdfs:label "퇴폐"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82901> ;
+    kg:japaneseForm "退廃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji> ;
+    kg:japaneseReading "たいはい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82901> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%BD%E5%BB%83> ;
+    kg:jmdictEntry "1596770" ;
+    kg:japaneseLexeme wd:L1036081 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82901-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82901> a ontolex:Form ;
+    ontolex:writtenRep "퇴폐"@ko, "頹廢"@ko-Hani ;
+    ontolex:phoneticRep "퇴폐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82901-1> a ontolex:LexicalSense ;
+    skos:definition "道徳・気風・文化などが衰えてすたれること。"@ja ;
+    kg:japaneseEquivalent "退廃"@ja ;
+    kg:englishEquivalent "degeneration; demoralization; decay"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82869> a ontolex:Word ;
+    rdfs:label "퇴역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82869> ;
+    kg:japaneseForm "退役"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F79#kanji> ;
+    kg:japaneseReading "たいえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82869> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%BD%B9> ;
+    kg:jmdictEntry "1619500" ;
+    kg:japaneseLexeme wd:L1409883 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82869-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82869-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82869> a ontolex:Form ;
+    ontolex:writtenRep "퇴역"@ko, "退役"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82869-1> a ontolex:LexicalSense ;
+    skos:definition "勤めていた仕事から退くこと。また、そのような人や物。"@ja ;
+    kg:japaneseEquivalent "引退"@ja ;
+    kg:englishEquivalent "retirement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82869-2> a ontolex:LexicalSense ;
+    skos:definition "現役にいた軍人が完全にその軍務から退くこと。"@ja ;
+    kg:japaneseEquivalent "退役"@ja ;
+    kg:englishEquivalent "leaving the army"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82109> a ontolex:Word ;
+    rdfs:label "퇴보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82109> ;
+    kg:japaneseForm "退歩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B69#kanji> ;
+    kg:japaneseReading "たいほ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82109> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E6%AD%A9> ;
+    kg:jmdictEntry "1411460" ;
+    kg:japaneseLexeme wd:L1409513 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82109-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82109-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82109> a ontolex:Form ;
+    ontolex:writtenRep "퇴보"@ko, "退步"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82109-1> a ontolex:LexicalSense ;
+    skos:definition "後戻りすること。"@ja ;
+    kg:japaneseEquivalent "退歩"@ja, "後退"@ja ;
+    kg:englishEquivalent "going back; walking back; withdrawal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82109-2> a ontolex:LexicalSense ;
+    skos:definition "水準や程度などが今より低くなること。"@ja ;
+    kg:japaneseEquivalent "退歩"@ja, "後退"@ja ;
+    kg:englishEquivalent "regression; retrogression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82898> a ontolex:Word ;
+    rdfs:label "퇴치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82898> ;
+    kg:japaneseForm "退治"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji> ;
+    kg:japaneseReading "たいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82898> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E6%B2%BB> ;
+    kg:jmdictEntry "1411390" ;
+    kg:japaneseLexeme wd:L1409886 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82898-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82898> a ontolex:Form ;
+    ontolex:writtenRep "퇴치"@ko, "退治"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82898-1> a ontolex:LexicalSense ;
+    skos:definition "打ち滅ぼすこと。"@ja ;
+    kg:japaneseEquivalent "退治"@ja ;
+    kg:englishEquivalent "eradication; wiping out; elimination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82887> a ontolex:Word ;
+    rdfs:label "퇴조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82887> ;
+    kg:japaneseForm "退潮"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F6E#kanji> ;
+    kg:japaneseReading "たいちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82887> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E6%BD%AE> ;
+    kg:jmdictEntry "1779270" ;
+    kg:japaneseLexeme wd:L1409899 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82887-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82887> a ontolex:Form ;
+    ontolex:writtenRep "퇴조"@ko, "退潮"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82887-1> a ontolex:LexicalSense ;
+    skos:definition "盛んだった勢いが鈍化すること。"@ja ;
+    kg:japaneseEquivalent "退勢"@ja ;
+    kg:englishEquivalent "ebb tide; low water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82107> a ontolex:Word ;
+    rdfs:label "퇴물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82107> ;
+    kg:japaneseForm "退物"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82107> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82107-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82107-2>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82107-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82107> a ontolex:Form ;
+    ontolex:writtenRep "퇴물"@ko, "退物"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82107-1> a ontolex:LexicalSense ;
+    skos:definition "目上の人から譲り受けた使い古しの物。"@ja ;
+    kg:japaneseEquivalent "お下がり"@ja ;
+    kg:englishEquivalent "hand-me-down"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82107-2> a ontolex:LexicalSense ;
+    skos:definition "気に入らなくて、つき返された物。"@ja ;
+    kg:englishEquivalent "useless stuff"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82107-3> a ontolex:LexicalSense ;
+    skos:definition "ある職業から退いた人を卑しめていう語。"@ja ;
+    kg:japaneseEquivalent "崩れ"@ja, "上がり"@ja ;
+    kg:englishEquivalent "has-been"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82908> a ontolex:Word ;
+    rdfs:label "퇴행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82908> ;
+    kg:japaneseForm "退行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "たいこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82908> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E8%A1%8C> ;
+    kg:jmdictEntry "1779170" ;
+    ontolex:denotes wd:Q1139051 ;
+    kg:japaneseLexeme wd:L1409896 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82908-1>, <https://realcdh.github.io/kanjigo-lod/k/9000#s82908-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82908> a ontolex:Form ;
+    ontolex:writtenRep "퇴행"@ko, "退行"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82908-1> a ontolex:LexicalSense ;
+    skos:definition "空間的に後方に下がるか、時間的に過去へ戻ること。"@ja ;
+    kg:japaneseEquivalent "退行"@ja, "後退"@ja ;
+    kg:englishEquivalent "regression; retrogression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82908-2> a ontolex:LexicalSense ;
+    skos:definition "発展する前の状態へ戻ること。"@ja ;
+    kg:japaneseEquivalent "退行"@ja, "退化"@ja ;
+    kg:englishEquivalent "degeneration; moving back"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82106> a ontolex:Word ;
+    rdfs:label "퇴로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82106> ;
+    kg:japaneseForm "退路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "たいろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82106> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E8%B7%AF> ;
+    kg:jmdictEntry "1779260" ;
+    kg:japaneseLexeme wd:L1409897 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82106-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82106> a ontolex:Form ;
+    ontolex:writtenRep "퇴로"@ko, "退路"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82106-1> a ontolex:LexicalSense ;
+    skos:definition "退却する道筋。"@ja ;
+    kg:japaneseEquivalent "退路"@ja ;
+    kg:englishEquivalent "retreat route; withdrawal route"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82893> a ontolex:Word ;
+    rdfs:label "퇴진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82893> ;
+    kg:japaneseForm "退陣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9663#kanji> ;
+    kg:japaneseReading "たいじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82893> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E9%99%A3> ;
+    kg:jmdictEntry "1411430" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82893-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82893> a ontolex:Form ;
+    ontolex:writtenRep "퇴진"@ko, "退陣"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82893-1> a ontolex:LexicalSense ;
+    skos:definition "組織の構成員全体、またはその責任者が退くこと。"@ja ;
+    kg:japaneseEquivalent "退陣"@ja ;
+    kg:englishEquivalent "decampment; retirement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82903> a ontolex:Word ;
+    rdfs:label "퇴폐적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82903> ;
+    kg:japaneseForm "退廃的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "たいはいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82903> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%BB%83%E7%9A%84> ;
+    kg:jmdictEntry "1610180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82903-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82903> a ontolex:Form ;
+    ontolex:writtenRep "퇴폐적"@ko, "頹廢的"@ko-Hani ;
+    ontolex:phoneticRep "퇴폐적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82903-1> a ontolex:LexicalSense ;
+    skos:definition "道徳・気風・文化などが崩れ、健全さがなくなること。"@ja ;
+    kg:japaneseEquivalent "退廃的"@ja, "デカダンス"@ja ;
+    kg:englishEquivalent "being decadent; being declining"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82902> a ontolex:Word ;
+    rdfs:label "퇴폐적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82902> ;
+    kg:japaneseForm "退廃的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "たいはいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82902> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E5%BB%83%E7%9A%84> ;
+    kg:jmdictEntry "1610180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82902-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82902> a ontolex:Form ;
+    ontolex:writtenRep "퇴폐적"@ko, "頹廢的"@ko-Hani ;
+    ontolex:phoneticRep "퇴폐적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82902-1> a ontolex:LexicalSense ;
+    skos:definition "道徳・気風・文化などが衰え、健全さがなくなるさま。"@ja ;
+    kg:japaneseEquivalent "退廃的"@ja, "デカダンス"@ja ;
+    kg:englishEquivalent "decadent; declining"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w601496> a ontolex:Word ;
+    rdfs:label "퇴직자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f601496> ;
+    kg:japaneseForm "退職者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "たいしょくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601496> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E8%81%B7%E8%80%85> ;
+    kg:jmdictEntry "1779300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s601496-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f601496> a ontolex:Form ;
+    ontolex:writtenRep "퇴직자"@ko, "退職者"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː직짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s601496-1> a ontolex:LexicalSense ;
+    skos:definition "退職する人。または、退職した人。"@ja ;
+    kg:japaneseEquivalent "退職者"@ja ;
+    kg:englishEquivalent "retiree"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82891> a ontolex:Word ;
+    rdfs:label "퇴직금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82891> ;
+    kg:japaneseForm "退職金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "たいしょくきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82891> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E8%81%B7%E9%87%91> ;
+    kg:jmdictEntry "1661130" ;
+    ontolex:denotes wd:Q320033 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572573> ;
+    kg:japaneseLexeme wd:L1549381 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82891-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82891> a ontolex:Form ;
+    ontolex:writtenRep "퇴직금"@ko, "退職金"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː직끔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82891-1> a ontolex:LexicalSense ;
+    skos:definition "会社側から退職者に支給される金銭。"@ja ;
+    kg:japaneseEquivalent "退職金"@ja, "退職手当"@ja ;
+    kg:englishEquivalent "severance pay; retirement allowance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w601497> a ontolex:Word ;
+    rdfs:label "퇴행성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f601497> ;
+    kg:japaneseForm "退行性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "たいこうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601497> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%80%E8%A1%8C%E6%80%A7> ;
+    kg:jmdictEntry "2643600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s601497-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f601497> a ontolex:Form ;
+    ontolex:writtenRep "퇴행성"@ko, "退行性"@ko-Hani ;
+    ontolex:phoneticRep "퇴ː행썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s601497-1> a ontolex:LexicalSense ;
+    skos:definition "体のある部分が多く使われたり老化して、その機能が退化する性質。"@ja ;
+    kg:japaneseEquivalent "退行性"@ja ;
+    kg:englishEquivalent "degenerative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9000#w82904> a ontolex:Word ;
+    rdfs:label "퇴폐주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9000#f82904> ;
+    kg:japaneseForm "退廃主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9000#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "たいはいしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82904> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9000#s82904-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9000#f82904> a ontolex:Form ;
+    ontolex:writtenRep "퇴폐주의"@ko, "頹廢主義"@ko-Hani ;
+    ontolex:phoneticRep "퇴폐주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9000#s82904-1> a ontolex:LexicalSense ;
+    skos:definition "道徳・気風・文化などが崩れ、健全さがなくなった状態。また、その態度。"@ja ;
+    kg:japaneseEquivalent "退廃派"@ja, "退廃主義"@ja, "デカダンス"@ja ;
+    kg:englishEquivalent "decadence; decadentism"@en .

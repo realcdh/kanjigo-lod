@@ -1,0 +1,93 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8D08.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8D08#kanji> a kg:Kanji ;
+    rdfs:label "贈"@ja ;
+    skos:exactMatch wd:Q55814669 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8D08#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#r1> a kg:SoundPair ;
+    kg:onyomi "ゾウ"@ja-Kana ;
+    kg:hangul "증"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#w91625> a ontolex:Word ;
+    rdfs:label "증여"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8D08#f91625> ;
+    kg:japaneseForm "贈与"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8D08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0E#kanji> ;
+    kg:japaneseReading "ぞうよ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91625> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B4%88%E4%B8%8E> ;
+    kg:jmdictEntry "1403590" ;
+    ontolex:denotes wd:Q707482 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574949> ;
+    kg:japaneseLexeme wd:L1832979 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8D08#s91625-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#f91625> a ontolex:Form ;
+    ontolex:writtenRep "증여"@ko, "贈與"@ko-Hani ;
+    ontolex:phoneticRep "증여"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#s91625-1> a ontolex:LexicalSense ;
+    skos:definition "何の代価なしに財産を他人に贈ること。"@ja ;
+    kg:japaneseEquivalent "贈与"@ja ;
+    kg:englishEquivalent "donation; bequest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#w91641> a ontolex:Word ;
+    rdfs:label "증정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8D08#f91641> ;
+    kg:japaneseForm "贈呈"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8D08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5448#kanji> ;
+    kg:japaneseReading "ぞうてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91641> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B4%88%E5%91%88> ;
+    kg:jmdictEntry "1403570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8D08#s91641-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#f91641> a ontolex:Form ;
+    ontolex:writtenRep "증정"@ko, "贈呈"@ko-Hani ;
+    ontolex:phoneticRep "증정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#s91641-1> a ontolex:LexicalSense ;
+    skos:definition "誠意の表示や祝賀の気持ちを伝えるために人に物などを贈ること。"@ja ;
+    kg:japaneseEquivalent "贈呈"@ja, "進呈"@ja ;
+    kg:englishEquivalent "offer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#w91628> a ontolex:Word ;
+    rdfs:label "증여세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8D08#f91628> ;
+    kg:japaneseForm "贈与税"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8D08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji> ;
+    kg:japaneseReading "ぞうよぜい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91628> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B4%88%E4%B8%8E%E7%A8%8E> ;
+    kg:jmdictEntry "1771900" ;
+    ontolex:denotes wd:Q4118234 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574950> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8D08#s91628-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#f91628> a ontolex:Form ;
+    ontolex:writtenRep "증여세"@ko, "贈與稅"@ko-Hani ;
+    ontolex:phoneticRep "증여쎄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8D08#s91628-1> a ontolex:LexicalSense ;
+    skos:definition "個人からの贈与を通して権利や財産を取得した人に課される国税。"@ja ;
+    kg:japaneseEquivalent "贈与税"@ja ;
+    kg:englishEquivalent "gift tax"@en .

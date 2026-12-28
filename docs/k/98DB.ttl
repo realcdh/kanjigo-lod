@@ -1,0 +1,235 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98DB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98DB#kanji> a kg:Kanji ;
+    rdfs:label "飛"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884285 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141590000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/98DB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#r1> a kg:SoundPair ;
+    kg:onyomi "ヒ"@ja-Kana ;
+    kg:hangul "비"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w15679> a ontolex:Word ;
+    rdfs:label "비행기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f15679> ;
+    kg:japaneseForm "飛行機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "ひこうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15679> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%A1%8C%E6%A9%9F> ;
+    kg:jmdictEntry "1485470" ;
+    ontolex:denotes wd:Q197 ;
+    kg:japaneseLexeme wd:L679573 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s15679-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f15679> a ontolex:Form ;
+    ontolex:writtenRep "비행기"@ko, "飛行機"@ko-Hani ;
+    ontolex:phoneticRep "비행기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s15679-1> a ontolex:LexicalSense ;
+    skos:definition "人や物を乗せて空を飛ぶ交通手段。"@ja ;
+    kg:japaneseEquivalent "飛行機"@ja ;
+    kg:englishEquivalent "plane; airplane"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w15738> a ontolex:Word ;
+    rdfs:label "비행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f15738> ;
+    kg:japaneseForm "飛行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "ひこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15738> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%A1%8C> ;
+    kg:jmdictEntry "1485450" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563193> ;
+    kg:japaneseLexeme wd:L1167738 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s15738-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f15738> a ontolex:Form ;
+    ontolex:writtenRep "비행"@ko, "飛行"@ko-Hani ;
+    ontolex:phoneticRep "비행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s15738-1> a ontolex:LexicalSense ;
+    skos:definition "空中を飛んでいくこと。"@ja ;
+    kg:japaneseEquivalent "飛行"@ja ;
+    kg:englishEquivalent "flight; flying"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w15740> a ontolex:Word ;
+    rdfs:label "비행장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f15740> ;
+    kg:japaneseForm "飛行場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "ひこうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%A1%8C%E5%A0%B4> ;
+    kg:jmdictEntry "1485520" ;
+    ontolex:denotes wd:Q62447 ;
+    kg:japaneseLexeme wd:L1833982 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s15740-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f15740> a ontolex:Form ;
+    ontolex:writtenRep "비행장"@ko, "飛行場"@ko-Hani ;
+    ontolex:phoneticRep "비행장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s15740-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機の離着陸に必要な施設を備えた場所。"@ja ;
+    kg:japaneseEquivalent "飛行場"@ja ;
+    kg:englishEquivalent "airport; airfield"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w600628> a ontolex:Word ;
+    rdfs:label "비행사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f600628> ;
+    kg:japaneseForm "飛行士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "ひこうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600628> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%A1%8C%E5%A3%AB> ;
+    kg:jmdictEntry "1485500" ;
+    kg:japaneseLexeme wd:L1166020 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s600628-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f600628> a ontolex:Form ;
+    ontolex:writtenRep "비행사"@ko, "飛行士"@ko-Hani ;
+    ontolex:phoneticRep "비행사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s600628-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機の操縦を職業とする人。"@ja ;
+    kg:japaneseEquivalent "飛行士"@ja ;
+    kg:englishEquivalent "airman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w61493> a ontolex:Word ;
+    rdfs:label "비행선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f61493> ;
+    kg:japaneseForm "飛行船"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8239#kanji> ;
+    kg:japaneseReading "ひこうせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61493> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%A1%8C%E8%88%B9> ;
+    kg:jmdictEntry "1485530" ;
+    ontolex:denotes wd:Q133585 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563197> ;
+    kg:japaneseLexeme wd:L1417234 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s61493-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f61493> a ontolex:Form ;
+    ontolex:writtenRep "비행선"@ko, "飛行船"@ko-Hani ;
+    ontolex:phoneticRep "비행선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s61493-1> a ontolex:LexicalSense ;
+    skos:definition "大きい気球の中に軽い気体を入れて空中を飛べるようにした航空機。"@ja ;
+    kg:japaneseEquivalent "飛行船"@ja ;
+    kg:englishEquivalent "airship; dirigible; lighter-than-air craft"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w60669> a ontolex:Word ;
+    rdfs:label "비약적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f60669> ;
+    kg:japaneseForm "飛躍的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E8D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ひやくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60669> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%BA%8D%E7%9A%84> ;
+    kg:jmdictEntry "1485570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s60669-1>, <https://realcdh.github.io/kanjigo-lod/k/98DB#s60669-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f60669> a ontolex:Form ;
+    ontolex:writtenRep "비약적"@ko, "飛躍的"@ko-Hani ;
+    ontolex:phoneticRep "비약쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s60669-1> a ontolex:LexicalSense ;
+    skos:definition "地位や水準などが急に高くなったり良くなったりすること。"@ja ;
+    kg:japaneseEquivalent "飛躍的"@ja ;
+    kg:englishEquivalent "rising rapidly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s60669-2> a ontolex:LexicalSense ;
+    skos:definition "言葉や考えなどが論理の順序や段階を踏まずに飛ぶこと。"@ja ;
+    kg:japaneseEquivalent "飛躍的"@ja ;
+    kg:englishEquivalent "leap of logic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w60668> a ontolex:Word ;
+    rdfs:label "비약적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f60668> ;
+    kg:japaneseForm "飛躍的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E8D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ひやくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60668> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%BA%8D%E7%9A%84> ;
+    kg:jmdictEntry "1485570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s60668-1>, <https://realcdh.github.io/kanjigo-lod/k/98DB#s60668-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f60668> a ontolex:Form ;
+    ontolex:writtenRep "비약적"@ko, "飛躍的"@ko-Hani ;
+    ontolex:phoneticRep "비약쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s60668-1> a ontolex:LexicalSense ;
+    skos:definition "地位や水準などが急に高くなったり良くなったりするさま。"@ja ;
+    kg:japaneseEquivalent "飛躍的"@ja ;
+    kg:englishEquivalent "rapidly-rising; fast-developing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s60668-2> a ontolex:LexicalSense ;
+    skos:definition "言葉や考えなどが論理の順序や段階を踏まずに飛ぶさま。"@ja ;
+    kg:japaneseEquivalent "飛躍的"@ja ;
+    kg:englishEquivalent "jumping; leaping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w600398> a ontolex:Word ;
+    rdfs:label "비거리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f600398> ;
+    kg:japaneseForm "飛距離"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E2#kanji> ;
+    kg:japaneseReading "ひきょり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600398> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9B%E8%B7%9D%E9%9B%A2> ;
+    kg:jmdictEntry "2087760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s600398-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f600398> a ontolex:Form ;
+    ontolex:writtenRep "비거리"@ko, "飛距離"@ko-Hani ;
+    ontolex:phoneticRep "비거리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s600398-1> a ontolex:LexicalSense ;
+    skos:definition "野球やゴルフなどで打ったボールが飛んだ距離。"@ja ;
+    kg:japaneseEquivalent "飛距離"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#w61491> a ontolex:Word ;
+    rdfs:label "비행기표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DB#f61491> ;
+    kg:japaneseForm "飛行機票"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61491> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DB#s61491-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#f61491> a ontolex:Form ;
+    ontolex:writtenRep "비행기표"@ko, "飛行機票"@ko-Hani ;
+    ontolex:phoneticRep "비행기표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DB#s61491-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機に乗るために金を払って買うチケット。"@ja ;
+    kg:japaneseEquivalent "飛行機チケット"@ja ;
+    kg:englishEquivalent "airline ticket; plane ticket"@en .

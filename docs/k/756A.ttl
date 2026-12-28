@@ -1,0 +1,226 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/756A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/756A#kanji> a kg:Kanji ;
+    rdfs:label "番"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553299 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121350000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/756A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#r1> a kg:SoundPair ;
+    kg:onyomi "バン"@ja-Kana ;
+    kg:hangul "번"@ko ;
+    kg:wordCount 16 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w26846> a ontolex:Word ;
+    rdfs:label "번"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f26846> ;
+    kg:japaneseForm "番"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji> ;
+    kg:japaneseReading "ばん"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26846> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%AA> ;
+    kg:jmdictEntry "2022640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s26846-1>, <https://realcdh.github.io/kanjigo-lod/k/756A#s26846-2>, <https://realcdh.github.io/kanjigo-lod/k/756A#s26846-3> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f26846> a ontolex:Form ;
+    ontolex:writtenRep "번"@ko, "番"@ko-Hani ;
+    ontolex:phoneticRep "번"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s26846-1> a ontolex:LexicalSense ;
+    skos:definition "物事の順番を表す語。"@ja ;
+    kg:japaneseEquivalent "番"@ja ;
+    kg:englishEquivalent "beon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s26846-2> a ontolex:LexicalSense ;
+    skos:definition "物事の回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "回"@ja, "度"@ja ;
+    kg:englishEquivalent "beon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s26846-3> a ontolex:LexicalSense ;
+    skos:definition "ある人やものに与えられた番号を表す語。"@ja ;
+    kg:japaneseEquivalent "番"@ja ;
+    kg:englishEquivalent "beon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w31457> a ontolex:Word ;
+    rdfs:label "번호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f31457> ;
+    kg:japaneseForm "番号"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:japaneseReading "ばんごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31457> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%AA%E5%8F%B7> ;
+    kg:jmdictEntry "1482290" ;
+    kg:japaneseLexeme wd:L1469404 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s31457-1> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f31457> a ontolex:Form ;
+    ontolex:writtenRep "번호"@ko, "番號"@ko-Hani ;
+    ontolex:phoneticRep "번호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s31457-1> a ontolex:LexicalSense ;
+    skos:definition "順番を表すか、異なるものと区別するためにつける数字。"@ja ;
+    kg:japaneseEquivalent "番号"@ja ;
+    kg:englishEquivalent "number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w14446> a ontolex:Word ;
+    rdfs:label "번지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f14446> ;
+    kg:japaneseForm "番地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "ばんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14446> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%AA%E5%9C%B0> ;
+    kg:jmdictEntry "1482360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s14446-1> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f14446> a ontolex:Form ;
+    ontolex:writtenRep "번지"@ko, "番地"@ko-Hani ;
+    ontolex:phoneticRep "번지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s14446-1> a ontolex:LexicalSense ;
+    skos:definition "地域を一定基準に分けて、そのそれぞれの地域につけた番号。"@ja ;
+    kg:japaneseEquivalent "番地"@ja ;
+    kg:englishEquivalent "house number; street address"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w59080> a ontolex:Word ;
+    rdfs:label "번호판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f59080> ;
+    kg:japaneseForm "番号板"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59080> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s59080-1>, <https://realcdh.github.io/kanjigo-lod/k/756A#s59080-2> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f59080> a ontolex:Form ;
+    ontolex:writtenRep "번호판"@ko, "番號板"@ko-Hani ;
+    ontolex:phoneticRep "번호판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s59080-1> a ontolex:LexicalSense ;
+    skos:definition "番号を記した板。"@ja ;
+    kg:japaneseEquivalent "ナンバープレート"@ja, "番号標"@ja ;
+    kg:englishEquivalent "number plate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s59080-2> a ontolex:LexicalSense ;
+    skos:definition "電話機で数字が書いてある盤。"@ja ;
+    kg:japaneseEquivalent "ダイヤル"@ja, "文字盤"@ja ;
+    kg:englishEquivalent "telephone keypad"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w59082> a ontolex:Word ;
+    rdfs:label "번호표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f59082> ;
+    kg:japaneseForm "番号票"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    kg:japaneseReading "ばんごうひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59082> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s59082-1> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f59082> a ontolex:Form ;
+    ontolex:writtenRep "번호표"@ko, "番號票"@ko-Hani ;
+    ontolex:phoneticRep "번호표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s59082-1> a ontolex:LexicalSense ;
+    skos:definition "番号を書いた紙切れ。"@ja ;
+    kg:japaneseEquivalent "番号票"@ja ;
+    kg:englishEquivalent "number ticket"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w59079> a ontolex:Word ;
+    rdfs:label "번호순"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f59079> ;
+    kg:japaneseForm "番号順"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9806#kanji> ;
+    kg:japaneseReading "ばんごうじゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59079> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s59079-1> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f59079> a ontolex:Form ;
+    ontolex:writtenRep "번호순"@ko, "番號順"@ko-Hani ;
+    ontolex:phoneticRep "번호순"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s59079-1> a ontolex:LexicalSense ;
+    skos:definition "番号の順番。"@ja ;
+    kg:japaneseEquivalent "番号順"@ja ;
+    kg:englishEquivalent "numerical order"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w31482> a ontolex:Word ;
+    rdfs:label "번호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f31482> ;
+    kg:japaneseForm "番号"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:japaneseReading "ばんごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:interjection ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31482> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%AA%E5%8F%B7> ;
+    kg:jmdictEntry "1482290" ;
+    kg:japaneseLexeme wd:L1469404 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s31482-1> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f31482> a ontolex:Form ;
+    ontolex:writtenRep "번호"@ko, "番號"@ko-Hani ;
+    ontolex:phoneticRep "번호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s31482-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊で、指揮者が軍人たちに対して順番に番号を言うようにかける号令。"@ja ;
+    kg:japaneseEquivalent "番号"@ja ;
+    kg:englishEquivalent "Roll call!"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w58973> a ontolex:Word ;
+    rdfs:label "번지수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f58973> ;
+    kg:japaneseForm "番地数"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58973> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s58973-1>, <https://realcdh.github.io/kanjigo-lod/k/756A#s58973-2> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f58973> a ontolex:Form ;
+    ontolex:writtenRep "번지수"@ko, "番地數"@ko-Hani ;
+    ontolex:phoneticRep "번지쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s58973-1> a ontolex:LexicalSense ;
+    skos:definition "家が建っている土地の番地を示す数字。"@ja ;
+    kg:japaneseEquivalent "番地の数字"@ja ;
+    kg:englishEquivalent "house number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s58973-2> a ontolex:LexicalSense ;
+    skos:definition "所属を俗にいう語。"@ja ;
+    kg:englishEquivalent "affiliation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/756A#w59081> a ontolex:Word ;
+    rdfs:label "번호패"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/756A#f59081> ;
+    kg:japaneseForm "番号牌"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/724C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59081> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/756A#s59081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/756A#f59081> a ontolex:Form ;
+    ontolex:writtenRep "번호패"@ko, "番號牌"@ko-Hani ;
+    ontolex:phoneticRep "번호패"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/756A#s59081-1> a ontolex:LexicalSense ;
+    skos:definition "番号を書いた紙・木・鉄などの切れ端。"@ja ;
+    kg:japaneseEquivalent "番号札"@ja ;
+    kg:englishEquivalent "number plate"@en .

@@ -1,0 +1,72 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6020.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6020#kanji> a kg:Kanji ;
+    rdfs:label "怠"@ja ;
+    skos:exactMatch wd:Q55414243 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6020#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6020#r1> a kg:SoundPair ;
+    kg:onyomi "タイ"@ja-Kana ;
+    kg:hangul "태"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6020#w80019> a ontolex:Word ;
+    rdfs:label "태만"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6020#f80019> ;
+    kg:japaneseForm "怠慢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6020#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6162#kanji> ;
+    kg:japaneseReading "たいまん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80019> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%A0%E6%85%A2> ;
+    kg:jmdictEntry "1410740" ;
+    kg:japaneseLexeme wd:L1409447 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6020#s80019-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6020#f80019> a ontolex:Form ;
+    ontolex:writtenRep "태만"@ko, "怠慢"@ko-Hani ;
+    ontolex:phoneticRep "태만"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6020#s80019-1> a ontolex:LexicalSense ;
+    skos:definition "一生懸命に取り組まず、怠けること。"@ja ;
+    kg:japaneseEquivalent "怠慢"@ja, "怠惰"@ja ;
+    kg:englishEquivalent "laziness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6020#w80583> a ontolex:Word ;
+    rdfs:label "태업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6020#f80583> ;
+    kg:japaneseForm "怠業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6020#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "たいぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80583> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%A0%E6%A5%AD> ;
+    kg:jmdictEntry "1410720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6020#s80583-1>, <https://realcdh.github.io/kanjigo-lod/k/6020#s80583-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6020#f80583> a ontolex:Form ;
+    ontolex:writtenRep "태업"@ko, "怠業"@ko-Hani ;
+    ontolex:phoneticRep "태업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6020#s80583-1> a ontolex:LexicalSense ;
+    skos:definition "仕事や勉強を怠けること。"@ja ;
+    kg:japaneseEquivalent "怠業"@ja, "サボタージュ"@ja, "サボ"@ja ;
+    kg:englishEquivalent "working lazily"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6020#s80583-2> a ontolex:LexicalSense ;
+    skos:definition "労働紛争の過程で、労働者が故意に仕事を怠けて使用者側に損害を与えること。"@ja ;
+    kg:japaneseEquivalent "怠業"@ja, "サボタージュ"@ja, "サボ"@ja ;
+    kg:englishEquivalent "slowdown; going slow"@en .

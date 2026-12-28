@@ -1,0 +1,608 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9593.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9593#kanji> a kg:Kanji ;
+    rdfs:label "間"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552728 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120200000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9593#r1>, <https://realcdh.github.io/kanjigo-lod/k/9593#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "간"@ko ;
+    kg:wordCount 90 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9593#r2> a kg:SoundPair ;
+    kg:onyomi "ケン"@ja-Kana ;
+    kg:hangul "간"@ko ;
+    kg:wordCount 18 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w70703> a ontolex:Word ;
+    rdfs:label "간식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f70703> ;
+    kg:japaneseForm "間食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "かんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70703> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E9%A3%9F> ;
+    kg:jmdictEntry "1215500" ;
+    ontolex:denotes wd:Q96748570 ;
+    kg:japaneseLexeme wd:L1337521 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s70703-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f70703> a ontolex:Form ;
+    ontolex:writtenRep "간식"@ko, "間食"@ko-Hani ;
+    ontolex:phoneticRep "간ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s70703-1> a ontolex:LexicalSense ;
+    skos:definition "食事と食事の間に食べるちょっとした食べ物。"@ja ;
+    kg:japaneseEquivalent "間食"@ja, "間食い"@ja, "お八つ"@ja ;
+    kg:englishEquivalent "snack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w29630> a ontolex:Word ;
+    rdfs:label "간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f29630> ;
+    kg:japaneseForm "間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "かん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93> ;
+    kg:jmdictEntry "2067900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s29630-1>, <https://realcdh.github.io/kanjigo-lod/k/9593#s29630-2>, <https://realcdh.github.io/kanjigo-lod/k/9593#s29630-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f29630> a ontolex:Form ;
+    ontolex:writtenRep "간"@ko, "間"@ko-Hani ;
+    ontolex:phoneticRep "간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s29630-1> a ontolex:LexicalSense ;
+    skos:definition "２つの場所と場所の間。"@ja ;
+    kg:japaneseEquivalent "間"@ja ;
+    kg:englishEquivalent "between"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s29630-2> a ontolex:LexicalSense ;
+    skos:definition "ある関係にある人や団体の間柄。"@ja ;
+    kg:japaneseEquivalent "間"@ja ;
+    kg:englishEquivalent "between; among"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s29630-3> a ontolex:LexicalSense ;
+    skos:definition "どちらであっても関係ないという意を表す語。"@ja ;
+    kg:englishEquivalent "either way"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w15425> a ontolex:Word ;
+    rdfs:label "간혹"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f15425> ;
+    kg:japaneseForm "間或"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6216#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15425> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s15425-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f15425> a ontolex:Form ;
+    ontolex:writtenRep "간혹"@ko, "間或"@ko-Hani ;
+    ontolex:phoneticRep "간ː혹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s15425-1> a ontolex:LexicalSense ;
+    skos:definition "間々あること。"@ja ;
+    kg:japaneseEquivalent "時時"@ja, "時おり"@ja, "時たま"@ja ;
+    kg:englishEquivalent "rare occasion; rare occurrence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w15426> a ontolex:Word ;
+    rdfs:label "간혹"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f15426> ;
+    kg:japaneseForm "間或"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6216#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15426> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s15426-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f15426> a ontolex:Form ;
+    ontolex:writtenRep "간혹"@ko, "間或"@ko-Hani ;
+    ontolex:phoneticRep "간ː혹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s15426-1> a ontolex:LexicalSense ;
+    skos:definition "とても珍しいさま。"@ja ;
+    kg:japaneseEquivalent "たまに"@ja, "稀に"@ja, "滅多に"@ja ;
+    kg:englishEquivalent "sometimes; occasionally; once in a while"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w16201> a ontolex:Word ;
+    rdfs:label "간격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f16201> ;
+    kg:japaneseForm "間隔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9694#kanji> ;
+    kg:japaneseReading "かんかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16201> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E9%9A%94> ;
+    kg:jmdictEntry "1215380" ;
+    kg:japaneseLexeme wd:L1524149 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s16201-1>, <https://realcdh.github.io/kanjigo-lod/k/9593#s16201-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f16201> a ontolex:Form ;
+    ontolex:writtenRep "간격"@ko, "間隔"@ko-Hani ;
+    ontolex:phoneticRep "간격"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s16201-1> a ontolex:LexicalSense ;
+    skos:definition "距離や時間がへだたった度合い。"@ja ;
+    kg:japaneseEquivalent "間隔"@ja ;
+    kg:englishEquivalent "interval; space; distance; gap"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s16201-2> a ontolex:LexicalSense ;
+    skos:definition "人や物との間の関係がひらいた度合い。"@ja ;
+    kg:japaneseEquivalent "隔たり"@ja ;
+    kg:englishEquivalent "distance; gap"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w14157> a ontolex:Word ;
+    rdfs:label "간주곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f14157> ;
+    kg:japaneseForm "間奏曲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/594F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F2#kanji> ;
+    kg:japaneseReading "かんそうきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14157> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E5%A5%8F%E6%9B%B2> ;
+    kg:jmdictEntry "1215570" ;
+    ontolex:denotes wd:Q781470 ;
+    kg:japaneseLexeme wd:L1833631 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s14157-1>, <https://realcdh.github.io/kanjigo-lod/k/9593#s14157-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f14157> a ontolex:Form ;
+    ontolex:writtenRep "간주곡"@ko, "間奏曲"@ko-Hani ;
+    ontolex:phoneticRep "간ː주곡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14157-1> a ontolex:LexicalSense ;
+    skos:definition "演劇やオペラの途中や幕間に演奏される音楽。"@ja ;
+    kg:japaneseEquivalent "間奏曲"@ja, "インテルメッツォ"@ja ;
+    kg:englishEquivalent "interlude"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14157-2> a ontolex:LexicalSense ;
+    skos:definition "規模が大きい楽曲の途中挿入される小さい規模の楽曲。"@ja ;
+    kg:japaneseEquivalent "間奏曲"@ja ;
+    kg:englishEquivalent "intermezzo"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w16215> a ontolex:Word ;
+    rdfs:label "간접적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f16215> ;
+    kg:japaneseForm "間接的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんせつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16215> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%8E%A5%E7%9A%84> ;
+    kg:jmdictEntry "1215550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s16215-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f16215> a ontolex:Form ;
+    ontolex:writtenRep "간접적"@ko, "間接的"@ko-Hani ;
+    ontolex:phoneticRep "간ː접쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s16215-1> a ontolex:LexicalSense ;
+    skos:definition "間に何かを経由して繫がること。"@ja ;
+    kg:japaneseEquivalent "間接的"@ja, "遠回し"@ja, "婉曲"@ja ;
+    kg:englishEquivalent "being indirect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w16214> a ontolex:Word ;
+    rdfs:label "간접적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f16214> ;
+    kg:japaneseForm "間接的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんせつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16214> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%8E%A5%E7%9A%84> ;
+    kg:jmdictEntry "1215550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s16214-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f16214> a ontolex:Form ;
+    ontolex:writtenRep "간접적"@ko, "間接的"@ko-Hani ;
+    ontolex:phoneticRep "간ː접쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s16214-1> a ontolex:LexicalSense ;
+    skos:definition "間に何かを経由して繫がるさま。"@ja ;
+    kg:japaneseEquivalent "間接的"@ja, "遠回し"@ja, "婉曲"@ja ;
+    kg:englishEquivalent "indirect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w14055> a ontolex:Word ;
+    rdfs:label "간접흡연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f14055> ;
+    kg:japaneseForm "間接吸煙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5438#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7159#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14055> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s14055-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f14055> a ontolex:Form ;
+    ontolex:writtenRep "간접흡연"@ko, "間接吸煙"@ko-Hani ;
+    ontolex:phoneticRep "간ː저프변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14055-1> a ontolex:LexicalSense ;
+    skos:definition "他人のタバコの煙を吸い込むこと。"@ja ;
+    kg:japaneseEquivalent "受動喫煙"@ja, "間接喫煙"@ja, "不随意喫煙"@ja ;
+    kg:englishEquivalent "second-hand smoking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w14320> a ontolex:MultiwordExpression ;
+    rdfs:label "간접 경험"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f14320> ;
+    kg:japaneseForm "間接経験"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D4C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9A13#kanji> ;
+    kg:japaneseReading "かんせつけいけん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14320> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s14320-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f14320> a ontolex:Form ;
+    ontolex:writtenRep "간접 경험"@ko, "間接經驗"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14320-1> a ontolex:LexicalSense ;
+    skos:definition "体で直接体験して得られたものではなく、文章や言葉、映画などを通して獲得した経験。"@ja ;
+    kg:japaneseEquivalent "間接経験"@ja ;
+    kg:englishEquivalent "indirect experience"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w14156> a ontolex:Word ;
+    rdfs:label "간주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f14156> ;
+    kg:japaneseForm "間奏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/594F#kanji> ;
+    kg:japaneseReading "かんそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14156> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E5%A5%8F> ;
+    kg:jmdictEntry "2732640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s14156-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f14156> a ontolex:Form ;
+    ontolex:writtenRep "간주"@ko, "間奏"@ko-Hani ;
+    ontolex:phoneticRep "간ː주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14156-1> a ontolex:LexicalSense ;
+    skos:definition "主に曲の中で1節が終わり2節が始まる前に歌詞は出ず演奏だけ流れる部分。"@ja ;
+    kg:japaneseEquivalent "間奏"@ja ;
+    kg:englishEquivalent "bridge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w16216> a ontolex:Word ;
+    rdfs:label "간접"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f16216> ;
+    kg:japaneseForm "間接"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji> ;
+    kg:japaneseReading "かんせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16216> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%8E%A5> ;
+    kg:jmdictEntry "1215520" ;
+    kg:japaneseLexeme wd:L1548848 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s16216-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f16216> a ontolex:Form ;
+    ontolex:writtenRep "간접"@ko, "間接"@ko-Hani ;
+    ontolex:phoneticRep "간ː접"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s16216-1> a ontolex:LexicalSense ;
+    skos:definition "二つが直接繋がらず、何かを経由して繫がること。"@ja ;
+    kg:japaneseEquivalent "間接"@ja, "遠回し"@ja, "婉曲"@ja ;
+    kg:englishEquivalent "indirectness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w14162> a ontolex:Word ;
+    rdfs:label "간지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f14162> ;
+    kg:japaneseForm "間紙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    kg:japaneseReading "あいがみ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14162> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E7%B4%99> ;
+    kg:jmdictEntry "2688240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s14162-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f14162> a ontolex:Form ;
+    ontolex:writtenRep "간지"@ko, "間紙"@ko-Hani ;
+    ontolex:phoneticRep "간ː지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14162-1> a ontolex:LexicalSense ;
+    skos:definition "本や新聞の中に挟み入れる別に印刷された紙。"@ja ;
+    kg:japaneseEquivalent "間紙"@ja ;
+    kg:englishEquivalent "leaflet; inserted paper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w19905> a ontolex:Word ;
+    rdfs:label "간첩"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f19905> ;
+    kg:japaneseForm "間諜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ADC#kanji> ;
+    kg:japaneseReading "かんちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19905> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E8%AB%9C> ;
+    kg:jmdictEntry "1215620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s19905-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f19905> a ontolex:Form ;
+    ontolex:writtenRep "간첩"@ko, "間諜"@ko-Hani ;
+    ontolex:phoneticRep "간ː첩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s19905-1> a ontolex:LexicalSense ;
+    skos:definition "国や団体の秘密情報を探り、他の国や団体に渡す者。"@ja ;
+    kg:japaneseEquivalent "スパイ"@ja, "工作員"@ja, "間諜"@ja ;
+    kg:englishEquivalent "spy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w90876> a ontolex:Word ;
+    rdfs:label "간선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f90876> ;
+    kg:japaneseForm "間選"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9078#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90876> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s90876-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f90876> a ontolex:Form ;
+    ontolex:writtenRep "간선"@ko, "間選"@ko-Hani ;
+    ontolex:phoneticRep "간ː선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s90876-1> a ontolex:LexicalSense ;
+    skos:definition "「間接選挙」の略。"@ja ;
+    kg:englishEquivalent "indirect election"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w35629> a ontolex:Word ;
+    rdfs:label "간극"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f35629> ;
+    kg:japaneseForm "間隙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9699#kanji> ;
+    kg:japaneseReading "かんげき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35629> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E9%9A%99> ;
+    kg:jmdictEntry "1215410" ;
+    kg:japaneseLexeme wd:L1548765 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s35629-1>, <https://realcdh.github.io/kanjigo-lod/k/9593#s35629-2>, <https://realcdh.github.io/kanjigo-lod/k/9593#s35629-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f35629> a ontolex:Form ;
+    ontolex:writtenRep "간극"@ko, "間隙"@ko-Hani ;
+    ontolex:phoneticRep "간극"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s35629-1> a ontolex:LexicalSense ;
+    skos:definition "物と物とのあいだ。"@ja ;
+    kg:japaneseEquivalent "間隙"@ja, "隙間"@ja ;
+    kg:englishEquivalent "space; gap; crack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s35629-2> a ontolex:LexicalSense ;
+    skos:definition "時間的すきま。"@ja ;
+    kg:japaneseEquivalent "間隙"@ja, "隙間"@ja ;
+    kg:englishEquivalent "gap; interval"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s35629-3> a ontolex:LexicalSense ;
+    skos:definition "物事の間のべだたり。"@ja ;
+    kg:japaneseEquivalent "間隙"@ja, "隙間"@ja, "ギャップ"@ja ;
+    kg:englishEquivalent "gap; disparity; rift"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w35659> a ontolex:Word ;
+    rdfs:label "간발"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f35659> ;
+    kg:japaneseForm "間髪"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AEA#kanji> ;
+    kg:japaneseReading "かんぱつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35659> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E9%AB%AA> ;
+    kg:jmdictEntry "2683230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s35659-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f35659> a ontolex:Form ;
+    ontolex:writtenRep "간발"@ko, "間髮"@ko-Hani ;
+    ontolex:phoneticRep "간ː발"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s35659-1> a ontolex:LexicalSense ;
+    skos:definition "極めて短い時間、または極めて少ないことを表す語。"@ja ;
+    kg:japaneseEquivalent "間一髪"@ja ;
+    kg:englishEquivalent "moment; little"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w14054> a ontolex:Word ;
+    rdfs:label "간접세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f14054> ;
+    kg:japaneseForm "間接税"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji> ;
+    kg:japaneseReading "かんせつぜい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14054> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%8E%A5%E7%A8%8E> ;
+    kg:jmdictEntry "1215540" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564946> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s14054-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f14054> a ontolex:Form ;
+    ontolex:writtenRep "간접세"@ko, "間接稅"@ko-Hani ;
+    ontolex:phoneticRep "간ː접쎄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14054-1> a ontolex:LexicalSense ;
+    skos:definition "一部商品の消費や流通に税金をかけて、商品を購入・使用する人が支払う税金。"@ja ;
+    kg:japaneseEquivalent "間接税"@ja ;
+    kg:englishEquivalent "indirect tax"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w15140> a ontolex:Word ;
+    rdfs:label "간헐적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f15140> ;
+    kg:japaneseForm "間歇的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B47#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんけつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15140> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%AD%87%E7%9A%84> ;
+    kg:jmdictEntry "2632140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s15140-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f15140> a ontolex:Form ;
+    ontolex:writtenRep "간헐적"@ko, "間歇的"@ko-Hani ;
+    ontolex:phoneticRep "간ː헐쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s15140-1> a ontolex:LexicalSense ;
+    skos:definition "一定の時間をおいて、繰り返すこと。"@ja ;
+    kg:japaneseEquivalent "間欠的"@ja, "断続的"@ja ;
+    kg:englishEquivalent "being recurrent; being intermittent; being on-and-off"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w15135> a ontolex:Word ;
+    rdfs:label "간헐적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f15135> ;
+    kg:japaneseForm "間歇的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B47#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんけつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15135> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%AD%87%E7%9A%84> ;
+    kg:jmdictEntry "2632140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s15135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f15135> a ontolex:Form ;
+    ontolex:writtenRep "간헐적"@ko, "間歇的"@ko-Hani ;
+    ontolex:phoneticRep "간ː헐쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s15135-1> a ontolex:LexicalSense ;
+    skos:definition "一定の時間間隔を置いて繰り返されること。"@ja ;
+    kg:japaneseEquivalent "間欠的"@ja ;
+    kg:englishEquivalent "recurrent; intermittent; on-and-off"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w14899> a ontolex:Word ;
+    rdfs:label "간첩죄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f14899> ;
+    kg:japaneseForm "間諜罪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6A#kanji> ;
+    kg:japaneseReading "かんちょうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14899> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s14899-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f14899> a ontolex:Form ;
+    ontolex:writtenRep "간첩죄"@ko, "間諜罪"@ko-Hani ;
+    ontolex:phoneticRep "간ː첩쬐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s14899-1> a ontolex:LexicalSense ;
+    skos:definition "ある国や団体の秘密情報を探って、別の国や団体に報告する行為をすることにより成り立つ犯罪。"@ja ;
+    kg:japaneseEquivalent "間諜罪"@ja, "スパイ罪"@ja ;
+    kg:englishEquivalent "espionage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w15581> a ontolex:Word ;
+    rdfs:label "간선제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f15581> ;
+    kg:japaneseForm "間選制"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15581> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s15581-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f15581> a ontolex:Form ;
+    ontolex:writtenRep "간선제"@ko, "間選制"@ko-Hani ;
+    ontolex:phoneticRep "간선제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s15581-1> a ontolex:LexicalSense ;
+    skos:definition "「間接選挙制度」の略。"@ja ;
+    kg:englishEquivalent "indirect election system"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w19895> a ontolex:MultiwordExpression ;
+    rdfs:label "간접 인용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f19895> ;
+    kg:japaneseForm "間接引用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F15#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "かんせついんよう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19895> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s19895-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f19895> a ontolex:Form ;
+    ontolex:writtenRep "간접 인용"@ko, "間接引用"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s19895-1> a ontolex:LexicalSense ;
+    skos:definition "他人の言葉を現在話している人の観点で解釈し、調整して引用すること。"@ja ;
+    kg:japaneseEquivalent "間接引用"@ja ;
+    kg:englishEquivalent "indirect quotation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w19900> a ontolex:MultiwordExpression ;
+    rdfs:label "간접 화법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f19900> ;
+    kg:japaneseForm "間接話法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "かんせつわほう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19900> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%8E%A5%E8%A9%B1%E6%B3%95> ;
+    kg:jmdictEntry "1715300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s19900-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f19900> a ontolex:Form ;
+    ontolex:writtenRep "간접 화법"@ko, "間接話法"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s19900-1> a ontolex:LexicalSense ;
+    skos:definition "他人の話を現在の話し手の立場から人称や時制などを直して述べる話法。"@ja ;
+    kg:japaneseEquivalent "間接話法"@ja ;
+    kg:englishEquivalent "indirect speech; indirect discourse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w90877> a ontolex:MultiwordExpression ;
+    rdfs:label "간접 선거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f90877> ;
+    kg:japaneseForm "間接選挙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji> ;
+    kg:japaneseReading "かんせつせんきょ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90877> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%93%E6%8E%A5%E9%81%B8%E6%8C%99> ;
+    kg:jmdictEntry "1715330" ;
+    ontolex:denotes wd:Q877353 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s90877-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f90877> a ontolex:Form ;
+    ontolex:writtenRep "간접 선거"@ko, "間接選擧"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s90877-1> a ontolex:LexicalSense ;
+    skos:definition "一般選挙人によって選挙された中間選挙人が候補者を選ぶ方式の選挙。"@ja ;
+    kg:japaneseEquivalent "間接選挙"@ja ;
+    kg:englishEquivalent "indirect election"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w85054> a ontolex:MultiwordExpression ;
+    rdfs:label "간접 선거 제도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f85054> ;
+    kg:japaneseForm "間接選挙制度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "かんせつせんきょせいど"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85054> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s85054-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f85054> a ontolex:Form ;
+    ontolex:writtenRep "간접 선거 제도"@ko, "間接選擧制度"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s85054-1> a ontolex:LexicalSense ;
+    skos:definition "一般選挙人が中間選挙人を選出し、その人たちが代表として選挙を行う制度。"@ja ;
+    kg:japaneseEquivalent "間接選挙制度"@ja ;
+    kg:englishEquivalent "indirect electoral system"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9593#w600056> a ontolex:MultiwordExpression ;
+    rdfs:label "간접 광고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9593#f600056> ;
+    kg:japaneseForm "間接広告"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E83#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji> ;
+    kg:japaneseReading "かんせつこうこく"@ja-Hira ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600056> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9593#s600056-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9593#f600056> a ontolex:Form ;
+    ontolex:writtenRep "간접 광고"@ko, "間接廣告"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9593#s600056-1> a ontolex:LexicalSense ;
+    skos:definition "ドラマや映画などに商品を登場させて間接的に行う広告。"@ja ;
+    kg:japaneseEquivalent "間接広告"@ja ;
+    kg:englishEquivalent "Product placement"@en .

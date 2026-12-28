@@ -1,0 +1,226 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/517C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/517C#kanji> a kg:Kanji ;
+    rdfs:label "兼"@ja ;
+    skos:exactMatch wd:Q55407945 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/517C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#r1> a kg:SoundPair ;
+    kg:onyomi "ケン"@ja-Kana ;
+    kg:hangul "겸"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30408> a ontolex:Word ;
+    rdfs:label "겸"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30408> ;
+    kg:japaneseForm "兼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji> ;
+    kg:japaneseReading "けん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30408> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%BC> ;
+    kg:jmdictEntry "1256490" ;
+    kg:japaneseLexeme wd:L1549067 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30408-1>, <https://realcdh.github.io/kanjigo-lod/k/517C#s30408-2> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30408> a ontolex:Form ;
+    ontolex:writtenRep "겸"@ko, "兼"@ko-Hani ;
+    ontolex:phoneticRep "겸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30408-1> a ontolex:LexicalSense ;
+    skos:definition "前のものでありながら後ろのものでもあることを表す語。"@ja ;
+    kg:japaneseEquivalent "兼"@ja ;
+    kg:englishEquivalent "gyeom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30408-2> a ontolex:LexicalSense ;
+    skos:definition "前のことをしながら、後ろのこともする様子を表す語。"@ja ;
+    kg:japaneseEquivalent "がてら"@ja ;
+    kg:englishEquivalent "gyeom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30416> a ontolex:Word ;
+    rdfs:label "겸사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30416> ;
+    kg:japaneseForm "兼事"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30416> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30416-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30416> a ontolex:Form ;
+    ontolex:writtenRep "겸사"@ko, "兼事"@ko-Hani ;
+    ontolex:phoneticRep "겸사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30416-1> a ontolex:LexicalSense ;
+    skos:definition "一つの事をするついでに他の事もすること。"@ja ;
+    kg:japaneseEquivalent "旁"@ja ;
+    kg:englishEquivalent "doing things concurrently"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30440> a ontolex:Word ;
+    rdfs:label "겸임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30440> ;
+    kg:japaneseForm "兼任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "けんにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30440> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%BC%E4%BB%BB> ;
+    kg:jmdictEntry "1256670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30440-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30440> a ontolex:Form ;
+    ontolex:writtenRep "겸임"@ko, "兼任"@ko-Hani ;
+    ontolex:phoneticRep "겨밈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30440-1> a ontolex:LexicalSense ;
+    skos:definition "二つ以上の職務を兼ねること。また、その仕事。"@ja ;
+    kg:japaneseEquivalent "兼任"@ja ;
+    kg:englishEquivalent "holding multiple positions concurrently"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30410> a ontolex:Word ;
+    rdfs:label "겸비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30410> ;
+    kg:japaneseForm "兼備"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5099#kanji> ;
+    kg:japaneseReading "けんび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30410> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%BC%E5%82%99> ;
+    kg:jmdictEntry "1256680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30410-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30410> a ontolex:Form ;
+    ontolex:writtenRep "겸비"@ko, "兼備"@ko-Hani ;
+    ontolex:phoneticRep "겸비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30410-1> a ontolex:LexicalSense ;
+    skos:definition "二つ以上の物事を兼ね備えていること。"@ja ;
+    kg:japaneseEquivalent "兼備"@ja ;
+    kg:englishEquivalent "having both"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30421> a ontolex:Word ;
+    rdfs:label "겸상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30421> ;
+    kg:japaneseForm "兼床"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30421> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30421-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30421> a ontolex:Form ;
+    ontolex:writtenRep "겸상"@ko, "兼床"@ko-Hani ;
+    ontolex:phoneticRep "겸상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30421-1> a ontolex:LexicalSense ;
+    skos:definition "二人以上の人が一緒に食事できるように用意した膳。また、そのように用意して食べること。"@ja ;
+    kg:japaneseEquivalent "取膳"@ja ;
+    kg:englishEquivalent "table for two or more"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30430> a ontolex:Word ;
+    rdfs:label "겸업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30430> ;
+    kg:japaneseForm "兼業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "けんぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30430> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%BC%E6%A5%AD> ;
+    kg:jmdictEntry "1578300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30430-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30430> a ontolex:Form ;
+    ontolex:writtenRep "겸업"@ko, "兼業"@ko-Hani ;
+    ontolex:phoneticRep "겨멉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30430-1> a ontolex:LexicalSense ;
+    skos:definition "本業以外に他の事業や仕事を兼ね行うこと。また、その仕事。"@ja ;
+    kg:japaneseEquivalent "兼業"@ja ;
+    kg:englishEquivalent "sideline; having two jobs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30434> a ontolex:Word ;
+    rdfs:label "겸용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30434> ;
+    kg:japaneseForm "兼用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "けんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30434> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%BC%E7%94%A8> ;
+    kg:jmdictEntry "1256720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30434-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30434> a ontolex:Form ;
+    ontolex:writtenRep "겸용"@ko, "兼用"@ko-Hani ;
+    ontolex:phoneticRep "겨묭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30434-1> a ontolex:LexicalSense ;
+    skos:definition "一つのものを二つ以上の用途に使うこと。"@ja ;
+    kg:japaneseEquivalent "兼用"@ja ;
+    kg:englishEquivalent "multi-purpose"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30443> a ontolex:Word ;
+    rdfs:label "겸직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30443> ;
+    kg:japaneseForm "兼職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "けんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30443> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%BC%E8%81%B7> ;
+    kg:jmdictEntry "1256630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30443-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30443> a ontolex:Form ;
+    ontolex:writtenRep "겸직"@ko, "兼職"@ko-Hani ;
+    ontolex:phoneticRep "겸직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30443-1> a ontolex:LexicalSense ;
+    skos:definition "本職以外に他の職務を兼ねること。"@ja ;
+    kg:japaneseEquivalent "兼職"@ja, "兼務"@ja ;
+    kg:englishEquivalent "additional job; additional post; additional office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30418> a ontolex:Word ;
+    rdfs:label "겸사겸사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30418> ;
+    kg:japaneseForm "兼事兼事"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30418> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30418-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30418> a ontolex:Form ;
+    ontolex:writtenRep "겸사겸사"@ko, "兼事兼事"@ko-Hani ;
+    ontolex:phoneticRep "겸사겸사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30418-1> a ontolex:LexicalSense ;
+    skos:definition "複数のことを一度にやろうとして。"@ja ;
+    kg:japaneseEquivalent "兼ねて"@ja, "ついでに"@ja ;
+    kg:englishEquivalent "with a double purpose; simultaneously"@en .
+<https://realcdh.github.io/kanjigo-lod/k/517C#w30441> a ontolex:MultiwordExpression ;
+    rdfs:label "겸임 교수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/517C#f30441> ;
+    kg:japaneseForm "兼任教授"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/517C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6388#kanji> ;
+    kg:japaneseReading "けんにんきょうじゅ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30441> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/517C#s30441-1> .
+<https://realcdh.github.io/kanjigo-lod/k/517C#f30441> a ontolex:Form ;
+    ontolex:writtenRep "겸임 교수"@ko, "兼任敎授"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/517C#s30441-1> a ontolex:LexicalSense ;
+    skos:definition "特定の分野に従事しながら大学の講義をする教員の地位。また、その地位に当たる人。"@ja ;
+    kg:japaneseEquivalent "兼任教授"@ja ;
+    kg:englishEquivalent "affiliated professor"@en .

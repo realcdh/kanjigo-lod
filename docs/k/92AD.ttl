@@ -1,0 +1,71 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/92AD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/92AD#kanji> a kg:Kanji ;
+    rdfs:label "銭"@ja ;
+    kg:koreanForm "錢"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54901486 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161080000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/92AD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "전"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#w74539> a ontolex:Word ;
+    rdfs:label "전주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/92AD#f74539> ;
+    kg:japaneseForm "銭主"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/92AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74539> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/92AD#s74539-1>, <https://realcdh.github.io/kanjigo-lod/k/92AD#s74539-2> .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#f74539> a ontolex:Form ;
+    ontolex:writtenRep "전주"@ko, "錢主"@ko-Hani ;
+    ontolex:phoneticRep "전ː주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#s74539-1> a ontolex:LexicalSense ;
+    skos:definition "事業や商売の元になる資金や物などを出す人。"@ja ;
+    kg:japaneseEquivalent "金主"@ja, "金方"@ja, "金元"@ja ;
+    kg:englishEquivalent "investor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#s74539-2> a ontolex:LexicalSense ;
+    skos:definition "金を貸す人。"@ja ;
+    kg:japaneseEquivalent "金主"@ja ;
+    kg:englishEquivalent "creditor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#w74048> a ontolex:Word ;
+    rdfs:label "전곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/92AD#f74048> ;
+    kg:japaneseForm "銭穀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/92AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A40#kanji> ;
+    kg:japaneseReading "せんこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74048> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/92AD#s74048-1> .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#f74048> a ontolex:Form ;
+    ontolex:writtenRep "전곡"@ko, "錢穀"@ko-Hani ;
+    ontolex:phoneticRep "전ː곡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/92AD#s74048-1> a ontolex:LexicalSense ;
+    skos:definition "金と穀物。"@ja ;
+    kg:japaneseEquivalent "銭穀"@ja ;
+    kg:englishEquivalent "money and crops"@en .

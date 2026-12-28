@@ -1,0 +1,952 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/653E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/653E#kanji> a kg:Kanji ;
+    rdfs:label "放"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875248 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131740000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/653E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#r1> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "방"@ko ;
+    kg:wordCount 58 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w20207> a ontolex:Word ;
+    rdfs:label "방학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f20207> ;
+    kg:japaneseForm "放学"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "ほうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20207> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%AD%A6> ;
+    kg:jmdictEntry "2835606" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s20207-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f20207> a ontolex:Form ;
+    ontolex:writtenRep "방학"@ko, "放學"@ko-Hani ;
+    ontolex:phoneticRep "방ː학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s20207-1> a ontolex:LexicalSense ;
+    skos:definition "学校で1つの学期が終わり、決められた期間授業を休むこと。また、その期間。"@ja ;
+    kg:japaneseEquivalent "休み"@ja ;
+    kg:englishEquivalent "vacation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63693> a ontolex:Word ;
+    rdfs:label "방송국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63693> ;
+    kg:japaneseForm "放送局"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    kg:japaneseReading "ほうそうきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63693> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E9%80%81%E5%B1%80> ;
+    kg:jmdictEntry "1516760" ;
+    ontolex:denotes wd:Q15265344 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563502> ;
+    kg:japaneseLexeme wd:L1829132 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63693-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63693> a ontolex:Form ;
+    ontolex:writtenRep "방송국"@ko, "放送局"@ko-Hani ;
+    ontolex:phoneticRep "방ː송국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63693-1> a ontolex:LexicalSense ;
+    skos:definition "施設を整えて、ラジオやテレビジョンを通じて放送を送信する機関。"@ja ;
+    kg:japaneseEquivalent "放送局"@ja ;
+    kg:englishEquivalent "broadcasting station"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w62403> a ontolex:Word ;
+    rdfs:label "방송"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f62403> ;
+    kg:japaneseForm "放送"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji> ;
+    kg:japaneseReading "ほうそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62403> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E9%80%81> ;
+    kg:jmdictEntry "1516750" ;
+    ontolex:denotes wd:Q15078788 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563491> ;
+    kg:japaneseLexeme wd:L1318665 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s62403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f62403> a ontolex:Form ;
+    ontolex:writtenRep "방송"@ko, "放送"@ko-Hani ;
+    ontolex:phoneticRep "방ː송"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s62403-1> a ontolex:LexicalSense ;
+    skos:definition "テレビやラジオを通じて、受信者が見たり聞いたりできるように、音や画面などを電波で送信すること。"@ja ;
+    kg:japaneseEquivalent "放送"@ja ;
+    kg:englishEquivalent "broadcasting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63697> a ontolex:Word ;
+    rdfs:label "방송실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63697> ;
+    kg:japaneseForm "放送室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "ほうそうしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63697> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E9%80%81%E5%AE%A4> ;
+    kg:jmdictEntry "2851202" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63697-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63697> a ontolex:Form ;
+    ontolex:writtenRep "방송실"@ko, "放送室"@ko-Hani ;
+    ontolex:phoneticRep "방ː송실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63697-1> a ontolex:LexicalSense ;
+    skos:definition "放送装備を整えて放送を送信する部屋。"@ja ;
+    kg:japaneseEquivalent "放送室"@ja ;
+    kg:englishEquivalent "studio; broadcasting booth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w15482> a ontolex:Word ;
+    rdfs:label "방송사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f15482> ;
+    kg:japaneseForm "放送社"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15482> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s15482-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f15482> a ontolex:Form ;
+    ontolex:writtenRep "방송사"@ko, "放送社"@ko-Hani ;
+    ontolex:phoneticRep "방ː송사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s15482-1> a ontolex:LexicalSense ;
+    skos:definition "ラジオやテレビジョンなどを通じて様々な放送番組を送信する会社。"@ja ;
+    kg:japaneseEquivalent "放送会社"@ja ;
+    kg:englishEquivalent "broadcasting company"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57932> a ontolex:Word ;
+    rdfs:label "방송가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57932> ;
+    kg:japaneseForm "放送街"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57932> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57932-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57932> a ontolex:Form ;
+    ontolex:writtenRep "방송가"@ko, "放送街"@ko-Hani ;
+    ontolex:phoneticRep "방ː송가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57932-1> a ontolex:LexicalSense ;
+    skos:definition "芸能人・アナウンサー・製作者ら、放送と関わっている仕事をする人々の社会。"@ja ;
+    kg:englishEquivalent "broadcasting industry; broadcasting circles"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63690> a ontolex:MultiwordExpression ;
+    rdfs:label "방송 작가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63690> ;
+    kg:japaneseForm "放送作家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "ほうそうさっか"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63690> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E9%80%81%E4%BD%9C%E5%AE%B6> ;
+    kg:jmdictEntry "2660630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63690-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63690> a ontolex:Form ;
+    ontolex:writtenRep "방송 작가"@ko, "放送作家"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63690-1> a ontolex:LexicalSense ;
+    skos:definition "放送に出すラジオ・テレビ番組の台本を書くことを職業とする人。"@ja ;
+    kg:japaneseEquivalent "放送作家"@ja ;
+    kg:englishEquivalent "broadcasting writer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57704> a ontolex:Word ;
+    rdfs:label "방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57704> ;
+    kg:japaneseForm "放"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57704> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57704-1>, <https://realcdh.github.io/kanjigo-lod/k/653E#s57704-2>, <https://realcdh.github.io/kanjigo-lod/k/653E#s57704-3>, <https://realcdh.github.io/kanjigo-lod/k/653E#s57704-4> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57704> a ontolex:Form ;
+    ontolex:writtenRep "방"@ko, "放"@ko-Hani ;
+    ontolex:phoneticRep "방ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57704-1> a ontolex:LexicalSense ;
+    skos:definition "弾丸や砲弾を発射したり爆薬などを爆発させる回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "発"@ja ;
+    kg:englishEquivalent "shot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57704-2> a ontolex:LexicalSense ;
+    skos:definition "拳固や棒などで殴る回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "発"@ja ;
+    kg:englishEquivalent "swing; jab"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57704-3> a ontolex:LexicalSense ;
+    skos:definition "写真を撮る回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "発"@ja ;
+    kg:englishEquivalent "shot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57704-4> a ontolex:LexicalSense ;
+    skos:definition "屁をする回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "発"@ja ;
+    kg:englishEquivalent "bang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w58126> a ontolex:Word ;
+    rdfs:label "방임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f58126> ;
+    kg:japaneseForm "放任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "ほうにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58126> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E4%BB%BB> ;
+    kg:jmdictEntry "1516830" ;
+    kg:japaneseLexeme wd:L1520196 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s58126-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f58126> a ontolex:Form ;
+    ontolex:writtenRep "방임"@ko, "放任"@ko-Hani ;
+    ontolex:phoneticRep "방ː임"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s58126-1> a ontolex:LexicalSense ;
+    skos:definition "世話をしたり干渉せず、したいようにさせること。"@ja ;
+    kg:japaneseEquivalent "放任"@ja ;
+    kg:englishEquivalent "negligence; laissez faire"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57869> a ontolex:Word ;
+    rdfs:label "방면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57869> ;
+    kg:japaneseForm "放免"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/514D#kanji> ;
+    kg:japaneseReading "ほうめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57869> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%85%8D> ;
+    kg:jmdictEntry "1516890" ;
+    kg:japaneseLexeme wd:L1520197 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57869-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57869> a ontolex:Form ;
+    ontolex:writtenRep "방면"@ko, "放免"@ko-Hani ;
+    ontolex:phoneticRep "방ː면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57869-1> a ontolex:LexicalSense ;
+    skos:definition "身を拘束していた人を自由にすること。"@ja ;
+    kg:japaneseEquivalent "放免"@ja ;
+    kg:englishEquivalent "release; discharge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57870> a ontolex:Word ;
+    rdfs:label "방출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57870> ;
+    kg:japaneseForm "放出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "ほうしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57870> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%87%BA> ;
+    kg:jmdictEntry "1516710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57870-1>, <https://realcdh.github.io/kanjigo-lod/k/653E#s57870-2> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57870> a ontolex:Form ;
+    ontolex:writtenRep "방출"@ko, "放出"@ko-Hani ;
+    ontolex:phoneticRep "방ː출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57870-1> a ontolex:LexicalSense ;
+    skos:definition "蓄えていたものを広く供給すること。"@ja ;
+    kg:japaneseEquivalent "放出"@ja ;
+    kg:englishEquivalent "release; distribution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57870-2> a ontolex:LexicalSense ;
+    skos:definition "光、熱などを外に出すこと。"@ja ;
+    kg:japaneseEquivalent "放出"@ja ;
+    kg:englishEquivalent "emission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57866> a ontolex:Word ;
+    rdfs:label "방뇨"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57866> ;
+    kg:japaneseForm "放尿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C3F#kanji> ;
+    kg:japaneseReading "ほうにょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57866> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%B0%BF> ;
+    kg:jmdictEntry "1516820" ;
+    kg:japaneseLexeme wd:L1520203 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57866-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57866> a ontolex:Form ;
+    ontolex:writtenRep "방뇨"@ko, "放尿"@ko-Hani ;
+    ontolex:phoneticRep "방ː뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57866-1> a ontolex:LexicalSense ;
+    skos:definition "小便をすること。"@ja ;
+    kg:japaneseEquivalent "放尿"@ja ;
+    kg:englishEquivalent "urination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63706> a ontolex:Word ;
+    rdfs:label "방심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63706> ;
+    kg:japaneseForm "放心"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "ほうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63706> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%BF%83> ;
+    kg:jmdictEntry "1516720" ;
+    kg:japaneseLexeme wd:L1037271 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63706-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63706> a ontolex:Form ;
+    ontolex:writtenRep "방심"@ko, "放心"@ko-Hani ;
+    ontolex:phoneticRep "방ː심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63706-1> a ontolex:LexicalSense ;
+    skos:definition "緊張したり気をつけず、気を許すこと。"@ja ;
+    kg:japaneseEquivalent "油断"@ja ;
+    kg:englishEquivalent "carelessness; sloppiness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w58022> a ontolex:Word ;
+    rdfs:label "방영"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f58022> ;
+    kg:japaneseForm "放映"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6620#kanji> ;
+    kg:japaneseReading "ほうえい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58022> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E6%98%A0> ;
+    kg:jmdictEntry "1516550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s58022-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f58022> a ontolex:Form ;
+    ontolex:writtenRep "방영"@ko, "放映"@ko-Hani ;
+    ontolex:phoneticRep "방ː영"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s58022-1> a ontolex:LexicalSense ;
+    skos:definition "テレビで放送を流すこと。"@ja ;
+    kg:japaneseEquivalent "放映"@ja ;
+    kg:englishEquivalent "broadcast"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57827> a ontolex:Word ;
+    rdfs:label "방기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57827> ;
+    kg:japaneseForm "放棄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/68C4#kanji> ;
+    kg:japaneseReading "ほうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57827> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E6%A3%84> ;
+    kg:jmdictEntry "1516580" ;
+    kg:japaneseLexeme wd:L1037237 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57827-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57827> a ontolex:Form ;
+    ontolex:writtenRep "방기"@ko, "放棄"@ko-Hani ;
+    ontolex:phoneticRep "방ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57827-1> a ontolex:LexicalSense ;
+    skos:definition "責任・義務などを無視し、関心を持たずかえりみないこと。"@ja ;
+    kg:japaneseEquivalent "放棄"@ja ;
+    kg:englishEquivalent "abandon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57894> a ontolex:Word ;
+    rdfs:label "방류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57894> ;
+    kg:japaneseForm "放流"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji> ;
+    kg:japaneseReading "ほうりゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57894> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E6%B5%81> ;
+    kg:jmdictEntry "1617210" ;
+    kg:japaneseLexeme wd:L1520202 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57894-1>, <https://realcdh.github.io/kanjigo-lod/k/653E#s57894-2> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57894> a ontolex:Form ;
+    ontolex:writtenRep "방류"@ko, "放流"@ko-Hani ;
+    ontolex:phoneticRep "방ː뉴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57894-1> a ontolex:LexicalSense ;
+    skos:definition "せき止めた水を放出すること。"@ja ;
+    kg:japaneseEquivalent "放流"@ja ;
+    kg:englishEquivalent "discharge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57894-2> a ontolex:LexicalSense ;
+    skos:definition "大きい魚に育つように幼い魚を川に放すこと。"@ja ;
+    kg:japaneseEquivalent "放流"@ja ;
+    kg:englishEquivalent "release"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57860> a ontolex:Word ;
+    rdfs:label "방랑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57860> ;
+    kg:japaneseForm "放浪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D6A#kanji> ;
+    kg:japaneseReading "ほうろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57860> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E6%B5%AA> ;
+    kg:jmdictEntry "1516900" ;
+    kg:japaneseLexeme wd:L1290992 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57860-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57860> a ontolex:Form ;
+    ontolex:writtenRep "방랑"@ko, "放浪"@ko-Hani ;
+    ontolex:phoneticRep "방ː낭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57860-1> a ontolex:LexicalSense ;
+    skos:definition "当てもなく彷徨い歩くこと。"@ja ;
+    kg:japaneseEquivalent "放浪"@ja ;
+    kg:englishEquivalent "wandering; roaming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w91291> a ontolex:Word ;
+    rdfs:label "방화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f91291> ;
+    kg:japaneseForm "放火"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706B#kanji> ;
+    kg:japaneseReading "ほうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91291> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%81%AB> ;
+    kg:jmdictEntry "1516560" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563350> ;
+    kg:japaneseLexeme wd:L1520195 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s91291-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f91291> a ontolex:Form ;
+    ontolex:writtenRep "방화"@ko, "放火"@ko-Hani ;
+    ontolex:phoneticRep "방ː화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s91291-1> a ontolex:LexicalSense ;
+    skos:definition "わざと火をつけること。"@ja ;
+    kg:japaneseEquivalent "放火"@ja ;
+    kg:englishEquivalent "arson"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63720> a ontolex:Word ;
+    rdfs:label "방열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63720> ;
+    kg:japaneseForm "放熱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji> ;
+    kg:japaneseReading "ほうねつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63720> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%86%B1> ;
+    kg:jmdictEntry "1516850" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01225128> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63720-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63720> a ontolex:Form ;
+    ontolex:writtenRep "방열"@ko, "放熱"@ko-Hani ;
+    ontolex:phoneticRep "방ː열"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63720-1> a ontolex:LexicalSense ;
+    skos:definition "熱を外へ放出すること。また、その熱。"@ja ;
+    kg:japaneseEquivalent "放熱"@ja ;
+    kg:englishEquivalent "radiation of heat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57779> a ontolex:Word ;
+    rdfs:label "방목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57779> ;
+    kg:japaneseForm "放牧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7267#kanji> ;
+    kg:japaneseReading "ほうぼく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57779> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%89%A7> ;
+    kg:jmdictEntry "1516880" ;
+    ontolex:denotes wd:Q3239189 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01184339> ;
+    kg:japaneseLexeme wd:L1520205 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57779-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57779> a ontolex:Form ;
+    ontolex:writtenRep "방목"@ko, "放牧"@ko-Hani ;
+    ontolex:phoneticRep "방ː목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57779-1> a ontolex:LexicalSense ;
+    skos:definition "家畜を小屋に入れたりせず、草原に放し飼いにすること。"@ja ;
+    kg:japaneseEquivalent "放牧"@ja ;
+    kg:englishEquivalent "grazing; pasturing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57928> a ontolex:Word ;
+    rdfs:label "방생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57928> ;
+    kg:japaneseForm "放生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "ほうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57928> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%94%9F> ;
+    kg:jmdictEntry "2840511" ;
+    kg:japaneseLexeme wd:L1037269 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57928-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57928> a ontolex:Form ;
+    ontolex:writtenRep "방생"@ko, "放生"@ko-Hani ;
+    ontolex:phoneticRep "방ː생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57928-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で人に捕らえられた魚や鳥などを池や山に放してやること。"@ja ;
+    kg:japaneseEquivalent "放生"@ja ;
+    kg:englishEquivalent "releasing of animals"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w58139> a ontolex:Word ;
+    rdfs:label "방종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f58139> ;
+    kg:japaneseForm "放縦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E26#kanji> ;
+    kg:japaneseReading "ほうじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58139> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%B8%A6> ;
+    kg:jmdictEntry "1516700" ;
+    kg:japaneseLexeme wd:L1037267 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s58139-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f58139> a ontolex:Form ;
+    ontolex:writtenRep "방종"@ko, "放縱"@ko-Hani ;
+    ontolex:phoneticRep "방ː종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s58139-1> a ontolex:LexicalSense ;
+    skos:definition "自分勝手にやりたい放題振舞うこと。"@ja ;
+    kg:japaneseEquivalent "放縦"@ja ;
+    kg:englishEquivalent "self-indulgence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57878> a ontolex:Word ;
+    rdfs:label "방치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57878> ;
+    kg:japaneseForm "放置"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6E#kanji> ;
+    kg:japaneseReading "ほうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57878> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%BD%AE> ;
+    kg:jmdictEntry "1516780" ;
+    kg:japaneseLexeme wd:L1560136 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57878-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57878> a ontolex:Form ;
+    ontolex:writtenRep "방치"@ko, "放置"@ko-Hani ;
+    ontolex:phoneticRep "방ː치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57878-1> a ontolex:LexicalSense ;
+    skos:definition "関心を持たずにそのまま放っておくこと。"@ja ;
+    kg:japaneseEquivalent "放置"@ja ;
+    kg:englishEquivalent "negligence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57888> a ontolex:Word ;
+    rdfs:label "방탕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57888> ;
+    kg:japaneseForm "放蕩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8569#kanji> ;
+    kg:japaneseReading "ほうとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57888> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E8%95%A9> ;
+    kg:jmdictEntry "1516810" ;
+    kg:japaneseLexeme wd:L1520213 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57888-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57888> a ontolex:Form ;
+    ontolex:writtenRep "방탕"@ko, "放蕩"@ko-Hani ;
+    ontolex:phoneticRep "방ː탕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57888-1> a ontolex:LexicalSense ;
+    skos:definition "酒・賭け事・女遊びなどにふけて、行いが悪いこと。"@ja ;
+    kg:japaneseEquivalent "放蕩"@ja ;
+    kg:englishEquivalent "dissipation; debauchery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57853> a ontolex:Word ;
+    rdfs:label "방과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57853> ;
+    kg:japaneseForm "放課"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AB2#kanji> ;
+    kg:japaneseReading "ほうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E8%AA%B2> ;
+    kg:jmdictEntry "2423990" ;
+    kg:japaneseLexeme wd:L1520211 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57853-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57853> a ontolex:Form ;
+    ontolex:writtenRep "방과"@ko, "放課"@ko-Hani ;
+    ontolex:phoneticRep "방ː과"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57853-1> a ontolex:LexicalSense ;
+    skos:definition "その日定められた学校の授業が終わること。また、授業を終えること。"@ja ;
+    kg:japaneseEquivalent "放課"@ja ;
+    kg:englishEquivalent "dismissal of a class"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57927> a ontolex:Word ;
+    rdfs:label "방사형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57927> ;
+    kg:japaneseForm "放射形"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C04#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57927> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57927-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57927> a ontolex:Form ;
+    ontolex:writtenRep "방사형"@ko, "放射形"@ko-Hani ;
+    ontolex:phoneticRep "방ː사형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57927-1> a ontolex:LexicalSense ;
+    skos:definition "一点を中心に四方へクモの巣のように伸び出た形。"@ja ;
+    kg:japaneseEquivalent "放射状"@ja ;
+    kg:englishEquivalent "radial form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w600894> a ontolex:Word ;
+    rdfs:label "방사성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f600894> ;
+    kg:japaneseForm "放射性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C04#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ほうしゃせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600894> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%B0%84%E6%80%A7> ;
+    kg:jmdictEntry "1516610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s600894-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f600894> a ontolex:Form ;
+    ontolex:writtenRep "방사성"@ko, "放射性"@ko-Hani ;
+    ontolex:phoneticRep "방ː사썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s600894-1> a ontolex:LexicalSense ;
+    skos:definition "放射能のある性質。"@ja ;
+    kg:japaneseEquivalent "放射性"@ja ;
+    kg:englishEquivalent "radioactivity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57924> a ontolex:Word ;
+    rdfs:label "방사선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57924> ;
+    kg:japaneseForm "放射線"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C04#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji> ;
+    kg:japaneseReading "ほうしゃせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57924> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%B0%84%E7%B7%9A> ;
+    kg:jmdictEntry "1516630" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563523> ;
+    kg:japaneseLexeme wd:L1310945 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57924-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57924> a ontolex:Form ;
+    ontolex:writtenRep "방사선"@ko, "放射線"@ko-Hani ;
+    ontolex:phoneticRep "방ː사선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57924-1> a ontolex:LexicalSense ;
+    skos:definition "ラジウム・ウラニウムなど放射性元素が小さい粒子に分解されて放出するα線、β線、γ線などの電子波。"@ja ;
+    kg:japaneseEquivalent "放射線"@ja ;
+    kg:englishEquivalent "radiation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57922> a ontolex:Word ;
+    rdfs:label "방사능"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57922> ;
+    kg:japaneseForm "放射能"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C04#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji> ;
+    kg:japaneseReading "ほうしゃのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57922> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E5%B0%84%E8%83%BD> ;
+    kg:jmdictEntry "1516690" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563513> ;
+    kg:japaneseLexeme wd:L1829115 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57922-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57922> a ontolex:Form ;
+    ontolex:writtenRep "방사능"@ko, "放射能"@ko-Hani ;
+    ontolex:phoneticRep "방ː사능"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57922-1> a ontolex:LexicalSense ;
+    skos:definition "ラジウム・ウラニウムなど放射性元素が小さい粒子に分解され、人体に有毒な電子波を放出すること。"@ja ;
+    kg:japaneseEquivalent "放射能"@ja ;
+    kg:englishEquivalent "radioactivity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57859> a ontolex:Word ;
+    rdfs:label "방랑기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57859> ;
+    kg:japaneseForm "放浪気"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D6A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57859> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57859-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57859> a ontolex:Form ;
+    ontolex:writtenRep "방랑기"@ko, "放浪氣"@ko-Hani ;
+    ontolex:phoneticRep "방ː낭끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57859-1> a ontolex:LexicalSense ;
+    skos:definition "１ヵ所に長く留まらず、当てもなく彷徨い歩く性質。"@ja ;
+    kg:englishEquivalent "wandering nature"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57857> a ontolex:Word ;
+    rdfs:label "방랑벽"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57857> ;
+    kg:japaneseForm "放浪癖"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D6A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7656#kanji> ;
+    kg:japaneseReading "ほうろうへき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E6%B5%AA%E7%99%96> ;
+    kg:jmdictEntry "1655040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57857> a ontolex:Form ;
+    ontolex:writtenRep "방랑벽"@ko, "放浪癖"@ko-Hani ;
+    ontolex:phoneticRep "방ː낭벽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57857-1> a ontolex:LexicalSense ;
+    skos:definition "当てなくも彷徨い歩くのが好きな癖。"@ja ;
+    kg:japaneseEquivalent "放浪癖"@ja ;
+    kg:englishEquivalent "wanderlust"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57855> a ontolex:Word ;
+    rdfs:label "방랑자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57855> ;
+    kg:japaneseForm "放浪者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D6A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ほうろうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57855> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E6%B5%AA%E8%80%85> ;
+    kg:jmdictEntry "1516910" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57855-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57855> a ontolex:Form ;
+    ontolex:writtenRep "방랑자"@ko, "放浪者"@ko-Hani ;
+    ontolex:phoneticRep "방ː낭자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57855-1> a ontolex:LexicalSense ;
+    skos:definition "当てもなく彷徨い歩く人。"@ja ;
+    kg:japaneseEquivalent "放浪者"@ja ;
+    kg:englishEquivalent "wanderer; roamer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57917> a ontolex:Word ;
+    rdfs:label "방화범"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57917> ;
+    kg:japaneseForm "放火犯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72AF#kanji> ;
+    kg:japaneseReading "ほうかはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57917> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%81%AB%E7%8A%AF> ;
+    kg:jmdictEntry "2862814" ;
+    kg:japaneseLexeme wd:L1829123 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57917-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57917> a ontolex:Form ;
+    ontolex:writtenRep "방화범"@ko, "放火犯"@ko-Hani ;
+    ontolex:phoneticRep "방ː화범"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57917-1> a ontolex:LexicalSense ;
+    skos:definition "わざと火をつけた人。"@ja ;
+    kg:japaneseEquivalent "放火犯"@ja ;
+    kg:englishEquivalent "arsonist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63721> a ontolex:Word ;
+    rdfs:label "방열기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63721> ;
+    kg:japaneseForm "放熱器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "ほうねつき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63721> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%86%B1%E5%99%A8> ;
+    kg:jmdictEntry "1710670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63721-1>, <https://realcdh.github.io/kanjigo-lod/k/653E#s63721-2> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63721> a ontolex:Form ;
+    ontolex:writtenRep "방열기"@ko, "放熱器"@ko-Hani ;
+    ontolex:phoneticRep "방ː열기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63721-1> a ontolex:LexicalSense ;
+    skos:definition "熱い液体や気体から出る熱で暖房をする装置。"@ja ;
+    kg:japaneseEquivalent "放熱器"@ja, "ラジエーター"@ja ;
+    kg:englishEquivalent "radiator; heater"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63721-2> a ontolex:LexicalSense ;
+    skos:definition "機関や機械から出る熱を外部へ送り出す冷却装置。"@ja ;
+    kg:japaneseEquivalent "放熱器"@ja, "ラジエーター"@ja ;
+    kg:englishEquivalent "radiator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57781> a ontolex:Word ;
+    rdfs:label "방목지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57781> ;
+    kg:japaneseForm "放牧地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7267#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "ほうぼくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57781> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%89%A7%E5%9C%B0> ;
+    kg:jmdictEntry "1655030" ;
+    kg:japaneseLexeme wd:L1829125 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57781-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57781> a ontolex:Form ;
+    ontolex:writtenRep "방목지"@ko, "放牧地"@ko-Hani ;
+    ontolex:phoneticRep "방ː목찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57781-1> a ontolex:LexicalSense ;
+    skos:definition "家畜をおりに囲わないで放し飼いにする一定の土地や場所。"@ja ;
+    kg:japaneseEquivalent "放牧地"@ja ;
+    kg:englishEquivalent "grazing land; pasture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w57780> a ontolex:Word ;
+    rdfs:label "방목장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f57780> ;
+    kg:japaneseForm "放牧場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7267#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "ほうぼくじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57780> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E7%89%A7%E5%A0%B4> ;
+    kg:jmdictEntry "2791540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s57780-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f57780> a ontolex:Form ;
+    ontolex:writtenRep "방목장"@ko, "放牧場"@ko-Hani ;
+    ontolex:phoneticRep "방ː목짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s57780-1> a ontolex:LexicalSense ;
+    skos:definition "家畜を小屋に入れたりせず、放飼いする一定の場所。"@ja ;
+    kg:japaneseEquivalent "放牧場"@ja ;
+    kg:englishEquivalent "range"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63698> a ontolex:Word ;
+    rdfs:label "방송인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63698> ;
+    kg:japaneseForm "放送人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ほうそうにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63698> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63698-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63698> a ontolex:Form ;
+    ontolex:writtenRep "방송인"@ko, "放送人"@ko-Hani ;
+    ontolex:phoneticRep "방ː송인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63698-1> a ontolex:LexicalSense ;
+    skos:definition "放送と関わる仕事をする人。"@ja ;
+    kg:japaneseEquivalent "放送人"@ja ;
+    kg:englishEquivalent "broadcaster"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63694> a ontolex:Word ;
+    rdfs:label "방송극"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63694> ;
+    kg:japaneseForm "放送劇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5287#kanji> ;
+    kg:japaneseReading "ほうそうげき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63694> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E9%80%81%E5%8A%87> ;
+    kg:jmdictEntry "1710490" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563496> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63694-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63694> a ontolex:Form ;
+    ontolex:writtenRep "방송극"@ko, "放送劇"@ko-Hani ;
+    ontolex:phoneticRep "방ː송극"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63694-1> a ontolex:LexicalSense ;
+    skos:definition "テレビジョンやラジオを通じて放送するドラマ。"@ja ;
+    kg:japaneseEquivalent "放送劇"@ja ;
+    kg:englishEquivalent "radio drama; television serial drama"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63692> a ontolex:Word ;
+    rdfs:label "방송계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63692> ;
+    kg:japaneseForm "放送界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "ほうそうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63692> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63692-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63692> a ontolex:Form ;
+    ontolex:writtenRep "방송계"@ko, "放送界"@ko-Hani ;
+    ontolex:phoneticRep "방ː송계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63692-1> a ontolex:LexicalSense ;
+    skos:definition "放送と関わっている仕事をする人々の活動分野。"@ja ;
+    kg:japaneseEquivalent "放送界"@ja ;
+    kg:englishEquivalent "broadcasting circle; broadcasting industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63696> a ontolex:Word ;
+    rdfs:label "방송망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63696> ;
+    kg:japaneseForm "放送網"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB2#kanji> ;
+    kg:japaneseReading "ほうそうもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63696> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E9%80%81%E7%B6%B2> ;
+    kg:jmdictEntry "1907950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63696-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63696> a ontolex:Form ;
+    ontolex:writtenRep "방송망"@ko, "放送網"@ko-Hani ;
+    ontolex:phoneticRep "방ː송망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63696-1> a ontolex:LexicalSense ;
+    skos:definition "多数の放送局をつないで、テレビジョンやラジオで同じ番組を同時に放送する体制。ネットワーク。"@ja ;
+    kg:japaneseEquivalent "放送網"@ja ;
+    kg:englishEquivalent "broadcast network"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#w63691> a ontolex:MultiwordExpression ;
+    rdfs:label "방송 대학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653E#f63691> ;
+    kg:japaneseForm "放送大学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "ほうそうだいがく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63691> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BE%E9%80%81%E5%A4%A7%E5%AD%A6> ;
+    kg:jmdictEntry "1710470", "5637223" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653E#s63691-1>, <https://realcdh.github.io/kanjigo-lod/k/653E#s63691-2> .
+<https://realcdh.github.io/kanjigo-lod/k/653E#f63691> a ontolex:Form ;
+    ontolex:writtenRep "방송 대학"@ko, "放送大學"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63691-1> a ontolex:LexicalSense ;
+    skos:definition "ラジオやテレビ放送などを利用して大学課程の講義を通信によって行う高等教育機関。"@ja ;
+    kg:japaneseEquivalent "放送大学"@ja, "オープン・ユニバーシティ"@ja ;
+    kg:englishEquivalent "open university"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653E#s63691-2> a ontolex:LexicalSense ;
+    skos:definition "放送関連分野を中心に教育を行う高等教育機関。"@ja ;
+    kg:englishEquivalent "broadcasting university"@en .

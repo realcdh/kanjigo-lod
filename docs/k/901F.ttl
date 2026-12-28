@@ -1,0 +1,507 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/901F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/901F#kanji> a kg:Kanji ;
+    rdfs:label "速"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874891 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131120000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/901F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#r1> a kg:SoundPair ;
+    kg:onyomi "ソク"@ja-Kana ;
+    kg:hangul "속"@ko ;
+    kg:wordCount 48 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64215> a ontolex:Word ;
+    rdfs:label "속도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64215> ;
+    kg:japaneseForm "速度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "そくど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64215> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E5%BA%A6> ;
+    kg:jmdictEntry "1405050" ;
+    ontolex:denotes wd:Q11465 ;
+    kg:japaneseLexeme wd:L1317369 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64215-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64215> a ontolex:Form ;
+    ontolex:writtenRep "속도"@ko, "速度"@ko-Hani ;
+    ontolex:phoneticRep "속또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64215-1> a ontolex:LexicalSense ;
+    skos:definition "ものが動いたり物事が進む速さ。"@ja ;
+    kg:japaneseEquivalent "速度"@ja, "スピード"@ja ;
+    kg:englishEquivalent "speed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w600600> a ontolex:Word ;
+    rdfs:label "속도위반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f600600> ;
+    kg:japaneseForm "速度違反"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9055#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CD#kanji> ;
+    kg:japaneseReading "そくどいはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600600> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E5%BA%A6%E9%81%95%E5%8F%8D> ;
+    kg:jmdictEntry "1941540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s600600-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f600600> a ontolex:Form ;
+    ontolex:writtenRep "속도위반"@ko, "速度違反"@ko-Hani ;
+    ontolex:phoneticRep "속또위반 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s600600-1> a ontolex:LexicalSense ;
+    skos:definition "交通法規上、定められた車両の制限された速度を超えてスピードを出すこと。"@ja ;
+    kg:japaneseEquivalent "スピード違反"@ja ;
+    kg:englishEquivalent "speeding violation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64225> a ontolex:Word ;
+    rdfs:label "속력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64225> ;
+    kg:japaneseForm "速力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "そくりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64225> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E5%8A%9B> ;
+    kg:jmdictEntry "1405080" ;
+    kg:japaneseLexeme wd:L1555888 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64225-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64225> a ontolex:Form ;
+    ontolex:writtenRep "속력"@ko, "速力"@ko-Hani ;
+    ontolex:phoneticRep "송녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64225-1> a ontolex:LexicalSense ;
+    skos:definition "ものが動いたり仕事が進む速度の大きさ。また、その速度を作る力。"@ja ;
+    kg:japaneseEquivalent "速力"@ja, "スピード"@ja ;
+    kg:englishEquivalent "velocity; speed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64253> a ontolex:Word ;
+    rdfs:label "속보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64253> ;
+    kg:japaneseForm "速報"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji> ;
+    kg:japaneseReading "そくほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64253> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E5%A0%B1> ;
+    kg:jmdictEntry "1405070" ;
+    ontolex:denotes wd:Q1304122 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64253-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64253> a ontolex:Form ;
+    ontolex:writtenRep "속보"@ko, "速報"@ko-Hani ;
+    ontolex:phoneticRep "속뽀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64253-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や放送で、事件などを素早く知らせること。また、その知らせ。"@ja ;
+    kg:japaneseEquivalent "速報"@ja ;
+    kg:englishEquivalent "breaking news; newsflash"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64321> a ontolex:Word ;
+    rdfs:label "속성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64321> ;
+    kg:japaneseForm "速成"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji> ;
+    kg:japaneseReading "そくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64321> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E6%88%90> ;
+    kg:jmdictEntry "1709080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64321-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64321> a ontolex:Form ;
+    ontolex:writtenRep "속성"@ko, "速成"@ko-Hani ;
+    ontolex:phoneticRep "속썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64321-1> a ontolex:LexicalSense ;
+    skos:definition "物事が短期間に成し遂げられること。また、速く悟ること。"@ja ;
+    kg:japaneseEquivalent "速成"@ja ;
+    kg:englishEquivalent "being intensive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64196> a ontolex:Word ;
+    rdfs:label "속공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64196> ;
+    kg:japaneseForm "速攻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/653B#kanji> ;
+    kg:japaneseReading "そっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64196> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E6%94%BB> ;
+    kg:jmdictEntry "1654850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64196-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64196> a ontolex:Form ;
+    ontolex:writtenRep "속공"@ko, "速攻"@ko-Hani ;
+    ontolex:phoneticRep "속꽁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64196-1> a ontolex:LexicalSense ;
+    skos:definition "バスケットボールやバレーボールなどの球技で、相手にすきを与えず機敏に攻撃すること。また、そのような攻撃。"@ja ;
+    kg:japaneseEquivalent "速攻"@ja ;
+    kg:englishEquivalent "swift offense; swift attack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64211> a ontolex:Word ;
+    rdfs:label "속단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64211> ;
+    kg:japaneseForm "速断"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji> ;
+    kg:japaneseReading "そくだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64211> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E6%96%AD> ;
+    kg:jmdictEntry "1405040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64211-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64211> a ontolex:Form ;
+    ontolex:writtenRep "속단"@ko, "速斷"@ko-Hani ;
+    ontolex:phoneticRep "속딴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64211-1> a ontolex:LexicalSense ;
+    skos:definition "慎重に考えずに性急に判断すること。"@ja ;
+    kg:japaneseEquivalent "速断"@ja ;
+    kg:englishEquivalent "hasty conclusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64252> a ontolex:Word ;
+    rdfs:label "속보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64252> ;
+    kg:japaneseForm "速歩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B69#kanji> ;
+    kg:japaneseReading "そくほ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64252> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E6%AD%A9> ;
+    kg:jmdictEntry "1400290" ;
+    kg:japaneseLexeme wd:L1833264 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64252-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64252> a ontolex:Form ;
+    ontolex:writtenRep "속보"@ko, "速步"@ko-Hani ;
+    ontolex:phoneticRep "속뽀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64252-1> a ontolex:LexicalSense ;
+    skos:definition "速い足取りで歩くこと。また、歩き方の速いこと。"@ja ;
+    kg:japaneseEquivalent "速歩"@ja, "早足"@ja ;
+    kg:englishEquivalent "quick pace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64192> a ontolex:Word ;
+    rdfs:label "속결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64192> ;
+    kg:japaneseForm "速決"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C7A#kanji> ;
+    kg:japaneseReading "そっけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64192> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E6%B1%BA> ;
+    kg:jmdictEntry "2852841" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64192-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64192> a ontolex:Form ;
+    ontolex:writtenRep "속결"@ko, "速決"@ko-Hani ;
+    ontolex:phoneticRep "속껼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64192-1> a ontolex:LexicalSense ;
+    skos:definition "素早く決定したり処理すること。"@ja ;
+    kg:japaneseEquivalent "速決"@ja ;
+    kg:englishEquivalent "prompt decision"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w63879> a ontolex:Word ;
+    rdfs:label "속행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f63879> ;
+    kg:japaneseForm "速行"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63879> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s63879-1>, <https://realcdh.github.io/kanjigo-lod/k/901F#s63879-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f63879> a ontolex:Form ;
+    ontolex:writtenRep "속행"@ko, "速行"@ko-Hani ;
+    ontolex:phoneticRep "소캥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s63879-1> a ontolex:LexicalSense ;
+    skos:definition "すぐ行うこと。"@ja ;
+    kg:japaneseEquivalent "即行"@ja ;
+    kg:englishEquivalent "prompt action"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s63879-2> a ontolex:LexicalSense ;
+    skos:definition "車や人が速く行くこと。"@ja ;
+    kg:japaneseEquivalent "疾行"@ja ;
+    kg:englishEquivalent "fast walking; fast going"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64200> a ontolex:Word ;
+    rdfs:label "속기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64200> ;
+    kg:japaneseForm "速記"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji> ;
+    kg:japaneseReading "そっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64200> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E8%A8%98> ;
+    kg:jmdictEntry "1405010" ;
+    ontolex:denotes wd:Q181066 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571384> ;
+    kg:japaneseLexeme wd:L1833266 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64200-1>, <https://realcdh.github.io/kanjigo-lod/k/901F#s64200-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64200> a ontolex:Form ;
+    ontolex:writtenRep "속기"@ko, "速記"@ko-Hani ;
+    ontolex:phoneticRep "속끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64200-1> a ontolex:LexicalSense ;
+    skos:definition "素早く書き記すこと。"@ja ;
+    kg:japaneseEquivalent "速記"@ja ;
+    kg:englishEquivalent "take shorthand"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64200-2> a ontolex:LexicalSense ;
+    skos:definition "符号を用いて人の話を素早く書き記すこと。また、その記録。"@ja ;
+    kg:japaneseEquivalent "速記"@ja ;
+    kg:englishEquivalent "stenography"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64220> a ontolex:Word ;
+    rdfs:label "속독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64220> ;
+    kg:japaneseForm "速読"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji> ;
+    kg:japaneseReading "そくどく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64220> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E8%AA%AD> ;
+    kg:jmdictEntry "1709180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64220-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64220> a ontolex:Form ;
+    ontolex:writtenRep "속독"@ko, "速讀"@ko-Hani ;
+    ontolex:phoneticRep "속똑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64220-1> a ontolex:LexicalSense ;
+    skos:definition "書物などを速いスピードで読むこと。"@ja ;
+    kg:japaneseEquivalent "速読"@ja ;
+    kg:englishEquivalent "speed reading"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64214> a ontolex:Word ;
+    rdfs:label "속달"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64214> ;
+    kg:japaneseForm "速達"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9054#kanji> ;
+    kg:japaneseReading "そくたつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64214> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E9%81%94> ;
+    kg:jmdictEntry "1405030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64214-1>, <https://realcdh.github.io/kanjigo-lod/k/901F#s64214-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64214> a ontolex:Form ;
+    ontolex:writtenRep "속달"@ko, "速達"@ko-Hani ;
+    ontolex:phoneticRep "속딸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64214-1> a ontolex:LexicalSense ;
+    skos:definition "早く配達すること。また、その配達品。"@ja ;
+    kg:japaneseEquivalent "速達"@ja ;
+    kg:englishEquivalent "fast delivery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64214-2> a ontolex:LexicalSense ;
+    skos:definition "普通郵便より優先して送達する郵便。"@ja ;
+    kg:japaneseEquivalent "速達郵便"@ja ;
+    kg:englishEquivalent "express mail delivery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64256> a ontolex:Word ;
+    rdfs:label "속사포"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64256> ;
+    kg:japaneseForm "速射砲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C04#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7832#kanji> ;
+    kg:japaneseReading "そくしゃほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64256> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E5%B0%84%E7%A0%B2> ;
+    kg:jmdictEntry "1709120" ;
+    ontolex:denotes wd:Q383028 ;
+    kg:japaneseLexeme wd:L1833260 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64256-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64256> a ontolex:Form ;
+    ontolex:writtenRep "속사포"@ko, "速射砲"@ko-Hani ;
+    ontolex:phoneticRep "속싸포"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64256-1> a ontolex:LexicalSense ;
+    skos:definition "多くの砲弾を迅速に発射できる大砲。"@ja ;
+    kg:japaneseEquivalent "速射砲"@ja ;
+    kg:englishEquivalent "rapid firer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64216> a ontolex:Word ;
+    rdfs:label "속도감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64216> ;
+    kg:japaneseForm "速度感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "そくどかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64216> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64216-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64216> a ontolex:Form ;
+    ontolex:writtenRep "속도감"@ko, "速度感"@ko-Hani ;
+    ontolex:phoneticRep "속또감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64216-1> a ontolex:LexicalSense ;
+    skos:definition "ものが動いたり物事が進む速度の感覚。"@ja ;
+    kg:japaneseEquivalent "速度感"@ja, "スピード感"@ja ;
+    kg:englishEquivalent "speed; pace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64219> a ontolex:Word ;
+    rdfs:label "속도전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64219> ;
+    kg:japaneseForm "速度戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "そくどせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64219> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64219-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64219> a ontolex:Form ;
+    ontolex:writtenRep "속도전"@ko, "速度戰"@ko-Hani ;
+    ontolex:phoneticRep "속또전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64219-1> a ontolex:LexicalSense ;
+    skos:definition "早い時間に効果が出るように仕事を推進する方式。"@ja ;
+    kg:japaneseEquivalent "速度戦"@ja ;
+    kg:englishEquivalent "being speedy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64218> a ontolex:Word ;
+    rdfs:label "속도계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64218> ;
+    kg:japaneseForm "速度計"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji> ;
+    kg:japaneseReading "そくどけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64218> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E5%BA%A6%E8%A8%88> ;
+    kg:jmdictEntry "1405060" ;
+    ontolex:denotes wd:Q475241 ;
+    kg:japaneseLexeme wd:L1833261 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64218-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64218> a ontolex:Form ;
+    ontolex:writtenRep "속도계"@ko, "速度計"@ko-Hani ;
+    ontolex:phoneticRep "속또계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64218-1> a ontolex:LexicalSense ;
+    skos:definition "動くものの速度を計る装置。"@ja ;
+    kg:japaneseEquivalent "速度計"@ja, "スピードメーター"@ja ;
+    kg:englishEquivalent "speedometer; speed indicator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64202> a ontolex:Word ;
+    rdfs:label "속기사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64202> ;
+    kg:japaneseForm "速記士"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64202> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64202-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64202> a ontolex:Form ;
+    ontolex:writtenRep "속기사"@ko, "速記士"@ko-Hani ;
+    ontolex:phoneticRep "속끼사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64202-1> a ontolex:LexicalSense ;
+    skos:definition "符号を用いて人の話を素早く書き記すことを職業とする人。"@ja ;
+    kg:japaneseEquivalent "速記者"@ja ;
+    kg:englishEquivalent "stenographer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64201> a ontolex:Word ;
+    rdfs:label "속기록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64201> ;
+    kg:japaneseForm "速記録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "そっきろく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64201> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E8%A8%98%E9%8C%B2> ;
+    kg:jmdictEntry "1709150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64201-1>, <https://realcdh.github.io/kanjigo-lod/k/901F#s64201-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64201> a ontolex:Form ;
+    ontolex:writtenRep "속기록"@ko, "速記錄"@ko-Hani ;
+    ontolex:phoneticRep "속끼록"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64201-1> a ontolex:LexicalSense ;
+    skos:definition "符号を用いて人の話を素早く書き記した記録。"@ja ;
+    kg:japaneseEquivalent "速記録"@ja ;
+    kg:englishEquivalent "shorthand note"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64201-2> a ontolex:LexicalSense ;
+    skos:definition "符号を用いて人の話を素早く書き記した記録を普通の文字に直してまとめた本。"@ja ;
+    kg:japaneseEquivalent "速記録"@ja ;
+    kg:englishEquivalent "stenographic records"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64269> a ontolex:Word ;
+    rdfs:label "속전속결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64269> ;
+    kg:japaneseForm "速戦速決"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C7A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64269> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64269-1>, <https://realcdh.github.io/kanjigo-lod/k/901F#s64269-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64269> a ontolex:Form ;
+    ontolex:writtenRep "속전속결"@ko, "速戰速決"@ko-Hani ;
+    ontolex:phoneticRep "속쩐속껼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64269-1> a ontolex:LexicalSense ;
+    skos:definition "戦争などが長引かないように、短時間で勝負を決めること。"@ja ;
+    kg:japaneseEquivalent "速戦即決"@ja ;
+    kg:englishEquivalent "lightning war"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64269-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）物事を早く処理して終わらせること。"@ja ;
+    kg:japaneseEquivalent "速戦即決"@ja ;
+    kg:englishEquivalent "lightning war"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#w64213> a ontolex:MultiwordExpression ;
+    rdfs:label "속달 우편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901F#f64213> ;
+    kg:japaneseForm "速達郵便"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9054#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "そくたつゆうびん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64213> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9F%E9%81%94%E9%83%B5%E4%BE%BF> ;
+    kg:jmdictEntry "1610130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901F#s64213-1>, <https://realcdh.github.io/kanjigo-lod/k/901F#s64213-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901F#f64213> a ontolex:Form ;
+    ontolex:writtenRep "속달 우편"@ko, "速達郵便"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64213-1> a ontolex:LexicalSense ;
+    skos:definition "普通郵便より優先して送達する郵便。"@ja ;
+    kg:japaneseEquivalent "速達郵便"@ja ;
+    kg:englishEquivalent "express mail delivery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901F#s64213-2> a ontolex:LexicalSense ;
+    skos:definition "普通郵便の郵便物より優先して送達する郵便物。"@ja ;
+    kg:japaneseEquivalent "速達郵便"@ja ;
+    kg:englishEquivalent "express mail; express parcel"@en .

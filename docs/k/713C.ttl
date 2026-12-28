@@ -1,0 +1,153 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/713C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/713C#kanji> a kg:Kanji ;
+    rdfs:label "焼"@ja ;
+    kg:koreanForm "燒"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881624 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141020000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/713C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/713C#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "소"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/713C#w81672> a ontolex:Word ;
+    rdfs:label "소주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/713C#f81672> ;
+    kg:japaneseForm "焼酒"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/713C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji> ;
+    kg:japaneseReading "やけざけ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81672> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%84%BC%E9%85%92> ;
+    kg:jmdictEntry "1726810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/713C#s81672-1>, <https://realcdh.github.io/kanjigo-lod/k/713C#s81672-2> .
+<https://realcdh.github.io/kanjigo-lod/k/713C#f81672> a ontolex:Form ;
+    ontolex:writtenRep "소주"@ko, "燒酒"@ko-Hani ;
+    ontolex:phoneticRep "소주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/713C#s81672-1> a ontolex:LexicalSense ;
+    skos:definition "穀物やサツマイモなどで酒造した酒を蒸留して得た酒。"@ja ;
+    kg:japaneseEquivalent "焼酎"@ja ;
+    kg:englishEquivalent "soju"@en .
+<https://realcdh.github.io/kanjigo-lod/k/713C#s81672-2> a ontolex:LexicalSense ;
+    skos:definition "アルコールに水と香料を混ぜて酒造した酒。"@ja ;
+    kg:japaneseEquivalent "焼酎"@ja ;
+    kg:englishEquivalent "soju"@en .
+<https://realcdh.github.io/kanjigo-lod/k/713C#w81673> a ontolex:Word ;
+    rdfs:label "소주병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/713C#f81673> ;
+    kg:japaneseForm "焼酒瓶"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/713C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji>, <https://realcdh.github.io/kanjigo-lod/k/74F6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81673> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/713C#s81673-1> .
+<https://realcdh.github.io/kanjigo-lod/k/713C#f81673> a ontolex:Form ;
+    ontolex:writtenRep "소주병"@ko, "燒酒甁"@ko-Hani ;
+    ontolex:phoneticRep "소주뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/713C#s81673-1> a ontolex:LexicalSense ;
+    skos:definition "焼酎を入れる瓶。"@ja ;
+    kg:japaneseEquivalent "焼酎瓶"@ja ;
+    kg:englishEquivalent "soju bottle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/713C#w81674> a ontolex:Word ;
+    rdfs:label "소주잔"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/713C#f81674> ;
+    kg:japaneseForm "焼酒盞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/713C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76DE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81674> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/713C#s81674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/713C#f81674> a ontolex:Form ;
+    ontolex:writtenRep "소주잔"@ko, "燒酒盞"@ko-Hani ;
+    ontolex:phoneticRep "소주짠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/713C#s81674-1> a ontolex:LexicalSense ;
+    skos:definition "焼酎のように強い酒を飲むのに使う小さい杯。"@ja ;
+    kg:japaneseEquivalent "焼酎グラス"@ja, "焼酎杯"@ja ;
+    kg:englishEquivalent "soju glass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/713C#w64293> a ontolex:Word ;
+    rdfs:label "소각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/713C#f64293> ;
+    kg:japaneseForm "焼却"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/713C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5374#kanji> ;
+    kg:japaneseReading "しょうきゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64293> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%84%BC%E5%8D%B4> ;
+    kg:jmdictEntry "1350660" ;
+    kg:japaneseLexeme wd:L1830518 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/713C#s64293-1> .
+<https://realcdh.github.io/kanjigo-lod/k/713C#f64293> a ontolex:Form ;
+    ontolex:writtenRep "소각"@ko, "燒却"@ko-Hani ;
+    ontolex:phoneticRep "소각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/713C#s64293-1> a ontolex:LexicalSense ;
+    skos:definition "焼き捨てること。"@ja ;
+    kg:japaneseEquivalent "焼却"@ja ;
+    kg:englishEquivalent "incineration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/713C#w64297> a ontolex:Word ;
+    rdfs:label "소각장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/713C#f64297> ;
+    kg:japaneseForm "焼却場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/713C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5374#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "しょうきゃくじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64297> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/713C#s64297-1> .
+<https://realcdh.github.io/kanjigo-lod/k/713C#f64297> a ontolex:Form ;
+    ontolex:writtenRep "소각장"@ko, "燒却場"@ko-Hani ;
+    ontolex:phoneticRep "소각짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/713C#s64297-1> a ontolex:LexicalSense ;
+    skos:definition "ごみや廃棄物などを焼却処理する場所。"@ja ;
+    kg:japaneseEquivalent "焼却場"@ja ;
+    kg:englishEquivalent "incineration plant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/713C#w64296> a ontolex:Word ;
+    rdfs:label "소각로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/713C#f64296> ;
+    kg:japaneseForm "焼却炉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/713C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5374#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7089#kanji> ;
+    kg:japaneseReading "しょうきゃくろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64296> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%84%BC%E5%8D%B4%E7%82%89> ;
+    kg:jmdictEntry "1742710" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572236> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/713C#s64296-1> .
+<https://realcdh.github.io/kanjigo-lod/k/713C#f64296> a ontolex:Form ;
+    ontolex:writtenRep "소각로"@ko, "燒却爐"@ko-Hani ;
+    ontolex:phoneticRep "소강노"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/713C#s64296-1> a ontolex:LexicalSense ;
+    skos:definition "ごみや廃棄物などを焼却処理するための装置。"@ja ;
+    kg:japaneseEquivalent "焼却炉"@ja ;
+    kg:englishEquivalent "incinerator"@en .

@@ -1,0 +1,224 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EA1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji> a kg:Kanji ;
+    rdfs:label "亡"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918692 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161690000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4EA1#r1>, <https://realcdh.github.io/kanjigo-lod/k/4EA1#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#r1> a kg:SoundPair ;
+    kg:onyomi "ボウ"@ja-Kana ;
+    kg:hangul "망"@ko ;
+    kg:wordCount 16 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#r2> a kg:SoundPair ;
+    kg:onyomi "モウ"@ja-Kana ;
+    kg:hangul "망"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51317> a ontolex:Word ;
+    rdfs:label "망조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51317> ;
+    kg:japaneseForm "亡兆"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5146#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51317> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51317-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51317> a ontolex:Form ;
+    ontolex:writtenRep "망조"@ko, "亡兆"@ko-Hani ;
+    ontolex:phoneticRep "망쪼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51317-1> a ontolex:LexicalSense ;
+    skos:definition "滅びる兆し。"@ja ;
+    kg:englishEquivalent "sign of collapse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51638> a ontolex:Word ;
+    rdfs:label "망명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51638> ;
+    kg:japaneseForm "亡命"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji> ;
+    kg:japaneseReading "ぼうめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51638> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%A1%E5%91%BD> ;
+    kg:jmdictEntry "1518730" ;
+    ontolex:denotes wd:Q188863 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560847> ;
+    kg:japaneseLexeme wd:L1037280 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51638-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51638> a ontolex:Form ;
+    ontolex:writtenRep "망명"@ko, "亡命"@ko-Hani ;
+    ontolex:phoneticRep "망명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51638-1> a ontolex:LexicalSense ;
+    skos:definition "政治的事情や思想の相違などによる弾圧や脅威を避けて密かに自国から外国へ逃れること。"@ja ;
+    kg:japaneseEquivalent "亡命"@ja ;
+    kg:englishEquivalent "asylum; exile; flight from one's own country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51613> a ontolex:Word ;
+    rdfs:label "망국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51613> ;
+    kg:japaneseForm "亡国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "ぼうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51613> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%A1%E5%9B%BD> ;
+    kg:jmdictEntry "1518600" ;
+    kg:japaneseLexeme wd:L1508407 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51613-1>, <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51613-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51613> a ontolex:Form ;
+    ontolex:writtenRep "망국"@ko, "亡國"@ko-Hani ;
+    ontolex:phoneticRep "망국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51613-1> a ontolex:LexicalSense ;
+    skos:definition "既に滅びて無くなった国。"@ja ;
+    kg:japaneseEquivalent "亡国"@ja ;
+    kg:englishEquivalent "ruined country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51613-2> a ontolex:LexicalSense ;
+    skos:definition "国を滅ぼすこと。"@ja ;
+    kg:japaneseEquivalent "亡国"@ja ;
+    kg:englishEquivalent "national ruin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51303> a ontolex:Word ;
+    rdfs:label "망종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51303> ;
+    kg:japaneseForm "亡終"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D42#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51303> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51303-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51303> a ontolex:Form ;
+    ontolex:writtenRep "망종"@ko, "亡終"@ko-Hani ;
+    ontolex:phoneticRep "망종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51303-1> a ontolex:LexicalSense ;
+    skos:definition "人の死に際。"@ja ;
+    kg:japaneseEquivalent "臨終"@ja ;
+    kg:englishEquivalent "time of death"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51280> a ontolex:Word ;
+    rdfs:label "망자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51280> ;
+    kg:japaneseForm "亡者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "もうじゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51280> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%A1%E8%80%85> ;
+    kg:jmdictEntry "1518670" ;
+    kg:japaneseLexeme wd:L1508406 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51280-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51280> a ontolex:Form ;
+    ontolex:writtenRep "망자"@ko, "亡者"@ko-Hani ;
+    ontolex:phoneticRep "망자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51280-1> a ontolex:LexicalSense ;
+    skos:definition "死んだ人。"@ja ;
+    kg:japaneseEquivalent "亡者"@ja ;
+    kg:englishEquivalent "dead; deceased"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51650> a ontolex:Word ;
+    rdfs:label "망신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51650> ;
+    kg:japaneseForm "亡身"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51650> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51650-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51650> a ontolex:Form ;
+    ontolex:writtenRep "망신"@ko, "亡身"@ko-Hani ;
+    ontolex:phoneticRep "망신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51650-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や行動を間違えて面子や名誉が損なわれること。"@ja ;
+    kg:japaneseEquivalent "恥さらし"@ja ;
+    kg:englishEquivalent "shame"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51641> a ontolex:Word ;
+    rdfs:label "망명지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51641> ;
+    kg:japaneseForm "亡命地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "ぼうめいち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51641> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51641-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51641> a ontolex:Form ;
+    ontolex:writtenRep "망명지"@ko, "亡命地"@ko-Hani ;
+    ontolex:phoneticRep "망명지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51641-1> a ontolex:LexicalSense ;
+    skos:definition "政治的事情や思想の相違などによる弾圧や脅威を避けて密かに自国から逃れて居住している他国。"@ja ;
+    kg:japaneseEquivalent "亡命地"@ja ;
+    kg:englishEquivalent "place of exile; exile destination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51639> a ontolex:Word ;
+    rdfs:label "망명자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51639> ;
+    kg:japaneseForm "亡命者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ぼうめいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51639> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%A1%E5%91%BD%E8%80%85> ;
+    kg:jmdictEntry "1518740" ;
+    kg:japaneseLexeme wd:L1825516 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51639-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51639> a ontolex:Form ;
+    ontolex:writtenRep "망명자"@ko, "亡命者"@ko-Hani ;
+    ontolex:phoneticRep "망명자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51639-1> a ontolex:LexicalSense ;
+    skos:definition "政治的事情や思想の相違などによる弾圧や脅威を避けて密かに自国から逃れた人。"@ja ;
+    kg:japaneseEquivalent "亡命者"@ja ;
+    kg:englishEquivalent "refugee; exile; fugitive; defector"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#w51651> a ontolex:Word ;
+    rdfs:label "망신살"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA1#f51651> ;
+    kg:japaneseForm "亡身煞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/715E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51651> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA1#s51651-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#f51651> a ontolex:Form ;
+    ontolex:writtenRep "망신살"@ko, "亡身煞"@ko-Hani ;
+    ontolex:phoneticRep "망신쌀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA1#s51651-1> a ontolex:LexicalSense ;
+    skos:definition "大恥をかく厄運。"@ja ;
+    kg:englishEquivalent "bad luck of being humiliated"@en .

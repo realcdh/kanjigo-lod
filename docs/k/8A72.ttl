@@ -1,0 +1,92 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A72.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A72#kanji> a kg:Kanji ;
+    rdfs:label "該"@ja ;
+    skos:exactMatch wd:Q55814637 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A72#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#r1> a kg:SoundPair ;
+    kg:onyomi "ガイ"@ja-Kana ;
+    kg:hangul "해"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#w85149> a ontolex:Word ;
+    rdfs:label "해당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A72#f85149> ;
+    kg:japaneseForm "該当"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A72#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F53#kanji> ;
+    kg:japaneseReading "がいとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85149> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B2%E5%BD%93> ;
+    kg:jmdictEntry "1204700" ;
+    kg:japaneseLexeme wd:L1082888 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A72#s85149-1>, <https://realcdh.github.io/kanjigo-lod/k/8A72#s85149-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#f85149> a ontolex:Form ;
+    ontolex:writtenRep "해당"@ko, "該當"@ko-Hani ;
+    ontolex:phoneticRep "해당"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#s85149-1> a ontolex:LexicalSense ;
+    skos:definition "何かと直接関係のある、ちょうどその物やその事。"@ja ;
+    kg:japaneseEquivalent "当該"@ja, "当"@ja ;
+    kg:englishEquivalent "being relevant; being competent; being related"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#s85149-2> a ontolex:LexicalSense ;
+    skos:definition "ある範囲や条件などに当てはまること。"@ja ;
+    kg:japaneseEquivalent "該当"@ja ;
+    kg:englishEquivalent "being applicable"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#w85151> a ontolex:Word ;
+    rdfs:label "해당란"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A72#f85151> ;
+    kg:japaneseForm "該当欄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A72#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F53#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B04#kanji> ;
+    kg:japaneseReading "がいとうらん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85151> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A72#s85151-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#f85151> a ontolex:Form ;
+    ontolex:writtenRep "해당란"@ko, "該當欄"@ko-Hani ;
+    ontolex:phoneticRep "해당난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#s85151-1> a ontolex:LexicalSense ;
+    skos:definition "ある事項に当てはまる欄。"@ja ;
+    kg:japaneseEquivalent "該当欄"@ja ;
+    kg:englishEquivalent "relevant field; relevant space; relevant box"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#w85152> a ontolex:Word ;
+    rdfs:label "해당자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A72#f85152> ;
+    kg:japaneseForm "該当者"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A72#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F53#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:reorderedForm "当該者"@ja ;
+    kg:japaneseReading "がいとうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85152> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B2%E5%BD%93%E8%80%85> ;
+    kg:jmdictEntry "1204710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A72#s85152-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#f85152> a ontolex:Form ;
+    ontolex:writtenRep "해당자"@ko, "該當者"@ko-Hani ;
+    ontolex:phoneticRep "해당자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A72#s85152-1> a ontolex:LexicalSense ;
+    skos:definition "何かに直接、関係のある人。"@ja ;
+    kg:japaneseEquivalent "当該者"@ja ;
+    kg:englishEquivalent "relevant person"@en .

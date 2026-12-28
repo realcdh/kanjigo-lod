@@ -1,0 +1,73 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9175.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9175#kanji> a kg:Kanji ;
+    rdfs:label "酵"@ja ;
+    skos:exactMatch wd:Q55814729 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9175#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9175#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "효"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9175#w600805> a ontolex:Word ;
+    rdfs:label "효모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9175#f600805> ;
+    kg:japaneseForm "酵母"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9175#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    kg:japaneseReading "こうぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600805> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%85%B5%E6%AF%8D> ;
+    kg:jmdictEntry "1282530" ;
+    ontolex:denotes wd:Q45422 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566076> ;
+    kg:japaneseLexeme wd:L1087600 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9175#s600805-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9175#f600805> a ontolex:Form ;
+    ontolex:writtenRep "효모"@ko, "酵母"@ko-Hani ;
+    ontolex:phoneticRep "효ː모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9175#s600805-1> a ontolex:LexicalSense ;
+    skos:definition "食品を作るとき、発酵と膨らましに利用される菌の一種。"@ja ;
+    kg:japaneseEquivalent "酵母"@ja, "イースト"@ja ;
+    kg:englishEquivalent "leaven"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9175#w89376> a ontolex:Word ;
+    rdfs:label "효소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9175#f89376> ;
+    kg:japaneseForm "酵素"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9175#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> ;
+    kg:japaneseReading "こうそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89376> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%85%B5%E7%B4%A0> ;
+    kg:jmdictEntry "1282510" ;
+    ontolex:denotes wd:Q8047 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566733> ;
+    kg:japaneseLexeme wd:L1085539 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9175#s89376-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9175#f89376> a ontolex:Form ;
+    ontolex:writtenRep "효소"@ko, "酵素"@ko-Hani ;
+    ontolex:phoneticRep "효ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9175#s89376-1> a ontolex:LexicalSense ;
+    skos:definition "生物の細胞内で起こる化学反応の触媒となる化合物。"@ja ;
+    kg:japaneseEquivalent "酵素"@ja ;
+    kg:englishEquivalent "enzyme"@en .

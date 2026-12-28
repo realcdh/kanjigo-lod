@@ -1,0 +1,484 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CC7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji> a kg:Kanji ;
+    rdfs:label "資"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901361 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150870000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CC7#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "자"@ko ;
+    kg:wordCount 42 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w62401> a ontolex:Word ;
+    rdfs:label "자료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f62401> ;
+    kg:japaneseForm "資料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "しりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62401> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%96%99> ;
+    kg:jmdictEntry "1312820" ;
+    kg:japaneseLexeme wd:L1149625 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s62401-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f62401> a ontolex:Form ;
+    ontolex:writtenRep "자료"@ko, "資料"@ko-Hani ;
+    ontolex:phoneticRep "자료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s62401-1> a ontolex:LexicalSense ;
+    skos:definition "研究・調査の基本となる材料。"@ja ;
+    kg:japaneseEquivalent "資料"@ja, "データ"@ja ;
+    kg:englishEquivalent "material; data; reference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73560> a ontolex:Word ;
+    rdfs:label "자본"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73560> ;
+    kg:japaneseForm "資本"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji> ;
+    kg:japaneseReading "しほん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73560> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%9C%AC> ;
+    kg:jmdictEntry "1312780" ;
+    ontolex:denotes wd:Q8137 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570915> ;
+    kg:japaneseLexeme wd:L1832959 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73560-1>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73560-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73560> a ontolex:Form ;
+    ontolex:writtenRep "자본"@ko, "資本"@ko-Hani ;
+    ontolex:phoneticRep "자본"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73560-1> a ontolex:LexicalSense ;
+    skos:definition "商売や事業を始めようとする時に必要な金銭。"@ja ;
+    kg:japaneseEquivalent "資本"@ja, "元手"@ja ;
+    kg:englishEquivalent "capital; fund"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73560-2> a ontolex:LexicalSense ;
+    skos:definition "経済で、商品を作るのに必要な金、生産手段、労働力。"@ja ;
+    kg:japaneseEquivalent "資本"@ja ;
+    kg:englishEquivalent "capital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w70795> a ontolex:Word ;
+    rdfs:label "자격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f70795> ;
+    kg:japaneseForm "資格"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji> ;
+    kg:japaneseReading "しかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70795> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%A0%BC> ;
+    kg:jmdictEntry "1312690" ;
+    kg:japaneseLexeme wd:L1832963 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s70795-1>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s70795-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f70795> a ontolex:Form ;
+    ontolex:writtenRep "자격"@ko, "資格"@ko-Hani ;
+    ontolex:phoneticRep "자격"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s70795-1> a ontolex:LexicalSense ;
+    skos:definition "一定の身分や地位。"@ja ;
+    kg:japaneseEquivalent "資格"@ja ;
+    kg:englishEquivalent "capacity; character"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s70795-2> a ontolex:LexicalSense ;
+    skos:definition "一定の身分や地位を得るために必要な条件や能力。"@ja ;
+    kg:japaneseEquivalent "資格"@ja ;
+    kg:englishEquivalent "qualification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w24793> a ontolex:Word ;
+    rdfs:label "자원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f24793> ;
+    kg:japaneseForm "資源"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E90#kanji> ;
+    kg:japaneseReading "しげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24793> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%BA%90> ;
+    kg:jmdictEntry "1312720" ;
+    ontolex:denotes wd:Q1554231 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570898> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s24793-1>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s24793-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f24793> a ontolex:Form ;
+    ontolex:writtenRep "자원"@ko, "資源"@ko-Hani ;
+    ontolex:phoneticRep "자원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s24793-1> a ontolex:LexicalSense ;
+    skos:definition "鉱物や水産物などのように、人間生活や経済的な生産に用いられる原料。"@ja ;
+    kg:japaneseEquivalent "資源"@ja ;
+    kg:englishEquivalent "resource; material"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s24793-2> a ontolex:LexicalSense ;
+    skos:definition "人間生活や経済的な生産に用いられる労働力や技術。"@ja ;
+    kg:japaneseEquivalent "資源"@ja ;
+    kg:englishEquivalent "resource"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w24762> a ontolex:Word ;
+    rdfs:label "자격증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f24762> ;
+    kg:japaneseForm "資格証"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji> ;
+    kg:japaneseReading "しかくしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24762> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s24762-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f24762> a ontolex:Form ;
+    ontolex:writtenRep "자격증"@ko, "資格證"@ko-Hani ;
+    ontolex:phoneticRep "자격쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s24762-1> a ontolex:LexicalSense ;
+    skos:definition "一定の資格を認める証書。"@ja ;
+    kg:japaneseEquivalent "資格証"@ja, "資格証明書"@ja, "免許状"@ja ;
+    kg:englishEquivalent "license; certificate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73162> a ontolex:Word ;
+    rdfs:label "자재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73162> ;
+    kg:japaneseForm "資材"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji> ;
+    kg:japaneseReading "しざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73162> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%9D%90> ;
+    kg:jmdictEntry "1312740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73162-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73162> a ontolex:Form ;
+    ontolex:writtenRep "자재"@ko, "資材"@ko-Hani ;
+    ontolex:phoneticRep "자재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73162-1> a ontolex:LexicalSense ;
+    skos:definition "何かを作るために必要な基本的な物や材料。"@ja ;
+    kg:japaneseEquivalent "資材"@ja ;
+    kg:englishEquivalent "material"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73893> a ontolex:Word ;
+    rdfs:label "자산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73893> ;
+    kg:japaneseForm "資産"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    kg:japaneseReading "しさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73893> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E7%94%A3> ;
+    kg:jmdictEntry "1312750" ;
+    ontolex:denotes wd:Q46737 ;
+    kg:japaneseLexeme wd:L1832966 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73893-1>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73893-2>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73893-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73893> a ontolex:Form ;
+    ontolex:writtenRep "자산"@ko, "資産"@ko-Hani ;
+    ontolex:phoneticRep "자산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73893-1> a ontolex:LexicalSense ;
+    skos:definition "個人や法人が所有している、経済的な価値のある財産。"@ja ;
+    kg:japaneseEquivalent "資産"@ja ;
+    kg:englishEquivalent "assets"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73893-2> a ontolex:LexicalSense ;
+    skos:definition "稼いで集めておいた金。"@ja ;
+    kg:japaneseEquivalent "資産"@ja, "財産"@ja ;
+    kg:englishEquivalent "fortune; property"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73893-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)成功や発展の土台になる物事。"@ja ;
+    kg:japaneseEquivalent "財産"@ja ;
+    kg:englishEquivalent "assets"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73192> a ontolex:Word ;
+    rdfs:label "자질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73192> ;
+    kg:japaneseForm "資質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "ししつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73192> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E8%B3%AA> ;
+    kg:jmdictEntry "1312770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73192-1>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73192-2>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73192-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73192> a ontolex:Form ;
+    ontolex:writtenRep "자질"@ko, "資質"@ko-Hani ;
+    ontolex:phoneticRep "자질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73192-1> a ontolex:LexicalSense ;
+    skos:definition "生まれつきの性質や才能。"@ja ;
+    kg:japaneseEquivalent "資質"@ja ;
+    kg:englishEquivalent "nature; disposition; temperament"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73192-2> a ontolex:LexicalSense ;
+    skos:definition "あることに対する能力や実力。"@ja ;
+    kg:japaneseEquivalent "資質"@ja ;
+    kg:englishEquivalent "talent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73192-3> a ontolex:LexicalSense ;
+    skos:definition "体や健康の生まれつきの性質。"@ja ;
+    kg:japaneseEquivalent "体質"@ja ;
+    kg:englishEquivalent "physical constitution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73927> a ontolex:Word ;
+    rdfs:label "자금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73927> ;
+    kg:japaneseForm "資金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "しきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73927> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E9%87%91> ;
+    kg:jmdictEntry "1312700" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570955> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73927-1>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73927-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73927> a ontolex:Form ;
+    ontolex:writtenRep "자금"@ko, "資金"@ko-Hani ;
+    ontolex:phoneticRep "자금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73927-1> a ontolex:LexicalSense ;
+    skos:definition "事業に使われる金。"@ja ;
+    kg:japaneseEquivalent "資金"@ja ;
+    kg:englishEquivalent "capital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73927-2> a ontolex:LexicalSense ;
+    skos:definition "特定の目的で使われる金。"@ja ;
+    kg:japaneseEquivalent "資金"@ja ;
+    kg:englishEquivalent "fund"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73503> a ontolex:Word ;
+    rdfs:label "자료집"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73503> ;
+    kg:japaneseForm "資料集"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji> ;
+    kg:japaneseReading "しりょうしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73503> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%96%99%E9%9B%86> ;
+    kg:jmdictEntry "2510320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73503-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73503> a ontolex:Form ;
+    ontolex:writtenRep "자료집"@ko, "資料集"@ko-Hani ;
+    ontolex:phoneticRep "자료집"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73503-1> a ontolex:LexicalSense ;
+    skos:definition "一定の分野の資料を集めた本。"@ja ;
+    kg:japaneseEquivalent "資料集"@ja ;
+    kg:englishEquivalent "source book; information package"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73561> a ontolex:Word ;
+    rdfs:label "자본가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73561> ;
+    kg:japaneseForm "資本家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "しほんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73561> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%9C%AC%E5%AE%B6> ;
+    kg:jmdictEntry "1609900" ;
+    ontolex:denotes wd:Q1728568 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570917> ;
+    kg:japaneseLexeme wd:L1832961 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73561-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73561> a ontolex:Form ;
+    ontolex:writtenRep "자본가"@ko, "資本家"@ko-Hani ;
+    ontolex:phoneticRep "자본가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73561-1> a ontolex:LexicalSense ;
+    skos:definition "たくさんの資本金を所有して、その金を貸して利子をもらったり、労働者を雇用して企業を経営して利益を得たりする人。"@ja ;
+    kg:japaneseEquivalent "資本家"@ja ;
+    kg:englishEquivalent "capitalist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73565> a ontolex:Word ;
+    rdfs:label "자본재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73565> ;
+    kg:japaneseForm "資本財"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA1#kanji> ;
+    kg:japaneseReading "しほんざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73565> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%9C%AC%E8%B2%A1> ;
+    kg:jmdictEntry "1725610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73565-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73565> a ontolex:Form ;
+    ontolex:writtenRep "자본재"@ko, "資本財"@ko-Hani ;
+    ontolex:phoneticRep "자본재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73565-1> a ontolex:LexicalSense ;
+    skos:definition "利潤を得るために必要な機械や原材料などの生産手段。"@ja ;
+    kg:japaneseEquivalent "資本財"@ja ;
+    kg:englishEquivalent "capital goods"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73562> a ontolex:Word ;
+    rdfs:label "자본금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73562> ;
+    kg:japaneseForm "資本金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "しほんきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73562> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%9C%AC%E9%87%91> ;
+    kg:jmdictEntry "1312790" ;
+    ontolex:denotes wd:Q20965512 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73562-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73562> a ontolex:Form ;
+    ontolex:writtenRep "자본금"@ko, "資本金"@ko-Hani ;
+    ontolex:phoneticRep "자본금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73562-1> a ontolex:LexicalSense ;
+    skos:definition "利益を得るために事業に投資した金。"@ja ;
+    kg:japaneseEquivalent "資本金"@ja ;
+    kg:englishEquivalent "capital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73828> a ontolex:Word ;
+    rdfs:label "자산가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73828> ;
+    kg:japaneseForm "資産家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "しさんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73828> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E7%94%A3%E5%AE%B6> ;
+    kg:jmdictEntry "1725650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73828-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73828> a ontolex:Form ;
+    ontolex:writtenRep "자산가"@ko, "資産家"@ko-Hani ;
+    ontolex:phoneticRep "자산가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73828-1> a ontolex:LexicalSense ;
+    skos:definition "財産を多くもっている人。"@ja ;
+    kg:japaneseEquivalent "資産家"@ja ;
+    kg:englishEquivalent "rich man; man of property; man of fortune"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73929> a ontolex:Word ;
+    rdfs:label "자금력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73929> ;
+    kg:japaneseForm "資金力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "しきんりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73929> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E9%87%91%E5%8A%9B> ;
+    kg:jmdictEntry "2134640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73929-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73929> a ontolex:Form ;
+    ontolex:writtenRep "자금력"@ko, "資金力"@ko-Hani ;
+    ontolex:phoneticRep "자금녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73929-1> a ontolex:LexicalSense ;
+    skos:definition "ビジネスを行ううえで、必要な金を持っていたり、集められる能力。"@ja ;
+    kg:japaneseEquivalent "資金力"@ja ;
+    kg:englishEquivalent "funding power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73928> a ontolex:Word ;
+    rdfs:label "자금난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73928> ;
+    kg:japaneseForm "資金難"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    kg:japaneseReading "しきんなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73928> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E9%87%91%E9%9B%A3> ;
+    kg:jmdictEntry "2414010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73928-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73928> a ontolex:Form ;
+    ontolex:writtenRep "자금난"@ko, "資金難"@ko-Hani ;
+    ontolex:phoneticRep "자금난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73928-1> a ontolex:LexicalSense ;
+    skos:definition "商売やビジネスの基本となる金が足りなかったり、なくて陥る困難。"@ja ;
+    kg:japaneseEquivalent "資金難"@ja ;
+    kg:englishEquivalent "financial difficulty; stringency of capital; lack of funds"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73566> a ontolex:Word ;
+    rdfs:label "자본주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73566> ;
+    kg:japaneseForm "資本主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "しほんしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73566> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%87%E6%9C%AC%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1312800" ;
+    ontolex:denotes wd:Q6206 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570922> ;
+    kg:japaneseLexeme wd:L711500 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73566-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73566> a ontolex:Form ;
+    ontolex:writtenRep "자본주의"@ko, "資本主義"@ko-Hani ;
+    ontolex:phoneticRep "자본주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73566-1> a ontolex:LexicalSense ;
+    skos:definition "資本を生産手段として所有して、利益を得るために生産活動をすることが認められる社会経済体制。"@ja ;
+    kg:japaneseEquivalent "資本主義"@ja ;
+    kg:englishEquivalent "capitalism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w73875> a ontolex:MultiwordExpression ;
+    rdfs:label "자격 정지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f73875> ;
+    kg:japaneseForm "資格停止"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/505C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B62#kanji> ;
+    kg:japaneseReading "しかくていし"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73875> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s73875-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f73875> a ontolex:Form ;
+    ontolex:writtenRep "자격 정지"@ko, "資格停止"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s73875-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間、法律で定められた資格の全部、または一部が停止される刑罰。"@ja ;
+    kg:japaneseEquivalent "資格停止"@ja ;
+    kg:englishEquivalent "suspension"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#w90219> a ontolex:MultiwordExpression ;
+    rdfs:label "자본주의 국가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CC7#f90219> ;
+    kg:japaneseForm "資本主義国家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "しほんしゅぎこっか"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90219> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CC7#s90219-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#f90219> a ontolex:Form ;
+    ontolex:writtenRep "자본주의 국가"@ko, "資本主義國家"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8CC7#s90219-1> a ontolex:LexicalSense ;
+    skos:definition "個人の自由な生産活動を認める経済体制を基礎とする国家。"@ja ;
+    kg:japaneseEquivalent "資本主義国家"@ja ;
+    kg:englishEquivalent "capitalist country"@en .

@@ -1,0 +1,51 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51CB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51CB#kanji> a kg:Kanji ;
+    rdfs:label "凋"@ja ;
+    skos:exactMatch wd:Q109738066 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/51CB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/51CB#r1> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "조"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/51CB#w75600> a ontolex:Word ;
+    rdfs:label "조락"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51CB#f75600> ;
+    kg:japaneseForm "凋落"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/843D#kanji> ;
+    kg:japaneseReading "ちょうらく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75600> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%8B%E8%90%BD> ;
+    kg:jmdictEntry "1427490" ;
+    kg:japaneseLexeme wd:L1226473 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51CB#s75600-1>, <https://realcdh.github.io/kanjigo-lod/k/51CB#s75600-2> .
+<https://realcdh.github.io/kanjigo-lod/k/51CB#f75600> a ontolex:Form ;
+    ontolex:writtenRep "조락"@ko, "凋落"@ko-Hani ;
+    ontolex:phoneticRep "조락"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51CB#s75600-1> a ontolex:LexicalSense ;
+    skos:definition "草の葉や木の葉などがしぼんで落ちること。"@ja ;
+    kg:japaneseEquivalent "凋落"@ja ;
+    kg:englishEquivalent "falling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51CB#s75600-2> a ontolex:LexicalSense ;
+    skos:definition "勢いがおとろえること。"@ja ;
+    kg:japaneseEquivalent "凋落"@ja ;
+    kg:englishEquivalent "fall; demise"@en .

@@ -1,0 +1,99 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F1F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji> a kg:Kanji ;
+    rdfs:label "弟"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553261 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121140000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5F1F#r1>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#r2>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#r3> .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#r1> a kg:SoundPair ;
+    kg:onyomi "ダイ"@ja-Kana ;
+    kg:hangul "제"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#r2> a kg:SoundPair ;
+    kg:onyomi "テイ"@ja-Kana ;
+    kg:hangul "제"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#r3> a kg:SoundPair ;
+    kg:onyomi "デ"@ja-Kana ;
+    kg:hangul "제"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#w31804> a ontolex:Word ;
+    rdfs:label "제자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F1F#f31804> ;
+    kg:japaneseForm "弟子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "でし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31804> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%9F%E5%AD%90> ;
+    kg:jmdictEntry "1581960" ;
+    kg:japaneseLexeme wd:L1073854 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F1F#s31804-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#f31804> a ontolex:Form ;
+    ontolex:writtenRep "제자"@ko, "弟子"@ko-Hani ;
+    ontolex:phoneticRep "제ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#s31804-1> a ontolex:LexicalSense ;
+    skos:definition "師に従って教えを受ける人。"@ja ;
+    kg:japaneseEquivalent "弟子"@ja, "教え子"@ja, "門人"@ja ;
+    kg:englishEquivalent "student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#w75692> a ontolex:Word ;
+    rdfs:label "제부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F1F#f75692> ;
+    kg:japaneseForm "弟夫"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75692> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F1F#s75692-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#f75692> a ontolex:Form ;
+    ontolex:writtenRep "제부"@ko, "弟夫"@ko-Hani ;
+    ontolex:phoneticRep "제ː부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#s75692-1> a ontolex:LexicalSense ;
+    skos:definition "姉が妹の夫を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "義弟"@ja ;
+    kg:englishEquivalent "brother-in-law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#w75708> a ontolex:Word ;
+    rdfs:label "제수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F1F#f75708> ;
+    kg:japaneseForm "弟嫂"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5AC2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75708> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F1F#s75708-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#f75708> a ontolex:Form ;
+    ontolex:writtenRep "제수"@ko, "弟嫂"@ko-Hani ;
+    ontolex:phoneticRep "제ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F1F#s75708-1> a ontolex:LexicalSense ;
+    skos:definition "男性の立場から、弟の妻。"@ja ;
+    kg:japaneseEquivalent "弟嫁"@ja, "乙嫁"@ja ;
+    kg:englishEquivalent "sister-in-law"@en .

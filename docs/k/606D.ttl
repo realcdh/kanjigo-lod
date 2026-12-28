@@ -1,0 +1,86 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/606D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/606D#kanji> a kg:Kanji ;
+    rdfs:label "恭"@ja ;
+    skos:exactMatch wd:Q55414274 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/606D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/606D#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/606D#w88292> a ontolex:Word ;
+    rdfs:label "공대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/606D#f88292> ;
+    kg:japaneseForm "恭待"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/606D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88292> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/606D#s88292-1>, <https://realcdh.github.io/kanjigo-lod/k/606D#s88292-2> .
+<https://realcdh.github.io/kanjigo-lod/k/606D#f88292> a ontolex:Form ;
+    ontolex:writtenRep "공대"@ko, "恭待"@ko-Hani ;
+    ontolex:phoneticRep "공대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/606D#s88292-1> a ontolex:LexicalSense ;
+    skos:definition "相手を丁寧にもてなすこと。"@ja ;
+    kg:japaneseEquivalent "丁寧なもてなし"@ja ;
+    kg:englishEquivalent "treating politely"@en .
+<https://realcdh.github.io/kanjigo-lod/k/606D#s88292-2> a ontolex:LexicalSense ;
+    skos:definition "相手に敬語を使うこと。"@ja ;
+    kg:japaneseEquivalent "丁寧な言い方をすること"@ja ;
+    kg:englishEquivalent "speaking in honorific"@en .
+<https://realcdh.github.io/kanjigo-lod/k/606D#w19515> a ontolex:Word ;
+    rdfs:label "공경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/606D#f19515> ;
+    kg:japaneseForm "恭敬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/606D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/656C#kanji> ;
+    kg:japaneseReading "きょうけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19515> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%81%AD%E6%95%AC> ;
+    kg:jmdictEntry "1236810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/606D#s19515-1> .
+<https://realcdh.github.io/kanjigo-lod/k/606D#f19515> a ontolex:Form ;
+    ontolex:writtenRep "공경"@ko, "恭敬"@ko-Hani ;
+    ontolex:phoneticRep "공경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/606D#s19515-1> a ontolex:LexicalSense ;
+    skos:definition "目上の人に対して慎み敬うこと。"@ja ;
+    kg:japaneseEquivalent "恭敬"@ja ;
+    kg:englishEquivalent "respect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/606D#w19291> a ontolex:Word ;
+    rdfs:label "공손"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/606D#f19291> ;
+    kg:japaneseForm "恭遜"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/606D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/905C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19291> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/606D#s19291-1> .
+<https://realcdh.github.io/kanjigo-lod/k/606D#f19291> a ontolex:Form ;
+    ontolex:writtenRep "공손"@ko, "恭遜"@ko-Hani ;
+    ontolex:phoneticRep "공손"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/606D#s19291-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や態度が礼儀正しくて謙遜であること。"@ja ;
+    kg:japaneseEquivalent "丁寧さ"@ja, "丁重さ"@ja, "礼儀正しさ"@ja ;
+    kg:englishEquivalent "politeness"@en .

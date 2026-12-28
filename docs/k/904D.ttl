@@ -1,0 +1,51 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/904D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/904D#kanji> a kg:Kanji ;
+    rdfs:label "遍"@ja ;
+    skos:exactMatch wd:Q55814905 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/904D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/904D#r1> a kg:SoundPair ;
+    kg:onyomi "ヘン"@ja-Kana ;
+    kg:hangul "편"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/904D#w82020> a ontolex:Word ;
+    rdfs:label "편력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/904D#f82020> ;
+    kg:japaneseForm "遍歴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/904D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji> ;
+    kg:japaneseReading "へんれき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82020> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%8D%E6%AD%B4> ;
+    kg:jmdictEntry "1512340" ;
+    kg:japaneseLexeme wd:L1498245 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/904D#s82020-1>, <https://realcdh.github.io/kanjigo-lod/k/904D#s82020-2> .
+<https://realcdh.github.io/kanjigo-lod/k/904D#f82020> a ontolex:Form ;
+    ontolex:writtenRep "편력"@ko, "遍歷"@ko-Hani ;
+    ontolex:phoneticRep "펼력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/904D#s82020-1> a ontolex:LexicalSense ;
+    skos:definition "広く各地を巡り歩くこと。"@ja ;
+    kg:japaneseEquivalent "遍歴"@ja ;
+    kg:englishEquivalent "travelling a lot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/904D#s82020-2> a ontolex:LexicalSense ;
+    skos:definition "いろいろな経験を重ねること。"@ja ;
+    kg:japaneseEquivalent "遍歴"@ja ;
+    kg:englishEquivalent "experiencing a lot"@en .

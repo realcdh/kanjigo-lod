@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8861.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8861#kanji> a kg:Kanji ;
+    rdfs:label "衡"@ja ;
+    skos:exactMatch wd:Q55814849 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8861#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8861#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "형"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8861#w86392> a ontolex:Word ;
+    rdfs:label "형평"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8861#f86392> ;
+    kg:japaneseForm "衡平"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8861#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E73#kanji> ;
+    kg:japaneseReading "こうへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86392> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%A1%E5%B9%B3> ;
+    kg:jmdictEntry "1686150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8861#s86392-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8861#f86392> a ontolex:Form ;
+    ontolex:writtenRep "형평"@ko, "衡平"@ko-Hani ;
+    ontolex:phoneticRep "형평"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8861#s86392-1> a ontolex:LexicalSense ;
+    skos:definition "片方に傾いたり、片寄らずに均衡を保つこと。また、その状態。"@ja ;
+    kg:japaneseEquivalent "衡平"@ja ;
+    kg:englishEquivalent "balance; equilibrium"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8861#w86393> a ontolex:Word ;
+    rdfs:label "형평성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8861#f86393> ;
+    kg:japaneseForm "衡平性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8861#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E73#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "こうへいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86393> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8861#s86393-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8861#f86393> a ontolex:Form ;
+    ontolex:writtenRep "형평성"@ko, "衡平性"@ko-Hani ;
+    ontolex:phoneticRep "형평썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8861#s86393-1> a ontolex:LexicalSense ;
+    skos:definition "片方に傾いたり、片寄らずにバランスを保つ性質。"@ja ;
+    kg:japaneseEquivalent "衡平性"@ja ;
+    kg:englishEquivalent "fairness; equity; evenness"@en .

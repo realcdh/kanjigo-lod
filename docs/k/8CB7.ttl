@@ -1,0 +1,157 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CB7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji> a kg:Kanji ;
+    rdfs:label "買"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553288 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121320000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CB7#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#r1> a kg:SoundPair ;
+    kg:onyomi "バイ"@ja-Kana ;
+    kg:hangul "매"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#w55216> a ontolex:Word ;
+    rdfs:label "매표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CB7#f55216> ;
+    kg:japaneseForm "買票"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    kg:japaneseReading "ばいひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55216> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55216-1>, <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55216-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#f55216> a ontolex:Form ;
+    ontolex:writtenRep "매표"@ko, "買票"@ko-Hani ;
+    ontolex:phoneticRep "매ː표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55216-1> a ontolex:LexicalSense ;
+    skos:definition "乗車券や入場券などのチケットを買うこと。"@ja ;
+    kg:japaneseEquivalent "券売"@ja ;
+    kg:englishEquivalent "ticketing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55216-2> a ontolex:LexicalSense ;
+    skos:definition "投票する人に金を与えて票を得ること。"@ja ;
+    kg:japaneseEquivalent "買票"@ja ;
+    kg:englishEquivalent "vote-buying"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#w55715> a ontolex:Word ;
+    rdfs:label "매입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CB7#f55715> ;
+    kg:japaneseForm "買入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "かいいれ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55715> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%B7%E5%85%A5> ;
+    kg:jmdictEntry "1752840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55715-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#f55715> a ontolex:Form ;
+    ontolex:writtenRep "매입"@ko, "買入"@ko-Hani ;
+    ontolex:phoneticRep "매ː입"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55715-1> a ontolex:LexicalSense ;
+    skos:definition "お金を払って品物を買うこと。"@ja ;
+    kg:japaneseEquivalent "買い入れ"@ja, "仕入れ"@ja, "買い付け"@ja ;
+    kg:englishEquivalent "purchase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#w55602> a ontolex:Word ;
+    rdfs:label "매수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CB7#f55602> ;
+    kg:japaneseForm "買収"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji> ;
+    kg:japaneseReading "ばいしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55602> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%B7%E5%8F%8E> ;
+    kg:jmdictEntry "1473780" ;
+    kg:japaneseLexeme wd:L1411740 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55602-1>, <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55602-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#f55602> a ontolex:Form ;
+    ontolex:writtenRep "매수"@ko, "買收"@ko-Hani ;
+    ontolex:phoneticRep "매ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55602-1> a ontolex:LexicalSense ;
+    skos:definition "株式や不動産などを買い入れること。"@ja ;
+    kg:japaneseEquivalent "買収"@ja ;
+    kg:englishEquivalent "purchase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55602-2> a ontolex:LexicalSense ;
+    skos:definition "金や権力などを利用して他人を自分の味方にすること。"@ja ;
+    kg:japaneseEquivalent "買収"@ja ;
+    kg:englishEquivalent "buying off"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#w55702> a ontolex:Word ;
+    rdfs:label "매식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CB7#f55702> ;
+    kg:japaneseForm "買食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "かいぐい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55702> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55702-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#f55702> a ontolex:Form ;
+    ontolex:writtenRep "매식"@ko, "買食"@ko-Hani ;
+    ontolex:phoneticRep "매ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55702-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物を買って食べること。また、買って食べる食べ物。"@ja ;
+    kg:japaneseEquivalent "買食"@ja, "外食"@ja ;
+    kg:englishEquivalent "eating out; eating at a restaurant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#w55606> a ontolex:Word ;
+    rdfs:label "매수인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CB7#f55606> ;
+    kg:japaneseForm "買受人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55606> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55606-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#f55606> a ontolex:Form ;
+    ontolex:writtenRep "매수인"@ko, "買受人"@ko-Hani ;
+    ontolex:phoneticRep "매ː수인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55606-1> a ontolex:LexicalSense ;
+    skos:definition "物の所有権を買い取って他人から渡してもらう人。"@ja ;
+    kg:japaneseEquivalent "買収人"@ja ;
+    kg:englishEquivalent "buyer; purchaser"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#w55726> a ontolex:Word ;
+    rdfs:label "매점매석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CB7#f55726> ;
+    kg:japaneseForm "買占売惜"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5360#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60DC#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55726> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CB7#s55726-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#f55726> a ontolex:Form ;
+    ontolex:writtenRep "매점매석"@ko, "買占賣惜"@ko-Hani ;
+    ontolex:phoneticRep "매ː점매석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CB7#s55726-1> a ontolex:LexicalSense ;
+    skos:definition "品物を必要以上に買い集めて、物価が上昇した後に又売りして利益を得ること。"@ja ;
+    kg:japaneseEquivalent "買占め売惜しみ"@ja ;
+    kg:englishEquivalent "cornering and hoarding"@en .

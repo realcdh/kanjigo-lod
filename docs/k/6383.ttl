@@ -1,0 +1,87 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6383.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6383#kanji> a kg:Kanji ;
+    rdfs:label "掃"@ja ;
+    skos:exactMatch wd:Q55414628 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6383#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6383#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "소"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6383#w64309> a ontolex:Word ;
+    rdfs:label "소거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6383#f64309> ;
+    kg:japaneseForm "掃去"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64309> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6383#s64309-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6383#f64309> a ontolex:Form ;
+    ontolex:writtenRep "소거"@ko, "掃去"@ko-Hani ;
+    ontolex:phoneticRep "소거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6383#s64309-1> a ontolex:LexicalSense ;
+    skos:definition "良くないことを残らずなくすこと。"@ja ;
+    kg:japaneseEquivalent "消去"@ja, "絶滅"@ja ;
+    kg:englishEquivalent "eradication; erasure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6383#w64044> a ontolex:Word ;
+    rdfs:label "소탕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6383#f64044> ;
+    kg:japaneseForm "掃蕩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8569#kanji> ;
+    kg:japaneseReading "そうとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64044> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%83%E8%95%A9> ;
+    kg:jmdictEntry "1399810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6383#s64044-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6383#f64044> a ontolex:Form ;
+    ontolex:writtenRep "소탕"@ko, "掃蕩"@ko-Hani ;
+    ontolex:phoneticRep "소탕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6383#s64044-1> a ontolex:LexicalSense ;
+    skos:definition "残らず払い除くこと。"@ja ;
+    kg:japaneseEquivalent "掃討"@ja, "掃蕩"@ja ;
+    kg:englishEquivalent "dragnet; police sweep"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6383#w81667> a ontolex:Word ;
+    rdfs:label "소제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6383#f81667> ;
+    kg:japaneseForm "掃除"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9664#kanji> ;
+    kg:japaneseReading "そうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81667> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%83%E9%99%A4> ;
+    kg:jmdictEntry "1399790" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01089457> ;
+    kg:japaneseLexeme wd:L1233364 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6383#s81667-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6383#f81667> a ontolex:Form ;
+    ontolex:writtenRep "소제"@ko, "掃除"@ko-Hani ;
+    ontolex:phoneticRep "소ː제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6383#s81667-1> a ontolex:LexicalSense ;
+    skos:definition "汚くて汚れたものをきれいに取り去ること。"@ja ;
+    kg:japaneseEquivalent "掃除"@ja ;
+    kg:englishEquivalent "cleaning"@en .

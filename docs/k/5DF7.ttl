@@ -1,0 +1,50 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5DF7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5DF7#kanji> a kg:Kanji ;
+    rdfs:label "巷"@ja ;
+    skos:exactMatch wd:Q109741981 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5DF7#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DF7#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "항"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5DF7#w86473> a ontolex:Word ;
+    rdfs:label "항간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DF7#f86473> ;
+    kg:japaneseForm "巷間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DF7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "こうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86473> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%B7%E9%96%93> ;
+    kg:jmdictEntry "1648570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DF7#s86473-1>, <https://realcdh.github.io/kanjigo-lod/k/5DF7#s86473-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5DF7#f86473> a ontolex:Form ;
+    ontolex:writtenRep "항간"@ko, "巷間"@ko-Hani ;
+    ontolex:phoneticRep "항ː간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DF7#s86473-1> a ontolex:LexicalSense ;
+    skos:definition "田舎の町。"@ja ;
+    kg:japaneseEquivalent "田舎"@ja ;
+    kg:englishEquivalent "village; town"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DF7#s86473-2> a ontolex:LexicalSense ;
+    skos:definition "一般の人々の間。"@ja ;
+    kg:japaneseEquivalent "巷間"@ja, "世間"@ja, "巷"@ja ;
+    kg:englishEquivalent "being among the public"@en .

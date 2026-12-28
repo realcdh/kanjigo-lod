@@ -1,0 +1,95 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7387.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7387#kanji> a kg:Kanji ;
+    rdfs:label "率"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901580 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151320000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7387#r1>, <https://realcdh.github.io/kanjigo-lod/k/7387#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7387#r1> a kg:SoundPair ;
+    kg:onyomi "リツ"@ja-Kana ;
+    kg:hangul "률"@ko ;
+    kg:wordCount 65 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" ;
+    kg:initialForm "율"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7387#r2> a kg:SoundPair ;
+    kg:onyomi "ソツ"@ja-Kana ;
+    kg:hangul "솔"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/7387#w84986> a ontolex:Word ;
+    rdfs:label "솔선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7387#f84986> ;
+    kg:japaneseForm "率先"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7387#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5148#kanji> ;
+    kg:japaneseReading "そっせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84986> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%8E%87%E5%85%88> ;
+    kg:jmdictEntry "1596560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7387#s84986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7387#f84986> a ontolex:Form ;
+    ontolex:writtenRep "솔선"@ko, "率先"@ko-Hani ;
+    ontolex:phoneticRep "솔썬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7387#s84986-1> a ontolex:LexicalSense ;
+    skos:definition "人の先に立って進んで行動すること。"@ja ;
+    kg:japaneseEquivalent "率先"@ja, "帥先"@ja ;
+    kg:englishEquivalent "taking the lead"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7387#w63927> a ontolex:Word ;
+    rdfs:label "솔가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7387#f63927> ;
+    kg:japaneseForm "率家"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7387#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63927> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7387#s63927-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7387#f63927> a ontolex:Form ;
+    ontolex:writtenRep "솔가"@ko, "率家"@ko-Hani ;
+    ontolex:phoneticRep "솔가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7387#s63927-1> a ontolex:LexicalSense ;
+    skos:definition "家族全部を連れて行ったり連れて来ること。"@ja ;
+    kg:englishEquivalent "taking one's family along"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7387#w84987> a ontolex:Word ;
+    rdfs:label "솔선수범"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7387#f84987> ;
+    kg:japaneseForm "率先垂範"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7387#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5148#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5782#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji> ;
+    kg:japaneseReading "そっせんすいはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84987> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%8E%87%E5%85%88%E5%9E%82%E7%AF%84> ;
+    kg:jmdictEntry "2033060" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7387#s84987-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7387#f84987> a ontolex:Form ;
+    ontolex:writtenRep "솔선수범"@ko, "率先垂範"@ko-Hani ;
+    ontolex:phoneticRep "솔썬수범"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7387#s84987-1> a ontolex:LexicalSense ;
+    skos:definition "人の先に立って進んで行動することで模範を示すこと。"@ja ;
+    kg:japaneseEquivalent "率先垂範"@ja ;
+    kg:englishEquivalent "taking the initiative and setting an example"@en .

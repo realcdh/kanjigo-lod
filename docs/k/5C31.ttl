@@ -1,0 +1,334 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C31.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C31#kanji> a kg:Kanji ;
+    rdfs:label "就"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911904 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160780000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5C31#r1>, <https://realcdh.github.io/kanjigo-lod/k/5C31#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#r1> a kg:SoundPair ;
+    kg:onyomi "シュウ"@ja-Kana ;
+    kg:hangul "취"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#r2> a kg:SoundPair ;
+    kg:onyomi "ジュ"@ja-Kana ;
+    kg:hangul "취"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w72152> a ontolex:Word ;
+    rdfs:label "취직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f72152> ;
+    kg:japaneseForm "就職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "しゅうしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72152> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E8%81%B7> ;
+    kg:jmdictEntry "1331670" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572459> ;
+    kg:koreanLexeme wd:L729532 ;
+    kg:japaneseLexeme wd:L1310602 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s72152-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f72152> a ontolex:Form ;
+    ontolex:writtenRep "취직"@ko, "就職"@ko-Hani ;
+    ontolex:phoneticRep "취ː직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s72152-1> a ontolex:LexicalSense ;
+    skos:definition "一定の職業を得て職場に行くこと。"@ja ;
+    kg:japaneseEquivalent "就職"@ja, "就業"@ja, "就労"@ja ;
+    kg:englishEquivalent "getting a job"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w79001> a ontolex:Word ;
+    rdfs:label "취침"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f79001> ;
+    kg:japaneseForm "就寝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji> ;
+    kg:japaneseReading "しゅうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79001> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E5%AF%9D> ;
+    kg:jmdictEntry "1331740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s79001-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f79001> a ontolex:Form ;
+    ontolex:writtenRep "취침"@ko, "就寢"@ko-Hani ;
+    ontolex:phoneticRep "취ː침"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s79001-1> a ontolex:LexicalSense ;
+    skos:definition "寝床に入って眠ること。"@ja ;
+    kg:japaneseEquivalent "就寝"@ja, "就床"@ja, "就眠"@ja ;
+    kg:englishEquivalent "going to bed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w27856> a ontolex:Word ;
+    rdfs:label "취업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f27856> ;
+    kg:japaneseForm "就業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "しゅうぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27856> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E6%A5%AD> ;
+    kg:jmdictEntry "1331590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s27856-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f27856> a ontolex:Form ;
+    ontolex:writtenRep "취업"@ko, "就業"@ko-Hani ;
+    ontolex:phoneticRep "취ː업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s27856-1> a ontolex:LexicalSense ;
+    skos:definition "一定の職業を得て職場に行くこと。"@ja ;
+    kg:japaneseEquivalent "就業"@ja, "就職"@ja, "就労"@ja ;
+    kg:englishEquivalent "getting a job"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w601221> a ontolex:Word ;
+    rdfs:label "취준생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f601221> ;
+    kg:japaneseForm "就準生"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E96#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601221> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s601221-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f601221> a ontolex:Form ;
+    ontolex:writtenRep "취준생"@ko, "就準生"@ko-Hani ;
+    ontolex:phoneticRep "취ː준생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s601221-1> a ontolex:LexicalSense ;
+    skos:definition "「就職活動準備生」を略して言う語。"@ja ;
+    kg:japaneseEquivalent "就活生"@ja ;
+    kg:englishEquivalent "job seeker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w601214> a ontolex:MultiwordExpression ;
+    rdfs:label "취업 준비생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f601214> ;
+    kg:japaneseForm "就業準備生"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E96#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5099#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601214> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s601214-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f601214> a ontolex:Form ;
+    ontolex:writtenRep "취업 준비생"@ko, "就業準備生"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s601214-1> a ontolex:LexicalSense ;
+    skos:definition "就職に役に立ちそうな能力を備えて就職を準備する人。"@ja ;
+    kg:japaneseEquivalent "就活生"@ja, "就職活動準備生"@ja ;
+    kg:englishEquivalent "job seeker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w78983> a ontolex:Word ;
+    rdfs:label "취임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f78983> ;
+    kg:japaneseForm "就任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "しゅうにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78983> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E4%BB%BB> ;
+    kg:jmdictEntry "1331780" ;
+    kg:japaneseLexeme wd:L1525746 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s78983-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f78983> a ontolex:Form ;
+    ontolex:writtenRep "취임"@ko, "就任"@ko-Hani ;
+    ontolex:phoneticRep "취ː임"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s78983-1> a ontolex:LexicalSense ;
+    skos:definition "新しく受け持った仕事を行うために初めてその任務に就くこと。"@ja ;
+    kg:japaneseEquivalent "就任"@ja ;
+    kg:englishEquivalent "inauguration; taking office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w79004> a ontolex:Word ;
+    rdfs:label "취학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f79004> ;
+    kg:japaneseForm "就学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "しゅうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79004> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E5%AD%A6> ;
+    kg:jmdictEntry "1331550" ;
+    kg:koreanLexeme wd:L729556 ;
+    kg:japaneseLexeme wd:L1310604 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s79004-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f79004> a ontolex:Form ;
+    ontolex:writtenRep "취학"@ko, "就學"@ko-Hani ;
+    ontolex:phoneticRep "취ː학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s79004-1> a ontolex:LexicalSense ;
+    skos:definition "教育を受けるために学校に入ること。"@ja ;
+    kg:japaneseEquivalent "就学"@ja ;
+    kg:englishEquivalent "entering school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w79009> a ontolex:Word ;
+    rdfs:label "취항"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f79009> ;
+    kg:japaneseForm "就航"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/822A#kanji> ;
+    kg:japaneseReading "しゅうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79009> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E8%88%AA> ;
+    kg:jmdictEntry "1331650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s79009-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f79009> a ontolex:Form ;
+    ontolex:writtenRep "취항"@ko, "就航"@ko-Hani ;
+    ontolex:phoneticRep "취ː항"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s79009-1> a ontolex:LexicalSense ;
+    skos:definition "船舶や航空機が初めて航路につくこと。また、船舶や航空機を航路につかせること。"@ja ;
+    kg:japaneseEquivalent "就航"@ja ;
+    kg:englishEquivalent "setting sail; putting out to sea; taking wing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w78986> a ontolex:Word ;
+    rdfs:label "취임식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f78986> ;
+    kg:japaneseForm "就任式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "しゅうにんしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78986> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E4%BB%BB%E5%BC%8F> ;
+    kg:jmdictEntry "1331800" ;
+    kg:japaneseLexeme wd:L1827928 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s78986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f78986> a ontolex:Form ;
+    ontolex:writtenRep "취임식"@ko, "就任式"@ko-Hani ;
+    ontolex:phoneticRep "취ː임식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s78986-1> a ontolex:LexicalSense ;
+    skos:definition "新しく受け持った仕事を始める時、関係者を招いて行う儀式。"@ja ;
+    kg:japaneseEquivalent "就任式"@ja ;
+    kg:englishEquivalent "inauguration; inaugural ceremony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w78985> a ontolex:Word ;
+    rdfs:label "취임사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f78985> ;
+    kg:japaneseForm "就任辞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78985> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s78985-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f78985> a ontolex:Form ;
+    ontolex:writtenRep "취임사"@ko, "就任辭"@ko-Hani ;
+    ontolex:phoneticRep "취ː임사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s78985-1> a ontolex:LexicalSense ;
+    skos:definition "新しく受け持った仕事を始める時、あいさつに述べる言葉。"@ja ;
+    kg:japaneseEquivalent "就任の辞"@ja ;
+    kg:englishEquivalent "inaugural address; inauguration speech"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w78978> a ontolex:Word ;
+    rdfs:label "취업률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f78978> ;
+    kg:japaneseForm "就業率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "しゅうぎょうりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78978> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E6%A5%AD%E7%8E%87> ;
+    kg:jmdictEntry "1331640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s78978-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f78978> a ontolex:Form ;
+    ontolex:writtenRep "취업률"@ko, "就業率"@ko-Hani ;
+    ontolex:phoneticRep "취ː엄뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s78978-1> a ontolex:LexicalSense ;
+    skos:definition "就職した人の比率。"@ja ;
+    kg:japaneseEquivalent "就業率"@ja, "就職率"@ja, "就労率"@ja ;
+    kg:englishEquivalent "employment rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w78980> a ontolex:Word ;
+    rdfs:label "취업자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f78980> ;
+    kg:japaneseForm "就業者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "しゅうぎょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78980> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E6%A5%AD%E8%80%85> ;
+    kg:jmdictEntry "1981690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s78980-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f78980> a ontolex:Form ;
+    ontolex:writtenRep "취업자"@ko, "就業者"@ko-Hani ;
+    ontolex:phoneticRep "취ː업짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s78980-1> a ontolex:LexicalSense ;
+    skos:definition "一定の職業を得て職場に行く人。"@ja ;
+    kg:japaneseEquivalent "就業者"@ja, "就職者"@ja, "就労者"@ja ;
+    kg:englishEquivalent "the employed; an employed person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w601220> a ontolex:Word ;
+    rdfs:label "취업난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f601220> ;
+    kg:japaneseForm "就業難"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601220> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s601220-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f601220> a ontolex:Form ;
+    ontolex:writtenRep "취업난"@ko, "就業難"@ko-Hani ;
+    ontolex:phoneticRep "취ː엄난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s601220-1> a ontolex:LexicalSense ;
+    skos:definition "職を見つけるのが難しいこと。また、その状態。"@ja ;
+    kg:japaneseEquivalent "就職難"@ja ;
+    kg:englishEquivalent "employment difficulties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#w78997> a ontolex:Word ;
+    rdfs:label "취직난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C31#f78997> ;
+    kg:japaneseForm "就職難"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    kg:japaneseReading "しゅうしょくなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78997> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%B1%E8%81%B7%E9%9B%A3> ;
+    kg:jmdictEntry "1331730" ;
+    kg:japaneseLexeme wd:L1262834 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C31#s78997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#f78997> a ontolex:Form ;
+    ontolex:writtenRep "취직난"@ko, "就職難"@ko-Hani ;
+    ontolex:phoneticRep "취ː징난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C31#s78997-1> a ontolex:LexicalSense ;
+    skos:definition "就業希望者に比べて就職口の数が少なくて就職することが難しい状況。"@ja ;
+    kg:japaneseEquivalent "就職難"@ja, "就業難"@ja, "就労難"@ja ;
+    kg:englishEquivalent "job shortage"@en .

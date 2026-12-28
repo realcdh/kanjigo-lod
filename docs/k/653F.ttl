@@ -1,0 +1,877 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/653F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/653F#kanji> a kg:Kanji ;
+    rdfs:label "政"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901465 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151130000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/653F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "정"@ko ;
+    kg:wordCount 79 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w31744> a ontolex:Word ;
+    rdfs:label "정당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f31744> ;
+    kg:japaneseForm "政党"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/515A#kanji> ;
+    kg:japaneseReading "せいとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31744> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E5%85%9A> ;
+    kg:jmdictEntry "1376060" ;
+    ontolex:denotes wd:Q7278 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570454> ;
+    kg:japaneseLexeme wd:L711133 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s31744-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f31744> a ontolex:Form ;
+    ontolex:writtenRep "정당"@ko, "政黨"@ko-Hani ;
+    ontolex:phoneticRep "정당"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s31744-1> a ontolex:LexicalSense ;
+    skos:definition "共通の政治的主義・主張をもつ人たちが政権を握って政治的な理想を実現するために集まった団体。"@ja ;
+    kg:japaneseEquivalent "政党"@ja ;
+    kg:englishEquivalent "party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w31749> a ontolex:Word ;
+    rdfs:label "정부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f31749> ;
+    kg:japaneseForm "政府"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E9C#kanji> ;
+    kg:japaneseReading "せいふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31749> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E5%BA%9C> ;
+    kg:jmdictEntry "1376070" ;
+    ontolex:denotes wd:Q7188 ;
+    kg:japaneseLexeme wd:L1408396 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s31749-1>, <https://realcdh.github.io/kanjigo-lod/k/653F#s31749-2> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f31749> a ontolex:Form ;
+    ontolex:writtenRep "정부"@ko, "政府"@ko-Hani ;
+    ontolex:phoneticRep "정부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s31749-1> a ontolex:LexicalSense ;
+    skos:definition "立法、司法、行政の三権を含む統治機構。"@ja ;
+    kg:japaneseEquivalent "政府"@ja ;
+    kg:englishEquivalent "government"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s31749-2> a ontolex:LexicalSense ;
+    skos:definition "行政を担当する国家機関。"@ja ;
+    kg:japaneseEquivalent "政府"@ja ;
+    kg:englishEquivalent "government"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w70890> a ontolex:Word ;
+    rdfs:label "정치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f70890> ;
+    kg:japaneseForm "政治"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji> ;
+    kg:japaneseReading "せいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB> ;
+    kg:jmdictEntry "1375970" ;
+    ontolex:denotes wd:Q7163 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570482> ;
+    kg:japaneseLexeme wd:L1094714 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s70890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f70890> a ontolex:Form ;
+    ontolex:writtenRep "정치"@ko, "政治"@ko-Hani ;
+    ontolex:phoneticRep "정치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s70890-1> a ontolex:LexicalSense ;
+    skos:definition "社会秩序を正し、国民の基本生活を保障するために、国家の権力を維持しながら国を治めること。"@ja ;
+    kg:japaneseEquivalent "政治"@ja ;
+    kg:englishEquivalent "politics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75623> a ontolex:Word ;
+    rdfs:label "정책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75623> ;
+    kg:japaneseForm "政策"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji> ;
+    kg:japaneseReading "せいさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75623> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E7%AD%96> ;
+    kg:jmdictEntry "1375950" ;
+    ontolex:denotes wd:Q1156854 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75623-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75623> a ontolex:Form ;
+    ontolex:writtenRep "정책"@ko, "政策"@ko-Hani ;
+    ontolex:phoneticRep "정책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75623-1> a ontolex:LexicalSense ;
+    skos:definition "政治的な目的を達成するための方法。"@ja ;
+    kg:japaneseEquivalent "政策"@ja ;
+    kg:englishEquivalent "policy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w31768> a ontolex:Word ;
+    rdfs:label "정치인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f31768> ;
+    kg:japaneseForm "政治人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31768> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s31768-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f31768> a ontolex:Form ;
+    ontolex:writtenRep "정치인"@ko, "政治人"@ko-Hani ;
+    ontolex:phoneticRep "정치인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s31768-1> a ontolex:LexicalSense ;
+    skos:definition "政治を担当する人。"@ja ;
+    kg:japaneseEquivalent "政治家"@ja ;
+    kg:englishEquivalent "politician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w70893> a ontolex:Word ;
+    rdfs:label "정치적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f70893> ;
+    kg:japaneseForm "政治的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいじてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70893> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E7%9A%84> ;
+    kg:jmdictEntry "1376010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s70893-1>, <https://realcdh.github.io/kanjigo-lod/k/653F#s70893-2> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f70893> a ontolex:Form ;
+    ontolex:writtenRep "정치적"@ko, "政治的"@ko-Hani ;
+    ontolex:phoneticRep "정치적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s70893-1> a ontolex:LexicalSense ;
+    skos:definition "政治に関すること。"@ja ;
+    kg:japaneseEquivalent "政治的"@ja ;
+    kg:englishEquivalent "being political"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s70893-2> a ontolex:LexicalSense ;
+    skos:definition "政治の手段や方法として行うこと。"@ja ;
+    kg:japaneseEquivalent "政治的"@ja ;
+    kg:englishEquivalent "being political"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w70892> a ontolex:Word ;
+    rdfs:label "정치적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f70892> ;
+    kg:japaneseForm "政治的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいじてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70892> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E7%9A%84> ;
+    kg:jmdictEntry "1376010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s70892-1>, <https://realcdh.github.io/kanjigo-lod/k/653F#s70892-2> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f70892> a ontolex:Form ;
+    ontolex:writtenRep "정치적"@ko, "政治的"@ko-Hani ;
+    ontolex:phoneticRep "정치적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s70892-1> a ontolex:LexicalSense ;
+    skos:definition "政治に関するさま。"@ja ;
+    kg:japaneseEquivalent "政治的"@ja ;
+    kg:englishEquivalent "political"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s70892-2> a ontolex:LexicalSense ;
+    skos:definition "政治の手段や方法として行うさま。"@ja ;
+    kg:japaneseEquivalent "政治的"@ja ;
+    kg:englishEquivalent "political"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75893> a ontolex:Word ;
+    rdfs:label "정쟁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75893> ;
+    kg:japaneseForm "政争"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji> ;
+    kg:japaneseReading "せいそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75893> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E4%BA%89> ;
+    kg:jmdictEntry "1735380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75893-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75893> a ontolex:Form ;
+    ontolex:writtenRep "정쟁"@ko, "政爭"@ko-Hani ;
+    ontolex:phoneticRep "정쟁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75893-1> a ontolex:LexicalSense ;
+    skos:definition "政治上の争い。"@ja ;
+    kg:japaneseEquivalent "政争"@ja ;
+    kg:englishEquivalent "political bickering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76409> a ontolex:Word ;
+    rdfs:label "정사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76409> ;
+    kg:japaneseForm "政事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "せいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76409> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E4%BA%8B> ;
+    kg:jmdictEntry "1735400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76409-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76409> a ontolex:Form ;
+    ontolex:writtenRep "정사"@ko, "政事"@ko-Hani ;
+    ontolex:phoneticRep "정사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76409-1> a ontolex:LexicalSense ;
+    skos:definition "国を治めること。また、政治に関すること。"@ja ;
+    kg:japaneseEquivalent "政事"@ja ;
+    kg:englishEquivalent "national affairs; politics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76354> a ontolex:Word ;
+    rdfs:label "정무"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76354> ;
+    kg:japaneseForm "政務"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji> ;
+    kg:japaneseReading "せいむ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76354> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E5%8B%99> ;
+    kg:jmdictEntry "1735560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76354-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76354> a ontolex:Form ;
+    ontolex:writtenRep "정무"@ko, "政務"@ko-Hani ;
+    ontolex:phoneticRep "정무"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76354-1> a ontolex:LexicalSense ;
+    skos:definition "政治や国家行政に関する事務。"@ja ;
+    kg:japaneseEquivalent "政務"@ja ;
+    kg:englishEquivalent "national affairs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76550> a ontolex:Word ;
+    rdfs:label "정세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76550> ;
+    kg:japaneseForm "政勢"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76550> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76550-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76550> a ontolex:Form ;
+    ontolex:writtenRep "정세"@ko, "政勢"@ko-Hani ;
+    ontolex:phoneticRep "정세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76550-1> a ontolex:LexicalSense ;
+    skos:definition "政治に関する事の成り行きや状況。"@ja ;
+    kg:japaneseEquivalent "政情"@ja ;
+    kg:englishEquivalent "political landscape; political scene"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75779> a ontolex:Word ;
+    rdfs:label "정변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75779> ;
+    kg:japaneseForm "政変"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5909#kanji> ;
+    kg:japaneseReading "せいへん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75779> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E5%A4%89> ;
+    kg:jmdictEntry "1376100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75779-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75779> a ontolex:Form ;
+    ontolex:writtenRep "정변"@ko, "政變"@ko-Hani ;
+    ontolex:phoneticRep "정변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75779-1> a ontolex:LexicalSense ;
+    skos:definition "革命やクーデターなど、法律に反する方法による政治的な変化。"@ja ;
+    kg:japaneseEquivalent "政変"@ja ;
+    kg:englishEquivalent "political upheaval; coup"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w74968> a ontolex:Word ;
+    rdfs:label "정객"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f74968> ;
+    kg:japaneseForm "政客"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji> ;
+    kg:japaneseReading "せいかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74968> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E5%AE%A2> ;
+    kg:jmdictEntry "2131780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s74968-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f74968> a ontolex:Form ;
+    ontolex:writtenRep "정객"@ko, "政客"@ko-Hani ;
+    ontolex:phoneticRep "정객"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s74968-1> a ontolex:LexicalSense ;
+    skos:definition "政治に関することを職業とする人。"@ja ;
+    kg:japaneseEquivalent "政客"@ja ;
+    kg:englishEquivalent "politician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w74985> a ontolex:Word ;
+    rdfs:label "정국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f74985> ;
+    kg:japaneseForm "政局"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    kg:japaneseReading "せいきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74985> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E5%B1%80> ;
+    kg:jmdictEntry "1375920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s74985-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f74985> a ontolex:Form ;
+    ontolex:writtenRep "정국"@ko, "政局"@ko-Hani ;
+    ontolex:phoneticRep "정국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s74985-1> a ontolex:LexicalSense ;
+    skos:definition "政界の状況や情勢。"@ja ;
+    kg:japaneseEquivalent "政局"@ja ;
+    kg:englishEquivalent "political landscape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75894> a ontolex:Word ;
+    rdfs:label "정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75894> ;
+    kg:japaneseForm "政敵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6575#kanji> ;
+    kg:japaneseReading "せいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75894> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%95%B5> ;
+    kg:jmdictEntry "1376050" ;
+    kg:japaneseLexeme wd:L1530853 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75894-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75894> a ontolex:Form ;
+    ontolex:writtenRep "정적"@ko, "政敵"@ko-Hani ;
+    ontolex:phoneticRep "정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75894-1> a ontolex:LexicalSense ;
+    skos:definition "政治の上で対立している相手。"@ja ;
+    kg:japaneseEquivalent "政敵"@ja ;
+    kg:englishEquivalent "political opponent; political enemy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w74986> a ontolex:Word ;
+    rdfs:label "정권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f74986> ;
+    kg:japaneseForm "政権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "せいけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74986> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%A8%A9> ;
+    kg:jmdictEntry "1375930" ;
+    kg:japaneseLexeme wd:L1551317 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s74986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f74986> a ontolex:Form ;
+    ontolex:writtenRep "정권"@ko, "政權"@ko-Hani ;
+    ontolex:phoneticRep "정꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s74986-1> a ontolex:LexicalSense ;
+    skos:definition "政治を行う権力。"@ja ;
+    kg:japaneseEquivalent "政権"@ja ;
+    kg:englishEquivalent "power; administration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75655> a ontolex:Word ;
+    rdfs:label "정파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75655> ;
+    kg:japaneseForm "政派"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji> ;
+    kg:japaneseReading "せいは"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75655> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75655-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75655> a ontolex:Form ;
+    ontolex:writtenRep "정파"@ko, "政派"@ko-Hani ;
+    ontolex:phoneticRep "정파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75655-1> a ontolex:LexicalSense ;
+    skos:definition "利害関係によって分かれた政治家の集団。"@ja ;
+    kg:japaneseEquivalent "政派"@ja, "党派"@ja ;
+    kg:englishEquivalent "faction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w74977> a ontolex:Word ;
+    rdfs:label "정계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f74977> ;
+    kg:japaneseForm "政界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "せいかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74977> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E7%95%8C> ;
+    kg:jmdictEntry "1375900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s74977-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f74977> a ontolex:Form ;
+    ontolex:writtenRep "정계"@ko, "政界"@ko-Hani ;
+    ontolex:phoneticRep "정계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s74977-1> a ontolex:LexicalSense ;
+    skos:definition "政治関連の仕事をする人たちの活動分野。"@ja ;
+    kg:japaneseEquivalent "政界"@ja ;
+    kg:englishEquivalent "politics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76065> a ontolex:Word ;
+    rdfs:label "정략"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76065> ;
+    kg:japaneseForm "政略"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7565#kanji> ;
+    kg:japaneseReading "せいりゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76065> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E7%95%A5> ;
+    kg:jmdictEntry "1376110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76065-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76065> a ontolex:Form ;
+    ontolex:writtenRep "정략"@ko, "政略"@ko-Hani ;
+    ontolex:phoneticRep "정냑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76065-1> a ontolex:LexicalSense ;
+    skos:definition "政治的な目的を達成するための巧妙な手法。"@ja ;
+    kg:japaneseEquivalent "政略"@ja ;
+    kg:englishEquivalent "stratagem"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w74975> a ontolex:Word ;
+    rdfs:label "정경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f74975> ;
+    kg:japaneseForm "政経"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D4C#kanji> ;
+    kg:japaneseReading "せいけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74975> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E7%B5%8C> ;
+    kg:jmdictEntry "1645530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s74975-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f74975> a ontolex:Form ;
+    ontolex:writtenRep "정경"@ko, "政經"@ko-Hani ;
+    ontolex:phoneticRep "정경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s74975-1> a ontolex:LexicalSense ;
+    skos:definition "政治と経済。"@ja ;
+    kg:japaneseEquivalent "政経"@ja ;
+    kg:englishEquivalent "politics and business"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w77513> a ontolex:Word ;
+    rdfs:label "정가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f77513> ;
+    kg:japaneseForm "政街"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77513> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s77513-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f77513> a ontolex:Form ;
+    ontolex:writtenRep "정가"@ko, "政街"@ko-Hani ;
+    ontolex:phoneticRep "정가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s77513-1> a ontolex:LexicalSense ;
+    skos:definition "政治家が集まって政治に関する活動をする所。また、その社会。"@ja ;
+    kg:japaneseEquivalent "政界"@ja ;
+    kg:englishEquivalent "political community; political scene"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w74970> a ontolex:Word ;
+    rdfs:label "정견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f74970> ;
+    kg:japaneseForm "政見"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/898B#kanji> ;
+    kg:japaneseReading "せいけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74970> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E8%A6%8B> ;
+    kg:jmdictEntry "1375940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s74970-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f74970> a ontolex:Form ;
+    ontolex:writtenRep "정견"@ko, "政見"@ko-Hani ;
+    ontolex:phoneticRep "정견"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s74970-1> a ontolex:LexicalSense ;
+    skos:definition "政治に関する意見。"@ja ;
+    kg:japaneseEquivalent "政見"@ja ;
+    kg:englishEquivalent "opinion; political opinion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76048> a ontolex:Word ;
+    rdfs:label "정당인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76048> ;
+    kg:japaneseForm "政党人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/515A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76048> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76048-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76048> a ontolex:Form ;
+    ontolex:writtenRep "정당인"@ko, "政黨人"@ko-Hani ;
+    ontolex:phoneticRep "정당인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76048-1> a ontolex:LexicalSense ;
+    skos:definition "政党に属して、政治活動をする人。"@ja ;
+    kg:japaneseEquivalent "党人"@ja ;
+    kg:englishEquivalent "party member"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w74987> a ontolex:Word ;
+    rdfs:label "정권욕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f74987> ;
+    kg:japaneseForm "政権欲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji> ;
+    kg:japaneseReading "せいけんよく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74987> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s74987-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f74987> a ontolex:Form ;
+    ontolex:writtenRep "정권욕"@ko, "政權欲"@ko-Hani ;
+    ontolex:phoneticRep "정꿘뇩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s74987-1> a ontolex:LexicalSense ;
+    skos:definition "政治を行う権力を握ろうとする欲心。"@ja ;
+    kg:japaneseEquivalent "政権欲"@ja ;
+    kg:englishEquivalent "desire for power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75640> a ontolex:Word ;
+    rdfs:label "정치력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75640> ;
+    kg:japaneseForm "政治力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "せいじりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75640> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E5%8A%9B> ;
+    kg:jmdictEntry "1376020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75640-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75640> a ontolex:Form ;
+    ontolex:writtenRep "정치력"@ko, "政治力"@ko-Hani ;
+    ontolex:phoneticRep "정치력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75640-1> a ontolex:LexicalSense ;
+    skos:definition "政治を進めていく力量や手腕。"@ja ;
+    kg:japaneseEquivalent "政治力"@ja ;
+    kg:englishEquivalent "political skills"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w31766> a ontolex:Word ;
+    rdfs:label "정치권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f31766> ;
+    kg:japaneseForm "政治圏"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/570F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31766> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s31766-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f31766> a ontolex:Form ;
+    ontolex:writtenRep "정치권"@ko, "政治圈"@ko-Hani ;
+    ontolex:phoneticRep "정치꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s31766-1> a ontolex:LexicalSense ;
+    skos:definition "政治を行う人たちの領域。"@ja ;
+    kg:japaneseEquivalent "政界"@ja ;
+    kg:englishEquivalent "political circle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w31769> a ontolex:Word ;
+    rdfs:label "정치학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f31769> ;
+    kg:japaneseForm "政治学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "せいじがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31769> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E5%AD%A6> ;
+    kg:jmdictEntry "1376000" ;
+    ontolex:denotes wd:Q36442 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570484> ;
+    kg:japaneseLexeme wd:L1829138 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s31769-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f31769> a ontolex:Form ;
+    ontolex:writtenRep "정치학"@ko, "政治學"@ko-Hani ;
+    ontolex:phoneticRep "정치학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s31769-1> a ontolex:LexicalSense ;
+    skos:definition "政治現象を研究する学問。"@ja ;
+    kg:japaneseEquivalent "政治学"@ja ;
+    kg:englishEquivalent "political science"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75636> a ontolex:Word ;
+    rdfs:label "정치가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75636> ;
+    kg:japaneseForm "政治家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "せいじか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75636> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E5%AE%B6> ;
+    kg:jmdictEntry "1375980" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570489> ;
+    kg:japaneseLexeme wd:L1094713 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75636-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75636> a ontolex:Form ;
+    ontolex:writtenRep "정치가"@ko, "政治家"@ko-Hani ;
+    ontolex:phoneticRep "정치가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75636-1> a ontolex:LexicalSense ;
+    skos:definition "政治を担当する人。"@ja ;
+    kg:japaneseEquivalent "政治家"@ja ;
+    kg:englishEquivalent "politician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75643> a ontolex:Word ;
+    rdfs:label "정치성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75643> ;
+    kg:japaneseForm "政治性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "せいじせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75643> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75643-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75643> a ontolex:Form ;
+    ontolex:writtenRep "정치성"@ko, "政治性"@ko-Hani ;
+    ontolex:phoneticRep "정치썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75643-1> a ontolex:LexicalSense ;
+    skos:definition "政治に関する性質。"@ja ;
+    kg:japaneseEquivalent "政治性"@ja ;
+    kg:englishEquivalent "political motivation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75641> a ontolex:Word ;
+    rdfs:label "정치범"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75641> ;
+    kg:japaneseForm "政治犯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72AF#kanji> ;
+    kg:japaneseReading "せいじはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75641> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E7%8A%AF> ;
+    kg:jmdictEntry "1735420" ;
+    ontolex:denotes wd:Q217105 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570487> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75641-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75641> a ontolex:Form ;
+    ontolex:writtenRep "정치범"@ko, "政治犯"@ko-Hani ;
+    ontolex:phoneticRep "정치범"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75641-1> a ontolex:LexicalSense ;
+    skos:definition "国家権力や政治秩序に害を及ぼす犯罪を犯した者。"@ja ;
+    kg:japaneseEquivalent "政治犯"@ja ;
+    kg:englishEquivalent "political offender; political prisoner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75642> a ontolex:Word ;
+    rdfs:label "정치부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75642> ;
+    kg:japaneseForm "政治部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "せいじぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75642> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75642-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75642> a ontolex:Form ;
+    ontolex:writtenRep "정치부"@ko, "政治部"@ko-Hani ;
+    ontolex:phoneticRep "정치부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75642-1> a ontolex:LexicalSense ;
+    skos:definition "新聞社や放送局などで、政治に関する記事を扱う部署。"@ja ;
+    kg:japaneseEquivalent "政治部"@ja ;
+    kg:englishEquivalent "politics department"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76067> a ontolex:Word ;
+    rdfs:label "정략적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76067> ;
+    kg:japaneseForm "政略的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいりゃくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76067> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76067-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76067> a ontolex:Form ;
+    ontolex:writtenRep "정략적"@ko, "政略的"@ko-Hani ;
+    ontolex:phoneticRep "정냑쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76067-1> a ontolex:LexicalSense ;
+    skos:definition "政治的な策略を目的にすること。"@ja ;
+    kg:japaneseEquivalent "政略的"@ja ;
+    kg:englishEquivalent "being political"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76066> a ontolex:Word ;
+    rdfs:label "정략적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76066> ;
+    kg:japaneseForm "政略的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいりゃくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76066> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76066-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76066> a ontolex:Form ;
+    ontolex:writtenRep "정략적"@ko, "政略的"@ko-Hani ;
+    ontolex:phoneticRep "정냑쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76066-1> a ontolex:LexicalSense ;
+    skos:definition "政治的な策略を目的にするさま。"@ja ;
+    kg:japaneseEquivalent "政略的"@ja ;
+    kg:englishEquivalent "political"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75625> a ontolex:Word ;
+    rdfs:label "정책적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75625> ;
+    kg:japaneseForm "政策的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいさくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75625> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75625-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75625> a ontolex:Form ;
+    ontolex:writtenRep "정책적"@ko, "政策的"@ko-Hani ;
+    ontolex:phoneticRep "정책쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75625-1> a ontolex:LexicalSense ;
+    skos:definition "政策に関すること。"@ja ;
+    kg:japaneseEquivalent "政策的"@ja ;
+    kg:englishEquivalent "policy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75624> a ontolex:Word ;
+    rdfs:label "정책적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75624> ;
+    kg:japaneseForm "政策的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいさくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75624> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75624-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75624> a ontolex:Form ;
+    ontolex:writtenRep "정책적"@ko, "政策的"@ko-Hani ;
+    ontolex:phoneticRep "정책쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75624-1> a ontolex:LexicalSense ;
+    skos:definition "政策に関するさま。"@ja ;
+    kg:japaneseEquivalent "政策的"@ja ;
+    kg:englishEquivalent "policy-level"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75639> a ontolex:MultiwordExpression ;
+    rdfs:label "정치 단체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75639> ;
+    kg:japaneseForm "政治団体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "せいじだんたい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75639> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E5%9B%A3%E4%BD%93> ;
+    kg:jmdictEntry "1735430" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575890> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75639-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75639> a ontolex:Form ;
+    ontolex:writtenRep "정치 단체"@ko, "政治團體"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75639-1> a ontolex:LexicalSense ;
+    skos:definition "政治的な目的で結成された団体。"@ja ;
+    kg:japaneseEquivalent "政治団体"@ja, "政治結社"@ja ;
+    kg:englishEquivalent "political organization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75644> a ontolex:Word ;
+    rdfs:label "정치의식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75644> ;
+    kg:japaneseForm "政治意識"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji> ;
+    kg:japaneseReading "せいじいしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75644> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E6%84%8F%E8%AD%98> ;
+    kg:jmdictEntry "2260920" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570488> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75644-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75644> a ontolex:Form ;
+    ontolex:writtenRep "정치의식"@ko, "政治意識"@ko-Hani ;
+    ontolex:phoneticRep "정치의식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75644-1> a ontolex:LexicalSense ;
+    skos:definition "政治に関する見解や考え方。"@ja ;
+    kg:japaneseEquivalent "政治意識"@ja ;
+    kg:englishEquivalent "political awareness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w75637> a ontolex:MultiwordExpression ;
+    rdfs:label "정치 기구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f75637> ;
+    kg:japaneseForm "政治機構"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/69CB#kanji> ;
+    kg:japaneseReading "せいじきこう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75637> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%94%BF%E6%B2%BB%E6%A9%9F%E6%A7%8B> ;
+    kg:jmdictEntry "1735480" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570493> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s75637-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f75637> a ontolex:Form ;
+    ontolex:writtenRep "정치 기구"@ko, "政治機構"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s75637-1> a ontolex:LexicalSense ;
+    skos:definition "政治権力を握って政治的な機能を遂行する組織。"@ja ;
+    kg:japaneseEquivalent "政治機構"@ja ;
+    kg:englishEquivalent "government agency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/653F#w76577> a ontolex:Word ;
+    rdfs:label "정승"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/653F#f76577> ;
+    kg:japaneseForm "政丞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E1E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76577> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/653F#s76577-1> .
+<https://realcdh.github.io/kanjigo-lod/k/653F#f76577> a ontolex:Form ;
+    ontolex:writtenRep "정승"@ko, "政丞"@ko-Hani ;
+    ontolex:phoneticRep "정승"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/653F#s76577-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代に、国政を担う最も高い地位の官吏。"@ja ;
+    kg:japaneseEquivalent "丞相"@ja ;
+    kg:englishEquivalent "jeongseung"@en .

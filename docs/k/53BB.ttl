@@ -1,0 +1,209 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53BB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53BB#kanji> a kg:Kanji ;
+    rdfs:label "去"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54873116 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130360000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53BB#r1>, <https://realcdh.github.io/kanjigo-lod/k/53BB#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#r1> a kg:SoundPair ;
+    kg:onyomi "キョ"@ja-Kana ;
+    kg:hangul "거"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#r2> a kg:SoundPair ;
+    kg:onyomi "コ"@ja-Kana ;
+    kg:hangul "거"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w26752> a ontolex:Word ;
+    rdfs:label "거래"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f26752> ;
+    kg:japaneseForm "去来"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji> ;
+    kg:japaneseReading "きょらい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26752> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%BB%E6%9D%A5> ;
+    kg:jmdictEntry "1231700" ;
+    kg:japaneseLexeme wd:L1371737 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s26752-1>, <https://realcdh.github.io/kanjigo-lod/k/53BB#s26752-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f26752> a ontolex:Form ;
+    ontolex:writtenRep "거래"@ko, "去來"@ko-Hani ;
+    ontolex:phoneticRep "거ː래"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s26752-1> a ontolex:LexicalSense ;
+    skos:definition "お金や物を取り交わしたり、売り買いすること。"@ja ;
+    kg:japaneseEquivalent "取引"@ja ;
+    kg:englishEquivalent "business; transaction; trade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s26752-2> a ontolex:LexicalSense ;
+    skos:definition "親交のために行き来すること。"@ja ;
+    kg:englishEquivalent "mutual visiting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w26764> a ontolex:Word ;
+    rdfs:label "거래처"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f26764> ;
+    kg:japaneseForm "去来処"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51E6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26764> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s26764-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f26764> a ontolex:Form ;
+    ontolex:writtenRep "거래처"@ko, "去來處"@ko-Hani ;
+    ontolex:phoneticRep "거ː래처"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s26764-1> a ontolex:LexicalSense ;
+    skos:definition "持続的にお金や商品などを売買する相手側。"@ja ;
+    kg:japaneseEquivalent "取引先"@ja ;
+    kg:englishEquivalent "customer; client"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w27320> a ontolex:Word ;
+    rdfs:label "거세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f27320> ;
+    kg:japaneseForm "去勢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji> ;
+    kg:japaneseReading "きょせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27320> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%BB%E5%8B%A2> ;
+    kg:jmdictEntry "1231680" ;
+    ontolex:denotes wd:Q58929 ;
+    kg:japaneseLexeme wd:L1371507 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s27320-1>, <https://realcdh.github.io/kanjigo-lod/k/53BB#s27320-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f27320> a ontolex:Form ;
+    ontolex:writtenRep "거세"@ko, "去勢"@ko-Hani ;
+    ontolex:phoneticRep "거ː세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s27320-1> a ontolex:LexicalSense ;
+    skos:definition "男性や雄の生殖機能を除去すること。"@ja ;
+    kg:japaneseEquivalent "去勢"@ja ;
+    kg:englishEquivalent "castration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s27320-2> a ontolex:LexicalSense ;
+    skos:definition "ある勢力が影響力を発揮できないようにすること。"@ja ;
+    kg:japaneseEquivalent "去勢"@ja ;
+    kg:englishEquivalent "elimination; removal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w23447> a ontolex:Word ;
+    rdfs:label "거취"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f23447> ;
+    kg:japaneseForm "去就"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji> ;
+    kg:japaneseReading "きょしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23447> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%BB%E5%B0%B1> ;
+    kg:jmdictEntry "1231670" ;
+    kg:japaneseLexeme wd:L1371501 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s23447-1>, <https://realcdh.github.io/kanjigo-lod/k/53BB#s23447-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f23447> a ontolex:Form ;
+    ontolex:writtenRep "거취"@ko, "去就"@ko-Hani ;
+    ontolex:phoneticRep "거ː취"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s23447-1> a ontolex:LexicalSense ;
+    skos:definition "ある人の行き場あるいは行くべき方向。"@ja ;
+    kg:japaneseEquivalent "去就"@ja ;
+    kg:englishEquivalent "one's course of action"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s23447-2> a ontolex:LexicalSense ;
+    skos:definition "あることに対する立場や態度。"@ja ;
+    kg:japaneseEquivalent "去就"@ja ;
+    kg:englishEquivalent "one´s attitude"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w26760> a ontolex:Word ;
+    rdfs:label "거래소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f26760> ;
+    kg:japaneseForm "去来所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26760> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s26760-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f26760> a ontolex:Form ;
+    ontolex:writtenRep "거래소"@ko, "去來所"@ko-Hani ;
+    ontolex:phoneticRep "거ː래소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s26760-1> a ontolex:LexicalSense ;
+    skos:definition "商品や有価証券などを大量で売買する場所。"@ja ;
+    kg:japaneseEquivalent "取引所"@ja ;
+    kg:englishEquivalent "exchange; stock exchange"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w26757> a ontolex:Word ;
+    rdfs:label "거래량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f26757> ;
+    kg:japaneseForm "去来量"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26757> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s26757-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f26757> a ontolex:Form ;
+    ontolex:writtenRep "거래량"@ko, "去來量"@ko-Hani ;
+    ontolex:phoneticRep "거ː래량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s26757-1> a ontolex:LexicalSense ;
+    skos:definition "物品や株式などを売買する数量。"@ja ;
+    kg:japaneseEquivalent "取引量"@ja ;
+    kg:englishEquivalent "trading volume"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w26762> a ontolex:Word ;
+    rdfs:label "거래액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f26762> ;
+    kg:japaneseForm "去来額"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26762> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s26762-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f26762> a ontolex:Form ;
+    ontolex:writtenRep "거래액"@ko, "去來額"@ko-Hani ;
+    ontolex:phoneticRep "거ː래액"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s26762-1> a ontolex:LexicalSense ;
+    skos:definition "物のやり取りや売り買いする際の金額。"@ja ;
+    kg:japaneseEquivalent "取引額"@ja ;
+    kg:englishEquivalent "monetary value of transaction; turnover"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#w26453> a ontolex:Word ;
+    rdfs:label "거두절미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53BB#f26453> ;
+    kg:japaneseForm "去頭截尾"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/622A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26453> ;
+    kg:koreanLexeme wd:L1011770 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53BB#s26453-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#f26453> a ontolex:Form ;
+    ontolex:writtenRep "거두절미"@ko, "去頭截尾"@ko-Hani ;
+    ontolex:phoneticRep "거ː두절미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53BB#s26453-1> a ontolex:LexicalSense ;
+    skos:definition "前置きなどを省き、その事柄の要点だけを簡単に言うこと。"@ja ;
+    kg:japaneseEquivalent "単刀直入"@ja ;
+    kg:englishEquivalent "summary"@en .

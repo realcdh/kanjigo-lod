@@ -1,0 +1,116 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7701.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7701#kanji> a kg:Kanji ;
+    rdfs:label "省"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881718 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141100000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7701#r1>, <https://realcdh.github.io/kanjigo-lod/k/7701#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7701#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "성"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/7701#r2> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "생"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/7701#w62588> a ontolex:Word ;
+    rdfs:label "생략"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7701#f62588> ;
+    kg:japaneseForm "省略"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7701#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7565#kanji> ;
+    kg:japaneseReading "しょうりゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62588> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%81%E7%95%A5> ;
+    kg:jmdictEntry "1351120" ;
+    ontolex:denotes wd:Q189743 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7701#s62588-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7701#f62588> a ontolex:Form ;
+    ontolex:writtenRep "생략"@ko, "省略"@ko-Hani ;
+    ontolex:phoneticRep "생냑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7701#s62588-1> a ontolex:LexicalSense ;
+    skos:definition "全体から一部を減らしたり取り除いたりして短く簡単にすること。"@ja ;
+    kg:japaneseEquivalent "省略"@ja ;
+    kg:englishEquivalent "omission; deletion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7701#w63610> a ontolex:Word ;
+    rdfs:label "성묘"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7701#f63610> ;
+    kg:japaneseForm "省墓"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7701#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5893#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63610> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7701#s63610-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7701#f63610> a ontolex:Form ;
+    ontolex:writtenRep "성묘"@ko, "省墓"@ko-Hani ;
+    ontolex:phoneticRep "성묘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7701#s63610-1> a ontolex:LexicalSense ;
+    skos:definition "祖先の墓にお参りして供養し、手入れをすること。また、その行動。"@ja ;
+    kg:japaneseEquivalent "墓参り"@ja ;
+    kg:englishEquivalent "visit to one's ancestral grave"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7701#w85187> a ontolex:Word ;
+    rdfs:label "성찰"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7701#f85187> ;
+    kg:japaneseForm "省察"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7701#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDF#kanji> ;
+    kg:japaneseReading "せいさつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85187> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%81%E5%AF%9F> ;
+    kg:jmdictEntry "1351080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7701#s85187-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7701#f85187> a ontolex:Form ;
+    ontolex:writtenRep "성찰"@ko, "省察"@ko-Hani ;
+    ontolex:phoneticRep "성찰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7701#s85187-1> a ontolex:LexicalSense ;
+    skos:definition "自分自身を省みて考えること。"@ja ;
+    kg:japaneseEquivalent "省察"@ja ;
+    kg:englishEquivalent "introspection; self-examination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7701#w63613> a ontolex:Word ;
+    rdfs:label "성묘객"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7701#f63613> ;
+    kg:japaneseForm "省墓客"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7701#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5893#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63613> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7701#s63613-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7701#f63613> a ontolex:Form ;
+    ontolex:writtenRep "성묘객"@ko, "省墓客"@ko-Hani ;
+    ontolex:phoneticRep "성묘객"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7701#s63613-1> a ontolex:LexicalSense ;
+    skos:definition "祖先の墓にお参りして供養し、手入れをするために行く人。"@ja ;
+    kg:japaneseEquivalent "墓参り客"@ja ;
+    kg:englishEquivalent "visitor to his/her ancestral grave"@en .

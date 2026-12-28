@@ -1,0 +1,322 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8133.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8133#kanji> a kg:Kanji ;
+    rdfs:label "脳"@ja ;
+    kg:koreanForm "腦"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918651 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161470000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8133#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#r1> a kg:SoundPair ;
+    kg:onyomi "ノウ"@ja-Kana ;
+    kg:hangul "뇌"@ko ;
+    kg:wordCount 21 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w23869> a ontolex:Word ;
+    rdfs:label "뇌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f23869> ;
+    kg:japaneseForm "脳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji> ;
+    kg:japaneseReading "のう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23869> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3> ;
+    kg:jmdictEntry "1470380" ;
+    ontolex:denotes wd:Q1073 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568735> ;
+    kg:japaneseLexeme wd:L1314552 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s23869-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f23869> a ontolex:Form ;
+    ontolex:writtenRep "뇌"@ko, "腦"@ko-Hani ;
+    ontolex:phoneticRep "뇌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s23869-1> a ontolex:LexicalSense ;
+    skos:definition "感じ、考え、行動し、記憶する機能を管理する、頭骨内部の器官。"@ja ;
+    kg:japaneseEquivalent "脳"@ja ;
+    kg:englishEquivalent "brain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w24449> a ontolex:Word ;
+    rdfs:label "뇌사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f24449> ;
+    kg:japaneseForm "脳死"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B7B#kanji> ;
+    kg:japaneseReading "のうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24449> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E6%AD%BB> ;
+    kg:jmdictEntry "1470450" ;
+    ontolex:denotes wd:Q223867 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00864339> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s24449-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f24449> a ontolex:Form ;
+    ontolex:writtenRep "뇌사"@ko, "腦死"@ko-Hani ;
+    ontolex:phoneticRep "뇌사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s24449-1> a ontolex:LexicalSense ;
+    skos:definition "心拍以外に脳の全機能が停止し、本来の状態に戻れない状態。"@ja ;
+    kg:japaneseEquivalent "脳死"@ja ;
+    kg:englishEquivalent "brain death"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w45317> a ontolex:Word ;
+    rdfs:label "뇌파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f45317> ;
+    kg:japaneseForm "脳波"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CE2#kanji> ;
+    kg:japaneseReading "のうは"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45317> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E6%B3%A2> ;
+    kg:jmdictEntry "1470510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568655> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s45317-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f45317> a ontolex:Form ;
+    ontolex:writtenRep "뇌파"@ko, "腦波"@ko-Hani ;
+    ontolex:phoneticRep "뇌파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s45317-1> a ontolex:LexicalSense ;
+    skos:definition "脳が活動する時に神経が送り出す電流。"@ja ;
+    kg:japaneseEquivalent "脳波"@ja ;
+    kg:englishEquivalent "brain wave"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w45312> a ontolex:Word ;
+    rdfs:label "뇌염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f45312> ;
+    kg:japaneseForm "脳炎"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/708E#kanji> ;
+    kg:japaneseReading "のうえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45312> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E7%82%8E> ;
+    kg:jmdictEntry "1470400" ;
+    ontolex:denotes wd:Q199615 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568595> ;
+    kg:japaneseLexeme wd:L1832176 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s45312-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f45312> a ontolex:Form ;
+    ontolex:writtenRep "뇌염"@ko, "腦炎"@ko-Hani ;
+    ontolex:phoneticRep "뇌염"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s45312-1> a ontolex:LexicalSense ;
+    skos:definition "ウィルス感染や他の刺激によって脳に生じる炎症性疾患の総称。"@ja ;
+    kg:japaneseEquivalent "脳炎"@ja ;
+    kg:englishEquivalent "brain inflammation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w45307> a ontolex:Word ;
+    rdfs:label "뇌리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f45307> ;
+    kg:japaneseForm "脳裏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88CF#kanji> ;
+    kg:japaneseReading "のうり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45307> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E8%A3%8F> ;
+    kg:jmdictEntry "1470550" ;
+    kg:japaneseLexeme wd:L1410771 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s45307-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f45307> a ontolex:Form ;
+    ontolex:writtenRep "뇌리"@ko, "腦裏"@ko-Hani ;
+    ontolex:phoneticRep "뇌리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s45307-1> a ontolex:LexicalSense ;
+    skos:definition "人の意識や記憶、考えが入っている頭の中。"@ja ;
+    kg:japaneseEquivalent "脳裏"@ja ;
+    kg:englishEquivalent "brain; one´s mind; one´s memory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w45316> a ontolex:Word ;
+    rdfs:label "뇌출혈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f45316> ;
+    kg:japaneseForm "脳出血"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8840#kanji> ;
+    kg:japaneseReading "のうしゅっけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45316> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E5%87%BA%E8%A1%80> ;
+    kg:jmdictEntry "1470460" ;
+    kg:japaneseLexeme wd:L1314711 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s45316-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f45316> a ontolex:Form ;
+    ontolex:writtenRep "뇌출혈"@ko, "腦出血"@ko-Hani ;
+    ontolex:phoneticRep "뇌출혈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s45316-1> a ontolex:LexicalSense ;
+    skos:definition "脳の動脈が破れ脳内に出血が起こり、体が麻痺したりひどい場合は死亡する病気。"@ja ;
+    kg:japaneseEquivalent "脳出血"@ja, "脳溢血"@ja, "脳内出血"@ja ;
+    kg:englishEquivalent "cerebral hemorrhage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w45314> a ontolex:Word ;
+    rdfs:label "뇌졸중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f45314> ;
+    kg:japaneseForm "脳卒中"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5352#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    kg:japaneseReading "のうそっちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45314> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E5%8D%92%E4%B8%AD> ;
+    kg:jmdictEntry "1470490" ;
+    ontolex:denotes wd:Q12202 ;
+    kg:japaneseLexeme wd:L1832171 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s45314-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f45314> a ontolex:Form ;
+    ontolex:writtenRep "뇌졸중"@ko, "腦卒中"@ko-Hani ;
+    ontolex:phoneticRep "뇌졸쭝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s45314-1> a ontolex:LexicalSense ;
+    skos:definition "脳に血液の供給が円滑にならなくなって、四肢が麻痺したり言語障害、呼吸混乱などを起こす症状。"@ja ;
+    kg:japaneseEquivalent "脳卒中"@ja ;
+    kg:englishEquivalent "cerebral apoplexy; stroke"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w24451> a ontolex:Word ;
+    rdfs:label "뇌사자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f24451> ;
+    kg:japaneseForm "脳死者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B7B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "のうししゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24451> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s24451-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f24451> a ontolex:Form ;
+    ontolex:writtenRep "뇌사자"@ko, "腦死者"@ko-Hani ;
+    ontolex:phoneticRep "뇌사자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s24451-1> a ontolex:LexicalSense ;
+    skos:definition "心拍以外に脳の全機能が停止して、本来の状態に戻れない状態の人。"@ja ;
+    kg:japaneseEquivalent "脳死者"@ja ;
+    kg:englishEquivalent "brain-dead person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w24457> a ontolex:Word ;
+    rdfs:label "뇌세포"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f24457> ;
+    kg:japaneseForm "脳細胞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D30#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80DE#kanji> ;
+    kg:japaneseReading "のうさいぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24457> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E7%B4%B0%E8%83%9E> ;
+    kg:jmdictEntry "1470430" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s24457-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f24457> a ontolex:Form ;
+    ontolex:writtenRep "뇌세포"@ko, "腦細胞"@ko-Hani ;
+    ontolex:phoneticRep "뇌세포"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s24457-1> a ontolex:LexicalSense ;
+    skos:definition "脳を構成する細胞。"@ja ;
+    kg:japaneseEquivalent "脳細胞"@ja ;
+    kg:englishEquivalent "brain cell"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w24468> a ontolex:Word ;
+    rdfs:label "뇌종양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f24468> ;
+    kg:japaneseForm "脳腫瘍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/816B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/760D#kanji> ;
+    kg:japaneseReading "のうしゅよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24468> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E8%85%AB%E7%98%8D> ;
+    kg:jmdictEntry "1828280" ;
+    ontolex:denotes wd:Q233309 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568723> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s24468-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f24468> a ontolex:Form ;
+    ontolex:writtenRep "뇌종양"@ko, "腦腫瘍"@ko-Hani ;
+    ontolex:phoneticRep "뇌종양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s24468-1> a ontolex:LexicalSense ;
+    skos:definition "脳のあらゆる部分に発生する全ての腫瘍。"@ja ;
+    kg:japaneseEquivalent "脳腫瘍"@ja ;
+    kg:englishEquivalent "brain tumor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w45315> a ontolex:Word ;
+    rdfs:label "뇌진탕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f45315> ;
+    kg:japaneseForm "脳震蕩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9707#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8569#kanji> ;
+    kg:japaneseReading "のうしんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45315> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E9%9C%87%E8%95%A9> ;
+    kg:jmdictEntry "1828190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s45315-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f45315> a ontolex:Form ;
+    ontolex:writtenRep "뇌진탕"@ko, "腦震蕩"@ko-Hani ;
+    ontolex:phoneticRep "뇌진탕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s45315-1> a ontolex:LexicalSense ;
+    skos:definition "頭を打って意識を失うが、脳の損傷がないためすぐ正常状態に回復できる軽い頭部の負傷。"@ja ;
+    kg:japaneseEquivalent "脳震盪"@ja ;
+    kg:englishEquivalent "cerebral concussion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w45311> a ontolex:MultiwordExpression ;
+    rdfs:label "뇌성 마비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f45311> ;
+    kg:japaneseForm "脳性麻痺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9EBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75FA#kanji> ;
+    kg:japaneseReading "のうせいまひ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45311> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E6%80%A7%E9%BA%BB%E7%97%BA> ;
+    kg:jmdictEntry "1828180" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568705> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s45311-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f45311> a ontolex:Form ;
+    ontolex:writtenRep "뇌성 마비"@ko, "腦性痲痹"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s45311-1> a ontolex:LexicalSense ;
+    skos:definition "脳の損傷によって身体の運動機能が麻痺した状態。"@ja ;
+    kg:japaneseEquivalent "脳性麻痺"@ja ;
+    kg:englishEquivalent "cerebral palsy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8133#w24466> a ontolex:Word ;
+    rdfs:label "뇌신경외과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8133#f24466> ;
+    kg:japaneseForm "脳神経外科"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/795E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D4C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> ;
+    kg:japaneseReading "のうしんけいげか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24466> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%B3%E7%A5%9E%E7%B5%8C%E5%A4%96%E7%A7%91> ;
+    kg:jmdictEntry "2859690" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568707> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8133#s24466-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8133#f24466> a ontolex:Form ;
+    ontolex:writtenRep "뇌신경외과"@ko, "腦神經外科"@ko-Hani ;
+    ontolex:phoneticRep "뇌신경외꽈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8133#s24466-1> a ontolex:LexicalSense ;
+    skos:definition "脳・脊髄・末梢神経の疾患を手術で治療する医学分野。また、その分野の病医院。"@ja ;
+    kg:japaneseEquivalent "脳神経外科"@ja, "脳外科"@ja ;
+    kg:englishEquivalent "neurosurgery; department of neurosurgery"@en .

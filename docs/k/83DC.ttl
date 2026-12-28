@@ -1,0 +1,135 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/83DC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/83DC#kanji> a kg:Kanji ;
+    rdfs:label "菜"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879618 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140710000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/83DC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#r1> a kg:SoundPair ;
+    kg:onyomi "サイ"@ja-Kana ;
+    kg:hangul "채"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#w72036> a ontolex:Word ;
+    rdfs:label "채소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83DC#f72036> ;
+    kg:japaneseForm "菜蔬"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/852C#kanji> ;
+    kg:reorderedForm "蔬菜"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72036> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83DC#s72036-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#f72036> a ontolex:Form ;
+    ontolex:writtenRep "채소"@ko, "菜蔬"@ko-Hani ;
+    ontolex:phoneticRep "채ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#s72036-1> a ontolex:LexicalSense ;
+    skos:definition "畑で栽培され、主にその葉っぱや茎、実などを食べる農作物。"@ja ;
+    kg:japaneseEquivalent "野菜"@ja, "蔬菜"@ja, "青物"@ja ;
+    kg:englishEquivalent "vegetable"@en .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#w77836> a ontolex:Word ;
+    rdfs:label "채식주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83DC#f77836> ;
+    kg:japaneseForm "菜食主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "さいしょくしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77836> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8F%9C%E9%A3%9F%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1741390" ;
+    ontolex:denotes wd:Q83364 ;
+    kg:japaneseLexeme wd:L1832442 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83DC#s77836-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#f77836> a ontolex:Form ;
+    ontolex:writtenRep "채식주의"@ko, "菜食主義"@ko-Hani ;
+    ontolex:phoneticRep "채ː식쭈의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#s77836-1> a ontolex:LexicalSense ;
+    skos:definition "肉類を食べず、主に野菜・果物・海草などの植物性の食品だけを食べる食生活が良いと考える態度。"@ja ;
+    kg:japaneseEquivalent "菜食主義"@ja ;
+    kg:englishEquivalent "vegetarianism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#w77835> a ontolex:Word ;
+    rdfs:label "채식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83DC#f77835> ;
+    kg:japaneseForm "菜食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "さいしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77835> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8F%9C%E9%A3%9F> ;
+    kg:jmdictEntry "1295890" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570032> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83DC#s77835-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#f77835> a ontolex:Form ;
+    ontolex:writtenRep "채식"@ko, "菜食"@ko-Hani ;
+    ontolex:phoneticRep "채ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#s77835-1> a ontolex:LexicalSense ;
+    skos:definition "肉類を食べず、主に野菜・果物・海草などの植物性の食品だけを食べること。"@ja ;
+    kg:japaneseEquivalent "菜食"@ja ;
+    kg:englishEquivalent "vegetarian diet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#w77834> a ontolex:Word ;
+    rdfs:label "채송화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83DC#f77834> ;
+    kg:japaneseForm "菜松花"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77834> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83DC#s77834-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#f77834> a ontolex:Form ;
+    ontolex:writtenRep "채송화"@ko, "菜松花"@ko-Hani ;
+    ontolex:phoneticRep "채ː송화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#s77834-1> a ontolex:LexicalSense ;
+    skos:definition "夏から秋にかけて咲く花で、朝になると花が咲き、夜になると閉じる花。"@ja ;
+    kg:japaneseEquivalent "松葉牡丹"@ja ;
+    kg:englishEquivalent "rose moss"@en .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#w600275> a ontolex:Word ;
+    rdfs:label "채식주의자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83DC#f600275> ;
+    kg:japaneseForm "菜食主義者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "さいしょくしゅぎしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600275> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8F%9C%E9%A3%9F%E4%B8%BB%E7%BE%A9%E8%80%85> ;
+    kg:jmdictEntry "1295900" ;
+    kg:japaneseLexeme wd:L1832443 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83DC#s600275-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#f600275> a ontolex:Form ;
+    ontolex:writtenRep "채식주의자"@ko, "菜食主義者"@ko-Hani ;
+    ontolex:phoneticRep "채ː식쭈의자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83DC#s600275-1> a ontolex:LexicalSense ;
+    skos:definition "肉類を食べず、主に野菜・果物・海草などの植物性の食品を食べる人。"@ja ;
+    kg:japaneseEquivalent "菜食主義者"@ja, "ベジタリアン"@ja ;
+    kg:englishEquivalent "vegetarian"@en .

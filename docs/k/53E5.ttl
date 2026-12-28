@@ -1,0 +1,142 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53E5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53E5#kanji> a kg:Kanji ;
+    rdfs:label "句"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901292 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150450000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53E5#r1>, <https://realcdh.github.io/kanjigo-lod/k/53E5#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#r1> a kg:SoundPair ;
+    kg:onyomi "ク"@ja-Kana ;
+    kg:hangul "구"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#r2> a kg:SoundPair ;
+    kg:onyomi "ク"@ja-Kana ;
+    kg:hangul "귀"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#w37645> a ontolex:Word ;
+    rdfs:label "구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53E5#f37645> ;
+    kg:japaneseForm "句"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji> ;
+    kg:japaneseReading "く"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37645> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%A5> ;
+    kg:jmdictEntry "1243940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53E5#s37645-1>, <https://realcdh.github.io/kanjigo-lod/k/53E5#s37645-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#f37645> a ontolex:Form ;
+    ontolex:writtenRep "구"@ko, "句"@ko-Hani ;
+    ontolex:phoneticRep "구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#s37645-1> a ontolex:LexicalSense ;
+    skos:definition "2つ以上の単語が集まって文の一部分をなす言葉の単位。"@ja ;
+    kg:japaneseEquivalent "句"@ja ;
+    kg:englishEquivalent "phrase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#s37645-2> a ontolex:LexicalSense ;
+    skos:definition "詩調(シジョ)や歌詞で節をかぞえる単位で、言葉のひと区切り。"@ja ;
+    kg:japaneseEquivalent "句"@ja ;
+    kg:englishEquivalent "line"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#w36983> a ontolex:Word ;
+    rdfs:label "구두점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53E5#f36983> ;
+    kg:japaneseForm "句読点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "くとうてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36983> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%A5%E8%AA%AD%E7%82%B9> ;
+    kg:jmdictEntry "1244050" ;
+    kg:japaneseLexeme wd:L1550001 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53E5#s36983-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#f36983> a ontolex:Form ;
+    ontolex:writtenRep "구두점"@ko, "句讀點"@ko-Hani ;
+    ontolex:phoneticRep "구두쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#s36983-1> a ontolex:LexicalSense ;
+    skos:definition "文章の内容を理解しやすくするために使う句点と読点。"@ja ;
+    kg:japaneseEquivalent "句読点"@ja ;
+    kg:englishEquivalent "punctuation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#w35777> a ontolex:Word ;
+    rdfs:label "구절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53E5#f35777> ;
+    kg:japaneseForm "句節"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    kg:japaneseReading "くせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35777> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%A5%E7%AF%80> ;
+    kg:jmdictEntry "1244020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53E5#s35777-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#f35777> a ontolex:Form ;
+    ontolex:writtenRep "구절"@ko, "句節"@ko-Hani ;
+    ontolex:phoneticRep "구절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#s35777-1> a ontolex:LexicalSense ;
+    skos:definition "ひと区切りの言葉や文章。"@ja ;
+    kg:japaneseEquivalent "句"@ja, "節"@ja ;
+    kg:englishEquivalent "phrase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#w91127> a ontolex:Word ;
+    rdfs:label "구구절절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53E5#f91127> ;
+    kg:japaneseForm "句句節節"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91127> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53E5#s91127-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#f91127> a ontolex:Form ;
+    ontolex:writtenRep "구구절절"@ko, "句句節節"@ko-Hani ;
+    ontolex:phoneticRep "구구절절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#s91127-1> a ontolex:LexicalSense ;
+    skos:definition "一つ一つの言葉。"@ja ;
+    kg:japaneseEquivalent "言言"@ja, "語語"@ja ;
+    kg:englishEquivalent "every single word"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#w34924> a ontolex:Word ;
+    rdfs:label "구구절절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53E5#f34924> ;
+    kg:japaneseForm "句句節節"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34924> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53E5#s34924-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#f34924> a ontolex:Form ;
+    ontolex:writtenRep "구구절절"@ko, "句句節節"@ko-Hani ;
+    ontolex:phoneticRep "구구절절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53E5#s34924-1> a ontolex:LexicalSense ;
+    skos:definition "一言一言ごとに。"@ja ;
+    kg:japaneseEquivalent "ことごと"@ja ;
+    kg:englishEquivalent "every single word"@en .

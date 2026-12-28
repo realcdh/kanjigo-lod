@@ -1,0 +1,554 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F62.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> a kg:Kanji ;
+    rdfs:label "形"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552830 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120350000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5F62#r1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#r1> a kg:SoundPair ;
+    kg:onyomi "ケイ"@ja-Kana ;
+    kg:hangul "형"@ko ;
+    kg:wordCount 88 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#r2> a kg:SoundPair ;
+    kg:onyomi "ギョウ"@ja-Kana ;
+    kg:hangul "형"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86389> a ontolex:Word ;
+    rdfs:label "형편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86389> ;
+    kg:japaneseForm "形便"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86389> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86389-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s86389-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86389> a ontolex:Form ;
+    ontolex:writtenRep "형편"@ko, "形便"@ko-Hani ;
+    ontolex:phoneticRep "형편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86389-1> a ontolex:LexicalSense ;
+    skos:definition "物事が変わってゆく状況。"@ja ;
+    kg:japaneseEquivalent "成り行き"@ja, "形勢"@ja, "情勢"@ja ;
+    kg:englishEquivalent "situation; state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86389-2> a ontolex:LexicalSense ;
+    skos:definition "暮らしの状態や境遇。"@ja ;
+    kg:japaneseEquivalent "暮らし向き"@ja ;
+    kg:englishEquivalent "situation; condition; circumstances"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85907> a ontolex:Word ;
+    rdfs:label "형식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85907> ;
+    kg:japaneseForm "形式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "けいしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85907> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%BC%8F> ;
+    kg:jmdictEntry "1250310" ;
+    kg:japaneseLexeme wd:L1403664 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85907-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s85907-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85907> a ontolex:Form ;
+    ontolex:writtenRep "형식"@ko, "形式"@ko-Hani ;
+    ontolex:phoneticRep "형식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85907-1> a ontolex:LexicalSense ;
+    skos:definition "外に見える形。"@ja ;
+    kg:japaneseEquivalent "形式"@ja ;
+    kg:englishEquivalent "form; formality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85907-2> a ontolex:LexicalSense ;
+    skos:definition "仕事をするときの決まった手続きや様式。また、多くの物事が共通して持つ形。"@ja ;
+    kg:japaneseEquivalent "形式"@ja ;
+    kg:englishEquivalent "form; style; pattern; format; template"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86382> a ontolex:Word ;
+    rdfs:label "형태"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86382> ;
+    kg:japaneseForm "形態"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji> ;
+    kg:japaneseReading "けいたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86382> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E6%85%8B> ;
+    kg:jmdictEntry "1250390" ;
+    kg:japaneseLexeme wd:L1403886 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86382-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s86382-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86382> a ontolex:Form ;
+    ontolex:writtenRep "형태"@ko, "形態"@ko-Hani ;
+    ontolex:phoneticRep "형태"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86382-1> a ontolex:LexicalSense ;
+    skos:definition "物の形。"@ja ;
+    kg:japaneseEquivalent "形態"@ja ;
+    kg:englishEquivalent "form; shape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86382-2> a ontolex:LexicalSense ;
+    skos:definition "ある構造や全体を成している事物が一定に備えている形。"@ja ;
+    kg:japaneseEquivalent "形態"@ja ;
+    kg:englishEquivalent "type; kind; sort"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85843> a ontolex:Word ;
+    rdfs:label "형성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85843> ;
+    kg:japaneseForm "形成"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji> ;
+    kg:japaneseReading "けいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85843> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E6%88%90> ;
+    kg:jmdictEntry "1250360" ;
+    kg:japaneseLexeme wd:L1403822 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85843-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85843> a ontolex:Form ;
+    ontolex:writtenRep "형성"@ko, "形成"@ko-Hani ;
+    ontolex:phoneticRep "형성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85843-1> a ontolex:LexicalSense ;
+    skos:definition "ある姿や形に作ること。"@ja ;
+    kg:japaneseEquivalent "形成"@ja ;
+    kg:englishEquivalent "formation; building; development"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86381> a ontolex:Word ;
+    rdfs:label "형체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86381> ;
+    kg:japaneseForm "形体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "けいたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86381> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E4%BD%93> ;
+    kg:jmdictEntry "1250390" ;
+    kg:japaneseLexeme wd:L1403885 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86381-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86381> a ontolex:Form ;
+    ontolex:writtenRep "형체"@ko, "形體"@ko-Hani ;
+    ontolex:phoneticRep "형체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86381-1> a ontolex:LexicalSense ;
+    skos:definition "物の形やそのもとになる本体。"@ja ;
+    kg:japaneseEquivalent "形態"@ja ;
+    kg:englishEquivalent "form; shape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85905> a ontolex:Word ;
+    rdfs:label "형세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85905> ;
+    kg:japaneseForm "形勢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji> ;
+    kg:japaneseReading "けいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85905> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%8B%A2> ;
+    kg:jmdictEntry "1250350" ;
+    kg:japaneseLexeme wd:L1403823 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-2>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-3>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-4> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85905> a ontolex:Form ;
+    ontolex:writtenRep "형세"@ko, "形勢"@ko-Hani ;
+    ontolex:phoneticRep "형세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-1> a ontolex:LexicalSense ;
+    skos:definition "暮らし向き。"@ja ;
+    kg:englishEquivalent "condition; circumstances; situation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-2> a ontolex:LexicalSense ;
+    skos:definition "物事の状況。"@ja ;
+    kg:japaneseEquivalent "形勢"@ja, "情勢"@ja ;
+    kg:englishEquivalent "situation; circumstances"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-3> a ontolex:LexicalSense ;
+    skos:definition "威勢よく伸びる気運や勢力。"@ja ;
+    kg:japaneseEquivalent "形勢"@ja ;
+    kg:englishEquivalent "vigor; force; spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85905-4> a ontolex:LexicalSense ;
+    skos:definition "地理風水で、山の形や地形。"@ja ;
+    kg:englishEquivalent "shape; geographical feature"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86374> a ontolex:Word ;
+    rdfs:label "형용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86374> ;
+    kg:japaneseForm "形容"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB9#kanji> ;
+    kg:japaneseReading "けいよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86374> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%AE%B9> ;
+    kg:jmdictEntry "1250420" ;
+    kg:japaneseLexeme wd:L1407542 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86374-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s86374-2>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s86374-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86374> a ontolex:Form ;
+    ontolex:writtenRep "형용"@ko, "形容"@ko-Hani ;
+    ontolex:phoneticRep "형용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86374-1> a ontolex:LexicalSense ;
+    skos:definition "物の形。"@ja ;
+    kg:japaneseEquivalent "形容"@ja ;
+    kg:englishEquivalent "shape; figure; form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86374-2> a ontolex:LexicalSense ;
+    skos:definition "人の顔つきや姿。"@ja ;
+    kg:japaneseEquivalent "形容"@ja ;
+    kg:englishEquivalent "appearance; looks"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86374-3> a ontolex:LexicalSense ;
+    skos:definition "言葉や文書、動作などで人や物の形を表現すること。"@ja ;
+    kg:japaneseEquivalent "形容"@ja ;
+    kg:englishEquivalent "description; depiction; portrayal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85709> a ontolex:Word ;
+    rdfs:label "형국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85709> ;
+    kg:japaneseForm "形局"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85709> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85709-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85709> a ontolex:Form ;
+    ontolex:writtenRep "형국"@ko, "形局"@ko-Hani ;
+    ontolex:phoneticRep "형국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85709-1> a ontolex:LexicalSense ;
+    skos:definition "物事が変わってゆく様子や状況。"@ja ;
+    kg:japaneseEquivalent "形勢"@ja, "情勢"@ja ;
+    kg:englishEquivalent "situation; state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85842> a ontolex:Word ;
+    rdfs:label "형색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85842> ;
+    kg:japaneseForm "形色"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85842> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85842-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s85842-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85842> a ontolex:Form ;
+    ontolex:writtenRep "형색"@ko, "形色"@ko-Hani ;
+    ontolex:phoneticRep "형색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85842-1> a ontolex:LexicalSense ;
+    skos:definition "人の外見や身なり。"@ja ;
+    kg:japaneseEquivalent "容貌"@ja ;
+    kg:englishEquivalent "appearance; attire; outfit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85842-2> a ontolex:LexicalSense ;
+    skos:definition "顔色や表情。"@ja ;
+    kg:japaneseEquivalent "顔つき"@ja ;
+    kg:englishEquivalent "look on one's face; expression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86040> a ontolex:Word ;
+    rdfs:label "형언"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86040> ;
+    kg:japaneseForm "形言"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86040> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86040-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86040> a ontolex:Form ;
+    ontolex:writtenRep "형언"@ko, "形言"@ko-Hani ;
+    ontolex:phoneticRep "형언"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86040-1> a ontolex:LexicalSense ;
+    skos:definition "人や物の形、状態または人の感情などを言葉で表現すること。"@ja ;
+    kg:japaneseEquivalent "描写"@ja ;
+    kg:englishEquivalent "description; explanation; expression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86380> a ontolex:Word ;
+    rdfs:label "형질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86380> ;
+    kg:japaneseForm "形質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "けいしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86380> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E8%B3%AA> ;
+    kg:jmdictEntry "1820980" ;
+    ontolex:denotes wd:Q1211967 ;
+    kg:japaneseLexeme wd:L1403709 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86380-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s86380-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86380> a ontolex:Form ;
+    ontolex:writtenRep "형질"@ko, "形質"@ko-Hani ;
+    ontolex:phoneticRep "형질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86380-1> a ontolex:LexicalSense ;
+    skos:definition "物事の形や性質。"@ja ;
+    kg:japaneseEquivalent "形質"@ja ;
+    kg:englishEquivalent "characteristic; attribute; property"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86380-2> a ontolex:LexicalSense ;
+    skos:definition "動物と植物が本来持っている形や大きさ、性質といった特徴。"@ja ;
+    kg:japaneseEquivalent "形質"@ja ;
+    kg:englishEquivalent "trait; character"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86375> a ontolex:Word ;
+    rdfs:label "형용사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86375> ;
+    kg:japaneseForm "形容詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "けいようし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86375> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%AE%B9%E8%A9%9E> ;
+    kg:jmdictEntry "1250430" ;
+    ontolex:denotes wd:Q34698 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577020> ;
+    kg:japaneseLexeme wd:L687881 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86375-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86375> a ontolex:Form ;
+    ontolex:writtenRep "형용사"@ko, "形容詞"@ko-Hani ;
+    ontolex:phoneticRep "형용사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86375-1> a ontolex:LexicalSense ;
+    skos:definition "人や事物の性質や状態をあらわす品詞。"@ja ;
+    kg:japaneseEquivalent "形容詞"@ja ;
+    kg:englishEquivalent "adjective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86025> a ontolex:Word ;
+    rdfs:label "형식화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86025> ;
+    kg:japaneseForm "形式化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "けいしきか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86025> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%BC%8F%E5%8C%96> ;
+    kg:jmdictEntry "2855873" ;
+    kg:japaneseLexeme wd:L1828520 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86025-1>, <https://realcdh.github.io/kanjigo-lod/k/5F62#s86025-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86025> a ontolex:Form ;
+    ontolex:writtenRep "형식화"@ko, "形式化"@ko-Hani ;
+    ontolex:phoneticRep "형시콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86025-1> a ontolex:LexicalSense ;
+    skos:definition "形式のなかったものを決まった形式で表すこと。"@ja ;
+    kg:japaneseEquivalent "形式化"@ja ;
+    kg:englishEquivalent "formalize; format"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86025-2> a ontolex:LexicalSense ;
+    skos:definition "決まった形式に当てはめること。"@ja ;
+    kg:japaneseEquivalent "形式化"@ja ;
+    kg:englishEquivalent "formalize; format"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86020> a ontolex:Word ;
+    rdfs:label "형식적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86020> ;
+    kg:japaneseForm "形式的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいしきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86020> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%BC%8F%E7%9A%84> ;
+    kg:jmdictEntry "1250320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86020-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86020> a ontolex:Form ;
+    ontolex:writtenRep "형식적"@ko, "形式的"@ko-Hani ;
+    ontolex:phoneticRep "형식쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86020-1> a ontolex:LexicalSense ;
+    skos:definition "表に現れる形だけを重視すること。"@ja ;
+    kg:japaneseEquivalent "形式的"@ja ;
+    kg:englishEquivalent "being formal; formality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86021> a ontolex:Word ;
+    rdfs:label "형식적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86021> ;
+    kg:japaneseForm "形式的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいしきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86021> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%BC%8F%E7%9A%84> ;
+    kg:jmdictEntry "1250320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86021-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86021> a ontolex:Form ;
+    ontolex:writtenRep "형식적"@ko, "形式的"@ko-Hani ;
+    ontolex:phoneticRep "형식쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86021-1> a ontolex:LexicalSense ;
+    skos:definition "表に現れる形だけを重視するさま。"@ja ;
+    kg:japaneseEquivalent "形式的"@ja ;
+    kg:englishEquivalent "formal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85910> a ontolex:Word ;
+    rdfs:label "형식미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85910> ;
+    kg:japaneseForm "形式美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "けいしきび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85910> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E5%BC%8F%E7%BE%8E> ;
+    kg:jmdictEntry "1820860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85910-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85910> a ontolex:Form ;
+    ontolex:writtenRep "형식미"@ko, "形式美"@ko-Hani ;
+    ontolex:phoneticRep "형싱미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85910-1> a ontolex:LexicalSense ;
+    skos:definition "芸術作品において表に現れる美しさ。"@ja ;
+    kg:japaneseEquivalent "形式美"@ja ;
+    kg:englishEquivalent "formal beauty; beauty of formality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86385> a ontolex:Word ;
+    rdfs:label "형태적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86385> ;
+    kg:japaneseForm "形態的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいたいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86385> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86385-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86385> a ontolex:Form ;
+    ontolex:writtenRep "형태적"@ko, "形態的"@ko-Hani ;
+    ontolex:phoneticRep "형태적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86385-1> a ontolex:LexicalSense ;
+    skos:definition "ある構造や全体を成している物事が一定に備えている形に関すること。"@ja ;
+    kg:japaneseEquivalent "形態的"@ja ;
+    kg:englishEquivalent "being physical; being morphological"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86384> a ontolex:Word ;
+    rdfs:label "형태적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86384> ;
+    kg:japaneseForm "形態的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいたいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86384> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86384-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86384> a ontolex:Form ;
+    ontolex:writtenRep "형태적"@ko, "形態的"@ko-Hani ;
+    ontolex:phoneticRep "형태적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86384-1> a ontolex:LexicalSense ;
+    skos:definition "ある構造や全体を成している物事が一定に備えている形に関するさま。"@ja ;
+    kg:japaneseEquivalent "形態的"@ja ;
+    kg:englishEquivalent "physical; morphological"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86383> a ontolex:Word ;
+    rdfs:label "형태소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86383> ;
+    kg:japaneseForm "形態素"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> ;
+    kg:japaneseReading "けいたいそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86383> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E6%85%8B%E7%B4%A0> ;
+    kg:jmdictEntry "1250400" ;
+    ontolex:denotes wd:Q43249 ;
+    kg:japaneseLexeme wd:L1828524 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86383-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86383> a ontolex:Form ;
+    ontolex:writtenRep "형태소"@ko, "形態素"@ko-Hani ;
+    ontolex:phoneticRep "형태소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86383-1> a ontolex:LexicalSense ;
+    skos:definition "意味を持つ最も小さい言葉の単位。"@ja ;
+    kg:japaneseEquivalent "形態素"@ja ;
+    kg:englishEquivalent "morpheme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85846> a ontolex:Word ;
+    rdfs:label "형성기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85846> ;
+    kg:japaneseForm "形成期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "けいせいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85846> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E6%88%90%E6%9C%9F> ;
+    kg:jmdictEntry "1933850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85846-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85846> a ontolex:Form ;
+    ontolex:writtenRep "형성기"@ko, "形成期"@ko-Hani ;
+    ontolex:phoneticRep "형성기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85846-1> a ontolex:LexicalSense ;
+    skos:definition "ある物の姿や形が作られる時期やその期間。"@ja ;
+    kg:japaneseEquivalent "形成期"@ja ;
+    kg:englishEquivalent "formative period"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w85838> a ontolex:Word ;
+    rdfs:label "형상화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f85838> ;
+    kg:japaneseForm "形象化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8C61#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "けいしょうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85838> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BD%A2%E8%B1%A1%E5%8C%96> ;
+    kg:jmdictEntry "1820940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s85838-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f85838> a ontolex:Form ;
+    ontolex:writtenRep "형상화"@ko, "形象化"@ko-Hani ;
+    ontolex:phoneticRep "형상화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s85838-1> a ontolex:LexicalSense ;
+    skos:definition "姿が定かではないものを具体的かつ明確な形で表現すること。"@ja ;
+    kg:japaneseEquivalent "形象化"@ja ;
+    kg:englishEquivalent "embodiment; figuration; representation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#w86394> a ontolex:Word ;
+    rdfs:label "형형색색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F62#f86394> ;
+    kg:japaneseForm "形形色色"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86394> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F62#s86394-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#f86394> a ontolex:Form ;
+    ontolex:writtenRep "형형색색"@ko, "形形色色"@ko-Hani ;
+    ontolex:phoneticRep "형형색쌕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F62#s86394-1> a ontolex:LexicalSense ;
+    skos:definition "形と色の種類がさまざまであるさま。"@ja ;
+    kg:japaneseEquivalent "色取り取り"@ja ;
+    kg:englishEquivalent "variety; diversity; many different colors"@en .

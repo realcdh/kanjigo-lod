@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7729.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7729#kanji> a kg:Kanji ;
+    rdfs:label "眩"@ja ;
+    skos:exactMatch wd:Q109755139 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7729#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7729#r1> a kg:SoundPair ;
+    kg:onyomi "ゲン"@ja-Kana ;
+    kg:hangul "현"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7729#w86901> a ontolex:Word ;
+    rdfs:label "현혹"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7729#f86901> ;
+    kg:japaneseForm "眩惑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7729#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60D1#kanji> ;
+    kg:japaneseReading "げんわく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86901> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%A9%E6%83%91> ;
+    kg:jmdictEntry "1569800" ;
+    kg:japaneseLexeme wd:L1262550 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7729#s86901-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7729#f86901> a ontolex:Form ;
+    ontolex:writtenRep "현혹"@ko, "眩惑"@ko-Hani ;
+    ontolex:phoneticRep "현ː혹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7729#s86901-1> a ontolex:LexicalSense ;
+    skos:definition "目がくらんで正しい判断ができなくなること。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "眩惑"@ja ;
+    kg:englishEquivalent "delusion; deceptiveness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7729#w87135> a ontolex:Word ;
+    rdfs:label "현기증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7729#f87135> ;
+    kg:japaneseForm "眩気症"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7729#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87135> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7729#s87135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7729#f87135> a ontolex:Form ;
+    ontolex:writtenRep "현기증"@ko, "眩氣症"@ko-Hani ;
+    ontolex:phoneticRep "현ː기쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7729#s87135-1> a ontolex:LexicalSense ;
+    skos:definition "目が回って気が遠くなる症状。"@ja ;
+    kg:japaneseEquivalent "目眩"@ja, "眩暈"@ja ;
+    kg:englishEquivalent "dizziness; vertigo; giddiness"@en .

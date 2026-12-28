@@ -1,0 +1,220 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80CE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80CE#kanji> a kg:Kanji ;
+    rdfs:label "胎"@ja ;
+    skos:exactMatch wd:Q55814841 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/80CE#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#r1> a kg:SoundPair ;
+    kg:onyomi "タイ"@ja-Kana ;
+    kg:hangul "태"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w80669> a ontolex:Word ;
+    rdfs:label "태중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f80669> ;
+    kg:japaneseForm "胎中"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80669> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s80669-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f80669> a ontolex:Form ;
+    ontolex:writtenRep "태중"@ko, "胎中"@ko-Hani ;
+    ontolex:phoneticRep "태중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80669-1> a ontolex:LexicalSense ;
+    skos:definition "母体の中に胎児がいる間。"@ja ;
+    kg:japaneseEquivalent "妊娠期間"@ja ;
+    kg:englishEquivalent "period of maternity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w49277> a ontolex:Word ;
+    rdfs:label "태아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f49277> ;
+    kg:japaneseForm "胎児"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji> ;
+    kg:japaneseReading "たいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49277> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%8E%E5%85%90> ;
+    kg:jmdictEntry "1410980" ;
+    ontolex:denotes wd:Q26513 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572598> ;
+    kg:japaneseLexeme wd:L1409482 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s49277-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f49277> a ontolex:Form ;
+    ontolex:writtenRep "태아"@ko, "胎兒"@ko-Hani ;
+    ontolex:phoneticRep "태아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s49277-1> a ontolex:LexicalSense ;
+    skos:definition "母体の中で育っている子。"@ja ;
+    kg:japaneseEquivalent "胎児"@ja ;
+    kg:englishEquivalent "fetus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w80013> a ontolex:Word ;
+    rdfs:label "태동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f80013> ;
+    kg:japaneseForm "胎動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "たいどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80013> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%8E%E5%8B%95> ;
+    kg:jmdictEntry "1411000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s80013-1>, <https://realcdh.github.io/kanjigo-lod/k/80CE#s80013-2> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f80013> a ontolex:Form ;
+    ontolex:writtenRep "태동"@ko, "胎動"@ko-Hani ;
+    ontolex:phoneticRep "태동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80013-1> a ontolex:LexicalSense ;
+    skos:definition "母胎内での胎児の動き。"@ja ;
+    kg:japaneseEquivalent "胎動"@ja ;
+    kg:englishEquivalent "fetal movement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80013-2> a ontolex:LexicalSense ;
+    skos:definition "新しい事が生じようとする機運が芽生えること。"@ja ;
+    kg:japaneseEquivalent "胎動"@ja, "兆し"@ja ;
+    kg:englishEquivalent "brewing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w80029> a ontolex:Word ;
+    rdfs:label "태몽"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f80029> ;
+    kg:japaneseForm "胎夢"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5922#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80029> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s80029-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f80029> a ontolex:Form ;
+    ontolex:writtenRep "태몽"@ko, "胎夢"@ko-Hani ;
+    ontolex:phoneticRep "태몽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80029-1> a ontolex:LexicalSense ;
+    skos:definition "妊娠の兆しを知らせる夢。"@ja ;
+    kg:englishEquivalent "dream of forthcoming conception"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w82779> a ontolex:Word ;
+    rdfs:label "태교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f82779> ;
+    kg:japaneseForm "胎教"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji> ;
+    kg:japaneseReading "たいきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82779> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%8E%E6%95%99> ;
+    kg:jmdictEntry "1410960" ;
+    ontolex:denotes wd:Q7674745 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572540> ;
+    kg:japaneseLexeme wd:L1234302 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s82779-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f82779> a ontolex:Form ;
+    ontolex:writtenRep "태교"@ko, "胎敎"@ko-Hani ;
+    ontolex:phoneticRep "태교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s82779-1> a ontolex:LexicalSense ;
+    skos:definition "妊娠した女性が胎児に良い影響を与えるために、心の安定に努めて言葉遣いに気をつけること。"@ja ;
+    kg:japaneseEquivalent "胎教"@ja ;
+    kg:englishEquivalent "prenatal education"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w80010> a ontolex:Word ;
+    rdfs:label "태기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f80010> ;
+    kg:japaneseForm "胎気"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80010> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s80010-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f80010> a ontolex:Form ;
+    ontolex:writtenRep "태기"@ko, "胎氣"@ko-Hani ;
+    ontolex:phoneticRep "태기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80010-1> a ontolex:LexicalSense ;
+    skos:definition "妊娠したと思われる感覚。"@ja ;
+    kg:japaneseEquivalent "妊娠兆候"@ja ;
+    kg:englishEquivalent "signs of pregnancy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w80085> a ontolex:Word ;
+    rdfs:label "태생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f80085> ;
+    kg:japaneseForm "胎生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "たいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80085> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%8E%E7%94%9F> ;
+    kg:jmdictEntry "1410990" ;
+    ontolex:denotes wd:Q120446 ;
+    kg:japaneseLexeme wd:L1409481 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s80085-1>, <https://realcdh.github.io/kanjigo-lod/k/80CE#s80085-2> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f80085> a ontolex:Form ;
+    ontolex:writtenRep "태생"@ko, "胎生"@ko-Hani ;
+    ontolex:phoneticRep "태생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80085-1> a ontolex:LexicalSense ;
+    skos:definition "ある地域に生まれること。"@ja ;
+    kg:japaneseEquivalent "生まれ"@ja, "出身"@ja, "出生"@ja ;
+    kg:englishEquivalent "origin; birth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80085-2> a ontolex:LexicalSense ;
+    skos:definition "母体の中で一定の期間のあいだ育った後、子として生まれること。"@ja ;
+    kg:japaneseEquivalent "胎生"@ja ;
+    kg:englishEquivalent "viviparity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w80031> a ontolex:Word ;
+    rdfs:label "태반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f80031> ;
+    kg:japaneseForm "胎盤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76E4#kanji> ;
+    kg:japaneseReading "たいばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80031> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%8E%E7%9B%A4> ;
+    kg:jmdictEntry "1411020" ;
+    ontolex:denotes wd:Q1212935 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572499> ;
+    kg:japaneseLexeme wd:L1409484 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s80031-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f80031> a ontolex:Form ;
+    ontolex:writtenRep "태반"@ko, "胎盤"@ko-Hani ;
+    ontolex:phoneticRep "태반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80031-1> a ontolex:LexicalSense ;
+    skos:definition "妊娠期間を通して胎児と母親の子宮をつなぐ器官。"@ja ;
+    kg:japaneseEquivalent "胎盤"@ja ;
+    kg:englishEquivalent "placenta"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#w80640> a ontolex:Word ;
+    rdfs:label "태엽"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80CE#f80640> ;
+    kg:japaneseForm "胎葉"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8449#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80640> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80CE#s80640-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#f80640> a ontolex:Form ;
+    ontolex:writtenRep "태엽"@ko, "胎葉"@ko-Hani ;
+    ontolex:phoneticRep "태엽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80CE#s80640-1> a ontolex:LexicalSense ;
+    skos:definition "薄く細長い鋼を渦巻状に巻いて、それが元に戻ろうとする力を利用して時計などを動かす装置。"@ja ;
+    kg:japaneseEquivalent "発条"@ja, "撥条"@ja ;
+    kg:englishEquivalent "spring"@en .

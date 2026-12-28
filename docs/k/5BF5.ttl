@@ -1,0 +1,73 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BF5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#kanji> a kg:Kanji ;
+    rdfs:label "寵"@ja ;
+    skos:exactMatch wd:Q109741379 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BF5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#r1> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "총"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#w80504> a ontolex:Word ;
+    rdfs:label "총아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BF5#f80504> ;
+    kg:japaneseForm "寵児"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji> ;
+    kg:japaneseReading "ちょうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80504> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%B5%E5%85%90> ;
+    kg:jmdictEntry "1699920" ;
+    kg:japaneseLexeme wd:L1263094 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BF5#s80504-1>, <https://realcdh.github.io/kanjigo-lod/k/5BF5#s80504-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#f80504> a ontolex:Form ;
+    ontolex:writtenRep "총아"@ko, "寵兒"@ko-Hani ;
+    ontolex:phoneticRep "총ː아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#s80504-1> a ontolex:LexicalSense ;
+    skos:definition "特別に愛されている人。"@ja ;
+    kg:japaneseEquivalent "寵児"@ja ;
+    kg:englishEquivalent "darling; favorite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#s80504-2> a ontolex:LexicalSense ;
+    skos:definition "時代のトレンドに便乗して出世した人。"@ja ;
+    kg:japaneseEquivalent "寵児"@ja, "流行児"@ja, "売れっ子"@ja, "人気者"@ja ;
+    kg:englishEquivalent "hero"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#w82479> a ontolex:Word ;
+    rdfs:label "총애"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BF5#f82479> ;
+    kg:japaneseForm "寵愛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611B#kanji> ;
+    kg:japaneseReading "ちょうあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82479> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%B5%E6%84%9B> ;
+    kg:jmdictEntry "1699940" ;
+    kg:japaneseLexeme wd:L1036204 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BF5#s82479-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#f82479> a ontolex:Form ;
+    ontolex:writtenRep "총애"@ko, "寵愛"@ko-Hani ;
+    ontolex:phoneticRep "총ː애"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BF5#s82479-1> a ontolex:LexicalSense ;
+    skos:definition "非常にかわいがって愛すること。"@ja ;
+    kg:japaneseEquivalent "寵愛"@ja, "贔屓"@ja ;
+    kg:englishEquivalent "favor; affection; love"@en .

@@ -1,0 +1,72 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9858.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9858#kanji> a kg:Kanji ;
+    rdfs:label "願"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879247 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140320000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9858#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9858#r1> a kg:SoundPair ;
+    kg:onyomi "ガン"@ja-Kana ;
+    kg:hangul "원"@ko ;
+    kg:wordCount 14 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9858#w26718> a ontolex:Word ;
+    rdfs:label "원서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9858#f26718> ;
+    kg:japaneseForm "願書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9858#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "がんしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26718> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A1%98%E6%9B%B8> ;
+    kg:jmdictEntry "1218050" ;
+    kg:japaneseLexeme wd:L1313095 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9858#s26718-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9858#f26718> a ontolex:Form ;
+    ontolex:writtenRep "원서"@ko, "願書"@ko-Hani ;
+    ontolex:phoneticRep "원ː서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9858#s26718-1> a ontolex:LexicalSense ;
+    skos:definition "会社や学校などに志願する内容を記した書類。"@ja ;
+    kg:japaneseEquivalent "願書"@ja ;
+    kg:englishEquivalent "application"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9858#w91853> a ontolex:Word ;
+    rdfs:label "원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9858#f91853> ;
+    kg:japaneseForm "願"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9858#kanji> ;
+    kg:japaneseReading "ねがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A1%98> ;
+    kg:jmdictEntry "1217900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9858#s91853-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9858#f91853> a ontolex:Form ;
+    ontolex:writtenRep "원"@ko, "願"@ko-Hani ;
+    ontolex:phoneticRep "원ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9858#s91853-1> a ontolex:LexicalSense ;
+    skos:definition "願うこと。"@ja ;
+    kg:japaneseEquivalent "願い"@ja ;
+    kg:englishEquivalent "wish; hope"@en .

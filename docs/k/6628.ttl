@@ -1,0 +1,77 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6628.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6628#kanji> a kg:Kanji ;
+    rdfs:label "昨"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879648 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140760000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6628#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6628#r1> a kg:SoundPair ;
+    kg:onyomi "サク"@ja-Kana ;
+    kg:hangul "작"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6628#w30184> a ontolex:Word ;
+    rdfs:label "작년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6628#f30184> ;
+    kg:japaneseForm "昨年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6628#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "さくねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30184> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A8%E5%B9%B4> ;
+    kg:jmdictEntry "1298230" ;
+    kg:koreanLexeme wd:L1328531 ;
+    kg:japaneseLexeme wd:L1371712 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6628#s30184-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6628#f30184> a ontolex:Form ;
+    ontolex:writtenRep "작년"@ko, "昨年"@ko-Hani ;
+    ontolex:phoneticRep "장년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6628#s30184-1> a ontolex:LexicalSense ;
+    skos:definition "今年のすぐ前の年。"@ja ;
+    kg:japaneseEquivalent "去年"@ja, "昨年"@ja ;
+    kg:englishEquivalent "last year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6628#w73706> a ontolex:Word ;
+    rdfs:label "작금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6628#f73706> ;
+    kg:japaneseForm "昨今"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6628#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji> ;
+    kg:japaneseReading "さっこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73706> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A8%E4%BB%8A> ;
+    kg:jmdictEntry "1298210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6628#s73706-1>, <https://realcdh.github.io/kanjigo-lod/k/6628#s73706-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6628#f73706> a ontolex:Form ;
+    ontolex:writtenRep "작금"@ko, "昨今"@ko-Hani ;
+    ontolex:phoneticRep "작끔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6628#s73706-1> a ontolex:LexicalSense ;
+    skos:definition "きのうきょう。"@ja ;
+    kg:japaneseEquivalent "昨今"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6628#s73706-2> a ontolex:LexicalSense ;
+    skos:definition "近い過去から現在までの時期。"@ja ;
+    kg:japaneseEquivalent "昨今"@ja ;
+    kg:englishEquivalent "these days; nowadays"@en .

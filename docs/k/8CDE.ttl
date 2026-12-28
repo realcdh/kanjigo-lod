@@ -1,0 +1,185 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CDE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji> a kg:Kanji ;
+    rdfs:label "賞"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54881673 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151040000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CDE#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "상"@ko ;
+    kg:wordCount 36 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#w62113> a ontolex:Word ;
+    rdfs:label "상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDE#f62113> ;
+    kg:japaneseForm "賞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji> ;
+    kg:japaneseReading "しょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62113> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9E> ;
+    kg:jmdictEntry "1351910" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575497> ;
+    kg:japaneseLexeme wd:L1832194 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDE#s62113-1>, <https://realcdh.github.io/kanjigo-lod/k/8CDE#s62113-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#f62113> a ontolex:Form ;
+    ontolex:writtenRep "상"@ko, "賞"@ko-Hani ;
+    ontolex:phoneticRep "상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s62113-1> a ontolex:LexicalSense ;
+    skos:definition "上手にできた事や優秀な成績を褒めて与える物。"@ja ;
+    kg:japaneseEquivalent "賞"@ja, "褒美"@ja ;
+    kg:englishEquivalent "prize; reward"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s62113-2> a ontolex:LexicalSense ;
+    skos:definition "「賞状」、「商品」などの意を表す語。"@ja ;
+    kg:japaneseEquivalent "賞"@ja ;
+    kg:englishEquivalent "award; prize"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#w63041> a ontolex:Word ;
+    rdfs:label "상품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDE#f63041> ;
+    kg:japaneseForm "賞品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "しょうひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63041> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9E%E5%93%81> ;
+    kg:jmdictEntry "1351960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDE#s63041-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#f63041> a ontolex:Form ;
+    ontolex:writtenRep "상품"@ko, "賞品"@ko-Hani ;
+    ontolex:phoneticRep "상품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s63041-1> a ontolex:LexicalSense ;
+    skos:definition "賞として与える品物。"@ja ;
+    kg:japaneseEquivalent "賞品"@ja ;
+    kg:englishEquivalent "prize; trophy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#w16448> a ontolex:Word ;
+    rdfs:label "상금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDE#f16448> ;
+    kg:japaneseForm "賞金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "しょうきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16448> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9E%E9%87%91> ;
+    kg:jmdictEntry "1351930" ;
+    kg:japaneseLexeme wd:L1832971 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDE#s16448-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#f16448> a ontolex:Form ;
+    ontolex:writtenRep "상금"@ko, "賞金"@ko-Hani ;
+    ontolex:phoneticRep "상금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s16448-1> a ontolex:LexicalSense ;
+    skos:definition "業績を上げたり優勝したりすることに対し、賞として与えられる金。"@ja ;
+    kg:japaneseEquivalent "賞金"@ja ;
+    kg:englishEquivalent "prize; reward"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#w63036> a ontolex:Word ;
+    rdfs:label "상패"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDE#f63036> ;
+    kg:japaneseForm "賞牌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/724C#kanji> ;
+    kg:japaneseReading "しょうはい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63036> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9E%E7%89%8C> ;
+    kg:jmdictEntry "1784270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDE#s63036-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#f63036> a ontolex:Form ;
+    ontolex:writtenRep "상패"@ko, "賞牌"@ko-Hani ;
+    ontolex:phoneticRep "상패"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s63036-1> a ontolex:LexicalSense ;
+    skos:definition "賞として与えるために一定の形の木板や鉄板などに字や絵を彫ったもの。"@ja ;
+    kg:japaneseEquivalent "賞牌"@ja ;
+    kg:englishEquivalent "plaque"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#w62813> a ontolex:Word ;
+    rdfs:label "상장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDE#f62813> ;
+    kg:japaneseForm "賞状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "しょうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62813> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9E%E7%8A%B6> ;
+    kg:jmdictEntry "1351940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDE#s62813-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#f62813> a ontolex:Form ;
+    ontolex:writtenRep "상장"@ko, "賞狀"@ko-Hani ;
+    ontolex:phoneticRep "상짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s62813-1> a ontolex:LexicalSense ;
+    skos:definition "優れた行動や成績について褒め称える内容を記入した公式的な文書。"@ja ;
+    kg:japaneseEquivalent "賞状"@ja ;
+    kg:englishEquivalent "certificate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#w61716> a ontolex:Word ;
+    rdfs:label "상벌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDE#f61716> ;
+    kg:japaneseForm "賞罰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F70#kanji> ;
+    kg:japaneseReading "しょうばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61716> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9E%E7%BD%B0> ;
+    kg:jmdictEntry "1351950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDE#s61716-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#f61716> a ontolex:Form ;
+    ontolex:writtenRep "상벌"@ko, "賞罰"@ko-Hani ;
+    ontolex:phoneticRep "상벌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s61716-1> a ontolex:LexicalSense ;
+    skos:definition "賞と罰。"@ja ;
+    kg:japaneseEquivalent "賞罰"@ja ;
+    kg:englishEquivalent "reward and punishment; prizes and penalties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#w62721> a ontolex:Word ;
+    rdfs:label "상여금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDE#f62721> ;
+    kg:japaneseForm "賞与金"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "しょうよきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62721> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9E%E4%B8%8E%E9%87%91> ;
+    kg:jmdictEntry "2621460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDE#s62721-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#f62721> a ontolex:Form ;
+    ontolex:writtenRep "상여금"@ko, "賞與金"@ko-Hani ;
+    ontolex:phoneticRep "상여금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDE#s62721-1> a ontolex:LexicalSense ;
+    skos:definition "定期的な給料の他に、業績や貢献度によって褒賞として受け取る追加給料。"@ja ;
+    kg:japaneseEquivalent "賞与"@ja, "ボーナス"@ja ;
+    kg:englishEquivalent "bonus"@en .

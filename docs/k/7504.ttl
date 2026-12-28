@@ -1,0 +1,37 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7504.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7504#kanji> a kg:Kanji ;
+    rdfs:label "甄"@ja ;
+    skos:exactMatch wd:Q109754548 .
+<https://realcdh.github.io/kanjigo-lod/k/7504#w67892> a ontolex:Word ;
+    rdfs:label "견훤"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7504#f67892> ;
+    kg:japaneseForm "甄萱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7504#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8431#kanji> ;
+    kg:japaneseReading "きょんふぉん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67892> ;
+    ontolex:denotes wd:Q150132 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7504#s67892-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7504#f67892> a ontolex:Form ;
+    ontolex:writtenRep "견훤"@ko, "甄萱"@ko-Hani ;
+    ontolex:phoneticRep "견훤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7504#s67892-1> a ontolex:LexicalSense ;
+    skos:definition "後百済(フべクチェ)を建てた王(867～936)。892年に後百済(フべクチェ)を建てたが、936年に高麗(コリョ)の王建(ワン・ゴン)に滅ぼされた。"@ja ;
+    kg:japaneseEquivalent "甄萱"@ja ;
+    kg:englishEquivalent "Gyeonhwon"@en .

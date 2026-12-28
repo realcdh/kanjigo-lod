@@ -1,0 +1,206 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CBF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji> a kg:Kanji ;
+    rdfs:label "貿"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901671 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151800000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CBF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#r1> a kg:SoundPair ;
+    kg:onyomi "ボウ"@ja-Kana ;
+    kg:hangul "무"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w64740> a ontolex:Word ;
+    rdfs:label "무역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f64740> ;
+    kg:japaneseForm "貿易"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji> ;
+    kg:japaneseReading "ぼうえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%BF%E6%98%93> ;
+    kg:jmdictEntry "1520120" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560806> ;
+    kg:japaneseLexeme wd:L1256800 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s64740-1>, <https://realcdh.github.io/kanjigo-lod/k/8CBF#s64740-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f64740> a ontolex:Form ;
+    ontolex:writtenRep "무역"@ko, "貿易"@ko-Hani ;
+    ontolex:phoneticRep "무ː역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s64740-1> a ontolex:LexicalSense ;
+    skos:definition "地方と地方の間で互いに品物を売買すること。"@ja ;
+    kg:japaneseEquivalent "貿易"@ja ;
+    kg:englishEquivalent "trade; commerce"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s64740-2> a ontolex:LexicalSense ;
+    skos:definition "国と国の間で互いに品物を売買すること。"@ja ;
+    kg:japaneseEquivalent "貿易"@ja ;
+    kg:englishEquivalent "trade; commerce"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w55002> a ontolex:Word ;
+    rdfs:label "무역품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f55002> ;
+    kg:japaneseForm "貿易品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "ぼうえきひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55002> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%BF%E6%98%93%E5%93%81> ;
+    kg:jmdictEntry "1520170" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560809> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s55002-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f55002> a ontolex:Form ;
+    ontolex:writtenRep "무역품"@ko, "貿易品"@ko-Hani ;
+    ontolex:phoneticRep "무ː역품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s55002-1> a ontolex:LexicalSense ;
+    skos:definition "国家と国家との間で売買される商品。"@ja ;
+    kg:japaneseEquivalent "貿易品"@ja ;
+    kg:englishEquivalent "trade goods"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w54992> a ontolex:Word ;
+    rdfs:label "무역상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f54992> ;
+    kg:japaneseForm "貿易商"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji> ;
+    kg:japaneseReading "ぼうえきしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54992> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%BF%E6%98%93%E5%95%86> ;
+    kg:jmdictEntry "1836090" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560813> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s54992-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f54992> a ontolex:Form ;
+    ontolex:writtenRep "무역상"@ko, "貿易商"@ko-Hani ;
+    ontolex:phoneticRep "무ː역쌍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s54992-1> a ontolex:LexicalSense ;
+    skos:definition "他国と貿易を行う商売。また、その商売をする人。"@ja ;
+    kg:japaneseEquivalent "貿易商"@ja ;
+    kg:englishEquivalent "trader"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w54994> a ontolex:Word ;
+    rdfs:label "무역국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f54994> ;
+    kg:japaneseForm "貿易国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "ぼうえきこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54994> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s54994-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f54994> a ontolex:Form ;
+    ontolex:writtenRep "무역국"@ko, "貿易國"@ko-Hani ;
+    ontolex:phoneticRep "무ː역꾹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s54994-1> a ontolex:LexicalSense ;
+    skos:definition "他国と貿易業を行う国。"@ja ;
+    kg:japaneseEquivalent "貿易国"@ja ;
+    kg:englishEquivalent "trading partner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w54995> a ontolex:Word ;
+    rdfs:label "무역업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f54995> ;
+    kg:japaneseForm "貿易業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "ぼうえきぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54995> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%BF%E6%98%93%E6%A5%AD> ;
+    kg:jmdictEntry "1520140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s54995-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f54995> a ontolex:Form ;
+    ontolex:writtenRep "무역업"@ko, "貿易業"@ko-Hani ;
+    ontolex:phoneticRep "무ː여겁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s54995-1> a ontolex:LexicalSense ;
+    skos:definition "他国との貿易を専門とする職業。"@ja ;
+    kg:japaneseEquivalent "貿易業"@ja ;
+    kg:englishEquivalent "trade business"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w54998> a ontolex:Word ;
+    rdfs:label "무역항"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f54998> ;
+    kg:japaneseForm "貿易港"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E2F#kanji> ;
+    kg:japaneseReading "ぼうえきこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54998> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%BF%E6%98%93%E6%B8%AF> ;
+    kg:jmdictEntry "1520150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s54998-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f54998> a ontolex:Form ;
+    ontolex:writtenRep "무역항"@ko, "貿易港"@ko-Hani ;
+    ontolex:phoneticRep "무ː여캉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s54998-1> a ontolex:LexicalSense ;
+    skos:definition "他国の船が出入りして物を売買できるように許可された港。"@ja ;
+    kg:japaneseEquivalent "貿易港"@ja ;
+    kg:englishEquivalent "trade port"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w54993> a ontolex:MultiwordExpression ;
+    rdfs:label "무역 수지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f54993> ;
+    kg:japaneseForm "貿易収支"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/652F#kanji> ;
+    kg:japaneseReading "ぼうえきしゅうし"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54993> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%BF%E6%98%93%E5%8F%8E%E6%94%AF> ;
+    kg:jmdictEntry "1520160" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560814> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s54993-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f54993> a ontolex:Form ;
+    ontolex:writtenRep "무역 수지"@ko, "貿易收支"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s54993-1> a ontolex:LexicalSense ;
+    skos:definition "一定の期間における他国との商品取引に伴う収入と支出をすべて計算した収支。"@ja ;
+    kg:japaneseEquivalent "貿易収支"@ja ;
+    kg:englishEquivalent "trade balance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#w54996> a ontolex:Word ;
+    rdfs:label "무역업자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CBF#f54996> ;
+    kg:japaneseForm "貿易業者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ぼうえきぎょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54996> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CBF#s54996-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#f54996> a ontolex:Form ;
+    ontolex:writtenRep "무역업자"@ko, "貿易業者"@ko-Hani ;
+    ontolex:phoneticRep "무ː여겁짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CBF#s54996-1> a ontolex:LexicalSense ;
+    skos:definition "他国との貿易を職業とする人。"@ja ;
+    kg:japaneseEquivalent "貿易業者"@ja ;
+    kg:englishEquivalent "trader"@en .

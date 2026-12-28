@@ -1,0 +1,95 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5782.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5782#kanji> a kg:Kanji ;
+    rdfs:label "垂"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911954 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160960000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5782#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5782#r1> a kg:SoundPair ;
+    kg:onyomi "スイ"@ja-Kana ;
+    kg:hangul "수"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5782#w65484> a ontolex:Word ;
+    rdfs:label "수직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5782#f65484> ;
+    kg:japaneseForm "垂直"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5782#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F4#kanji> ;
+    kg:japaneseReading "すいちょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65484> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9E%82%E7%9B%B4> ;
+    kg:jmdictEntry "1370980" ;
+    ontolex:denotes wd:Q205034 ;
+    kg:japaneseLexeme wd:L1827233 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5782#s65484-1>, <https://realcdh.github.io/kanjigo-lod/k/5782#s65484-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5782#f65484> a ontolex:Form ;
+    ontolex:writtenRep "수직"@ko, "垂直"@ko-Hani ;
+    ontolex:phoneticRep "수직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5782#s65484-1> a ontolex:LexicalSense ;
+    skos:definition "まっすぐに垂れ下がったり、落ちる状態。"@ja ;
+    kg:japaneseEquivalent "垂直"@ja ;
+    kg:englishEquivalent "being vertical; being straight; being upright"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5782#s65484-2> a ontolex:LexicalSense ;
+    skos:definition "直線や平面がそれぞれ互いに90度で交わる状態。"@ja ;
+    kg:japaneseEquivalent "垂直"@ja ;
+    kg:englishEquivalent "being vertical; being perpendicular"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5782#w600653> a ontolex:Word ;
+    rdfs:label "수직적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5782#f600653> ;
+    kg:japaneseForm "垂直的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5782#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "すいちょくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600653> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5782#s600653-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5782#f600653> a ontolex:Form ;
+    ontolex:writtenRep "수직적"@ko, "垂直的"@ko-Hani ;
+    ontolex:phoneticRep "수직쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5782#s600653-1> a ontolex:LexicalSense ;
+    skos:definition "同等の関係ではなく、上下に関係が分かれること。"@ja ;
+    kg:japaneseEquivalent "垂直的"@ja ;
+    kg:englishEquivalent "being vertical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5782#w600654> a ontolex:Word ;
+    rdfs:label "수직적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5782#f600654> ;
+    kg:japaneseForm "垂直的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5782#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "すいちょくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600654> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5782#s600654-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5782#f600654> a ontolex:Form ;
+    ontolex:writtenRep "수직적"@ko, "垂直的"@ko-Hani ;
+    ontolex:phoneticRep "수직쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5782#s600654-1> a ontolex:LexicalSense ;
+    skos:definition "同等の関係ではなく、上下に関係が分かれるさま。"@ja ;
+    kg:japaneseEquivalent "垂直的"@ja ;
+    kg:englishEquivalent "vertical"@en .

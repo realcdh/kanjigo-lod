@@ -1,0 +1,137 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CF0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#kanji> a kg:Kanji ;
+    rdfs:label "泰"@ja ;
+    skos:exactMatch wd:Q55765872 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6CF0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#r1> a kg:SoundPair ;
+    kg:onyomi "タイ"@ja-Kana ;
+    kg:hangul "태"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#w80084> a ontolex:Word ;
+    rdfs:label "태산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CF0#f80084> ;
+    kg:japaneseForm "泰山"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CF0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji> ;
+    kg:japaneseReading "たいざん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80084> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B3%B0%E5%B1%B1> ;
+    kg:jmdictEntry "1785260" ;
+    ontolex:denotes wd:Q216059 ;
+    kg:japaneseLexeme wd:L1409487 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CF0#s80084-1>, <https://realcdh.github.io/kanjigo-lod/k/6CF0#s80084-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#f80084> a ontolex:Form ;
+    ontolex:writtenRep "태산"@ko, "泰山"@ko-Hani ;
+    ontolex:phoneticRep "태산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#s80084-1> a ontolex:LexicalSense ;
+    skos:definition "高くて大きい山。"@ja ;
+    kg:japaneseEquivalent "泰山"@ja, "大山"@ja ;
+    kg:englishEquivalent "huge mountain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#s80084-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）大きくて多いこと。"@ja ;
+    kg:japaneseEquivalent "泰山"@ja, "大山"@ja, "山ほど"@ja ;
+    kg:englishEquivalent "abundance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#w80017> a ontolex:Word ;
+    rdfs:label "태두"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CF0#f80017> ;
+    kg:japaneseForm "泰斗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CF0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6597#kanji> ;
+    kg:japaneseReading "たいと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80017> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B3%B0%E6%96%97> ;
+    kg:jmdictEntry "1787250" ;
+    kg:japaneseLexeme wd:L1409489 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CF0#s80017-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#f80017> a ontolex:Form ;
+    ontolex:writtenRep "태두"@ko, "泰斗"@ko-Hani ;
+    ontolex:phoneticRep "태두"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#s80017-1> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある分野で、最も権威のある人。"@ja ;
+    kg:japaneseEquivalent "泰斗"@ja, "泰山北斗"@ja, "権威者"@ja ;
+    kg:englishEquivalent "great authority; luminary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#w80589> a ontolex:Word ;
+    rdfs:label "태연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CF0#f80589> ;
+    kg:japaneseForm "泰然"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CF0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7136#kanji> ;
+    kg:japaneseReading "たいぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80589> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B3%B0%E7%84%B6> ;
+    kg:jmdictEntry "1410890" ;
+    kg:japaneseLexeme wd:L1409494 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CF0#s80589-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#f80589> a ontolex:Form ;
+    ontolex:writtenRep "태연"@ko, "泰然"@ko-Hani ;
+    ontolex:phoneticRep "태연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#s80589-1> a ontolex:LexicalSense ;
+    skos:definition "躊躇うか恐れるべき状況においても態度が落ち着いていて顔色も変わらないこと。"@ja ;
+    kg:japaneseEquivalent "泰然"@ja ;
+    kg:englishEquivalent "calmness; composure; self-possession"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#w80610> a ontolex:Word ;
+    rdfs:label "태연자약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CF0#f80610> ;
+    kg:japaneseForm "泰然自若"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CF0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7136#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82E5#kanji> ;
+    kg:japaneseReading "たいぜんじじゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80610> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B3%B0%E7%84%B6%E8%87%AA%E8%8B%A5> ;
+    kg:jmdictEntry "1410900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CF0#s80610-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#f80610> a ontolex:Form ;
+    ontolex:writtenRep "태연자약"@ko, "泰然自若"@ko-Hani ;
+    ontolex:phoneticRep "태연자약"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#s80610-1> a ontolex:LexicalSense ;
+    skos:definition "心にどんな刺激を受けても動揺せず、態度が落ち着いていること。"@ja ;
+    kg:japaneseEquivalent "泰然自若"@ja ;
+    kg:englishEquivalent "imperturbability; composure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#w69740> a ontolex:Word ;
+    rdfs:label "태국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CF0#f69740> ;
+    kg:japaneseForm "泰国"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CF0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "たいこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B3%B0%E5%9B%BD> ;
+    kg:jmdictEntry "1076150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CF0#s69740-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#f69740> a ontolex:Form ;
+    ontolex:writtenRep "태국"@ko, "泰國"@ko-Hani ;
+    ontolex:phoneticRep "태국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CF0#s69740-1> a ontolex:LexicalSense ;
+    skos:definition "東南アジアのインドシナ半島に位置する国家。「泰國」は、「タイ」を漢字音で読んだ名称である。"@ja ;
+    kg:japaneseEquivalent "タイ"@ja ;
+    kg:englishEquivalent "Thailand"@en .

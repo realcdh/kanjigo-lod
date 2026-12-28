@@ -1,0 +1,124 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7E01.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7E01#kanji> a kg:Kanji ;
+    rdfs:label "縁"@ja ;
+    kg:koreanForm "緣"@ko-Hani ;
+    skos:exactMatch wd:Q55851783 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7E01#r1>, <https://realcdh.github.io/kanjigo-lod/k/7E01#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#r1> a kg:SoundPair ;
+    kg:onyomi "エン"@ja-Kana ;
+    kg:hangul "연"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#r2> a kg:SoundPair ;
+    kg:onyomi "ネン"@ja-Kana ;
+    kg:hangul "연"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#w20721> a ontolex:Word ;
+    rdfs:label "연분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7E01#f20721> ;
+    kg:japaneseForm "縁分"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7E01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20721> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7E01#s20721-1>, <https://realcdh.github.io/kanjigo-lod/k/7E01#s20721-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#f20721> a ontolex:Form ;
+    ontolex:writtenRep "연분"@ko, "緣分"@ko-Hani ;
+    ontolex:phoneticRep "연분"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#s20721-1> a ontolex:LexicalSense ;
+    skos:definition "関係を作るようになる因縁。"@ja ;
+    kg:japaneseEquivalent "縁"@ja ;
+    kg:englishEquivalent "tie; connection; relationship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#s20721-2> a ontolex:LexicalSense ;
+    skos:definition "夫婦になる因縁。"@ja ;
+    kg:japaneseEquivalent "縁"@ja ;
+    kg:englishEquivalent "knot; bond"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#w92037> a ontolex:Word ;
+    rdfs:label "연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7E01#f92037> ;
+    kg:japaneseForm "縁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7E01#kanji> ;
+    kg:japaneseReading "えん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92037> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B8%81> ;
+    kg:jmdictEntry "1177490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7E01#s92037-1>, <https://realcdh.github.io/kanjigo-lod/k/7E01#s92037-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#f92037> a ontolex:Form ;
+    ontolex:writtenRep "연"@ko, "緣"@ko-Hani ;
+    ontolex:phoneticRep "연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#s92037-1> a ontolex:LexicalSense ;
+    skos:definition "関係を作るようになる因縁。"@ja ;
+    kg:japaneseEquivalent "縁"@ja ;
+    kg:englishEquivalent "tie; connection; relationship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#s92037-2> a ontolex:LexicalSense ;
+    skos:definition "夫婦になる因縁。"@ja ;
+    kg:japaneseEquivalent "縁"@ja ;
+    kg:englishEquivalent "knot; bond"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#w92038> a ontolex:Word ;
+    rdfs:label "연고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7E01#f92038> ;
+    kg:japaneseForm "縁故"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7E01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6545#kanji> ;
+    kg:japaneseReading "えんこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92038> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B8%81%E6%95%85> ;
+    kg:jmdictEntry "1177560" ;
+    kg:japaneseLexeme wd:L1327967 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7E01#s92038-1>, <https://realcdh.github.io/kanjigo-lod/k/7E01#s92038-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#f92038> a ontolex:Form ;
+    ontolex:writtenRep "연고"@ko, "緣故"@ko-Hani ;
+    ontolex:phoneticRep "연고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#s92038-1> a ontolex:LexicalSense ;
+    skos:definition "事の理由。"@ja ;
+    kg:japaneseEquivalent "訳"@ja, "事情"@ja ;
+    kg:englishEquivalent "cause; reason"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#s92038-2> a ontolex:LexicalSense ;
+    skos:definition "血統、情、法律などによるつながり。"@ja ;
+    kg:japaneseEquivalent "縁故"@ja ;
+    kg:englishEquivalent "connection; pull"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#w23551> a ontolex:Word ;
+    rdfs:label "연고지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7E01#f23551> ;
+    kg:japaneseForm "縁故地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7E01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6545#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "えんこち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23551> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7E01#s23551-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#f23551> a ontolex:Form ;
+    ontolex:writtenRep "연고지"@ko, "緣故地"@ko-Hani ;
+    ontolex:phoneticRep "연고지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7E01#s23551-1> a ontolex:LexicalSense ;
+    skos:definition "生まれた地域、または住んでいたり活動したりして特別な関わりがある地域。"@ja ;
+    kg:japaneseEquivalent "縁故地"@ja, "ホームタウン"@ja ;
+    kg:englishEquivalent "area related to someone"@en .

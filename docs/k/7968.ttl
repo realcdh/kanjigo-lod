@@ -1,0 +1,79 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7968.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7968#kanji> a kg:Kanji ;
+    rdfs:label "票"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884304 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141610000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7968#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7968#r1> a kg:SoundPair ;
+    kg:onyomi "ヒョウ"@ja-Kana ;
+    kg:hangul "표"@ko ;
+    kg:wordCount 27 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7968#w71353> a ontolex:Word ;
+    rdfs:label "표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7968#f71353> ;
+    kg:japaneseForm "票"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    kg:japaneseReading "ひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71353> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A5%A8> ;
+    kg:jmdictEntry "1489320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7968#s71353-1>, <https://realcdh.github.io/kanjigo-lod/k/7968#s71353-2>, <https://realcdh.github.io/kanjigo-lod/k/7968#s71353-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7968#f71353> a ontolex:Form ;
+    ontolex:writtenRep "표"@ko, "票"@ko-Hani ;
+    ontolex:phoneticRep "표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7968#s71353-1> a ontolex:LexicalSense ;
+    skos:definition "権利があることを証明する紙片。"@ja ;
+    kg:japaneseEquivalent "切符"@ja, "券"@ja, "チケット"@ja ;
+    kg:englishEquivalent "ticket"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7968#s71353-2> a ontolex:LexicalSense ;
+    skos:definition "選挙で有権者が自分の意思を表示する紙片。"@ja ;
+    kg:japaneseEquivalent "票"@ja ;
+    kg:englishEquivalent "ballot; vote"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7968#s71353-3> a ontolex:LexicalSense ;
+    skos:definition "選挙で有権者が投票した紙片を数える単位。"@ja ;
+    kg:japaneseEquivalent "票"@ja ;
+    kg:englishEquivalent "vote"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7968#w87555> a ontolex:Word ;
+    rdfs:label "표결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7968#f87555> ;
+    kg:japaneseForm "票決"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C7A#kanji> ;
+    kg:japaneseReading "ひょうけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87555> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A5%A8%E6%B1%BA> ;
+    kg:jmdictEntry "1489330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7968#s87555-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7968#f87555> a ontolex:Form ;
+    ontolex:writtenRep "표결"@ko, "票決"@ko-Hani ;
+    ontolex:phoneticRep "표결"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7968#s87555-1> a ontolex:LexicalSense ;
+    skos:definition "投票によって決定すること。"@ja ;
+    kg:japaneseEquivalent "票決"@ja ;
+    kg:englishEquivalent "voting"@en .

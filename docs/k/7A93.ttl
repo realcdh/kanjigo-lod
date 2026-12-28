@@ -1,0 +1,141 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A93.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A93#kanji> a kg:Kanji ;
+    rdfs:label "窓"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911982 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161110000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7A93#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "창"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#w71809> a ontolex:Word ;
+    rdfs:label "창문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A93#f71809> ;
+    kg:japaneseForm "窓門"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A93#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9580#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71809> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A93#s71809-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#f71809> a ontolex:Form ;
+    ontolex:writtenRep "창문"@ko, "窓門"@ko-Hani ;
+    ontolex:phoneticRep "창문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s71809-1> a ontolex:LexicalSense ;
+    skos:definition "空気や太陽光が入ってこられるように壁や屋根に作っておいた門。"@ja ;
+    kg:japaneseEquivalent "窓"@ja ;
+    kg:englishEquivalent "window"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#w24885> a ontolex:Word ;
+    rdfs:label "창"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A93#f24885> ;
+    kg:japaneseForm "窓"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A93#kanji> ;
+    kg:japaneseReading "まど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24885> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AA%93> ;
+    kg:jmdictEntry "1401400" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567377> ;
+    kg:japaneseLexeme wd:L312233 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A93#s24885-1>, <https://realcdh.github.io/kanjigo-lod/k/7A93#s24885-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#f24885> a ontolex:Form ;
+    ontolex:writtenRep "창"@ko, "窓"@ko-Hani ;
+    ontolex:phoneticRep "창"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s24885-1> a ontolex:LexicalSense ;
+    skos:definition "空気や太陽光が入ってこられるように壁や屋根に作っておいた門。"@ja ;
+    kg:japaneseEquivalent "窓"@ja ;
+    kg:englishEquivalent "window"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s24885-2> a ontolex:LexicalSense ;
+    skos:definition "パソコンの画面で、独立した作業環境を示す四角形の表示領域。"@ja ;
+    kg:japaneseEquivalent "窓"@ja, "ウィンドウ"@ja ;
+    kg:englishEquivalent "window"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#w24898> a ontolex:Word ;
+    rdfs:label "창구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A93#f24898> ;
+    kg:japaneseForm "窓口"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A93#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji> ;
+    kg:japaneseReading "まどぐち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24898> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AA%93%E5%8F%A3> ;
+    kg:jmdictEntry "1401420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A93#s24898-1>, <https://realcdh.github.io/kanjigo-lod/k/7A93#s24898-2>, <https://realcdh.github.io/kanjigo-lod/k/7A93#s24898-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#f24898> a ontolex:Form ;
+    ontolex:writtenRep "창구"@ko, "窓口"@ko-Hani ;
+    ontolex:phoneticRep "창구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s24898-1> a ontolex:LexicalSense ;
+    skos:definition "内部と外部との意思疎通のために壁に窓を作ったり穴を開けておいた所。"@ja ;
+    kg:japaneseEquivalent "窓"@ja, "窓口"@ja ;
+    kg:englishEquivalent "window"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s24898-2> a ontolex:LexicalSense ;
+    skos:definition "事務所や営業所などで、外部の人と文書・金銭・物品などの受け渡しや接触ができるようにした場所や部署。"@ja ;
+    kg:japaneseEquivalent "窓口"@ja ;
+    kg:englishEquivalent "counter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s24898-3> a ontolex:LexicalSense ;
+    skos:definition "外部との交渉や折衝を担当する経路。"@ja ;
+    kg:japaneseEquivalent "窓口"@ja ;
+    kg:englishEquivalent "channel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#w83938> a ontolex:Word ;
+    rdfs:label "창호지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A93#f83938> ;
+    kg:japaneseForm "窓戸紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A93#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6238#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83938> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A93#s83938-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#f83938> a ontolex:Form ;
+    ontolex:writtenRep "창호지"@ko, "窓戶紙"@ko-Hani ;
+    ontolex:phoneticRep "창호지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s83938-1> a ontolex:LexicalSense ;
+    skos:definition "韓紙の一。主に障子を張るのに用いる紙。"@ja ;
+    kg:japaneseEquivalent "障子紙"@ja ;
+    kg:englishEquivalent "changhoji"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#w82795> a ontolex:Word ;
+    rdfs:label "창유리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A93#f82795> ;
+    kg:japaneseForm "窓琉璃"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A93#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7409#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7483#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82795> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A93#s82795-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#f82795> a ontolex:Form ;
+    ontolex:writtenRep "창유리"@ko, "窓琉璃"@ko-Hani ;
+    ontolex:phoneticRep "창뉴리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A93#s82795-1> a ontolex:LexicalSense ;
+    skos:definition "窓にはめてあるガラス。"@ja ;
+    kg:japaneseEquivalent "窓ガラス"@ja ;
+    kg:englishEquivalent "windowpane"@en .

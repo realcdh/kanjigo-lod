@@ -1,0 +1,199 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96EA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96EA#kanji> a kg:Kanji ;
+    rdfs:label "雪"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q3595029 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120940000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/96EA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#r1> a kg:SoundPair ;
+    kg:onyomi "セツ"@ja-Kana ;
+    kg:hangul "설"@ko ;
+    kg:wordCount 14 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w63274> a ontolex:Word ;
+    rdfs:label "설원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f63274> ;
+    kg:japaneseForm "雪原"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/539F#kanji> ;
+    kg:japaneseReading "せつげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63274> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%AA%E5%8E%9F> ;
+    kg:jmdictEntry "1842470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s63274-1>, <https://realcdh.github.io/kanjigo-lod/k/96EA#s63274-2> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f63274> a ontolex:Form ;
+    ontolex:writtenRep "설원"@ko, "雪原"@ko-Hani ;
+    ontolex:phoneticRep "서뤈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s63274-1> a ontolex:LexicalSense ;
+    skos:definition "雪が降り積もっている所。"@ja ;
+    kg:japaneseEquivalent "雪原"@ja ;
+    kg:englishEquivalent "snowfield"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s63274-2> a ontolex:LexicalSense ;
+    skos:definition "降り積もった雪が溶けずにいつまでも残っている所。"@ja ;
+    kg:japaneseEquivalent "雪原"@ja, "雪田"@ja ;
+    kg:englishEquivalent "snowfield"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w63261> a ontolex:Word ;
+    rdfs:label "설산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f63261> ;
+    kg:japaneseForm "雪山"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji> ;
+    kg:japaneseReading "せつざん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63261> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%AA%E5%B1%B1> ;
+    kg:jmdictEntry "2853303" ;
+    ontolex:denotes wd:Q11250773 ;
+    kg:japaneseLexeme wd:L1549013 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s63261-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f63261> a ontolex:Form ;
+    ontolex:writtenRep "설산"@ko, "雪山"@ko-Hani ;
+    ontolex:phoneticRep "설싼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s63261-1> a ontolex:LexicalSense ;
+    skos:definition "雪の積もっている山。"@ja ;
+    kg:japaneseEquivalent "雪山"@ja, "雪嶺"@ja ;
+    kg:englishEquivalent "snowy mountain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w62248> a ontolex:Word ;
+    rdfs:label "설경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f62248> ;
+    kg:japaneseForm "雪景"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/666F#kanji> ;
+    kg:japaneseReading "せっけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62248> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%AA%E6%99%AF> ;
+    kg:jmdictEntry "1386550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s62248-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f62248> a ontolex:Form ;
+    ontolex:writtenRep "설경"@ko, "雪景"@ko-Hani ;
+    ontolex:phoneticRep "설경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s62248-1> a ontolex:LexicalSense ;
+    skos:definition "雪の降っている景色。また、雪が降り積もった風景。"@ja ;
+    kg:japaneseEquivalent "雪景色"@ja ;
+    kg:englishEquivalent "snowscape; snowy scene"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w63269> a ontolex:Word ;
+    rdfs:label "설욕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f63269> ;
+    kg:japaneseForm "雪辱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FB1#kanji> ;
+    kg:japaneseReading "せつじょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63269> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%AA%E8%BE%B1> ;
+    kg:jmdictEntry "1386640" ;
+    kg:japaneseLexeme wd:L1234258 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s63269-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f63269> a ontolex:Form ;
+    ontolex:writtenRep "설욕"@ko, "雪辱"@ko-Hani ;
+    ontolex:phoneticRep "서룍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s63269-1> a ontolex:LexicalSense ;
+    skos:definition "戦いや競技などで勝つことで、以前に相手に負けた恥をすすぐこと。"@ja ;
+    kg:japaneseEquivalent "雪辱"@ja ;
+    kg:englishEquivalent "avenge; revenge; getting even"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w63304> a ontolex:Word ;
+    rdfs:label "설한풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f63304> ;
+    kg:japaneseForm "雪寒風"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63304> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s63304-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f63304> a ontolex:Form ;
+    ontolex:writtenRep "설한풍"@ko, "雪寒風"@ko-Hani ;
+    ontolex:phoneticRep "설한풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s63304-1> a ontolex:LexicalSense ;
+    skos:definition "雪まじりの風で強くて冷たい冬風。"@ja ;
+    kg:japaneseEquivalent "雪風"@ja, "吹雪"@ja ;
+    kg:englishEquivalent "snowy wind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w63271> a ontolex:Word ;
+    rdfs:label "설욕전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f63271> ;
+    kg:japaneseForm "雪辱戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FB1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "せつじょくせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63271> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%AA%E8%BE%B1%E6%88%A6> ;
+    kg:jmdictEntry "1842480" ;
+    kg:japaneseLexeme wd:L1234257 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s63271-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f63271> a ontolex:Form ;
+    ontolex:writtenRep "설욕전"@ko, "雪辱戰"@ko-Hani ;
+    ontolex:phoneticRep "서룍쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s63271-1> a ontolex:LexicalSense ;
+    skos:definition "以前に相手に負けた恥をすすぐ目的で、勝つために出る戦いや競技。"@ja ;
+    kg:japaneseEquivalent "雪辱戦"@ja ;
+    kg:englishEquivalent "revenge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w63262> a ontolex:Word ;
+    rdfs:label "설상가상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f63262> ;
+    kg:japaneseForm "雪上加霜"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/971C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63262> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s63262-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f63262> a ontolex:Form ;
+    ontolex:writtenRep "설상가상"@ko, "雪上加霜"@ko-Hani ;
+    ontolex:phoneticRep "설쌍가상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s63262-1> a ontolex:LexicalSense ;
+    skos:definition "困ったことや不幸なことが相次いで起こること。"@ja ;
+    kg:japaneseEquivalent "泣き面に蜂"@ja, "弱り目に祟り目"@ja ;
+    kg:englishEquivalent "misfortune on top of misfortunes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#w68695> a ontolex:Word ;
+    rdfs:label "설악산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96EA#f68695> ;
+    kg:japaneseForm "雪岳山"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5CB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji> ;
+    kg:japaneseReading "そらくさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68695> ;
+    ontolex:denotes wd:Q482644 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96EA#s68695-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#f68695> a ontolex:Form ;
+    ontolex:writtenRep "설악산"@ko, "雪嶽山"@ko-Hani ;
+    ontolex:phoneticRep "서락싼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96EA#s68695-1> a ontolex:LexicalSense ;
+    skos:definition "江原道（カンウォンド）にある山。国立公園で景観が美しく、特に秋の紅葉がきれいなことで有名である。"@ja ;
+    kg:japaneseEquivalent "雪岳山"@ja ;
+    kg:englishEquivalent "Seoraksan Mountain"@en .

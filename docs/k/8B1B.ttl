@@ -1,0 +1,491 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B1B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji> a kg:Kanji ;
+    rdfs:label "講"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901325 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150650000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8B1B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "강"@ko ;
+    kg:wordCount 34 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w19179> a ontolex:Word ;
+    rdfs:label "강사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f19179> ;
+    kg:japaneseForm "講士"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19179> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s19179-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f19179> a ontolex:Form ;
+    ontolex:writtenRep "강사"@ko, "講士"@ko-Hani ;
+    ontolex:phoneticRep "강ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s19179-1> a ontolex:LexicalSense ;
+    skos:definition "講演会で講演をする人。"@ja ;
+    kg:japaneseEquivalent "講師"@ja ;
+    kg:englishEquivalent "lecturer; instructor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w16199> a ontolex:Word ;
+    rdfs:label "강사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f16199> ;
+    kg:japaneseForm "講師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "こうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16199> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E5%B8%AB> ;
+    kg:jmdictEntry "1282280" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01055662> ;
+    kg:japaneseLexeme wd:L1085401 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s16199-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f16199> a ontolex:Form ;
+    ontolex:writtenRep "강사"@ko, "講師"@ko-Hani ;
+    ontolex:phoneticRep "강ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s16199-1> a ontolex:LexicalSense ;
+    skos:definition "学校や塾などの授業で生徒・学生を教える人。"@ja ;
+    kg:japaneseEquivalent "講師"@ja ;
+    kg:englishEquivalent "instructor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w15697> a ontolex:Word ;
+    rdfs:label "강의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f15697> ;
+    kg:japaneseForm "講義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "こうぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15697> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E7%BE%A9> ;
+    kg:jmdictEntry "1282260" ;
+    ontolex:denotes wd:Q603773 ;
+    kg:japaneseLexeme wd:L1084016 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s15697-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f15697> a ontolex:Form ;
+    ontolex:writtenRep "강의"@ko, "講義"@ko-Hani ;
+    ontolex:phoneticRep "강ː의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s15697-1> a ontolex:LexicalSense ;
+    skos:definition "大学や学院、機関などで知識や技術などを体系的に教えること。"@ja ;
+    kg:japaneseEquivalent "講義"@ja ;
+    kg:englishEquivalent "lecture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w19630> a ontolex:Word ;
+    rdfs:label "강사진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f19630> ;
+    kg:japaneseForm "講師陣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9663#kanji> ;
+    kg:japaneseReading "こうしじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E5%B8%AB%E9%99%A3> ;
+    kg:jmdictEntry "2859237" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s19630-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f19630> a ontolex:Form ;
+    ontolex:writtenRep "강사진"@ko, "講師陣"@ko-Hani ;
+    ontolex:phoneticRep "강ː사진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s19630-1> a ontolex:LexicalSense ;
+    skos:definition "講義をする人たち。"@ja ;
+    kg:japaneseEquivalent "講師陣"@ja ;
+    kg:englishEquivalent "group of lecturers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20588> a ontolex:Word ;
+    rdfs:label "강연회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20588> ;
+    kg:japaneseForm "講演会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "こうえんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20588> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E6%BC%94%E4%BC%9A> ;
+    kg:jmdictEntry "1282250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20588-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20588> a ontolex:Form ;
+    ontolex:writtenRep "강연회"@ko, "講演會"@ko-Hani ;
+    ontolex:phoneticRep "강ː연회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20588-1> a ontolex:LexicalSense ;
+    skos:definition "講演をするための集会。"@ja ;
+    kg:japaneseEquivalent "講演会"@ja ;
+    kg:englishEquivalent "lecture meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20585> a ontolex:Word ;
+    rdfs:label "강연자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20585> ;
+    kg:japaneseForm "講演者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "こうえんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20585> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E6%BC%94%E8%80%85> ;
+    kg:jmdictEntry "1834230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20585-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20585> a ontolex:Form ;
+    ontolex:writtenRep "강연자"@ko, "講演者"@ko-Hani ;
+    ontolex:phoneticRep "강ː연자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20585-1> a ontolex:LexicalSense ;
+    skos:definition "講演をする人。"@ja ;
+    kg:japaneseEquivalent "講演者"@ja ;
+    kg:englishEquivalent "lecturer; speaker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w19622> a ontolex:Word ;
+    rdfs:label "강의실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f19622> ;
+    kg:japaneseForm "講義室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "こうぎしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19622> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E7%BE%A9%E5%AE%A4> ;
+    kg:jmdictEntry "2534710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s19622-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f19622> a ontolex:Form ;
+    ontolex:writtenRep "강의실"@ko, "講義室"@ko-Hani ;
+    ontolex:phoneticRep "강ː의실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s19622-1> a ontolex:LexicalSense ;
+    skos:definition "講義をするのに使用する教室。"@ja ;
+    kg:japaneseEquivalent "講義室"@ja ;
+    kg:englishEquivalent "classroom; lecture room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w21126> a ontolex:Word ;
+    rdfs:label "강의록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f21126> ;
+    kg:japaneseForm "講義録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "こうぎろく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21126> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E7%BE%A9%E9%8C%B2> ;
+    kg:jmdictEntry "1834220" ;
+    kg:japaneseLexeme wd:L1084039 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s21126-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f21126> a ontolex:Form ;
+    ontolex:writtenRep "강의록"@ko, "講義錄"@ko-Hani ;
+    ontolex:phoneticRep "강ː의록"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s21126-1> a ontolex:LexicalSense ;
+    skos:definition "講義の内容を書いておいた記録。"@ja ;
+    kg:japaneseEquivalent "講義録"@ja ;
+    kg:englishEquivalent "lecture notes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w85864> a ontolex:Word ;
+    rdfs:label "강당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f85864> ;
+    kg:japaneseForm "講堂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5802#kanji> ;
+    kg:japaneseReading "こうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85864> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E5%A0%82> ;
+    kg:jmdictEntry "1282340" ;
+    kg:japaneseLexeme wd:L1085585 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s85864-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f85864> a ontolex:Form ;
+    ontolex:writtenRep "강당"@ko, "講堂"@ko-Hani ;
+    ontolex:phoneticRep "강ː당"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s85864-1> a ontolex:LexicalSense ;
+    skos:definition "講演や講義、公演などを行う時に使う建物や大きな部屋。"@ja ;
+    kg:japaneseEquivalent "講堂"@ja ;
+    kg:englishEquivalent "lecture hall; auditorium"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w19645> a ontolex:Word ;
+    rdfs:label "강좌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f19645> ;
+    kg:japaneseForm "講座"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA7#kanji> ;
+    kg:japaneseReading "こうざ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19645> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E5%BA%A7> ;
+    kg:jmdictEntry "1282270" ;
+    kg:japaneseLexeme wd:L1085343 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s19645-1>, <https://realcdh.github.io/kanjigo-lod/k/8B1B#s19645-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f19645> a ontolex:Form ;
+    ontolex:writtenRep "강좌"@ko, "講座"@ko-Hani ;
+    ontolex:phoneticRep "강ː좌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s19645-1> a ontolex:LexicalSense ;
+    skos:definition "正規学校でないところで一定のテーマを決めて、一定期間の間に知識を伝える授業。"@ja ;
+    kg:japaneseEquivalent "講座"@ja ;
+    kg:englishEquivalent "lecture; course"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s19645-2> a ontolex:LexicalSense ;
+    skos:definition "大学で教授が引き受けて教える授業。"@ja ;
+    kg:japaneseEquivalent "講座"@ja ;
+    kg:englishEquivalent "lecture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20584> a ontolex:Word ;
+    rdfs:label "강연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20584> ;
+    kg:japaneseForm "講演"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji> ;
+    kg:japaneseReading "こうえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E6%BC%94> ;
+    kg:jmdictEntry "1282240" ;
+    kg:japaneseLexeme wd:L1083819 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20584> a ontolex:Form ;
+    ontolex:writtenRep "강연"@ko, "講演"@ko-Hani ;
+    ontolex:phoneticRep "강ː연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20584-1> a ontolex:LexicalSense ;
+    skos:definition "おおぜいの前で、特定の主題について講義の形式で話をすること。"@ja ;
+    kg:japaneseEquivalent "講演"@ja ;
+    kg:englishEquivalent "lecture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w17501> a ontolex:Word ;
+    rdfs:label "강구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f17501> ;
+    kg:japaneseForm "講究"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A76#kanji> ;
+    kg:japaneseReading "こうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17501> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E7%A9%B6> ;
+    kg:jmdictEntry "1279160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s17501-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f17501> a ontolex:Form ;
+    ontolex:writtenRep "강구"@ko, "講究"@ko-Hani ;
+    ontolex:phoneticRep "강ː구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s17501-1> a ontolex:LexicalSense ;
+    skos:definition "ある問題を解決する方法を模索すること。"@ja ;
+    kg:japaneseEquivalent "講じること"@ja, "工夫"@ja ;
+    kg:englishEquivalent "devising of a solution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20564> a ontolex:Word ;
+    rdfs:label "강습"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20564> ;
+    kg:japaneseForm "講習"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji> ;
+    kg:japaneseReading "こうしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20564> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E7%BF%92> ;
+    kg:jmdictEntry "1282290" ;
+    kg:japaneseLexeme wd:L1085437 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20564-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20564> a ontolex:Form ;
+    ontolex:writtenRep "강습"@ko, "講習"@ko-Hani ;
+    ontolex:phoneticRep "강ː습"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20564-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間の間、ある知識や技術などを習得するように教えること。"@ja ;
+    kg:japaneseEquivalent "講習"@ja ;
+    kg:englishEquivalent "lesson; class; course; training"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w19675> a ontolex:Word ;
+    rdfs:label "강평"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f19675> ;
+    kg:japaneseForm "講評"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A55#kanji> ;
+    kg:japaneseReading "こうひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19675> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E8%A9%95> ;
+    kg:jmdictEntry "1282360" ;
+    kg:japaneseLexeme wd:L1087525 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s19675-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f19675> a ontolex:Form ;
+    ontolex:writtenRep "강평"@ko, "講評"@ko-Hani ;
+    ontolex:phoneticRep "강ː평"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s19675-1> a ontolex:LexicalSense ;
+    skos:definition "公式的な行事や公演の作品、発表会などについて総合的に分析して評価すること。"@ja ;
+    kg:japaneseEquivalent "講評"@ja ;
+    kg:englishEquivalent "review"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20964> a ontolex:Word ;
+    rdfs:label "강독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20964> ;
+    kg:japaneseForm "講読"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji> ;
+    kg:japaneseReading "こうどく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20964> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E8%AA%AD> ;
+    kg:jmdictEntry "1282350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20964-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20964> a ontolex:Form ;
+    ontolex:writtenRep "강독"@ko, "講讀"@ko-Hani ;
+    ontolex:phoneticRep "강ː독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20964-1> a ontolex:LexicalSense ;
+    skos:definition "大学で文章を読んでその意味を解き明かす講義。"@ja ;
+    kg:japaneseEquivalent "講読"@ja ;
+    kg:englishEquivalent "literature lecture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20971> a ontolex:Word ;
+    rdfs:label "강론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20971> ;
+    kg:japaneseForm "講論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "こうろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20971> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20971> a ontolex:Form ;
+    ontolex:writtenRep "강론"@ko, "講論"@ko-Hani ;
+    ontolex:phoneticRep "강ː논"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20971-1> a ontolex:LexicalSense ;
+    skos:definition "学問や宗教について討論したり教えること。"@ja ;
+    kg:japaneseEquivalent "講論"@ja ;
+    kg:englishEquivalent "preach; sermon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20561> a ontolex:Word ;
+    rdfs:label "강술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20561> ;
+    kg:japaneseForm "講述"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FF0#kanji> ;
+    kg:japaneseReading "こうじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20561> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E8%BF%B0> ;
+    kg:jmdictEntry "2070220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20561-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20561> a ontolex:Form ;
+    ontolex:writtenRep "강술"@ko, "講述"@ko-Hani ;
+    ontolex:phoneticRep "강ː술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20561-1> a ontolex:LexicalSense ;
+    skos:definition "学問や本の内容などを解釈し、説明すること。"@ja ;
+    kg:japaneseEquivalent "講義"@ja, "釈義"@ja ;
+    kg:englishEquivalent "lecturing; expounding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20569> a ontolex:Word ;
+    rdfs:label "강습회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20569> ;
+    kg:japaneseForm "講習会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "こうしゅうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20569> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E7%BF%92%E4%BC%9A> ;
+    kg:jmdictEntry "1834190" ;
+    kg:japaneseLexeme wd:L1085438 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20569-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20569> a ontolex:Form ;
+    ontolex:writtenRep "강습회"@ko, "講習會"@ko-Hani ;
+    ontolex:phoneticRep "강ː스푀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20569-1> a ontolex:LexicalSense ;
+    skos:definition "ある知識や技術などを習得するために短期で開く会。"@ja ;
+    kg:japaneseEquivalent "講習会"@ja ;
+    kg:englishEquivalent "training session"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w20566> a ontolex:Word ;
+    rdfs:label "강습소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f20566> ;
+    kg:japaneseForm "講習所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "こうしゅうじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20566> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s20566-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f20566> a ontolex:Form ;
+    ontolex:writtenRep "강습소"@ko, "講習所"@ko-Hani ;
+    ontolex:phoneticRep "강ː습쏘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s20566-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間の間、ある知識や技術などを習得するように教える所。"@ja ;
+    kg:japaneseEquivalent "講習所"@ja ;
+    kg:englishEquivalent "institute; learning center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w19621> a ontolex:MultiwordExpression ;
+    rdfs:label "강의 계획서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f19621> ;
+    kg:japaneseForm "講義計画書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "こうぎけいかくしょ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19621> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s19621-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f19621> a ontolex:Form ;
+    ontolex:writtenRep "강의 계획서"@ko, "講義計劃書"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s19621-1> a ontolex:LexicalSense ;
+    skos:definition "高等教育機関において講義のために教員が作成する、講義に関する計画や内容。"@ja ;
+    kg:japaneseEquivalent "講義計画書"@ja, "授業計画書"@ja ;
+    kg:englishEquivalent "syllabus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#w600308> a ontolex:Word ;
+    rdfs:label "강습료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B1B#f600308> ;
+    kg:japaneseForm "講習料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "こうしゅうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600308> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%9B%E7%BF%92%E6%96%99> ;
+    kg:jmdictEntry "2661610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B1B#s600308-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#f600308> a ontolex:Form ;
+    ontolex:writtenRep "강습료"@ko, "講習料"@ko-Hani ;
+    ontolex:phoneticRep "강ː슴뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B1B#s600308-1> a ontolex:LexicalSense ;
+    skos:definition "知識や技術などを学ぶ代償として支払うお金。"@ja ;
+    kg:japaneseEquivalent "講習料"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .

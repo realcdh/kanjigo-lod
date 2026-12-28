@@ -1,0 +1,72 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6613.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6613#kanji> a kg:Kanji ;
+    rdfs:label "易"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901202 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150080000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6613#r1>, <https://realcdh.github.io/kanjigo-lod/k/6613#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6613#r1> a kg:SoundPair ;
+    kg:onyomi "エキ"@ja-Kana ;
+    kg:hangul "역"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6613#r2> a kg:SoundPair ;
+    kg:onyomi "イ"@ja-Kana ;
+    kg:hangul "이"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6613#w23527> a ontolex:Word ;
+    rdfs:label "역학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6613#f23527> ;
+    kg:japaneseForm "易学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "えきがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23527> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%93%E5%AD%A6> ;
+    kg:jmdictEntry "1157020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6613#s23527-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6613#f23527> a ontolex:Form ;
+    ontolex:writtenRep "역학"@ko, "易學"@ko-Hani ;
+    ontolex:phoneticRep "여칵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6613#s23527-1> a ontolex:LexicalSense ;
+    skos:definition "中国の儒教経典である『易経』の内容に基づいて陰陽の理を研究する学問。"@ja ;
+    kg:japaneseEquivalent "易学"@ja ;
+    kg:englishEquivalent "Science of Changes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6613#w67542> a ontolex:Word ;
+    rdfs:label "역지사지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6613#f67542> ;
+    kg:japaneseForm "易地思之"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6613#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/601D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67542> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6613#s67542-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6613#f67542> a ontolex:Form ;
+    ontolex:writtenRep "역지사지"@ko, "易地思之"@ko-Hani ;
+    ontolex:phoneticRep "역찌사지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6613#s67542-1> a ontolex:LexicalSense ;
+    skos:definition "互いに相手の立場になって物事を考えること。"@ja ;
+    kg:englishEquivalent "put yourself in someone else's shoes"@en .

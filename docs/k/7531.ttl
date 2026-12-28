@@ -1,0 +1,103 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7531.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7531#kanji> a kg:Kanji ;
+    rdfs:label "由"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875274 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131810000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7531#r1>, <https://realcdh.github.io/kanjigo-lod/k/7531#r2>, <https://realcdh.github.io/kanjigo-lod/k/7531#r3> .
+<https://realcdh.github.io/kanjigo-lod/k/7531#r1> a kg:SoundPair ;
+    kg:onyomi "ユウ"@ja-Kana ;
+    kg:hangul "유"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7531#r2> a kg:SoundPair ;
+    kg:onyomi "ユ"@ja-Kana ;
+    kg:hangul "유"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7531#r3> a kg:SoundPair ;
+    kg:onyomi "ユイ"@ja-Kana ;
+    kg:hangul "유"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7531#w70439> a ontolex:Word ;
+    rdfs:label "유래"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7531#f70439> ;
+    kg:japaneseForm "由来"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7531#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji> ;
+    kg:japaneseReading "ゆらい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70439> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B1%E6%9D%A5> ;
+    kg:jmdictEntry "1541810" ;
+    kg:japaneseLexeme wd:L1327935 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7531#s70439-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7531#f70439> a ontolex:Form ;
+    ontolex:writtenRep "유래"@ko, "由來"@ko-Hani ;
+    ontolex:phoneticRep "유래"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7531#s70439-1> a ontolex:LexicalSense ;
+    skos:definition "物事が起こること。また、その物事が起こるまでたどってきた経過。"@ja ;
+    kg:japaneseEquivalent "由来"@ja, "来歴"@ja, "由緒"@ja, "いわれ"@ja ;
+    kg:englishEquivalent "origin; history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7531#w70425> a ontolex:Word ;
+    rdfs:label "유서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7531#f70425> ;
+    kg:japaneseForm "由緒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7531#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DD2#kanji> ;
+    kg:japaneseReading "ゆいしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70425> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B1%E7%B7%92> ;
+    kg:jmdictEntry "1541780" ;
+    kg:japaneseLexeme wd:L1037539 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7531#s70425-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7531#f70425> a ontolex:Form ;
+    ontolex:writtenRep "유서"@ko, "由緖"@ko-Hani ;
+    ontolex:phoneticRep "유서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7531#s70425-1> a ontolex:LexicalSense ;
+    skos:definition "昔から伝わっているある物事の長い歴史や来歴。"@ja ;
+    kg:japaneseEquivalent "由緒"@ja ;
+    kg:englishEquivalent "history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7531#w70440> a ontolex:Word ;
+    rdfs:label "유래담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7531#f70440> ;
+    kg:japaneseForm "由来談"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7531#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70440> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7531#s70440-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7531#f70440> a ontolex:Form ;
+    ontolex:writtenRep "유래담"@ko, "由來談"@ko-Hani ;
+    ontolex:phoneticRep "유래담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7531#s70440-1> a ontolex:LexicalSense ;
+    skos:definition "物事が起こることに関する話。"@ja ;
+    kg:japaneseEquivalent "由来の話"@ja ;
+    kg:englishEquivalent "story of origin"@en .

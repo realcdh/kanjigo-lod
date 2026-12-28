@@ -1,0 +1,42 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://realcdh.github.io/kanjigo-lod/#dataset> a void:Dataset, dcat:Dataset ;
+    dct:title "日韓漢字語LOD"@ja, "Japanese-Korean Sino-Lexicon LOD"@en ;
+    dct:description "韓国語の漢字語を、日本の漢字・読み・日本語訳と対応させたデータ。"@ja ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:creator <https://github.com/realcdh> ; dct:publisher <https://github.com/realcdh> ;
+    dcat:keyword "漢字"@ja, "漢字語"@ja, "韓国語"@ja, "漢字音"@ja, "Hanja"@en, "Sino-Korean"@en, "Kanji"@en ;
+    dct:issued "2026-12-28"^^xsd:date ; dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/MONTHLY> ;
+    dct:modified "2026-12-28"^^xsd:date ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/>, <https://w3id.org/jp-cos/>, <https://www.wikidata.org/>, <https://id.ndl.go.jp/auth/ndla>, <https://github.com/BYVoid/OpenCC> ;
+    void:triples 612703 ; void:distinctSubjects 78832 ;
+    void:vocabulary <https://realcdh.github.io/kanjigo-lod/vocab#>, <http://www.w3.org/ns/lemon/ontolex#>, <http://www.w3.org/ns/lemon/lime#>, <http://www.lexinfo.net/ontology/3.0/lexinfo#>, <http://www.w3.org/2004/02/skos/core#> ;
+    void:exampleResource <https://realcdh.github.io/kanjigo-lod/k/56F3#w40295> ;
+    void:dataDump <https://realcdh.github.io/kanjigo-lod/data/kanjigo.ttl.gz> ;
+    dcat:distribution [ a dcat:Distribution ; dcat:downloadURL <https://realcdh.github.io/kanjigo-lod/data/kanjigo.ttl.gz> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ; dcat:compressFormat <https://www.iana.org/assignments/media-types/application/gzip> ],
+        [ a dcat:Distribution ; dcat:downloadURL <https://realcdh.github.io/kanjigo-lod/data/kanjigo.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
+
+<https://realcdh.github.io/kanjigo-lod/#to-krdict.korean.go.kr-source> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-krdict.korean.go.kr> ;
+    void:linkPredicate <http://purl.org/dc/terms/source> ; void:triples 23010 .
+<https://realcdh.github.io/kanjigo-lod/#to-www.edrdg.org-seeAlso> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-www.edrdg.org> ;
+    void:linkPredicate <http://www.w3.org/2000/01/rdf-schema#seeAlso> ; void:triples 17157 .
+<https://realcdh.github.io/kanjigo-lod/#to-www.wikidata.org-japaneseLexeme> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-www.wikidata.org> ;
+    void:linkPredicate <https://realcdh.github.io/kanjigo-lod/vocab#japaneseLexeme> ; void:triples 7731 .
+<https://realcdh.github.io/kanjigo-lod/#to-www.wikidata.org-denotes> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-www.wikidata.org> ;
+    void:linkPredicate <http://www.w3.org/ns/lemon/ontolex#denotes> ; void:triples 2909 .
+<https://realcdh.github.io/kanjigo-lod/#to-www.wikidata.org-exactMatch> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-www.wikidata.org> ;
+    void:linkPredicate <http://www.w3.org/2004/02/skos/core#exactMatch> ; void:triples 2761 .
+<https://realcdh.github.io/kanjigo-lod/#to-id.ndl.go.jp-subject> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-id.ndl.go.jp> ;
+    void:linkPredicate <http://purl.org/dc/terms/subject> ; void:triples 2426 .
+<https://realcdh.github.io/kanjigo-lod/#to-w3id.org-curriculumItem> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-w3id.org> ;
+    void:linkPredicate <https://realcdh.github.io/kanjigo-lod/vocab#curriculumItem> ; void:triples 1004 .
+<https://realcdh.github.io/kanjigo-lod/#to-www.wikidata.org-koreanLexeme> a void:Linkset ; void:subjectsTarget <https://realcdh.github.io/kanjigo-lod/#dataset> ; void:objectsTarget <https://realcdh.github.io/kanjigo-lod/#target-www.wikidata.org> ;
+    void:linkPredicate <https://realcdh.github.io/kanjigo-lod/vocab#koreanLexeme> ; void:triples 210 .
+<https://realcdh.github.io/kanjigo-lod/#target-krdict.korean.go.kr> a void:Dataset ; void:uriSpace "https://krdict.korean.go.kr/" .
+<https://realcdh.github.io/kanjigo-lod/#target-www.wikidata.org> a void:Dataset ; void:uriSpace "http://www.wikidata.org/entity/" .
+<https://realcdh.github.io/kanjigo-lod/#target-www.edrdg.org> a void:Dataset ; void:uriSpace "https://www.edrdg.org/cgi-bin/wwwjdic/" .
+<https://realcdh.github.io/kanjigo-lod/#target-w3id.org> a void:Dataset ; void:uriSpace "https://w3id.org/jp-cos/" .
+<https://realcdh.github.io/kanjigo-lod/#target-id.ndl.go.jp> a void:Dataset ; void:uriSpace "http://id.ndl.go.jp/auth/ndlsh/" .

@@ -1,0 +1,250 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E7C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji> a kg:Kanji ;
+    rdfs:label "幼"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918722 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161810000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5E7C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#r1> a kg:SoundPair ;
+    kg:onyomi "ヨウ"@ja-Kana ;
+    kg:hangul "유"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70222> a ontolex:Word ;
+    rdfs:label "유치원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70222> ;
+    kg:japaneseForm "幼稚園"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji> ;
+    kg:japaneseReading "ようちえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70222> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E7%A8%9A%E5%9C%92> ;
+    kg:jmdictEntry "1545260" ;
+    ontolex:denotes wd:Q126807 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574375> ;
+    kg:japaneseLexeme wd:L1503064 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70222-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70222> a ontolex:Form ;
+    ontolex:writtenRep "유치원"@ko, "幼稚園"@ko-Hani ;
+    ontolex:phoneticRep "유치원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70222-1> a ontolex:LexicalSense ;
+    skos:definition "小学校に入学する前の幼児を教育する機関及び施設。"@ja ;
+    kg:japaneseEquivalent "幼稚園"@ja ;
+    kg:englishEquivalent "kindergarten"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70576> a ontolex:Word ;
+    rdfs:label "유아기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70576> ;
+    kg:japaneseForm "幼児期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "ようじき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70576> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E5%85%90%E6%9C%9F> ;
+    kg:jmdictEntry "1819020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70576-1>, <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70576-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70576> a ontolex:Form ;
+    ontolex:writtenRep "유아기"@ko, "幼兒期"@ko-Hani ;
+    ontolex:phoneticRep "유아기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70576-1> a ontolex:LexicalSense ;
+    skos:definition "満1歳から小学校入学までの時期。"@ja ;
+    kg:japaneseEquivalent "幼児期"@ja ;
+    kg:englishEquivalent "early childhood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70576-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)何かが発達し始めた段階。"@ja ;
+    kg:englishEquivalent "initial stage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70573> a ontolex:MultiwordExpression ;
+    rdfs:label "유아 교육"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70573> ;
+    kg:japaneseForm "幼児教育"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji> ;
+    kg:japaneseReading "ようじきょういく"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70573> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E5%85%90%E6%95%99%E8%82%B2> ;
+    kg:jmdictEntry "1819010" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574382> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70573-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70573> a ontolex:Form ;
+    ontolex:writtenRep "유아 교육"@ko, "幼兒敎育"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70573-1> a ontolex:LexicalSense ;
+    skos:definition "小学校に入る前の子供を対象に行われる教育。"@ja ;
+    kg:japaneseEquivalent "幼児教育"@ja ;
+    kg:englishEquivalent "early childhood education"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70223> a ontolex:Word ;
+    rdfs:label "유치원생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70223> ;
+    kg:japaneseForm "幼稚園生"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "ようちえんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70223> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E7%A8%9A%E5%9C%92%E7%94%9F> ;
+    kg:jmdictEntry "2846465" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70223-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70223> a ontolex:Form ;
+    ontolex:writtenRep "유치원생"@ko, "幼稚園生"@ko-Hani ;
+    ontolex:phoneticRep "유치원생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70223-1> a ontolex:LexicalSense ;
+    skos:definition "幼稚園に通う幼児。"@ja ;
+    kg:japaneseEquivalent "幼稚園児"@ja ;
+    kg:englishEquivalent "kindergartener"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70571> a ontolex:Word ;
+    rdfs:label "유아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70571> ;
+    kg:japaneseForm "幼児"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji> ;
+    kg:japaneseReading "ようじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70571> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E5%85%90> ;
+    kg:jmdictEntry "1545160" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574381> ;
+    kg:japaneseLexeme wd:L1333276 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70571-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70571> a ontolex:Form ;
+    ontolex:writtenRep "유아"@ko, "幼兒"@ko-Hani ;
+    ontolex:phoneticRep "유아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70571-1> a ontolex:LexicalSense ;
+    skos:definition "就学前の幼い子。"@ja ;
+    kg:japaneseEquivalent "幼児"@ja ;
+    kg:englishEquivalent "pre-schooler; toddler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w72422> a ontolex:Word ;
+    rdfs:label "유년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f72422> ;
+    kg:japaneseForm "幼年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "ようねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72422> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E5%B9%B4> ;
+    kg:jmdictEntry "1545290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s72422-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f72422> a ontolex:Form ;
+    ontolex:writtenRep "유년"@ko, "幼年"@ko-Hani ;
+    ontolex:phoneticRep "유년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s72422-1> a ontolex:LexicalSense ;
+    skos:definition "幼い時期。"@ja ;
+    kg:japaneseEquivalent "幼年"@ja ;
+    kg:englishEquivalent "childhood; youth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70215> a ontolex:Word ;
+    rdfs:label "유충"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70215> ;
+    kg:japaneseForm "幼虫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/866B#kanji> ;
+    kg:japaneseReading "ようちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70215> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E8%99%AB> ;
+    kg:jmdictEntry "1545270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70215-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70215> a ontolex:Form ;
+    ontolex:writtenRep "유충"@ko, "幼蟲"@ko-Hani ;
+    ontolex:phoneticRep "유충"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70215-1> a ontolex:LexicalSense ;
+    skos:definition "卵から孵化して、まだ成虫になっていない虫。"@ja ;
+    kg:japaneseEquivalent "幼虫"@ja ;
+    kg:englishEquivalent "larva; caterpillar"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70579> a ontolex:Word ;
+    rdfs:label "유아원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70579> ;
+    kg:japaneseForm "幼児園"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji> ;
+    kg:japaneseReading "ようじえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70579> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E5%85%90%E5%9C%92> ;
+    kg:jmdictEntry "2863148" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70579-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70579> a ontolex:Form ;
+    ontolex:writtenRep "유아원"@ko, "幼兒園"@ko-Hani ;
+    ontolex:phoneticRep "유아원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70579-1> a ontolex:LexicalSense ;
+    skos:definition "幼稚園に入る前の子供の面倒を見る施設。"@ja ;
+    kg:japaneseEquivalent "保育園"@ja, "保育所"@ja ;
+    kg:englishEquivalent "daycare"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w70537> a ontolex:Word ;
+    rdfs:label "유소년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f70537> ;
+    kg:japaneseForm "幼少年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "ようしょうねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70537> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s70537-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f70537> a ontolex:Form ;
+    ontolex:writtenRep "유소년"@ko, "幼少年"@ko-Hani ;
+    ontolex:phoneticRep "유소년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s70537-1> a ontolex:LexicalSense ;
+    skos:definition "まだ幼くて成熟していない子供。"@ja ;
+    kg:japaneseEquivalent "幼少年"@ja ;
+    kg:englishEquivalent "boyhood; youth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#w72424> a ontolex:Word ;
+    rdfs:label "유년기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7C#f72424> ;
+    kg:japaneseForm "幼年期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "ようねんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72424> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BC%E5%B9%B4%E6%9C%9F> ;
+    kg:jmdictEntry "1818990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7C#s72424-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#f72424> a ontolex:Form ;
+    ontolex:writtenRep "유년기"@ko, "幼年期"@ko-Hani ;
+    ontolex:phoneticRep "유년기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7C#s72424-1> a ontolex:LexicalSense ;
+    skos:definition "子供が成長、発達する段階の一つで、幼児期と少年期の中間に位置し、幼稚園教育と小学校低学年教育が行われる時期。"@ja ;
+    kg:japaneseEquivalent "幼年期"@ja ;
+    kg:englishEquivalent "childhood"@en .

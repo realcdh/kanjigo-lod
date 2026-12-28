@@ -1,0 +1,204 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7532.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7532#kanji> a kg:Kanji ;
+    rdfs:label "甲"@ja ;
+    skos:exactMatch wd:Q55765761 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7532#r1>, <https://realcdh.github.io/kanjigo-lod/k/7532#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "갑"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7532#r2> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "갑"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w22874> a ontolex:Word ;
+    rdfs:label "갑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f22874> ;
+    kg:japaneseForm "甲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji> ;
+    kg:japaneseReading "こう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22874> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B2> ;
+    kg:jmdictEntry "1578730" ;
+    kg:japaneseLexeme wd:L1347952 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s22874-1>, <https://realcdh.github.io/kanjigo-lod/k/7532#s22874-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f22874> a ontolex:Form ;
+    ontolex:writtenRep "갑"@ko, "甲"@ko-Hani ;
+    ontolex:phoneticRep "갑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s22874-1> a ontolex:LexicalSense ;
+    skos:definition "二人の人や事物の中で一つを指すとき、その第一番目。"@ja ;
+    kg:japaneseEquivalent "甲"@ja ;
+    kg:englishEquivalent "the former; the one; A"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s22874-2> a ontolex:LexicalSense ;
+    skos:definition "いくつものの中で、順番や等級を表すとき、その第一番目。"@ja ;
+    kg:japaneseEquivalent "甲"@ja ;
+    kg:englishEquivalent "the first; No. 1; A"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w20328> a ontolex:Word ;
+    rdfs:label "갑부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f20328> ;
+    kg:japaneseForm "甲富"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20328> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s20328-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f20328> a ontolex:Form ;
+    ontolex:writtenRep "갑부"@ko, "甲富"@ko-Hani ;
+    ontolex:phoneticRep "갑뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s20328-1> a ontolex:LexicalSense ;
+    skos:definition "非常に財産の多い金持ち。"@ja ;
+    kg:japaneseEquivalent "大金持ち"@ja, "財産家"@ja, "富豪"@ja ;
+    kg:englishEquivalent "superrich"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w23025> a ontolex:Word ;
+    rdfs:label "갑판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f23025> ;
+    kg:japaneseForm "甲板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "かんぱん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23025> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B2%E6%9D%BF> ;
+    kg:jmdictEntry "1578750" ;
+    kg:japaneseLexeme wd:L1548898 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s23025-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f23025> a ontolex:Form ;
+    ontolex:writtenRep "갑판"@ko, "甲板"@ko-Hani ;
+    ontolex:phoneticRep "갑판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s23025-1> a ontolex:LexicalSense ;
+    skos:definition "軍艦のような大きい船の上部に、広くて平らに張りつめられている床。"@ja ;
+    kg:japaneseEquivalent "甲板"@ja, "デッキ"@ja ;
+    kg:englishEquivalent "deck"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w23024> a ontolex:Word ;
+    rdfs:label "갑주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f23024> ;
+    kg:japaneseForm "甲胄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80C4#kanji> ;
+    kg:japaneseReading "かっちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23024> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B2%E8%83%84> ;
+    kg:jmdictEntry "1280330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s23024-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f23024> a ontolex:Form ;
+    ontolex:writtenRep "갑주"@ko, "甲胄"@ko-Hani ;
+    ontolex:phoneticRep "갑쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s23024-1> a ontolex:LexicalSense ;
+    skos:definition "鎧と兜。"@ja ;
+    kg:japaneseEquivalent "甲冑"@ja ;
+    kg:englishEquivalent "armor and helmet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w23026> a ontolex:Word ;
+    rdfs:label "갑판장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f23026> ;
+    kg:japaneseForm "甲板長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "こうはんちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23026> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s23026-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f23026> a ontolex:Form ;
+    ontolex:writtenRep "갑판장"@ko, "甲板長"@ko-Hani ;
+    ontolex:phoneticRep "갑판장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s23026-1> a ontolex:LexicalSense ;
+    skos:definition "甲板の上で行われる作業について責任をとり指揮する人。また、その職位。"@ja ;
+    kg:japaneseEquivalent "甲板長"@ja, "水夫長"@ja, "ボースン"@ja ;
+    kg:englishEquivalent "boatswain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w22877> a ontolex:Word ;
+    rdfs:label "갑각류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f22877> ;
+    kg:japaneseForm "甲殻類"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/985E#kanji> ;
+    kg:japaneseReading "こうかくるい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22877> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B2%E6%AE%BB%E9%A1%9E> ;
+    kg:jmdictEntry "1280110" ;
+    ontolex:denotes wd:Q25364 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566248> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s22877-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f22877> a ontolex:Form ;
+    ontolex:writtenRep "갑각류"@ko, "甲殼類"@ko-Hani ;
+    ontolex:phoneticRep "갑깡뉴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s22877-1> a ontolex:LexicalSense ;
+    skos:definition "カニ・エビ・ザリガニのように体が硬い甲殻で覆われ、いくつかの体節に分かれている水生動物。"@ja ;
+    kg:japaneseEquivalent "甲殻類"@ja ;
+    kg:englishEquivalent "crustaceans"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w23020> a ontolex:Word ;
+    rdfs:label "갑상선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f23020> ;
+    kg:japaneseForm "甲状腺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/817A#kanji> ;
+    kg:japaneseReading "こうじょうせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23020> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B2%E7%8A%B6%E8%85%BA> ;
+    kg:jmdictEntry "1280170" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566928> ;
+    kg:japaneseLexeme wd:L1830972 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s23020-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f23020> a ontolex:Form ;
+    ontolex:writtenRep "갑상선"@ko, "甲狀腺"@ko-Hani ;
+    ontolex:phoneticRep "갑쌍선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s23020-1> a ontolex:LexicalSense ;
+    skos:definition "喉頭の下方にある、身体の成長や神経活動を調節するホルモンが分泌される身体器官。"@ja ;
+    kg:japaneseEquivalent "甲状腺"@ja ;
+    kg:englishEquivalent "thyroid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7532#w23019> a ontolex:Word ;
+    rdfs:label "갑론을박"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7532#f23019> ;
+    kg:japaneseForm "甲論乙駁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E59#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99C1#kanji> ;
+    kg:japaneseReading "こうろんおつばく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23019> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%B2%E8%AB%96%E4%B9%99%E9%A7%81> ;
+    kg:jmdictEntry "1280320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7532#s23019-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7532#f23019> a ontolex:Form ;
+    ontolex:writtenRep "갑론을박"@ko, "甲論乙駁"@ko-Hani ;
+    ontolex:phoneticRep "감노늘박"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7532#s23019-1> a ontolex:LexicalSense ;
+    skos:definition "多数の人々が自分の意見を主張し合い、相手の主張には反対すること。"@ja ;
+    kg:japaneseEquivalent "甲論乙駁"@ja ;
+    kg:englishEquivalent "heated debate"@en .

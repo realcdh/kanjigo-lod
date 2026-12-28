@@ -1,0 +1,601 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96D1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96D1#kanji> a kg:Kanji ;
+    rdfs:label "雑"@ja ;
+    kg:koreanForm "雜"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901346 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150780000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/96D1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#r1> a kg:SoundPair ;
+    kg:onyomi "ザツ"@ja-Kana ;
+    kg:hangul "잡"@ko ;
+    kg:wordCount 23 ;
+    kg:tail kg:TailT ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w62518> a ontolex:Word ;
+    rdfs:label "잡지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f62518> ;
+    kg:japaneseForm "雑誌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A8C#kanji> ;
+    kg:japaneseReading "ざっし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62518> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%AA%8C> ;
+    kg:jmdictEntry "1299400" ;
+    ontolex:denotes wd:Q41298 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574582> ;
+    kg:japaneseLexeme wd:L778345 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s62518-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f62518> a ontolex:Form ;
+    ontolex:writtenRep "잡지"@ko, "雜誌"@ko-Hani ;
+    ontolex:phoneticRep "잡찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s62518-1> a ontolex:LexicalSense ;
+    skos:definition "様々な内容の記事や写真、広告などを集めて、定期的に発行する本。"@ja ;
+    kg:japaneseEquivalent "雑誌"@ja, "マガジン"@ja ;
+    kg:englishEquivalent "magazine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73327> a ontolex:Word ;
+    rdfs:label "잡지책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73327> ;
+    kg:japaneseForm "雑誌冊"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A8C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/518A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73327> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73327-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73327> a ontolex:Form ;
+    ontolex:writtenRep "잡지책"@ko, "雜誌冊"@ko-Hani ;
+    ontolex:phoneticRep "잡찌책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73327-1> a ontolex:LexicalSense ;
+    skos:definition "様々な内容の記事や写真、広告などを集めて、定期的に発行する本。"@ja ;
+    kg:japaneseEquivalent "雑誌"@ja, "マガジン"@ja ;
+    kg:englishEquivalent "magazine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73326> a ontolex:Word ;
+    rdfs:label "잡지사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73326> ;
+    kg:japaneseForm "雑誌社"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A8C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "ざっししゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%AA%8C%E7%A4%BE> ;
+    kg:jmdictEntry "2138400" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574584> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73326> a ontolex:Form ;
+    ontolex:writtenRep "잡지사"@ko, "雜誌社"@ko-Hani ;
+    ontolex:phoneticRep "잡찌사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73326-1> a ontolex:LexicalSense ;
+    skos:definition "雑誌を作って発行する会社。"@ja ;
+    kg:japaneseEquivalent "雑誌社"@ja ;
+    kg:englishEquivalent "magazine company"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73072> a ontolex:Word ;
+    rdfs:label "잡무"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73072> ;
+    kg:japaneseForm "雑務"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji> ;
+    kg:japaneseReading "ざつむ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73072> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E5%8B%99> ;
+    kg:jmdictEntry "1813820" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73072-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73072> a ontolex:Form ;
+    ontolex:writtenRep "잡무"@ko, "雜務"@ko-Hani ;
+    ontolex:phoneticRep "잠무"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73072-1> a ontolex:LexicalSense ;
+    skos:definition "細々とした色々の事務や仕事。"@ja ;
+    kg:japaneseEquivalent "雑務"@ja ;
+    kg:englishEquivalent "chores; miscellaneous work; odd jobs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73073> a ontolex:Word ;
+    rdfs:label "잡부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73073> ;
+    kg:japaneseForm "雑夫"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73073> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73073-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73073> a ontolex:Form ;
+    ontolex:writtenRep "잡부"@ko, "雜夫"@ko-Hani ;
+    ontolex:phoneticRep "잡뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73073-1> a ontolex:LexicalSense ;
+    skos:definition "主に工事現場で色々の細々とした仕事をする人。"@ja ;
+    kg:japaneseEquivalent "雑役"@ja ;
+    kg:englishEquivalent "odd-job man"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73796> a ontolex:Word ;
+    rdfs:label "잡념"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73796> ;
+    kg:japaneseForm "雑念"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji> ;
+    kg:japaneseReading "ざつねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73796> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E5%BF%B5> ;
+    kg:jmdictEntry "1299490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73796-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73796> a ontolex:Form ;
+    ontolex:writtenRep "잡념"@ko, "雜念"@ko-Hani ;
+    ontolex:phoneticRep "잠념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73796-1> a ontolex:LexicalSense ;
+    skos:definition "雑多で余計な考え。"@ja ;
+    kg:japaneseEquivalent "雑念"@ja ;
+    kg:englishEquivalent "idle thoughts; worthless thoughts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73794> a ontolex:Word ;
+    rdfs:label "잡기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73794> ;
+    kg:japaneseForm "雑技"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6280#kanji> ;
+    kg:japaneseReading "ざつぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73794> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E6%8A%80> ;
+    kg:jmdictEntry "2440530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73794-1>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73794-2> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73794> a ontolex:Form ;
+    ontolex:writtenRep "잡기"@ko, "雜技"@ko-Hani ;
+    ontolex:phoneticRep "잡끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73794-1> a ontolex:LexicalSense ;
+    skos:definition "種々雑多な遊びの技術や技芸。"@ja ;
+    kg:japaneseEquivalent "雑技"@ja, "雑伎"@ja ;
+    kg:englishEquivalent "sundry crafts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73794-2> a ontolex:LexicalSense ;
+    skos:definition "種々雑多なばくち。"@ja ;
+    kg:englishEquivalent "miscellaneous gambling games"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73801> a ontolex:Word ;
+    rdfs:label "잡목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73801> ;
+    kg:japaneseForm "雑木"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji> ;
+    kg:japaneseReading "ざつぼく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73801> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E6%9C%A8> ;
+    kg:jmdictEntry "1299560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73801-1>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73801-2> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73801> a ontolex:Form ;
+    ontolex:writtenRep "잡목"@ko, "雜木"@ko-Hani ;
+    ontolex:phoneticRep "잠목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73801-1> a ontolex:LexicalSense ;
+    skos:definition "色々な木と混じって成育する雑多な木。"@ja ;
+    kg:japaneseEquivalent "雑木"@ja ;
+    kg:englishEquivalent "assorted trees; miscellaneous trees"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73801-2> a ontolex:LexicalSense ;
+    skos:definition "用材にはならない、重要でない雑多な木。"@ja ;
+    kg:japaneseEquivalent "雑木"@ja ;
+    kg:englishEquivalent "useless trees"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73396> a ontolex:Word ;
+    rdfs:label "잡탕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73396> ;
+    kg:japaneseForm "雑湯"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E6F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73396> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73396-1>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73396-2> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73396> a ontolex:Form ;
+    ontolex:writtenRep "잡탕"@ko, "雜湯"@ko-Hani ;
+    ontolex:phoneticRep "잡탕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73396-1> a ontolex:LexicalSense ;
+    skos:definition "様々な材料や各種の薬味を混ぜ入れて煮た汁物。"@ja ;
+    kg:japaneseEquivalent "ごった煮"@ja ;
+    kg:englishEquivalent "japtang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73396-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)様々な物事が無秩序に入りまじっている状態。"@ja ;
+    kg:japaneseEquivalent "ちゃんぽん"@ja, "ごちゃごちゃ"@ja ;
+    kg:englishEquivalent "fusion; crossover; mixture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73136> a ontolex:Word ;
+    rdfs:label "잡신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73136> ;
+    kg:japaneseForm "雑神"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/795E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73136> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73136-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73136> a ontolex:Form ;
+    ontolex:writtenRep "잡신"@ko, "雜神"@ko-Hani ;
+    ontolex:phoneticRep "잡씬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73136-1> a ontolex:LexicalSense ;
+    skos:definition "雑多な鬼神。"@ja ;
+    kg:englishEquivalent "sundry evil spirits; minor demons"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73325> a ontolex:Word ;
+    rdfs:label "잡종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73325> ;
+    kg:japaneseForm "雑種"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    kg:japaneseReading "ざっしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73325> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E7%A8%AE> ;
+    kg:jmdictEntry "1299430" ;
+    ontolex:denotes wd:Q42621 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574585> ;
+    kg:japaneseLexeme wd:L1833734 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73325-1>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73325-2>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73325-3> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73325> a ontolex:Form ;
+    ontolex:writtenRep "잡종"@ko, "雜種"@ko-Hani ;
+    ontolex:phoneticRep "잡쫑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73325-1> a ontolex:LexicalSense ;
+    skos:definition "様々な種類のものが入りまじっていること。"@ja ;
+    kg:japaneseEquivalent "雑種"@ja ;
+    kg:englishEquivalent "fusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73325-2> a ontolex:LexicalSense ;
+    skos:definition "品性の悪い人を卑しめていう語。"@ja ;
+    kg:englishEquivalent "jerk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73325-3> a ontolex:LexicalSense ;
+    skos:definition "多種の遺伝子が入りまじった生物。"@ja ;
+    kg:japaneseEquivalent "雑種"@ja ;
+    kg:englishEquivalent "mixed breed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73790> a ontolex:Word ;
+    rdfs:label "잡곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73790> ;
+    kg:japaneseForm "雑穀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A40#kanji> ;
+    kg:japaneseReading "ざっこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73790> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E7%A9%80> ;
+    kg:jmdictEntry "1813890" ;
+    kg:japaneseLexeme wd:L1833737 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73790-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73790> a ontolex:Form ;
+    ontolex:writtenRep "잡곡"@ko, "雜穀"@ko-Hani ;
+    ontolex:phoneticRep "잡꼭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73790-1> a ontolex:LexicalSense ;
+    skos:definition "米を除いたすべての穀物。"@ja ;
+    kg:japaneseEquivalent "雑穀"@ja ;
+    kg:englishEquivalent "minor cereals; miscellaneous cereals"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73330> a ontolex:Word ;
+    rdfs:label "잡초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73330> ;
+    kg:japaneseForm "雑草"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8349#kanji> ;
+    kg:japaneseReading "ざっそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73330> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%8D%89> ;
+    kg:jmdictEntry "1299460" ;
+    ontolex:denotes wd:Q101879 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00616895> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73330-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73330> a ontolex:Form ;
+    ontolex:writtenRep "잡초"@ko, "雜草"@ko-Hani ;
+    ontolex:phoneticRep "잡초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73330-1> a ontolex:LexicalSense ;
+    skos:definition "栽培しなくても自然に生まれ育つ様々な草。"@ja ;
+    kg:japaneseEquivalent "雑草"@ja ;
+    kg:englishEquivalent "weed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w93515> a ontolex:Word ;
+    rdfs:label "잡균"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f93515> ;
+    kg:japaneseForm "雑菌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/83CC#kanji> ;
+    kg:japaneseReading "ざっきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93515> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%8F%8C> ;
+    kg:jmdictEntry "1299380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s93515-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f93515> a ontolex:Form ;
+    ontolex:writtenRep "잡균"@ko, "雜菌"@ko-Hani ;
+    ontolex:phoneticRep "잡뀬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s93515-1> a ontolex:LexicalSense ;
+    skos:definition "種々雑多な細菌。"@ja ;
+    kg:japaneseEquivalent "雑菌"@ja ;
+    kg:englishEquivalent "motley germs; sundry bacteria"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73799> a ontolex:Word ;
+    rdfs:label "잡담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73799> ;
+    kg:japaneseForm "雑談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "ざつだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73799> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%AB%87> ;
+    kg:jmdictEntry "1299480" ;
+    kg:japaneseLexeme wd:L1558894 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73799-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73799> a ontolex:Form ;
+    ontolex:writtenRep "잡담"@ko, "雜談"@ko-Hani ;
+    ontolex:phoneticRep "잡땀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73799-1> a ontolex:LexicalSense ;
+    skos:definition "役に立たないおしゃべり。"@ja ;
+    kg:japaneseEquivalent "雑談"@ja, "無駄話"@ja, "徒話"@ja ;
+    kg:englishEquivalent "chat; idle talk; small talk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73489> a ontolex:Word ;
+    rdfs:label "잡화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73489> ;
+    kg:japaneseForm "雑貨"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA8#kanji> ;
+    kg:japaneseReading "ざっか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73489> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%B2%A8> ;
+    kg:jmdictEntry "1299290" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574570> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73489-1>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73489-2> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73489> a ontolex:Form ;
+    ontolex:writtenRep "잡화"@ko, "雜貨"@ko-Hani ;
+    ontolex:phoneticRep "자퐈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73489-1> a ontolex:LexicalSense ;
+    skos:definition "日常生活に必要な細々とした品物。"@ja ;
+    kg:japaneseEquivalent "雑貨"@ja ;
+    kg:englishEquivalent "miscellaneous item"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73489-2> a ontolex:LexicalSense ;
+    skos:definition "船に載せる様々な荷物。"@ja ;
+    kg:japaneseEquivalent "貨物"@ja ;
+    kg:englishEquivalent "a mix of cargo"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73074> a ontolex:Word ;
+    rdfs:label "잡비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73074> ;
+    kg:japaneseForm "雑費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "ざっぴ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73074> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%B2%BB> ;
+    kg:jmdictEntry "1299510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73074-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73074> a ontolex:Form ;
+    ontolex:writtenRep "잡비"@ko, "雜費"@ko-Hani ;
+    ontolex:phoneticRep "잡삐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73074-1> a ontolex:LexicalSense ;
+    skos:definition "色々の細々とした費用。"@ja ;
+    kg:japaneseEquivalent "雑費"@ja ;
+    kg:englishEquivalent "sundry expenses; sundries; miscellaneous expenses"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73323> a ontolex:Word ;
+    rdfs:label "잡음"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73323> ;
+    kg:japaneseForm "雑音"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji> ;
+    kg:japaneseReading "ざつおん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73323> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E9%9F%B3> ;
+    kg:jmdictEntry "1299280" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574587> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73323-1>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73323-2>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73323-3> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73323> a ontolex:Form ;
+    ontolex:writtenRep "잡음"@ko, "雜音"@ko-Hani ;
+    ontolex:phoneticRep "자븜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73323-1> a ontolex:LexicalSense ;
+    skos:definition "うるさくて雑多な音。"@ja ;
+    kg:japaneseEquivalent "雑音"@ja ;
+    kg:englishEquivalent "noise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73323-2> a ontolex:LexicalSense ;
+    skos:definition "電話やラジオなどから出る、耳障りな音。"@ja ;
+    kg:japaneseEquivalent "雑音"@ja, "ノイズ"@ja ;
+    kg:englishEquivalent "noise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73323-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)あることに対する悪い話やうわさ。"@ja ;
+    kg:japaneseEquivalent "取沙汰"@ja ;
+    kg:englishEquivalent "scandal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73126> a ontolex:Word ;
+    rdfs:label "잡식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73126> ;
+    kg:japaneseForm "雑食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "ざっしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73126> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E9%A3%9F> ;
+    kg:jmdictEntry "1813770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73126-1>, <https://realcdh.github.io/kanjigo-lod/k/96D1#s73126-2> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73126> a ontolex:Form ;
+    ontolex:writtenRep "잡식"@ko, "雜食"@ko-Hani ;
+    ontolex:phoneticRep "잡씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73126-1> a ontolex:LexicalSense ;
+    skos:definition "何でも食べること。また、その食べ物。"@ja ;
+    kg:japaneseEquivalent "雑食"@ja ;
+    kg:englishEquivalent "being omnivorous; mixed diet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73126-2> a ontolex:LexicalSense ;
+    skos:definition "動物性のものも植物性のものも食べること。"@ja ;
+    kg:japaneseEquivalent "雑食"@ja ;
+    kg:englishEquivalent "being omnivorous"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73792> a ontolex:Word ;
+    rdfs:label "잡귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73792> ;
+    kg:japaneseForm "雑鬼"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B3C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73792> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73792-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73792> a ontolex:Form ;
+    ontolex:writtenRep "잡귀"@ko, "雜鬼"@ko-Hani ;
+    ontolex:phoneticRep "잡뀌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73792-1> a ontolex:LexicalSense ;
+    skos:definition "人に悪いことをする雑多な鬼神。"@ja ;
+    kg:englishEquivalent "sundry demons"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73075> a ontolex:Word ;
+    rdfs:label "잡상인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73075> ;
+    kg:japaneseForm "雑商人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73075> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73075-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73075> a ontolex:Form ;
+    ontolex:writtenRep "잡상인"@ko, "雜商人"@ko-Hani ;
+    ontolex:phoneticRep "잡쌍인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73075-1> a ontolex:LexicalSense ;
+    skos:definition "細々としたものを売り歩く人。"@ja ;
+    kg:englishEquivalent "peddler; hawker; huckster"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73490> a ontolex:Word ;
+    rdfs:label "잡화상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73490> ;
+    kg:japaneseForm "雑貨商"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji> ;
+    kg:japaneseReading "ざっかしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73490> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%B2%A8%E5%95%86> ;
+    kg:jmdictEntry "1813830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73490-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73490> a ontolex:Form ;
+    ontolex:writtenRep "잡화상"@ko, "雜貨商"@ko-Hani ;
+    ontolex:phoneticRep "자퐈상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73490-1> a ontolex:LexicalSense ;
+    skos:definition "日常生活に必要な様々な物を売る商売や店。また、その商売をする人。"@ja ;
+    kg:japaneseEquivalent "雑貨屋"@ja, "雑貨店"@ja, "万屋"@ja, "なんでも屋"@ja ;
+    kg:englishEquivalent "miscellaneous goods store"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73491> a ontolex:Word ;
+    rdfs:label "잡화점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73491> ;
+    kg:japaneseForm "雑貨店"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E97#kanji> ;
+    kg:japaneseReading "ざっかてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73491> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%B2%A8%E5%BA%97> ;
+    kg:jmdictEntry "1936120" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01165647> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73491-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73491> a ontolex:Form ;
+    ontolex:writtenRep "잡화점"@ko, "雜貨店"@ko-Hani ;
+    ontolex:phoneticRep "자퐈점"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73491-1> a ontolex:LexicalSense ;
+    skos:definition "雑多な物を売る店。"@ja ;
+    kg:japaneseEquivalent "雑貨店"@ja, "雑貨屋"@ja, "万屋"@ja, "なんでも屋"@ja ;
+    kg:englishEquivalent "miscellaneous goods store"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73127> a ontolex:MultiwordExpression ;
+    rdfs:label "잡식 동물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73127> ;
+    kg:japaneseForm "雑食動物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "ざっしょくどうぶつ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73127> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E9%A3%9F%E5%8B%95%E7%89%A9> ;
+    kg:jmdictEntry "2254650" ;
+    kg:japaneseLexeme wd:L1833738 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73127-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73127> a ontolex:Form ;
+    ontolex:writtenRep "잡식 동물"@ko, "雜食動物"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73127-1> a ontolex:LexicalSense ;
+    skos:definition "猿、鼠、鶏などのように、動物性のものも植物性のものも食べる動物。"@ja ;
+    kg:japaneseEquivalent "雑食動物"@ja ;
+    kg:englishEquivalent "omnivore; polyphagous animal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#w73328> a ontolex:Word ;
+    rdfs:label "잡채"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96D1#f73328> ;
+    kg:japaneseForm "雑菜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/83DC#kanji> ;
+    kg:japaneseReading "ちゃぷちぇ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73328> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%91%E8%8F%9C> ;
+    kg:jmdictEntry "2857405" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96D1#s73328-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#f73328> a ontolex:Form ;
+    ontolex:writtenRep "잡채"@ko, "雜菜"@ko-Hani ;
+    ontolex:phoneticRep "잡채"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96D1#s73328-1> a ontolex:LexicalSense ;
+    skos:definition "千切りにした肉や種々の野菜などを油で炒めたものを春雨に混ぜて作った料理。"@ja ;
+    kg:japaneseEquivalent "チャプチェ"@ja ;
+    kg:englishEquivalent "japchae"@en .

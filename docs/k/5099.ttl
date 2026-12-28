@@ -1,0 +1,89 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5099.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5099#kanji> a kg:Kanji ;
+    rdfs:label "備"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901624 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151630000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5099#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5099#r1> a kg:SoundPair ;
+    kg:onyomi "ビ"@ja-Kana ;
+    kg:hangul "비"@ko ;
+    kg:wordCount 37 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5099#w60401> a ontolex:Word ;
+    rdfs:label "비품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5099#f60401> ;
+    kg:japaneseForm "備品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5099#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "びひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60401> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%82%99%E5%93%81> ;
+    kg:jmdictEntry "1485730" ;
+    kg:japaneseLexeme wd:L1417593 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5099#s60401-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5099#f60401> a ontolex:Form ;
+    ontolex:writtenRep "비품"@ko, "備品"@ko-Hani ;
+    ontolex:phoneticRep "비ː품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5099#s60401-1> a ontolex:LexicalSense ;
+    skos:definition "必要なものとして備え付けてある物品。"@ja ;
+    kg:japaneseEquivalent "備品"@ja ;
+    kg:englishEquivalent "equipment; furnishing; supplies"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5099#w60812> a ontolex:Word ;
+    rdfs:label "비치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5099#f60812> ;
+    kg:japaneseForm "備置"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5099#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60812> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5099#s60812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5099#f60812> a ontolex:Form ;
+    ontolex:writtenRep "비치"@ko, "備置"@ko-Hani ;
+    ontolex:phoneticRep "비ː치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5099#s60812-1> a ontolex:LexicalSense ;
+    skos:definition "備えること。また、備え付けておくこと。"@ja ;
+    kg:englishEquivalent "equipping; furnishing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5099#w60934> a ontolex:Word ;
+    rdfs:label "비축"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5099#f60934> ;
+    kg:japaneseForm "備蓄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5099#kanji>, <https://realcdh.github.io/kanjigo-lod/k/84C4#kanji> ;
+    kg:japaneseReading "びちく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60934> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%82%99%E8%93%84> ;
+    kg:jmdictEntry "1485710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5099#s60934-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5099#f60934> a ontolex:Form ;
+    ontolex:writtenRep "비축"@ko, "備蓄"@ko-Hani ;
+    ontolex:phoneticRep "비ː축"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5099#s60934-1> a ontolex:LexicalSense ;
+    skos:definition "もしもの場合に備えて予め蓄えておくこと。"@ja ;
+    kg:japaneseEquivalent "備蓄"@ja ;
+    kg:englishEquivalent "reserve; stockpile; laying aside"@en .

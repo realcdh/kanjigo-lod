@@ -1,0 +1,96 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80C6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80C6#kanji> a kg:Kanji ;
+    rdfs:label "胆"@ja ;
+    kg:koreanForm "膽"@ko-Hani ;
+    skos:exactMatch wd:Q55814469 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/80C6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#r1> a kg:SoundPair ;
+    kg:onyomi "タン"@ja-Kana ;
+    kg:hangul "담"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#w20056> a ontolex:Word ;
+    rdfs:label "담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80C6#f20056> ;
+    kg:japaneseForm "胆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80C6#kanji> ;
+    kg:japaneseReading "たん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20056> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%86> ;
+    kg:jmdictEntry "1214630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80C6#s20056-1>, <https://realcdh.github.io/kanjigo-lod/k/80C6#s20056-2> .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#f20056> a ontolex:Form ;
+    ontolex:writtenRep "담"@ko, "膽"@ko-Hani ;
+    ontolex:phoneticRep "담ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#s20056-1> a ontolex:LexicalSense ;
+    skos:definition "恐れを知らず、いさましい心。"@ja ;
+    kg:japaneseEquivalent "胆力"@ja ;
+    kg:englishEquivalent "courage; grit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#s20056-2> a ontolex:LexicalSense ;
+    skos:definition "肝臓でつくられて消化を助ける胆汁をしばらく蓄えて、濃縮する袋状の器官。"@ja ;
+    kg:japaneseEquivalent "胆"@ja, "胆のう"@ja ;
+    kg:englishEquivalent "gall bladder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#w20403> a ontolex:Word ;
+    rdfs:label "담력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80C6#f20403> ;
+    kg:japaneseForm "胆力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "たんりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20403> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%86%E5%8A%9B> ;
+    kg:jmdictEntry "1419060" ;
+    kg:japaneseLexeme wd:L1411050 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80C6#s20403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#f20403> a ontolex:Form ;
+    ontolex:writtenRep "담력"@ko, "膽力"@ko-Hani ;
+    ontolex:phoneticRep "담ː녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#s20403-1> a ontolex:LexicalSense ;
+    skos:definition "怯えない勇敢な気力。"@ja ;
+    kg:japaneseEquivalent "胆力"@ja, "肝っ玉"@ja, "肝っ魂"@ja, "胆気"@ja, "度胸"@ja ;
+    kg:englishEquivalent "courage; nerve; guts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#w44206> a ontolex:Word ;
+    rdfs:label "담즙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80C6#f44206> ;
+    kg:japaneseForm "胆汁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C41#kanji> ;
+    kg:japaneseReading "たんじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=44206> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%86%E6%B1%81> ;
+    kg:jmdictEntry "1419030" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572708> ;
+    kg:japaneseLexeme wd:L1411051 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80C6#s44206-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#f44206> a ontolex:Form ;
+    ontolex:writtenRep "담즙"@ko, "膽汁"@ko-Hani ;
+    ontolex:phoneticRep "담ː즙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80C6#s44206-1> a ontolex:LexicalSense ;
+    skos:definition "肝臓から作られ胆のうに貯蔵される、脂肪の消化を助ける液体。"@ja ;
+    kg:japaneseEquivalent "胆汁"@ja ;
+    kg:englishEquivalent "bile"@en .

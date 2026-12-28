@@ -1,0 +1,157 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/809D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/809D#kanji> a kg:Kanji ;
+    rdfs:label "肝"@ja ;
+    skos:exactMatch wd:Q55814466 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/809D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/809D#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "간"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/809D#w16269> a ontolex:Word ;
+    rdfs:label "간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/809D#f16269> ;
+    kg:japaneseForm "肝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/809D#kanji> ;
+    kg:japaneseReading "きも"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16269> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%9D> ;
+    kg:jmdictEntry "1214630" ;
+    kg:japaneseLexeme wd:L1353381 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/809D#s16269-1> .
+<https://realcdh.github.io/kanjigo-lod/k/809D#f16269> a ontolex:Form ;
+    ontolex:writtenRep "간"@ko, "肝"@ko-Hani ;
+    ontolex:phoneticRep "간ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/809D#s16269-1> a ontolex:LexicalSense ;
+    skos:definition "人間や動物の体内で解毒作用をする器官。"@ja ;
+    kg:japaneseEquivalent "肝"@ja, "肝臓"@ja ;
+    kg:englishEquivalent "liver"@en .
+<https://realcdh.github.io/kanjigo-lod/k/809D#w19885> a ontolex:Word ;
+    rdfs:label "간장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/809D#f19885> ;
+    kg:japaneseForm "肝腸"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/809D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8178#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19885> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/809D#s19885-1>, <https://realcdh.github.io/kanjigo-lod/k/809D#s19885-2> .
+<https://realcdh.github.io/kanjigo-lod/k/809D#f19885> a ontolex:Form ;
+    ontolex:writtenRep "간장"@ko, "肝腸"@ko-Hani ;
+    ontolex:phoneticRep "간장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/809D#s19885-1> a ontolex:LexicalSense ;
+    skos:definition "肝臓と腸。"@ja ;
+    kg:englishEquivalent "liver and intestines"@en .
+<https://realcdh.github.io/kanjigo-lod/k/809D#s19885-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 心。"@ja ;
+    kg:englishEquivalent "mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/809D#w15542> a ontolex:Word ;
+    rdfs:label "간염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/809D#f15542> ;
+    kg:japaneseForm "肝炎"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/809D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/708E#kanji> ;
+    kg:japaneseReading "かんえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15542> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%9D%E7%82%8E> ;
+    kg:jmdictEntry "1214640" ;
+    ontolex:denotes wd:Q131742 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564863> ;
+    kg:japaneseLexeme wd:L1832068 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/809D#s15542-1> .
+<https://realcdh.github.io/kanjigo-lod/k/809D#f15542> a ontolex:Form ;
+    ontolex:writtenRep "간염"@ko, "肝炎"@ko-Hani ;
+    ontolex:phoneticRep "가ː념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/809D#s15542-1> a ontolex:LexicalSense ;
+    skos:definition "肝臓に発生する炎症。"@ja ;
+    kg:japaneseEquivalent "肝炎"@ja, "肝臓炎"@ja ;
+    kg:englishEquivalent "hepatitis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/809D#w15557> a ontolex:Word ;
+    rdfs:label "간암"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/809D#f15557> ;
+    kg:japaneseForm "肝癌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/809D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/764C#kanji> ;
+    kg:japaneseReading "かんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15557> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%9D%E7%99%8C> ;
+    kg:jmdictEntry "2124170" ;
+    ontolex:denotes wd:Q623031 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/809D#s15557-1> .
+<https://realcdh.github.io/kanjigo-lod/k/809D#f15557> a ontolex:Form ;
+    ontolex:writtenRep "간암"@ko, "肝癌"@ko-Hani ;
+    ontolex:phoneticRep "가ː남"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/809D#s15557-1> a ontolex:LexicalSense ;
+    skos:definition "肝臓に発生する癌。"@ja ;
+    kg:japaneseEquivalent "肝臓癌"@ja, "肝癌"@ja ;
+    kg:englishEquivalent "liver cancer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/809D#w35646> a ontolex:Word ;
+    rdfs:label "간담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/809D#f35646> ;
+    kg:japaneseForm "肝胆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/809D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80C6#kanji> ;
+    kg:japaneseReading "かんたん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35646> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%9D%E8%83%86> ;
+    kg:jmdictEntry "1757560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/809D#s35646-1> .
+<https://realcdh.github.io/kanjigo-lod/k/809D#f35646> a ontolex:Form ;
+    ontolex:writtenRep "간담"@ko, "肝膽"@ko-Hani ;
+    ontolex:phoneticRep "간ː담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/809D#s35646-1> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 心のうち。"@ja ;
+    kg:japaneseEquivalent "肝胆"@ja ;
+    kg:englishEquivalent "inner thought; liver and gall bladder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/809D#w14049> a ontolex:Word ;
+    rdfs:label "간장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/809D#f14049> ;
+    kg:japaneseForm "肝臓"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/809D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81D3#kanji> ;
+    kg:japaneseReading "かんぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14049> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%9D%E8%87%93> ;
+    kg:jmdictEntry "1214660" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565010> ;
+    kg:japaneseLexeme wd:L1548791 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/809D#s14049-1> .
+<https://realcdh.github.io/kanjigo-lod/k/809D#f14049> a ontolex:Form ;
+    ontolex:writtenRep "간장"@ko, "肝臟"@ko-Hani ;
+    ontolex:phoneticRep "간ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/809D#s14049-1> a ontolex:LexicalSense ;
+    skos:definition "肺と胃の間に位置して消化を助ける物質を作り出し、体の血を浄化して毒をなくす役割をする身体器官。"@ja ;
+    kg:japaneseEquivalent "肝臓"@ja, "肝"@ja ;
+    kg:englishEquivalent "liver"@en .

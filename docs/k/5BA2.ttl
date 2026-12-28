@@ -1,0 +1,443 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BA2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji> a kg:Kanji ;
+    rdfs:label "客"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54872968 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130300000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BA2#r1>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#r1> a kg:SoundPair ;
+    kg:onyomi "キャク"@ja-Kana ;
+    kg:hangul "객"@ko ;
+    kg:wordCount 38 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#r2> a kg:SoundPair ;
+    kg:onyomi "カク"@ja-Kana ;
+    kg:hangul "객"@ko ;
+    kg:wordCount 13 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w15801> a ontolex:Word ;
+    rdfs:label "객관적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f15801> ;
+    kg:japaneseForm "客観的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きゃっかんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15801> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E8%A6%B3%E7%9A%84> ;
+    kg:jmdictEntry "1226700" ;
+    kg:japaneseLexeme wd:L1113720 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s15801-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f15801> a ontolex:Form ;
+    ontolex:writtenRep "객관적"@ko, "客觀的"@ko-Hani ;
+    ontolex:phoneticRep "객꽌적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s15801-1> a ontolex:LexicalSense ;
+    skos:definition "個人の思い込みや感情に偏ることなく、事柄や物事をそのまま見たり考えたりすること。"@ja ;
+    kg:japaneseEquivalent "客観的"@ja ;
+    kg:englishEquivalent "being objective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w15793> a ontolex:Word ;
+    rdfs:label "객관적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f15793> ;
+    kg:japaneseForm "客観的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きゃっかんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15793> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E8%A6%B3%E7%9A%84> ;
+    kg:jmdictEntry "1226700" ;
+    kg:japaneseLexeme wd:L1113720 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s15793-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f15793> a ontolex:Form ;
+    ontolex:writtenRep "객관적"@ko, "客觀的"@ko-Hani ;
+    ontolex:phoneticRep "객꽌적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s15793-1> a ontolex:LexicalSense ;
+    skos:definition "個人の思い込みや感情に偏ることなく、事柄や物事をそのまま見たり考えたりするさま。"@ja ;
+    kg:japaneseEquivalent "客観的"@ja ;
+    kg:englishEquivalent "objective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22424> a ontolex:Word ;
+    rdfs:label "객"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22424> ;
+    kg:japaneseForm "客"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji> ;
+    kg:japaneseReading "きゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22424> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2> ;
+    kg:jmdictEntry "1226630" ;
+    kg:koreanLexeme wd:L1476014 ;
+    kg:japaneseLexeme wd:L1097488 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22424-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22424> a ontolex:Form ;
+    ontolex:writtenRep "객"@ko, "客"@ko-Hani ;
+    ontolex:phoneticRep "객"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22424-1> a ontolex:LexicalSense ;
+    skos:definition "訪れたお客。"@ja ;
+    kg:japaneseEquivalent "客"@ja, "来客"@ja ;
+    kg:englishEquivalent "visitor; guest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22509> a ontolex:Word ;
+    rdfs:label "객체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22509> ;
+    kg:japaneseForm "客体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "きゃくたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22509> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E4%BD%93> ;
+    kg:jmdictEntry "1226780" ;
+    kg:japaneseLexeme wd:L1218530 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22509-1>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22509-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22509> a ontolex:Form ;
+    ontolex:writtenRep "객체"@ko, "客體"@ko-Hani ;
+    ontolex:phoneticRep "객체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22509-1> a ontolex:LexicalSense ;
+    skos:definition "人が感覚したり、認識したり、行動したりすることの対象となる事物。"@ja ;
+    kg:japaneseEquivalent "客体"@ja ;
+    kg:englishEquivalent "object"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22509-2> a ontolex:LexicalSense ;
+    skos:definition "文の中で述語の動作が及ぶ対象。"@ja ;
+    kg:japaneseEquivalent "客体"@ja ;
+    kg:englishEquivalent "object"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22492> a ontolex:Word ;
+    rdfs:label "객원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22492> ;
+    kg:japaneseForm "客員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "きゃくいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22492> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E5%93%A1> ;
+    kg:jmdictEntry "1226650" ;
+    kg:japaneseLexeme wd:L1353931 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22492-1>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22492-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22492> a ontolex:Form ;
+    ontolex:writtenRep "객원"@ko, "客員"@ko-Hani ;
+    ontolex:phoneticRep "개권"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22492-1> a ontolex:LexicalSense ;
+    skos:definition "あることに対し、直接的な責任なしに参加する人。"@ja ;
+    kg:japaneseEquivalent "客員"@ja ;
+    kg:englishEquivalent "guest member; non-regular member"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22492-2> a ontolex:LexicalSense ;
+    skos:definition "ある機関で正式に任命されず、臨時に働く人。"@ja ;
+    kg:japaneseEquivalent "客員"@ja ;
+    kg:englishEquivalent "invited member; visiting member"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22507> a ontolex:Word ;
+    rdfs:label "객지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22507> ;
+    kg:japaneseForm "客地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "かくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22507> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22507-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22507> a ontolex:Form ;
+    ontolex:writtenRep "객지"@ko, "客地"@ko-Hani ;
+    ontolex:phoneticRep "객찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22507-1> a ontolex:LexicalSense ;
+    skos:definition "自分の家を離れて臨時に留まる所。"@ja ;
+    kg:japaneseEquivalent "客地"@ja, "他郷"@ja ;
+    kg:englishEquivalent "place away from home"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22487> a ontolex:Word ;
+    rdfs:label "객실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22487> ;
+    kg:japaneseForm "客室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "きゃくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22487> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E5%AE%A4> ;
+    kg:jmdictEntry "1226730" ;
+    kg:japaneseLexeme wd:L1136116 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22487-1>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22487-2>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22487-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22487> a ontolex:Form ;
+    ontolex:writtenRep "객실"@ko, "客室"@ko-Hani ;
+    ontolex:phoneticRep "객씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22487-1> a ontolex:LexicalSense ;
+    skos:definition "来客を泊めたり、もてなしたりするための部屋。"@ja ;
+    kg:japaneseEquivalent "応接室"@ja, "客間"@ja, "客室"@ja ;
+    kg:englishEquivalent "guest room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22487-2> a ontolex:LexicalSense ;
+    skos:definition "汽車や船の客が乗るところや部屋。"@ja ;
+    kg:japaneseEquivalent "客室"@ja ;
+    kg:englishEquivalent "compartment; cabin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22487-3> a ontolex:LexicalSense ;
+    skos:definition "旅館やホテルなどで客が泊まる部屋。"@ja ;
+    kg:japaneseEquivalent "客室"@ja ;
+    kg:englishEquivalent "room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22484> a ontolex:Word ;
+    rdfs:label "객석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22484> ;
+    kg:japaneseForm "客席"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2D#kanji> ;
+    kg:japaneseReading "きゃくせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22484> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E5%B8%AD> ;
+    kg:jmdictEntry "1226760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22484-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22484> a ontolex:Form ;
+    ontolex:writtenRep "객석"@ko, "客席"@ko-Hani ;
+    ontolex:phoneticRep "객썩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22484-1> a ontolex:LexicalSense ;
+    skos:definition "劇場や競技場などで入場客や観客たちが座るための座席。"@ja ;
+    kg:japaneseEquivalent "客席"@ja ;
+    kg:englishEquivalent "seat; auditorium"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22476> a ontolex:Word ;
+    rdfs:label "객사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22476> ;
+    kg:japaneseForm "客死"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B7B#kanji> ;
+    kg:japaneseReading "かくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22476> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E6%AD%BB> ;
+    kg:jmdictEntry "1636250" ;
+    kg:japaneseLexeme wd:L1021253 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22476-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22476> a ontolex:Form ;
+    ontolex:writtenRep "객사"@ko, "客死"@ko-Hani ;
+    ontolex:phoneticRep "객싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22476-1> a ontolex:LexicalSense ;
+    skos:definition "自分の家や故郷から遠く離れた所でで死ぬこと。"@ja ;
+    kg:japaneseEquivalent "客死"@ja ;
+    kg:englishEquivalent "dying away from home"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22470> a ontolex:Word ;
+    rdfs:label "객기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22470> ;
+    kg:japaneseForm "客気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "かっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22470> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E6%B0%97> ;
+    kg:jmdictEntry "2109890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22470-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22470> a ontolex:Form ;
+    ontolex:writtenRep "객기"@ko, "客氣"@ko-Hani ;
+    ontolex:phoneticRep "객끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22470-1> a ontolex:LexicalSense ;
+    skos:definition "即興的な感情に駆られて無駄に出す勇気。"@ja ;
+    kg:japaneseEquivalent "客気"@ja ;
+    kg:englishEquivalent "bravado"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22430> a ontolex:Word ;
+    rdfs:label "객관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22430> ;
+    kg:japaneseForm "客観"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji> ;
+    kg:japaneseReading "きゃっかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22430> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E8%A6%B3> ;
+    kg:jmdictEntry "1226690" ;
+    kg:japaneseLexeme wd:L1113719 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22430-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22430> a ontolex:Form ;
+    ontolex:writtenRep "객관"@ko, "客觀"@ko-Hani ;
+    ontolex:phoneticRep "객꽌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22430-1> a ontolex:LexicalSense ;
+    skos:definition "個人の思い込みや感情に偏ることなく、事柄や物事をありのままに見たり考えたりすること。"@ja ;
+    kg:japaneseEquivalent "客観"@ja ;
+    kg:englishEquivalent "objectivity; being objective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22503> a ontolex:Word ;
+    rdfs:label "객차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22503> ;
+    kg:japaneseForm "客車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "きゃくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22503> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E8%BB%8A> ;
+    kg:jmdictEntry "1226740" ;
+    ontolex:denotes wd:Q753779 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01097447> ;
+    kg:koreanLexeme wd:L1473679 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22503-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22503> a ontolex:Form ;
+    ontolex:writtenRep "객차"@ko, "客車"@ko-Hani ;
+    ontolex:phoneticRep "객차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22503-1> a ontolex:LexicalSense ;
+    skos:definition "貨物ではなく旅客を乗せるための鉄道車両。"@ja ;
+    kg:japaneseEquivalent "客車"@ja ;
+    kg:englishEquivalent "passenger car; car; carriage; coach"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22467> a ontolex:Word ;
+    rdfs:label "객귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22467> ;
+    kg:japaneseForm "客鬼"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B3C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22467> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22467> a ontolex:Form ;
+    ontolex:writtenRep "객귀"@ko, "客鬼"@ko-Hani ;
+    ontolex:phoneticRep "객뀌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22467-1> a ontolex:LexicalSense ;
+    skos:definition "自分の住んでいた所ではない他の地域で死んだ人の霊魂。"@ja ;
+    kg:englishEquivalent "ghost outside their home"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22448> a ontolex:Word ;
+    rdfs:label "객관화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22448> ;
+    kg:japaneseForm "客観化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "きゃっかんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22448> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E8%A6%B3%E5%8C%96> ;
+    kg:jmdictEntry "2399290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22448-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22448> a ontolex:Form ;
+    ontolex:writtenRep "객관화"@ko, "客觀化"@ko-Hani ;
+    ontolex:phoneticRep "객꽌화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22448-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄や物事を偏ったり歪曲せずに、ありのままに現れるようにすること。"@ja ;
+    kg:japaneseEquivalent "客観化"@ja ;
+    kg:englishEquivalent "objectifying; objectification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22434> a ontolex:Word ;
+    rdfs:label "객관식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22434> ;
+    kg:japaneseForm "客観式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "きゃっかんしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22434> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22434-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22434> a ontolex:Form ;
+    ontolex:writtenRep "객관식"@ko, "客觀式"@ko-Hani ;
+    ontolex:phoneticRep "객꽌식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22434-1> a ontolex:LexicalSense ;
+    skos:definition "複数の選択肢の中から解答を選ばせたり、提示された文章の正誤を選ばせたり、述べられた複数の文章を関わりのあるもの同士に連結させたりする方式のテスト形式。"@ja ;
+    kg:japaneseEquivalent "客観式"@ja ;
+    kg:englishEquivalent "multiple choice test"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22432> a ontolex:Word ;
+    rdfs:label "객관성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22432> ;
+    kg:japaneseForm "客観性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "きゃっかんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22432> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A2%E8%A6%B3%E6%80%A7> ;
+    kg:jmdictEntry "1685470" ;
+    kg:japaneseLexeme wd:L1827740 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22432-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22432> a ontolex:Form ;
+    ontolex:writtenRep "객관성"@ko, "客觀性"@ko-Hani ;
+    ontolex:phoneticRep "객꽌썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22432-1> a ontolex:LexicalSense ;
+    skos:definition "個人の思い込みや感情に偏ることなく、誰が見てもそうだと納得できる事柄や物事のありのままの性質。"@ja ;
+    kg:japaneseEquivalent "客観性"@ja ;
+    kg:englishEquivalent "objectivity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w89242> a ontolex:Word ;
+    rdfs:label "객식구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f89242> ;
+    kg:japaneseForm "客食口"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89242> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s89242-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f89242> a ontolex:Form ;
+    ontolex:writtenRep "객식구"@ko, "客食口"@ko-Hani ;
+    ontolex:phoneticRep "객씩꾸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s89242-1> a ontolex:LexicalSense ;
+    skos:definition "もともと家族でないのに、同じ家で泊まっている人。"@ja ;
+    kg:japaneseEquivalent "食客"@ja, "居候"@ja ;
+    kg:englishEquivalent "dependent; nonpaying lodger"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#w22497> a ontolex:Word ;
+    rdfs:label "객주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA2#f22497> ;
+    kg:japaneseForm "客主"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "きゃくしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22497> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA2#s22497-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#f22497> a ontolex:Form ;
+    ontolex:writtenRep "객주"@ko, "客主"@ko-Hani ;
+    ontolex:phoneticRep "객쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA2#s22497-1> a ontolex:LexicalSense ;
+    skos:definition "昔、他の地域から来た商人を相手に宿屋を運営しながら、商品を預かって販売したり買い手を紹介したりした人。また、その家。"@ja ;
+    kg:japaneseEquivalent "客主"@ja ;
+    kg:englishEquivalent "gaekju; keeper of an inn for traveling salesmen; peddler's inn"@en .

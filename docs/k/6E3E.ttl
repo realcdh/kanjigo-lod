@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E3E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#kanji> a kg:Kanji ;
+    rdfs:label "渾"@ja ;
+    skos:exactMatch wd:Q109752561 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6E3E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#r1> a kg:SoundPair ;
+    kg:onyomi "コン"@ja-Kana ;
+    kg:hangul "혼"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#w87234> a ontolex:Word ;
+    rdfs:label "혼신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E3E#f87234> ;
+    kg:japaneseForm "渾身"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji> ;
+    kg:japaneseReading "こんしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87234> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%BE%E8%BA%AB> ;
+    kg:jmdictEntry "1640140" ;
+    kg:japaneseLexeme wd:L1221946 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E3E#s87234-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#f87234> a ontolex:Form ;
+    ontolex:writtenRep "혼신"@ko, "渾身"@ko-Hani ;
+    ontolex:phoneticRep "혼ː신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#s87234-1> a ontolex:LexicalSense ;
+    skos:definition "体全体。"@ja ;
+    kg:japaneseEquivalent "渾身"@ja ;
+    kg:englishEquivalent "whole body"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#w87236> a ontolex:Word ;
+    rdfs:label "혼연일체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E3E#f87236> ;
+    kg:japaneseForm "渾然一体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7136#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "こんぜんいったい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87236> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%BE%E7%84%B6%E4%B8%80%E4%BD%93> ;
+    kg:jmdictEntry "1667250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E3E#s87236-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#f87236> a ontolex:Form ;
+    ontolex:writtenRep "혼연일체"@ko, "渾然一體"@ko-Hani ;
+    ontolex:phoneticRep "호ː녀닐체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E3E#s87236-1> a ontolex:LexicalSense ;
+    skos:definition "考えや行動、意志などが完全に一つになること。"@ja ;
+    kg:japaneseEquivalent "渾然一体"@ja ;
+    kg:englishEquivalent "unison; working as one; being one"@en .

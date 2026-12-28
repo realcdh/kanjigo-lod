@@ -1,0 +1,286 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F01.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F01#kanji> a kg:Kanji ;
+    rdfs:label "漁"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879264 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140440000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6F01#r1>, <https://realcdh.github.io/kanjigo-lod/k/6F01#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#r1> a kg:SoundPair ;
+    kg:onyomi "ギョ"@ja-Kana ;
+    kg:hangul "어"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#r2> a kg:SoundPair ;
+    kg:onyomi "リョウ"@ja-Kana ;
+    kg:hangul "어"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w67151> a ontolex:Word ;
+    rdfs:label "어촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f67151> ;
+    kg:japaneseForm "漁村"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    kg:japaneseReading "ぎょそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67151> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E6%9D%91> ;
+    kg:jmdictEntry "1233060" ;
+    ontolex:denotes wd:Q1317251 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562726> ;
+    kg:japaneseLexeme wd:L1371604 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s67151-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f67151> a ontolex:Form ;
+    ontolex:writtenRep "어촌"@ko, "漁村"@ko-Hani ;
+    ontolex:phoneticRep "어촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67151-1> a ontolex:LexicalSense ;
+    skos:definition "漁業に従事しながら生活する人々が集まって住む海辺の村落。"@ja ;
+    kg:japaneseEquivalent "漁村"@ja ;
+    kg:englishEquivalent "fishing village"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w26923> a ontolex:Word ;
+    rdfs:label "어항"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f26923> ;
+    kg:japaneseForm "漁港"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E2F#kanji> ;
+    kg:japaneseReading "ぎょこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26923> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E6%B8%AF> ;
+    kg:jmdictEntry "1233000" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562689> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s26923-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f26923> a ontolex:Form ;
+    ontolex:writtenRep "어항"@ko, "漁港"@ko-Hani ;
+    ontolex:phoneticRep "어항"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s26923-1> a ontolex:LexicalSense ;
+    skos:definition "漁船が停泊し、航海の準備をしたり漁獲物を陸地に運んだりするための港。"@ja ;
+    kg:japaneseEquivalent "漁港"@ja ;
+    kg:englishEquivalent "fishing port"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w67117> a ontolex:Word ;
+    rdfs:label "어장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f67117> ;
+    kg:japaneseForm "漁場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "ぎょじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67117> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E5%A0%B4> ;
+    kg:jmdictEntry "1233030" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562735> ;
+    kg:japaneseLexeme wd:L1371713 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s67117-1>, <https://realcdh.github.io/kanjigo-lod/k/6F01#s67117-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f67117> a ontolex:Form ;
+    ontolex:writtenRep "어장"@ko, "漁場"@ko-Hani ;
+    ontolex:phoneticRep "어장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67117-1> a ontolex:LexicalSense ;
+    skos:definition "漁をする所。"@ja ;
+    kg:japaneseEquivalent "漁場"@ja ;
+    kg:englishEquivalent "fishing ground; fishery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67117-2> a ontolex:LexicalSense ;
+    skos:definition "豊富な水産資源があり、漁業のできる所。"@ja ;
+    kg:japaneseEquivalent "漁場"@ja ;
+    kg:englishEquivalent "fishing ground; fishery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w90644> a ontolex:Word ;
+    rdfs:label "어업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f90644> ;
+    kg:japaneseForm "漁業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "ぎょぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90644> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E6%A5%AD> ;
+    kg:jmdictEntry "1232990" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562672> ;
+    kg:japaneseLexeme wd:L1370574 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s90644-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f90644> a ontolex:Form ;
+    ontolex:writtenRep "어업"@ko, "漁業"@ko-Hani ;
+    ontolex:phoneticRep "어업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s90644-1> a ontolex:LexicalSense ;
+    skos:definition "利益を得るために魚・貝・海苔・ワカメなどの水産物を収穫したり養殖する産業。また、そのような職業。"@ja ;
+    kg:japaneseEquivalent "漁業"@ja ;
+    kg:englishEquivalent "fishery; fishing industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w26866> a ontolex:Word ;
+    rdfs:label "어민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f26866> ;
+    kg:japaneseForm "漁民"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "ぎょみん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26866> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E6%B0%91> ;
+    kg:jmdictEntry "1630120" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562692> ;
+    kg:japaneseLexeme wd:L1371723 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s26866-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f26866> a ontolex:Form ;
+    ontolex:writtenRep "어민"@ko, "漁民"@ko-Hani ;
+    ontolex:phoneticRep "어민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s26866-1> a ontolex:LexicalSense ;
+    skos:definition "魚を獲ることを職業とする人。"@ja ;
+    kg:japaneseEquivalent "漁民"@ja ;
+    kg:englishEquivalent "fisherman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w67140> a ontolex:Word ;
+    rdfs:label "어획"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f67140> ;
+    kg:japaneseForm "漁獲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7372#kanji> ;
+    kg:japaneseReading "ぎょかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67140> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E7%8D%B2> ;
+    kg:jmdictEntry "1232980" ;
+    kg:japaneseLexeme wd:L1370572 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s67140-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f67140> a ontolex:Form ;
+    ontolex:writtenRep "어획"@ko, "漁獲"@ko-Hani ;
+    ontolex:phoneticRep "어획"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67140-1> a ontolex:LexicalSense ;
+    skos:definition "海や川にすむ生物を獲ったり採取すること。また、その生物。"@ja ;
+    kg:japaneseEquivalent "漁獲"@ja ;
+    kg:englishEquivalent "catch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w67028> a ontolex:Word ;
+    rdfs:label "어선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f67028> ;
+    kg:japaneseForm "漁船"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8239#kanji> ;
+    kg:japaneseReading "ぎょせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67028> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E8%88%B9> ;
+    kg:jmdictEntry "1233050" ;
+    ontolex:denotes wd:Q1420024 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562724> ;
+    kg:japaneseLexeme wd:L1371600 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s67028-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f67028> a ontolex:Form ;
+    ontolex:writtenRep "어선"@ko, "漁船"@ko-Hani ;
+    ontolex:phoneticRep "어선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67028-1> a ontolex:LexicalSense ;
+    skos:definition "網などを利用して魚を獲るのに用いる船舶。"@ja ;
+    kg:japaneseEquivalent "漁船"@ja ;
+    kg:englishEquivalent "fishing boat; fishing vessel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w67142> a ontolex:Word ;
+    rdfs:label "어획량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f67142> ;
+    kg:japaneseForm "漁獲量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7372#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "ぎょかくりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67142> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E7%8D%B2%E9%87%8F> ;
+    kg:jmdictEntry "1933170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s67142-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f67142> a ontolex:Form ;
+    ontolex:writtenRep "어획량"@ko, "漁獲量"@ko-Hani ;
+    ontolex:phoneticRep "어횡냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67142-1> a ontolex:LexicalSense ;
+    skos:definition "海や川にすむ生物を獲ったり採取した数量。"@ja ;
+    kg:japaneseEquivalent "漁獲量"@ja ;
+    kg:englishEquivalent "catch; haul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w67141> a ontolex:Word ;
+    rdfs:label "어획고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f67141> ;
+    kg:japaneseForm "漁獲高"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7372#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AD8#kanji> ;
+    kg:japaneseReading "ぎょかくだか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E7%8D%B2%E9%AB%98> ;
+    kg:jmdictEntry "1811100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s67141-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f67141> a ontolex:Form ;
+    ontolex:writtenRep "어획고"@ko, "漁獲高"@ko-Hani ;
+    ontolex:phoneticRep "어획꼬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67141-1> a ontolex:LexicalSense ;
+    skos:definition "海や川にすむ生物を獲ったり採取した数量。また、その価格の総額。"@ja ;
+    kg:japaneseEquivalent "漁獲高"@ja ;
+    kg:englishEquivalent "catch; haul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w26875> a ontolex:Word ;
+    rdfs:label "어선단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f26875> ;
+    kg:japaneseForm "漁船団"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8239#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26875> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s26875-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f26875> a ontolex:Form ;
+    ontolex:writtenRep "어선단"@ko, "漁船團"@ko-Hani ;
+    ontolex:phoneticRep "어선단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s26875-1> a ontolex:LexicalSense ;
+    skos:definition "漁猟を行う多数の漁船から成る集団。"@ja ;
+    kg:japaneseEquivalent "船団"@ja ;
+    kg:englishEquivalent "fishing fleet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#w67011> a ontolex:Word ;
+    rdfs:label "어부지리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F01#f67011> ;
+    kg:japaneseForm "漁夫之利"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5229#kanji> ;
+    kg:japaneseReading "ぎょふのり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67011> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%81%E5%A4%AB%E3%81%AE%E5%88%A9> ;
+    kg:jmdictEntry "1810950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F01#s67011-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#f67011> a ontolex:Form ;
+    ontolex:writtenRep "어부지리"@ko, "漁夫之利"@ko-Hani ;
+    ontolex:phoneticRep "어부지리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F01#s67011-1> a ontolex:LexicalSense ;
+    skos:definition "両者が争っているのにつけ込んで第三者が力を入れずに利益を横取りすることのたとえ。"@ja ;
+    kg:japaneseEquivalent "漁夫の利"@ja ;
+    kg:englishEquivalent "fish in troubled waters; playing both ends against the middle"@en .

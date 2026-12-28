@@ -1,0 +1,307 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8ACB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji> a kg:Kanji ;
+    rdfs:label "請"@ja ;
+    skos:exactMatch wd:Q55814474 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8ACB#r1>, <https://realcdh.github.io/kanjigo-lod/k/8ACB#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "청"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#r2> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "청"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79353> a ontolex:Word ;
+    rdfs:label "청혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79353> ;
+    kg:japaneseForm "請婚"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79353> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79353-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79353> a ontolex:Form ;
+    ontolex:writtenRep "청혼"@ko, "請婚"@ko-Hani ;
+    ontolex:phoneticRep "청혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79353-1> a ontolex:LexicalSense ;
+    skos:definition "結婚を申し込むこと。"@ja ;
+    kg:japaneseEquivalent "求婚"@ja, "プロポーズ"@ja ;
+    kg:englishEquivalent "marriage proposal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79342> a ontolex:Word ;
+    rdfs:label "청첩장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79342> ;
+    kg:japaneseForm "請牒状"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7252#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79342> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79342-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79342> a ontolex:Form ;
+    ontolex:writtenRep "청첩장"@ko, "請牒狀"@ko-Hani ;
+    ontolex:phoneticRep "청첩짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79342-1> a ontolex:LexicalSense ;
+    skos:definition "結婚式などに人を招請する文を書いたカード。"@ja ;
+    kg:japaneseEquivalent "招待状"@ja ;
+    kg:englishEquivalent "invitation card; invitation letter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w77850> a ontolex:Word ;
+    rdfs:label "청"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f77850> ;
+    kg:japaneseForm "請"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji> ;
+    kg:japaneseReading "しょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77850> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%8B> ;
+    kg:jmdictEntry "2843124" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s77850-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f77850> a ontolex:Form ;
+    ontolex:writtenRep "청"@ko, "請"@ko-Hani ;
+    ontolex:phoneticRep "청"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s77850-1> a ontolex:LexicalSense ;
+    skos:definition "こうしてほしいと人に頼むこと。また、その頼み。"@ja ;
+    kg:japaneseEquivalent "請い"@ja, "願い"@ja ;
+    kg:englishEquivalent "favor; request"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w77860> a ontolex:Word ;
+    rdfs:label "청구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f77860> ;
+    kg:japaneseForm "請求"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji> ;
+    kg:japaneseReading "せいきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77860> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%8B%E6%B1%82> ;
+    kg:jmdictEntry "1381320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s77860-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f77860> a ontolex:Form ;
+    ontolex:writtenRep "청구"@ko, "請求"@ko-Hani ;
+    ontolex:phoneticRep "청구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s77860-1> a ontolex:LexicalSense ;
+    skos:definition "他人に物品や金銭の支払いなどを求めること。"@ja ;
+    kg:japaneseEquivalent "請求"@ja ;
+    kg:englishEquivalent "claim"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79311> a ontolex:Word ;
+    rdfs:label "청약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79311> ;
+    kg:japaneseForm "請約"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D04#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79311> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79311-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79311> a ontolex:Form ;
+    ontolex:writtenRep "청약"@ko, "請約"@ko-Hani ;
+    ontolex:phoneticRep "청약"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79311-1> a ontolex:LexicalSense ;
+    skos:definition "一定の内容で構成されている契約を取り付けることを目的とする一方的で確定的な意思表示。"@ja ;
+    kg:japaneseEquivalent "契約申請"@ja ;
+    kg:englishEquivalent "subscription"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79349> a ontolex:Word ;
+    rdfs:label "청탁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79349> ;
+    kg:japaneseForm "請託"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A17#kanji> ;
+    kg:japaneseReading "せいたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79349> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%8B%E8%A8%97> ;
+    kg:jmdictEntry "1751620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79349-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79349> a ontolex:Form ;
+    ontolex:writtenRep "청탁"@ko, "請託"@ko-Hani ;
+    ontolex:phoneticRep "청탁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79349-1> a ontolex:LexicalSense ;
+    skos:definition "特別の計らいをしてくれるように頼むこと。"@ja ;
+    kg:japaneseEquivalent "請託"@ja ;
+    kg:englishEquivalent "request"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79319> a ontolex:Word ;
+    rdfs:label "청유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79319> ;
+    kg:japaneseForm "請誘"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A98#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79319> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79319-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79319> a ontolex:Form ;
+    ontolex:writtenRep "청유"@ko, "請誘"@ko-Hani ;
+    ontolex:phoneticRep "청유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79319-1> a ontolex:LexicalSense ;
+    skos:definition "話し手が聞き手に何かを一緒にしようと要請すること。また、その要請。"@ja ;
+    kg:japaneseEquivalent "勧誘"@ja ;
+    kg:englishEquivalent "request"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79315> a ontolex:Word ;
+    rdfs:label "청원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79315> ;
+    kg:japaneseForm "請願"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9858#kanji> ;
+    kg:japaneseReading "せいがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79315> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%8B%E9%A1%98> ;
+    kg:jmdictEntry "1381310" ;
+    ontolex:denotes wd:Q697279 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570292> ;
+    kg:koreanLexeme wd:L734032 ;
+    kg:japaneseLexeme wd:L1832893 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79315-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79315> a ontolex:Form ;
+    ontolex:writtenRep "청원"@ko, "請願"@ko-Hani ;
+    ontolex:phoneticRep "청원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79315-1> a ontolex:LexicalSense ;
+    skos:definition "物事の実現をこいねがうこと。"@ja ;
+    kg:japaneseEquivalent "請願"@ja ;
+    kg:englishEquivalent "request"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w77862> a ontolex:Word ;
+    rdfs:label "청구서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f77862> ;
+    kg:japaneseForm "請求書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "せいきゅうしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77862> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%8B%E6%B1%82%E6%9B%B8> ;
+    kg:jmdictEntry "1381330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s77862-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f77862> a ontolex:Form ;
+    ontolex:writtenRep "청구서"@ko, "請求書"@ko-Hani ;
+    ontolex:phoneticRep "청구서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s77862-1> a ontolex:LexicalSense ;
+    skos:definition "他人に対し、物品や代金の支払いなどを請求する内容を書いた文書。"@ja ;
+    kg:japaneseEquivalent "請求書"@ja ;
+    kg:englishEquivalent "bill; account; invoice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w77861> a ontolex:Word ;
+    rdfs:label "청구권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f77861> ;
+    kg:japaneseForm "請求権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "せいきゅうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77861> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%8B%E6%B1%82%E6%A8%A9> ;
+    kg:jmdictEntry "1751490" ;
+    ontolex:denotes wd:Q1768566 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570342> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s77861-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f77861> a ontolex:Form ;
+    ontolex:writtenRep "청구권"@ko, "請求權"@ko-Hani ;
+    ontolex:phoneticRep "청구꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s77861-1> a ontolex:LexicalSense ;
+    skos:definition "他人に対し、一定の行為を請求できる権利。"@ja ;
+    kg:japaneseEquivalent "請求権"@ja ;
+    kg:englishEquivalent "claim right"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79321> a ontolex:Word ;
+    rdfs:label "청유형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79321> ;
+    kg:japaneseForm "請誘形"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A98#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79321> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79321-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79321> a ontolex:Form ;
+    ontolex:writtenRep "청유형"@ko, "請誘形"@ko-Hani ;
+    ontolex:phoneticRep "청유형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79321-1> a ontolex:LexicalSense ;
+    skos:definition "話し手が聞き手に何かを一緒にしようと要請する意を表す「終結語尾」がつく、動詞の活用形の一。"@ja ;
+    kg:japaneseEquivalent "勧誘形"@ja ;
+    kg:englishEquivalent "conjugated form of request"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79320> a ontolex:Word ;
+    rdfs:label "청유문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79320> ;
+    kg:japaneseForm "請誘文"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A98#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79320> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79320-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79320> a ontolex:Form ;
+    ontolex:writtenRep "청유문"@ko, "請誘文"@ko-Hani ;
+    ontolex:phoneticRep "청유문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79320-1> a ontolex:LexicalSense ;
+    skos:definition "話し手が聞き手に何かを一緒にしようと要請する文。"@ja ;
+    kg:japaneseEquivalent "勧誘文"@ja ;
+    kg:englishEquivalent "request sentence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79318> a ontolex:Word ;
+    rdfs:label "청원서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79318> ;
+    kg:japaneseForm "請願書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9858#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "せいがんしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79318> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%8B%E9%A1%98%E6%9B%B8> ;
+    kg:jmdictEntry "1751640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79318-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79318> a ontolex:Form ;
+    ontolex:writtenRep "청원서"@ko, "請願書"@ko-Hani ;
+    ontolex:phoneticRep "청원서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79318-1> a ontolex:LexicalSense ;
+    skos:definition "物事の実現をこいねがう内容を書いた公式文書。"@ja ;
+    kg:japaneseEquivalent "請願書"@ja ;
+    kg:englishEquivalent "petition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#w79317> a ontolex:MultiwordExpression ;
+    rdfs:label "청원 경찰"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8ACB#f79317> ;
+    kg:japaneseForm "請願警察"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9858#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDF#kanji> ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79317> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8ACB#s79317-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#f79317> a ontolex:Form ;
+    ontolex:writtenRep "청원 경찰"@ko, "請願警察"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8ACB#s79317-1> a ontolex:LexicalSense ;
+    skos:definition "ある施設や機関が一定の費用を負担して警察の配置を要請することによって配置された警察。"@ja ;
+    kg:englishEquivalent "security guard"@en .

@@ -1,0 +1,39 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7424.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7424#kanji> a kg:Kanji ;
+    rdfs:label "琤"@ja ;
+    skos:exactMatch wd:Q109754235 .
+<https://realcdh.github.io/kanjigo-lod/k/7424#w73998> a ontolex:Word ;
+    rdfs:label "쟁쟁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7424#f73998> ;
+    kg:japaneseForm "琤琤"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7424#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73998> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7424#s73998-1>, <https://realcdh.github.io/kanjigo-lod/k/7424#s73998-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7424#f73998> a ontolex:Form ;
+    ontolex:writtenRep "쟁쟁"@ko, "琤琤"@ko-Hani ;
+    ontolex:phoneticRep "쟁쟁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7424#s73998-1> a ontolex:LexicalSense ;
+    skos:definition "玉が触れ合って響く澄んだ音。"@ja ;
+    kg:japaneseEquivalent "錚錚"@ja ;
+    kg:englishEquivalent "clearly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7424#s73998-2> a ontolex:LexicalSense ;
+    skos:definition "前に聞いた話や音が忘れられなくなるさま。"@ja ;
+    kg:englishEquivalent "resoundingly"@en .

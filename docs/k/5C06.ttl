@@ -1,0 +1,202 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C06.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C06#kanji> a kg:Kanji ;
+    rdfs:label "将"@ja ;
+    kg:koreanForm "將"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911941 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160900000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5C06#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "장"@ko ;
+    kg:wordCount 14 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w70089> a ontolex:Word ;
+    rdfs:label "장래"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f70089> ;
+    kg:japaneseForm "将来"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji> ;
+    kg:japaneseReading "しょうらい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70089> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%86%E6%9D%A5> ;
+    kg:jmdictEntry "1347710" ;
+    kg:japaneseLexeme wd:L1328792 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s70089-1>, <https://realcdh.github.io/kanjigo-lod/k/5C06#s70089-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f70089> a ontolex:Form ;
+    ontolex:writtenRep "장래"@ko, "將來"@ko-Hani ;
+    ontolex:phoneticRep "장내"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s70089-1> a ontolex:LexicalSense ;
+    skos:definition "これから先。"@ja ;
+    kg:japaneseEquivalent "将来"@ja, "未来"@ja ;
+    kg:englishEquivalent "future"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s70089-2> a ontolex:LexicalSense ;
+    skos:definition "これからの可能性や見込み。"@ja ;
+    kg:japaneseEquivalent "将来"@ja, "未来"@ja ;
+    kg:englishEquivalent "future; promise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w73732> a ontolex:Word ;
+    rdfs:label "장병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f73732> ;
+    kg:japaneseForm "将兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "しょうへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73732> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%86%E5%85%B5> ;
+    kg:jmdictEntry "1660180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s73732-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f73732> a ontolex:Form ;
+    ontolex:writtenRep "장병"@ko, "將兵"@ko-Hani ;
+    ontolex:phoneticRep "장ː병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s73732-1> a ontolex:LexicalSense ;
+    skos:definition "将校や兵士など、すべての軍人。"@ja ;
+    kg:japaneseEquivalent "将兵"@ja, "将士"@ja ;
+    kg:englishEquivalent "troop"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w73359> a ontolex:Word ;
+    rdfs:label "장수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f73359> ;
+    kg:japaneseForm "将帥"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E25#kanji> ;
+    kg:japaneseReading "しょうすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73359> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%86%E5%B8%A5> ;
+    kg:jmdictEntry "1660510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s73359-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f73359> a ontolex:Form ;
+    ontolex:writtenRep "장수"@ko, "將帥"@ko-Hani ;
+    ontolex:phoneticRep "장ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s73359-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊を統率する大将。"@ja ;
+    kg:japaneseEquivalent "将帥"@ja ;
+    kg:englishEquivalent "general"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w75040> a ontolex:Word ;
+    rdfs:label "장교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f75040> ;
+    kg:japaneseForm "将校"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6821#kanji> ;
+    kg:japaneseReading "しょうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75040> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%86%E6%A0%A1> ;
+    kg:jmdictEntry "1347690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s75040-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f75040> a ontolex:Form ;
+    ontolex:writtenRep "장교"@ko, "將校"@ko-Hani ;
+    ontolex:phoneticRep "장ː교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s75040-1> a ontolex:LexicalSense ;
+    skos:definition "陸軍、海軍、空軍の少尉以上の軍人。"@ja ;
+    kg:japaneseEquivalent "将校"@ja ;
+    kg:englishEquivalent "officer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w24900> a ontolex:Word ;
+    rdfs:label "장차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f24900> ;
+    kg:japaneseForm "将次"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B21#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24900> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s24900-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f24900> a ontolex:Form ;
+    ontolex:writtenRep "장차"@ko, "將次"@ko-Hani ;
+    ontolex:phoneticRep "장차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s24900-1> a ontolex:LexicalSense ;
+    skos:definition "これから。未来に。"@ja ;
+    kg:japaneseEquivalent "将来"@ja, "今後"@ja ;
+    kg:englishEquivalent "in the future"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w62467> a ontolex:Word ;
+    rdfs:label "장군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f62467> ;
+    kg:japaneseForm "将軍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    kg:japaneseReading "しょうぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62467> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%86%E8%BB%8D> ;
+    kg:jmdictEntry "1347680" ;
+    kg:japaneseLexeme wd:L310745 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s62467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f62467> a ontolex:Form ;
+    ontolex:writtenRep "장군"@ko, "將軍"@ko-Hani ;
+    ontolex:phoneticRep "장군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s62467-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊を統率・指揮する最高責任者。"@ja ;
+    kg:japaneseEquivalent "将軍"@ja ;
+    kg:englishEquivalent "general; admiral"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w73387> a ontolex:Word ;
+    rdfs:label "장래성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f73387> ;
+    kg:japaneseForm "将来性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "しょうらいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73387> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%86%E6%9D%A5%E6%80%A7> ;
+    kg:jmdictEntry "1347720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s73387-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f73387> a ontolex:Form ;
+    ontolex:writtenRep "장래성"@ko, "將來性"@ko-Hani ;
+    ontolex:phoneticRep "장내썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s73387-1> a ontolex:LexicalSense ;
+    skos:definition "将来、成功・発展するであろうという見込み。"@ja ;
+    kg:japaneseEquivalent "将来性"@ja ;
+    kg:englishEquivalent "prospects"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#w75053> a ontolex:Word ;
+    rdfs:label "장기판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C06#f75053> ;
+    kg:japaneseForm "将棋板"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/68CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75053> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C06#s75053-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#f75053> a ontolex:Form ;
+    ontolex:writtenRep "장기판"@ko, "將棋板"@ko-Hani ;
+    ontolex:phoneticRep "장ː기판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C06#s75053-1> a ontolex:LexicalSense ;
+    skos:definition "将棋を指すのに用いる盤。"@ja ;
+    kg:japaneseEquivalent "将棋盤"@ja ;
+    kg:englishEquivalent "janggi board"@en .

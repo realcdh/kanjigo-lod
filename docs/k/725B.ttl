@@ -1,0 +1,96 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/725B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/725B#kanji> a kg:Kanji ;
+    rdfs:label "牛"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552821 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120280000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/725B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/725B#r1> a kg:SoundPair ;
+    kg:onyomi "ギュウ"@ja-Kana ;
+    kg:hangul "우"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/725B#w26890> a ontolex:Word ;
+    rdfs:label "우유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/725B#f26890> ;
+    kg:japaneseForm "牛乳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/725B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E73#kanji> ;
+    kg:japaneseReading "ぎゅうにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%89%9B%E4%B9%B3> ;
+    kg:jmdictEntry "1231590" ;
+    ontolex:denotes wd:Q10988133 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562738> ;
+    kg:koreanLexeme wd:L630824 ;
+    kg:japaneseLexeme wd:L643745 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/725B#s26890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/725B#f26890> a ontolex:Form ;
+    ontolex:writtenRep "우유"@ko, "牛乳"@ko-Hani ;
+    ontolex:phoneticRep "우유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/725B#s26890-1> a ontolex:LexicalSense ;
+    skos:definition "乳牛の乳で、アイスクリームやバター、チーズなどを作るのに使う白色の液体。"@ja ;
+    kg:japaneseEquivalent "牛乳"@ja, "ミルク"@ja ;
+    kg:englishEquivalent "milk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/725B#w69369> a ontolex:Word ;
+    rdfs:label "우유병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/725B#f69369> ;
+    kg:japaneseForm "牛乳瓶"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/725B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E73#kanji>, <https://realcdh.github.io/kanjigo-lod/k/74F6#kanji> ;
+    kg:japaneseReading "ぎゅうにゅうびん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69369> ;
+    ontolex:denotes wd:Q2995020 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/725B#s69369-1>, <https://realcdh.github.io/kanjigo-lod/k/725B#s69369-2> .
+<https://realcdh.github.io/kanjigo-lod/k/725B#f69369> a ontolex:Form ;
+    ontolex:writtenRep "우유병"@ko, "牛乳甁"@ko-Hani ;
+    ontolex:phoneticRep "우유뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/725B#s69369-1> a ontolex:LexicalSense ;
+    skos:definition "牛乳を入れる瓶。"@ja ;
+    kg:japaneseEquivalent "牛乳瓶"@ja ;
+    kg:englishEquivalent "milk bottle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/725B#s69369-2> a ontolex:LexicalSense ;
+    skos:definition "乳児に飲ませる牛乳を入れておく瓶。乳首状の器具が付いている。"@ja ;
+    kg:japaneseEquivalent "哺乳瓶"@ja ;
+    kg:englishEquivalent "feeding bottle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/725B#w69500> a ontolex:Word ;
+    rdfs:label "우시장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/725B#f69500> ;
+    kg:japaneseForm "牛市場"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/725B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69500> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/725B#s69500-1> .
+<https://realcdh.github.io/kanjigo-lod/k/725B#f69500> a ontolex:Form ;
+    ontolex:writtenRep "우시장"@ko, "牛市場"@ko-Hani ;
+    ontolex:phoneticRep "우시장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/725B#s69500-1> a ontolex:LexicalSense ;
+    skos:definition "牛を売買する市。"@ja ;
+    kg:japaneseEquivalent "牛市"@ja ;
+    kg:englishEquivalent "cattle market"@en .

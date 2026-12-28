@@ -1,0 +1,51 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9809.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9809#kanji> a kg:Kanji ;
+    rdfs:label "頉"@ja .
+<https://realcdh.github.io/kanjigo-lod/k/9809#w81494> a ontolex:Word ;
+    rdfs:label "탈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9809#f81494> ;
+    kg:japaneseForm "頉"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9809#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81494> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9809#s81494-1>, <https://realcdh.github.io/kanjigo-lod/k/9809#s81494-2>, <https://realcdh.github.io/kanjigo-lod/k/9809#s81494-3>, <https://realcdh.github.io/kanjigo-lod/k/9809#s81494-4>, <https://realcdh.github.io/kanjigo-lod/k/9809#s81494-5> .
+<https://realcdh.github.io/kanjigo-lod/k/9809#f81494> a ontolex:Form ;
+    ontolex:writtenRep "탈"@ko, "頉"@ko-Hani ;
+    ontolex:phoneticRep "탈ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9809#s81494-1> a ontolex:LexicalSense ;
+    skos:definition "全く思いがけない事故。"@ja ;
+    kg:japaneseEquivalent "事故"@ja, "変事"@ja ;
+    kg:englishEquivalent "accident"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9809#s81494-2> a ontolex:LexicalSense ;
+    skos:definition "身体に生じた病。"@ja ;
+    kg:japaneseEquivalent "病気"@ja ;
+    kg:englishEquivalent "disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9809#s81494-3> a ontolex:LexicalSense ;
+    skos:definition "欠陥や過失。"@ja ;
+    kg:japaneseEquivalent "問題"@ja, "間違い"@ja ;
+    kg:englishEquivalent "defect; fault"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9809#s81494-4> a ontolex:LexicalSense ;
+    skos:definition "機械や器具、設備などの不具合。"@ja ;
+    kg:japaneseEquivalent "故障"@ja ;
+    kg:englishEquivalent "breakdown; failure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9809#s81494-5> a ontolex:LexicalSense ;
+    skos:definition "言い訳や難癖。"@ja ;
+    kg:japaneseEquivalent "言いがかり"@ja, "難癖"@ja ;
+    kg:englishEquivalent "excuse; fault"@en .

@@ -1,0 +1,654 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65AD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65AD#kanji> a kg:Kanji ;
+    rdfs:label "断"@ja ;
+    kg:koreanForm "斷"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901588 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151370000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/65AD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#r1> a kg:SoundPair ;
+    kg:onyomi "ダン"@ja-Kana ;
+    kg:hangul "단"@ko ;
+    kg:wordCount 59 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w90478> a ontolex:Word ;
+    rdfs:label "단교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f90478> ;
+    kg:japaneseForm "断交"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EA4#kanji> ;
+    kg:japaneseReading "だんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90478> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E4%BA%A4> ;
+    kg:jmdictEntry "1623630" ;
+    kg:japaneseLexeme wd:L1411058 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s90478-1>, <https://realcdh.github.io/kanjigo-lod/k/65AD#s90478-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f90478> a ontolex:Form ;
+    ontolex:writtenRep "단교"@ko, "斷交"@ko-Hani ;
+    ontolex:phoneticRep "단ː교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s90478-1> a ontolex:LexicalSense ;
+    skos:definition "親しく付き合っていた関係を絶つこと。"@ja ;
+    kg:japaneseEquivalent "断交"@ja, "絶交"@ja ;
+    kg:englishEquivalent "severance; rupture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s90478-2> a ontolex:LexicalSense ;
+    skos:definition "国家間の外交関係を絶つこと。"@ja ;
+    kg:japaneseEquivalent "断交"@ja ;
+    kg:englishEquivalent "severance; rupture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w41913> a ontolex:Word ;
+    rdfs:label "단정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f41913> ;
+    kg:japaneseForm "断定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "だんてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41913> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E5%AE%9A> ;
+    kg:jmdictEntry "1419740" ;
+    kg:japaneseLexeme wd:L1411059 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s41913-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f41913> a ontolex:Form ;
+    ontolex:writtenRep "단정"@ko, "斷定"@ko-Hani ;
+    ontolex:phoneticRep "단ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s41913-1> a ontolex:LexicalSense ;
+    skos:definition "何かについて確かだと判断して決めつけること。"@ja ;
+    kg:japaneseEquivalent "断定"@ja ;
+    kg:englishEquivalent "conclusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w42160> a ontolex:Word ;
+    rdfs:label "단념"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f42160> ;
+    kg:japaneseForm "断念"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji> ;
+    kg:japaneseReading "だんねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42160> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E5%BF%B5> ;
+    kg:jmdictEntry "1419780" ;
+    kg:japaneseLexeme wd:L1411062 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s42160-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f42160> a ontolex:Form ;
+    ontolex:writtenRep "단념"@ko, "斷念"@ko-Hani ;
+    ontolex:phoneticRep "단ː념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s42160-1> a ontolex:LexicalSense ;
+    skos:definition "持っていた考えを捨てたり諦めること。"@ja ;
+    kg:japaneseEquivalent "断念"@ja, "放棄"@ja, "諦め"@ja ;
+    kg:englishEquivalent "abandonment; giving up the idea of something"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w41918> a ontolex:Word ;
+    rdfs:label "단상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f41918> ;
+    kg:japaneseForm "断想"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60F3#kanji> ;
+    kg:japaneseReading "だんそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41918> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E6%83%B3> ;
+    kg:jmdictEntry "2846657" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s41918-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f41918> a ontolex:Form ;
+    ontolex:writtenRep "단상"@ko, "斷想"@ko-Hani ;
+    ontolex:phoneticRep "단ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s41918-1> a ontolex:LexicalSense ;
+    skos:definition "断片的な想い。"@ja ;
+    kg:japaneseEquivalent "断想"@ja ;
+    kg:englishEquivalent "stray thought"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w19908> a ontolex:Word ;
+    rdfs:label "단수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f19908> ;
+    kg:japaneseForm "断水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "だんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19908> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E6%B0%B4> ;
+    kg:jmdictEntry "1419660" ;
+    kg:japaneseLexeme wd:L1411054 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s19908-1>, <https://realcdh.github.io/kanjigo-lod/k/65AD#s19908-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f19908> a ontolex:Form ;
+    ontolex:writtenRep "단수"@ko, "斷水"@ko-Hani ;
+    ontolex:phoneticRep "단ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s19908-1> a ontolex:LexicalSense ;
+    skos:definition "水路が詰まったり、水路を塞いで水が流れないようにすること。"@ja ;
+    kg:japaneseEquivalent "断水"@ja ;
+    kg:englishEquivalent "shut off the water flow; stoppage of the water flow"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s19908-2> a ontolex:LexicalSense ;
+    skos:definition "水道水の供給を断ち切ること。"@ja ;
+    kg:japaneseEquivalent "断水"@ja ;
+    kg:englishEquivalent "suspension of the water supply"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w42364> a ontolex:Word ;
+    rdfs:label "단연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f42364> ;
+    kg:japaneseForm "断然"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7136#kanji> ;
+    kg:japaneseReading "だんぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42364> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%84%B6> ;
+    kg:jmdictEntry "1419690" ;
+    kg:japaneseLexeme wd:L1263008 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s42364-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f42364> a ontolex:Form ;
+    ontolex:writtenRep "단연"@ko, "斷然"@ko-Hani ;
+    ontolex:phoneticRep "다ː년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s42364-1> a ontolex:LexicalSense ;
+    skos:definition "何かの順位や水準、度合などが確実に判断できるぐらい明確に。"@ja ;
+    kg:japaneseEquivalent "断然"@ja ;
+    kg:englishEquivalent "obviously"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w19936> a ontolex:Word ;
+    rdfs:label "단열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f19936> ;
+    kg:japaneseForm "断熱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji> ;
+    kg:japaneseReading "だんねつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19936> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%86%B1> ;
+    kg:jmdictEntry "1705010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s19936-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f19936> a ontolex:Form ;
+    ontolex:writtenRep "단열"@ko, "斷熱"@ko-Hani ;
+    ontolex:phoneticRep "다ː녈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s19936-1> a ontolex:LexicalSense ;
+    skos:definition "熱の出入りをさえぎること。"@ja ;
+    kg:japaneseEquivalent "断熱"@ja ;
+    kg:englishEquivalent "insulation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w19985> a ontolex:Word ;
+    rdfs:label "단편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f19985> ;
+    kg:japaneseForm "断片"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7247#kanji> ;
+    kg:japaneseReading "だんぺん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19985> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%89%87> ;
+    kg:jmdictEntry "1419790" ;
+    kg:japaneseLexeme wd:L1411057 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s19985-1>, <https://realcdh.github.io/kanjigo-lod/k/65AD#s19985-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f19985> a ontolex:Form ;
+    ontolex:writtenRep "단편"@ko, "斷片"@ko-Hani ;
+    ontolex:phoneticRep "단ː편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s19985-1> a ontolex:LexicalSense ;
+    skos:definition "割れたり、切られたかけら。"@ja ;
+    kg:japaneseEquivalent "断片"@ja ;
+    kg:englishEquivalent "fraction; fragment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s19985-2> a ontolex:LexicalSense ;
+    skos:definition "全体の中の一部分。"@ja ;
+    kg:japaneseEquivalent "断片"@ja ;
+    kg:englishEquivalent "portion; part"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w90479> a ontolex:Word ;
+    rdfs:label "단산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f90479> ;
+    kg:japaneseForm "断産"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90479> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s90479-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f90479> a ontolex:Form ;
+    ontolex:writtenRep "단산"@ko, "斷産"@ko-Hani ;
+    ontolex:phoneticRep "단ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s90479-1> a ontolex:LexicalSense ;
+    skos:definition "子供を産むことをやめること。また、子供が産めなくなること。"@ja ;
+    kg:englishEquivalent "no longer bearing children; stopping childbearing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w41513> a ontolex:Word ;
+    rdfs:label "단절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f41513> ;
+    kg:japaneseForm "断絶"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D76#kanji> ;
+    kg:japaneseReading "だんぜつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41513> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%B5%B6> ;
+    kg:jmdictEntry "1419670" ;
+    kg:japaneseLexeme wd:L1411077 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s41513-1>, <https://realcdh.github.io/kanjigo-lod/k/65AD#s41513-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f41513> a ontolex:Form ;
+    ontolex:writtenRep "단절"@ko, "斷絕"@ko-Hani ;
+    ontolex:phoneticRep "단ː절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s41513-1> a ontolex:LexicalSense ;
+    skos:definition "互いの関係を切ること。"@ja ;
+    kg:japaneseEquivalent "断絶"@ja ;
+    kg:englishEquivalent "severance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s41513-2> a ontolex:LexicalSense ;
+    skos:definition "物事が連続されないこと。"@ja ;
+    kg:japaneseEquivalent "断絶"@ja ;
+    kg:englishEquivalent "interruption"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w19962> a ontolex:Word ;
+    rdfs:label "단죄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f19962> ;
+    kg:japaneseForm "断罪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6A#kanji> ;
+    kg:japaneseReading "だんざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19962> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%BD%AA> ;
+    kg:jmdictEntry "1419630" ;
+    kg:japaneseLexeme wd:L1411067 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s19962-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f19962> a ontolex:Form ;
+    ontolex:writtenRep "단죄"@ko, "斷罪"@ko-Hani ;
+    ontolex:phoneticRep "단ː죄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s19962-1> a ontolex:LexicalSense ;
+    skos:definition "罪を犯したのに対し、それに見合う罰を下すこと。"@ja ;
+    kg:japaneseEquivalent "断罪"@ja ;
+    kg:englishEquivalent "punishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w20001> a ontolex:Word ;
+    rdfs:label "단행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f20001> ;
+    kg:japaneseForm "断行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "だんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20001> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E8%A1%8C> ;
+    kg:jmdictEntry "1419620" ;
+    kg:japaneseLexeme wd:L1411055 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s20001-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f20001> a ontolex:Form ;
+    ontolex:writtenRep "단행"@ko, "斷行"@ko-Hani ;
+    ontolex:phoneticRep "단ː행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s20001-1> a ontolex:LexicalSense ;
+    skos:definition "反対や危険を押し切って、決めたことを実行すること。"@ja ;
+    kg:japaneseEquivalent "断行"@ja ;
+    kg:englishEquivalent "resolute execution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w41506> a ontolex:Word ;
+    rdfs:label "단전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f41506> ;
+    kg:japaneseForm "断電"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41506> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s41506-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f41506> a ontolex:Form ;
+    ontolex:writtenRep "단전"@ko, "斷電"@ko-Hani ;
+    ontolex:phoneticRep "단ː전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s41506-1> a ontolex:LexicalSense ;
+    skos:definition "電気の供給が切られること。また、そうすること。"@ja ;
+    kg:japaneseEquivalent "送電停止"@ja ;
+    kg:englishEquivalent "blackout"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w42184> a ontolex:Word ;
+    rdfs:label "단면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f42184> ;
+    kg:japaneseForm "断面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "だんめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42184> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E9%9D%A2> ;
+    kg:jmdictEntry "1419810" ;
+    ontolex:denotes wd:Q845080 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s42184-1>, <https://realcdh.github.io/kanjigo-lod/k/65AD#s42184-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f42184> a ontolex:Form ;
+    ontolex:writtenRep "단면"@ko, "斷面"@ko-Hani ;
+    ontolex:phoneticRep "단ː면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s42184-1> a ontolex:LexicalSense ;
+    skos:definition "物を切った時の切り口。"@ja ;
+    kg:japaneseEquivalent "断面"@ja ;
+    kg:englishEquivalent "cross section"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s42184-2> a ontolex:LexicalSense ;
+    skos:definition "事や物の現象の中で一部分。"@ja ;
+    kg:japaneseEquivalent "断面"@ja ;
+    kg:englishEquivalent "single aspect; single phase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w42348> a ontolex:Word ;
+    rdfs:label "단식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f42348> ;
+    kg:japaneseForm "断食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "だんじき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42348> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E9%A3%9F> ;
+    kg:jmdictEntry "1419650" ;
+    ontolex:denotes wd:Q44602 ;
+    kg:japaneseLexeme wd:L1411060 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s42348-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f42348> a ontolex:Form ;
+    ontolex:writtenRep "단식"@ko, "斷食"@ko-Hani ;
+    ontolex:phoneticRep "단ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s42348-1> a ontolex:LexicalSense ;
+    skos:definition "ある目的のため食物を断つこと。"@ja ;
+    kg:japaneseEquivalent "断食"@ja, "絶食"@ja ;
+    kg:englishEquivalent "fast; fasting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w41915> a ontolex:Word ;
+    rdfs:label "단정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f41915> ;
+    kg:japaneseForm "断定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41915> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s41915-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f41915> a ontolex:Form ;
+    ontolex:writtenRep "단정적"@ko, "斷定的"@ko-Hani ;
+    ontolex:phoneticRep "단ː정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s41915-1> a ontolex:LexicalSense ;
+    skos:definition "あることについて確実だと判断し、結論を下すこと。"@ja ;
+    kg:japaneseEquivalent "断定的"@ja ;
+    kg:englishEquivalent "being categorical; being definite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w41914> a ontolex:Word ;
+    rdfs:label "단정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f41914> ;
+    kg:japaneseForm "断定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41914> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s41914-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f41914> a ontolex:Form ;
+    ontolex:writtenRep "단정적"@ko, "斷定的"@ko-Hani ;
+    ontolex:phoneticRep "단ː정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s41914-1> a ontolex:LexicalSense ;
+    skos:definition "あることについて確実だと判断し、結論を下すさま。"@ja ;
+    kg:japaneseEquivalent "断定的"@ja ;
+    kg:englishEquivalent "conclusive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24646> a ontolex:Word ;
+    rdfs:label "단말마"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24646> ;
+    kg:japaneseForm "断末摩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6469#kanji> ;
+    kg:japaneseReading "だんまつま"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24646> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E6%9C%AB%E6%91%A9> ;
+    kg:jmdictEntry "1419800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24646-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24646> a ontolex:Form ;
+    ontolex:writtenRep "단말마"@ko, "斷末摩"@ko-Hani ;
+    ontolex:phoneticRep "단ː말마"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24646-1> a ontolex:LexicalSense ;
+    skos:definition "命が切れる際の大変激しい苦痛。"@ja ;
+    kg:japaneseEquivalent "断末魔"@ja, "断末摩"@ja ;
+    kg:englishEquivalent "death rattle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w42372> a ontolex:Word ;
+    rdfs:label "단열재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f42372> ;
+    kg:japaneseForm "断熱材"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji> ;
+    kg:japaneseReading "だんねつざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42372> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%86%B1%E6%9D%90> ;
+    kg:jmdictEntry "1419760" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561253> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s42372-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f42372> a ontolex:Form ;
+    ontolex:writtenRep "단열재"@ko, "斷熱材"@ko-Hani ;
+    ontolex:phoneticRep "다ː녈째"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s42372-1> a ontolex:LexicalSense ;
+    skos:definition "熱が外に漏れたり、中に入ってくることを防ぐために使う建築用の材料。"@ja ;
+    kg:japaneseEquivalent "断熱材"@ja ;
+    kg:englishEquivalent "heat insulator; insulating material"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w600081> a ontolex:Word ;
+    rdfs:label "단편적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f600081> ;
+    kg:japaneseForm "断片的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7247#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんぺんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600081> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%89%87%E7%9A%84> ;
+    kg:jmdictEntry "1704890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s600081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f600081> a ontolex:Form ;
+    ontolex:writtenRep "단편적"@ko, "斷片的"@ko-Hani ;
+    ontolex:phoneticRep "단ː편적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s600081-1> a ontolex:LexicalSense ;
+    skos:definition "全体の中で一部分であること。"@ja ;
+    kg:japaneseEquivalent "断片的"@ja ;
+    kg:englishEquivalent "being fragmentary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24660> a ontolex:Word ;
+    rdfs:label "단면도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24660> ;
+    kg:japaneseForm "断面図"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> ;
+    kg:japaneseReading "だんめんず"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24660> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E9%9D%A2%E5%9B%B3> ;
+    kg:jmdictEntry "1704930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24660-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24660> a ontolex:Form ;
+    ontolex:writtenRep "단면도"@ko, "斷面圖"@ko-Hani ;
+    ontolex:phoneticRep "단ː면도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24660-1> a ontolex:LexicalSense ;
+    skos:definition "物体を平面に切ったと仮定して、その内部構造を表した図。"@ja ;
+    kg:japaneseEquivalent "断面図"@ja ;
+    kg:englishEquivalent "cross section; sectioned drawing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24663> a ontolex:Word ;
+    rdfs:label "단면적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24663> ;
+    kg:japaneseForm "断面的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんめんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24663> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24663-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24663> a ontolex:Form ;
+    ontolex:writtenRep "단면적"@ko, "斷面的"@ko-Hani ;
+    ontolex:phoneticRep "단ː면적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24663-1> a ontolex:LexicalSense ;
+    skos:definition "物事や事件の部分的な側面だけを表すこと。"@ja ;
+    kg:japaneseEquivalent "断面的"@ja ;
+    kg:englishEquivalent "being partial"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24662> a ontolex:Word ;
+    rdfs:label "단면적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24662> ;
+    kg:japaneseForm "断面的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんめんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24662> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24662-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24662> a ontolex:Form ;
+    ontolex:writtenRep "단면적"@ko, "斷面的"@ko-Hani ;
+    ontolex:phoneticRep "단ː면적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24662-1> a ontolex:LexicalSense ;
+    skos:definition "物事や事件の部分的な側面だけを表すさま。"@ja ;
+    kg:japaneseEquivalent "断面的"@ja ;
+    kg:englishEquivalent "fragmentary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24667> a ontolex:Word ;
+    rdfs:label "단면적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24667> ;
+    kg:japaneseForm "断面積"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A4D#kanji> ;
+    kg:japaneseReading "だんめんせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24667> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E9%9D%A2%E7%A9%8D> ;
+    kg:jmdictEntry "2838585" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24667-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24667> a ontolex:Form ;
+    ontolex:writtenRep "단면적"@ko, "斷面積"@ko-Hani ;
+    ontolex:phoneticRep "단ː면적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24667-1> a ontolex:LexicalSense ;
+    skos:definition "物体を平面に切った面の広さ。"@ja ;
+    kg:japaneseEquivalent "断面積"@ja ;
+    kg:englishEquivalent "cross sectional area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24477> a ontolex:Word ;
+    rdfs:label "단두대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24477> ;
+    kg:japaneseForm "断頭台"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    kg:japaneseReading "だんとうだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24477> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E9%A0%AD%E5%8F%B0> ;
+    kg:jmdictEntry "1419750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24477-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24477> a ontolex:Form ;
+    ontolex:writtenRep "단두대"@ko, "斷頭臺"@ko-Hani ;
+    ontolex:phoneticRep "단ː두대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24477-1> a ontolex:LexicalSense ;
+    skos:definition "罪人の首を切り落とすための台。"@ja ;
+    kg:japaneseEquivalent "断頭台"@ja, "ギロチン"@ja ;
+    kg:englishEquivalent "guillotine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24652> a ontolex:Word ;
+    rdfs:label "단말마적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24652> ;
+    kg:japaneseForm "断末摩的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6469#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんまつまてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24652> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24652-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24652> a ontolex:Form ;
+    ontolex:writtenRep "단말마적"@ko, "斷末摩的"@ko-Hani ;
+    ontolex:phoneticRep "단ː말마적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24652-1> a ontolex:LexicalSense ;
+    skos:definition "命の切れぎわのように大変苦しいこと。"@ja ;
+    kg:japaneseEquivalent "断末魔的"@ja, "断末摩的"@ja ;
+    kg:englishEquivalent "being as if in death agony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w24648> a ontolex:Word ;
+    rdfs:label "단말마적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f24648> ;
+    kg:japaneseForm "断末摩的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6469#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんまつまてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24648> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s24648-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f24648> a ontolex:Form ;
+    ontolex:writtenRep "단말마적"@ko, "斷末摩的"@ko-Hani ;
+    ontolex:phoneticRep "단ː말마적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s24648-1> a ontolex:LexicalSense ;
+    skos:definition "命の切れぎわのように大変苦しいさま。"@ja ;
+    kg:japaneseEquivalent "断末魔的"@ja, "断末摩的"@ja ;
+    kg:englishEquivalent "as if in death agony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#w600082> a ontolex:Word ;
+    rdfs:label "단편적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AD#f600082> ;
+    kg:japaneseForm "断片的"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7247#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だんぺんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600082> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AD%E7%89%87%E7%9A%84> ;
+    kg:jmdictEntry "1704890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AD#s600082-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#f600082> a ontolex:Form ;
+    ontolex:writtenRep "단편적"@ko, "斷片的"@ko-Hani ;
+    ontolex:phoneticRep "단ː편적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AD#s600082-1> a ontolex:LexicalSense ;
+    skos:definition "全体の中で一部分に当たる。"@ja ;
+    kg:japaneseEquivalent "短編的"@ja ;
+    kg:englishEquivalent "fragmentary"@en .

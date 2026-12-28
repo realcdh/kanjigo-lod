@@ -1,0 +1,196 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9663.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9663#kanji> a kg:Kanji ;
+    rdfs:label "陣"@ja ;
+    skos:exactMatch wd:Q55814915 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9663#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#r1> a kg:SoundPair ;
+    kg:onyomi "ジン"@ja-Kana ;
+    kg:hangul "진"@ko ;
+    kg:wordCount 22 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9663#w76494> a ontolex:Word ;
+    rdfs:label "진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9663#f76494> ;
+    kg:japaneseForm "陣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9663#kanji> ;
+    kg:japaneseReading "じん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76494> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A3> ;
+    kg:jmdictEntry "1956490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9663#s76494-1>, <https://realcdh.github.io/kanjigo-lod/k/9663#s76494-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#f76494> a ontolex:Form ;
+    ontolex:writtenRep "진"@ko, "陣"@ko-Hani ;
+    ontolex:phoneticRep "진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76494-1> a ontolex:LexicalSense ;
+    skos:definition "敵と戦うために軍隊を配置したこと。また、その軍隊が配置されている場所。"@ja ;
+    kg:japaneseEquivalent "陣"@ja, "陣立て"@ja, "陣地"@ja, "陣営"@ja ;
+    kg:englishEquivalent "outpost; camp"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76494-2> a ontolex:LexicalSense ;
+    skos:definition "軍隊が陣を張っている場所。"@ja ;
+    kg:japaneseEquivalent "陣地"@ja, "陣営"@ja ;
+    kg:englishEquivalent "outpost"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#w76303> a ontolex:Word ;
+    rdfs:label "진영"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9663#f76303> ;
+    kg:japaneseForm "陣営"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9663#kanji>, <https://realcdh.github.io/kanjigo-lod/k/55B6#kanji> ;
+    kg:japaneseReading "じんえい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76303> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A3%E5%96%B6> ;
+    kg:jmdictEntry "1370180" ;
+    kg:japaneseLexeme wd:L1412720 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9663#s76303-1>, <https://realcdh.github.io/kanjigo-lod/k/9663#s76303-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#f76303> a ontolex:Form ;
+    ontolex:writtenRep "진영"@ko, "陣營"@ko-Hani ;
+    ontolex:phoneticRep "지녕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76303-1> a ontolex:LexicalSense ;
+    skos:definition "政治的・社会的・経済的に対立している勢力のうち片方。"@ja ;
+    kg:japaneseEquivalent "陣営"@ja ;
+    kg:englishEquivalent "bloc"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76303-2> a ontolex:LexicalSense ;
+    skos:definition "軍隊が陣を張っている所。"@ja ;
+    kg:japaneseEquivalent "陣営"@ja, "軍営"@ja, "陣屋"@ja, "陣所"@ja, "軍陣"@ja ;
+    kg:englishEquivalent "military camp"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#w76343> a ontolex:Word ;
+    rdfs:label "진지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9663#f76343> ;
+    kg:japaneseForm "陣地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9663#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "じんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76343> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A3%E5%9C%B0> ;
+    kg:jmdictEntry "1370210" ;
+    kg:japaneseLexeme wd:L1412717 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9663#s76343-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#f76343> a ontolex:Form ;
+    ontolex:writtenRep "진지"@ko, "陣地"@ko-Hani ;
+    ontolex:phoneticRep "진지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76343-1> a ontolex:LexicalSense ;
+    skos:definition "戦闘に必要な施設と装備を揃え、軍隊を配置させておいた場所。"@ja ;
+    kg:japaneseEquivalent "陣地"@ja, "ベースキャンプ"@ja, "前進基地"@ja, "兵営"@ja, "軍営"@ja ;
+    kg:englishEquivalent "fort; outpost; camp"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#w76798> a ontolex:Word ;
+    rdfs:label "진용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9663#f76798> ;
+    kg:japaneseForm "陣容"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9663#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB9#kanji> ;
+    kg:japaneseReading "じんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76798> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A3%E5%AE%B9> ;
+    kg:jmdictEntry "1370260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9663#s76798-1>, <https://realcdh.github.io/kanjigo-lod/k/9663#s76798-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#f76798> a ontolex:Form ;
+    ontolex:writtenRep "진용"@ko, "陣容"@ko-Hani ;
+    ontolex:phoneticRep "지뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76798-1> a ontolex:LexicalSense ;
+    skos:definition "ある集団を構成しているメンバーとその組織。"@ja ;
+    kg:japaneseEquivalent "陣容"@ja ;
+    kg:englishEquivalent "organization; lineup"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76798-2> a ontolex:LexicalSense ;
+    skos:definition "軍隊が陣を張っているありさまや状態。"@ja ;
+    kg:japaneseEquivalent "陣容"@ja, "陣立て"@ja ;
+    kg:englishEquivalent "array"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#w29006> a ontolex:Word ;
+    rdfs:label "진통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9663#f29006> ;
+    kg:japaneseForm "陣痛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9663#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75DB#kanji> ;
+    kg:japaneseReading "じんつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29006> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A3%E7%97%9B> ;
+    kg:jmdictEntry "1370240" ;
+    kg:japaneseLexeme wd:L1412719 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9663#s29006-1>, <https://realcdh.github.io/kanjigo-lod/k/9663#s29006-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#f29006> a ontolex:Form ;
+    ontolex:writtenRep "진통"@ko, "陣痛"@ko-Hani ;
+    ontolex:phoneticRep "진통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s29006-1> a ontolex:LexicalSense ;
+    skos:definition "出産する時に、規則的に反復して起こるお腹の痛み。"@ja ;
+    kg:japaneseEquivalent "陣痛"@ja ;
+    kg:englishEquivalent "labor pains; birth pangs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s29006-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある過程の中で生じる苦痛と試練。"@ja ;
+    kg:japaneseEquivalent "陣痛"@ja ;
+    kg:englishEquivalent "hardship; difficulty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#w76529> a ontolex:Word ;
+    rdfs:label "진두"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9663#f76529> ;
+    kg:japaneseForm "陣頭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9663#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji> ;
+    kg:japaneseReading "じんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76529> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A3%E9%A0%AD> ;
+    kg:jmdictEntry "1635120" ;
+    kg:japaneseLexeme wd:L1412721 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9663#s76529-1>, <https://realcdh.github.io/kanjigo-lod/k/9663#s76529-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#f76529> a ontolex:Form ;
+    ontolex:writtenRep "진두"@ko, "陣頭"@ko-Hani ;
+    ontolex:phoneticRep "진두"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76529-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊で、戦闘隊形の真っ先。"@ja ;
+    kg:japaneseEquivalent "陣頭"@ja, "先頭"@ja ;
+    kg:englishEquivalent "front line"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76529-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）仕事・活動などの第一線。"@ja ;
+    kg:japaneseEquivalent "陣頭"@ja, "先頭"@ja ;
+    kg:englishEquivalent "head; forefront"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9663#w76530> a ontolex:Word ;
+    rdfs:label "진두지휘"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9663#f76530> ;
+    kg:japaneseForm "陣頭指揮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9663#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6307#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63EE#kanji> ;
+    kg:japaneseReading "じんとうしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76530> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A3%E9%A0%AD%E6%8C%87%E6%8F%AE> ;
+    kg:jmdictEntry "1370250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9663#s76530-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9663#f76530> a ontolex:Form ;
+    ontolex:writtenRep "진두지휘"@ko, "陣頭指揮"@ko-Hani ;
+    ontolex:phoneticRep "진두지휘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9663#s76530-1> a ontolex:LexicalSense ;
+    skos:definition "戦闘や事業などで自ら先頭に立って指揮すること。"@ja ;
+    kg:japaneseEquivalent "陣頭指揮"@ja ;
+    kg:englishEquivalent "lead"@en .

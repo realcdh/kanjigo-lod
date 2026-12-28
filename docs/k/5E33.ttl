@@ -1,0 +1,53 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E33.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E33#kanji> a kg:Kanji ;
+    rdfs:label "帳"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874987 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131280000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5E33#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E33#r1> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "장"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5E33#w73414> a ontolex:Word ;
+    rdfs:label "장막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E33#f73414> ;
+    kg:japaneseForm "帳幕"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E33#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E55#kanji> ;
+    kg:japaneseReading "ちょうばく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73414> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%B3%E5%B9%95> ;
+    kg:jmdictEntry "2590320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E33#s73414-1>, <https://realcdh.github.io/kanjigo-lod/k/5E33#s73414-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E33#f73414> a ontolex:Form ;
+    ontolex:writtenRep "장막"@ko, "帳幕"@ko-Hani ;
+    ontolex:phoneticRep "장막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E33#s73414-1> a ontolex:LexicalSense ;
+    skos:definition "外からの日差し、風雨などを遮るために掛ける幕。"@ja ;
+    kg:japaneseEquivalent "カーテン"@ja ;
+    kg:englishEquivalent "screen; tent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E33#s73414-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)ある事実や現象を見えないように遮るもの。"@ja ;
+    kg:japaneseEquivalent "カーテン"@ja ;
+    kg:englishEquivalent "curtain"@en .

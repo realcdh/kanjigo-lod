@@ -1,0 +1,130 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/811A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/811A#kanji> a kg:Kanji ;
+    rdfs:label "脚"@ja ;
+    skos:exactMatch wd:Q55814470 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/811A#r1>, <https://realcdh.github.io/kanjigo-lod/k/811A#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/811A#r1> a kg:SoundPair ;
+    kg:onyomi "キャク"@ja-Kana ;
+    kg:hangul "각"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/811A#r2> a kg:SoundPair ;
+    kg:onyomi "キャ"@ja-Kana ;
+    kg:hangul "각"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/811A#w14914> a ontolex:Word ;
+    rdfs:label "각선미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/811A#f14914> ;
+    kg:japaneseForm "脚線美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/811A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "きゃくせんび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14914> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%9A%E7%B7%9A%E7%BE%8E> ;
+    kg:jmdictEntry "1226840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/811A#s14914-1> .
+<https://realcdh.github.io/kanjigo-lod/k/811A#f14914> a ontolex:Form ;
+    ontolex:writtenRep "각선미"@ko, "脚線美"@ko-Hani ;
+    ontolex:phoneticRep "각썬미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/811A#s14914-1> a ontolex:LexicalSense ;
+    skos:definition "足の曲線から伝わる美しさ。"@ja ;
+    kg:japaneseEquivalent "脚線美"@ja, "美脚"@ja ;
+    kg:englishEquivalent "beauty of leg lines"@en .
+<https://realcdh.github.io/kanjigo-lod/k/811A#w14652> a ontolex:Word ;
+    rdfs:label "각광"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/811A#f14652> ;
+    kg:japaneseForm "脚光"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/811A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5149#kanji> ;
+    kg:japaneseReading "きゃっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14652> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%9A%E5%85%89> ;
+    kg:jmdictEntry "1614700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/811A#s14652-1>, <https://realcdh.github.io/kanjigo-lod/k/811A#s14652-2> .
+<https://realcdh.github.io/kanjigo-lod/k/811A#f14652> a ontolex:Form ;
+    ontolex:writtenRep "각광"@ko, "脚光"@ko-Hani ;
+    ontolex:phoneticRep "각꽝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/811A#s14652-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人の関心または世間の注目と人気。"@ja ;
+    kg:japaneseEquivalent "脚光"@ja ;
+    kg:englishEquivalent "popularity; recognition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/811A#s14652-2> a ontolex:LexicalSense ;
+    skos:definition "舞台の前面から俳優を照らす照明。"@ja ;
+    kg:japaneseEquivalent "脚光"@ja, "フットライト"@ja ;
+    kg:englishEquivalent "spotlight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/811A#w14310> a ontolex:Word ;
+    rdfs:label "각본"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/811A#f14310> ;
+    kg:japaneseForm "脚本"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/811A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji> ;
+    kg:japaneseReading "きゃくほん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14310> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%9A%E6%9C%AC> ;
+    kg:jmdictEntry "1226880" ;
+    ontolex:denotes wd:Q103076 ;
+    kg:japaneseLexeme wd:L1232237 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/811A#s14310-1>, <https://realcdh.github.io/kanjigo-lod/k/811A#s14310-2> .
+<https://realcdh.github.io/kanjigo-lod/k/811A#f14310> a ontolex:Form ;
+    ontolex:writtenRep "각본"@ko, "脚本"@ko-Hani ;
+    ontolex:phoneticRep "각뽄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/811A#s14310-1> a ontolex:LexicalSense ;
+    skos:definition "演劇や映画を作るため、俳優のせりふ・動作、場面などを詳しく記したもの。"@ja ;
+    kg:japaneseEquivalent "脚本"@ja, "筋書き"@ja, "台本"@ja ;
+    kg:englishEquivalent "scenario; script"@en .
+<https://realcdh.github.io/kanjigo-lod/k/811A#s14310-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) あることをしようとして前もって決めておいた計画。"@ja ;
+    kg:japaneseEquivalent "脚本"@ja, "筋書き"@ja, "台本"@ja ;
+    kg:englishEquivalent "scenario"@en .
+<https://realcdh.github.io/kanjigo-lod/k/811A#w14595> a ontolex:Word ;
+    rdfs:label "각색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/811A#f14595> ;
+    kg:japaneseForm "脚色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/811A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "きゃくしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14595> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%9A%E8%89%B2> ;
+    kg:jmdictEntry "1226830" ;
+    kg:japaneseLexeme wd:L1232231 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/811A#s14595-1>, <https://realcdh.github.io/kanjigo-lod/k/811A#s14595-2> .
+<https://realcdh.github.io/kanjigo-lod/k/811A#f14595> a ontolex:Form ;
+    ontolex:writtenRep "각색"@ko, "脚色"@ko-Hani ;
+    ontolex:phoneticRep "각쌕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/811A#s14595-1> a ontolex:LexicalSense ;
+    skos:definition "歴史的事実や小説を、芝居や映画などの脚本に作りかえること。"@ja ;
+    kg:japaneseEquivalent "脚色"@ja ;
+    kg:englishEquivalent "adaptation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/811A#s14595-2> a ontolex:LexicalSense ;
+    skos:definition "おもしろみを加えるため、なかったことを事実のように作り上げること。"@ja ;
+    kg:japaneseEquivalent "脚色"@ja ;
+    kg:englishEquivalent "dramatization"@en .

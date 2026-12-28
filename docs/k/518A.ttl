@@ -1,0 +1,170 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/518A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/518A#kanji> a kg:Kanji ;
+    rdfs:label "冊"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911855 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160620000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/518A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#r1> a kg:SoundPair ;
+    kg:onyomi "サツ"@ja-Kana ;
+    kg:hangul "책"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/518A#w71468> a ontolex:Word ;
+    rdfs:label "책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/518A#f71468> ;
+    kg:japaneseForm "冊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/518A#kanji> ;
+    kg:japaneseReading "さつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71468> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%86%8A> ;
+    kg:jmdictEntry "1298520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/518A#s71468-1>, <https://realcdh.github.io/kanjigo-lod/k/518A#s71468-2>, <https://realcdh.github.io/kanjigo-lod/k/518A#s71468-3> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#f71468> a ontolex:Form ;
+    ontolex:writtenRep "책"@ko, "冊"@ko-Hani ;
+    ontolex:phoneticRep "책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s71468-1> a ontolex:LexicalSense ;
+    skos:definition "文章や絵などを印刷してまとめたもの。"@ja ;
+    kg:japaneseEquivalent "本"@ja, "書物"@ja, "書籍"@ja, "冊子"@ja ;
+    kg:englishEquivalent "books; publications"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s71468-2> a ontolex:LexicalSense ;
+    skos:definition "昔の書籍や数枚の紙を一つにまとめたものを数える単位。"@ja ;
+    kg:japaneseEquivalent "冊"@ja ;
+    kg:englishEquivalent "volume"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s71468-3> a ontolex:LexicalSense ;
+    skos:definition "「書籍」という意を表す語。"@ja ;
+    kg:japaneseEquivalent "本"@ja ;
+    kg:englishEquivalent "book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#w72039> a ontolex:Word ;
+    rdfs:label "책상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/518A#f72039> ;
+    kg:japaneseForm "冊床"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/518A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72039> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/518A#s72039-1> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#f72039> a ontolex:Form ;
+    ontolex:writtenRep "책상"@ko, "冊床"@ko-Hani ;
+    ontolex:phoneticRep "책쌍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s72039-1> a ontolex:LexicalSense ;
+    skos:definition "本を読んだり文章を書いたり事務をする時に前において用いる台。"@ja ;
+    kg:japaneseEquivalent "机"@ja, "文机"@ja, "デスク"@ja ;
+    kg:englishEquivalent "desk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#w24922> a ontolex:Word ;
+    rdfs:label "책방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/518A#f24922> ;
+    kg:japaneseForm "冊房"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/518A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24922> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/518A#s24922-1> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#f24922> a ontolex:Form ;
+    ontolex:writtenRep "책방"@ko, "冊房"@ko-Hani ;
+    ontolex:phoneticRep "책빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s24922-1> a ontolex:LexicalSense ;
+    skos:definition "本を売る店。"@ja ;
+    kg:japaneseEquivalent "本屋"@ja, "書店"@ja ;
+    kg:englishEquivalent "bookstore"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#w78697> a ontolex:Word ;
+    rdfs:label "책장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/518A#f78697> ;
+    kg:japaneseForm "冊欌"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/518A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B0C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78697> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/518A#s78697-1> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#f78697> a ontolex:Form ;
+    ontolex:writtenRep "책장"@ko, "冊欌"@ko-Hani ;
+    ontolex:phoneticRep "책짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s78697-1> a ontolex:LexicalSense ;
+    skos:definition "本を入れておく家具。"@ja ;
+    kg:japaneseEquivalent "本箱"@ja, "本棚"@ja ;
+    kg:englishEquivalent "bookshelf; bookcase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#w78695> a ontolex:Word ;
+    rdfs:label "책자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/518A#f78695> ;
+    kg:japaneseForm "冊子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/518A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "さっし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78695> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%86%8A%E5%AD%90> ;
+    kg:jmdictEntry "1298530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/518A#s78695-1> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#f78695> a ontolex:Form ;
+    ontolex:writtenRep "책자"@ko, "冊子"@ko-Hani ;
+    ontolex:phoneticRep "책짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s78695-1> a ontolex:LexicalSense ;
+    skos:definition "文章や絵などを印刷してまとめたもの。"@ja ;
+    kg:japaneseEquivalent "冊子"@ja, "書物"@ja, "パンフレット"@ja, "ブローシャー"@ja ;
+    kg:englishEquivalent "books; publications"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#w78696> a ontolex:Word ;
+    rdfs:label "책장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/518A#f78696> ;
+    kg:japaneseForm "冊張"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/518A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F35#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78696> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/518A#s78696-1> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#f78696> a ontolex:Form ;
+    ontolex:writtenRep "책장"@ko, "冊張"@ko-Hani ;
+    ontolex:phoneticRep "책짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s78696-1> a ontolex:LexicalSense ;
+    skos:definition "本を構成する一つ一つのページ。"@ja ;
+    kg:japaneseEquivalent "ページ"@ja ;
+    kg:englishEquivalent "page"@en .
+<https://realcdh.github.io/kanjigo-lod/k/518A#w78691> a ontolex:Word ;
+    rdfs:label "책보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/518A#f78691> ;
+    kg:japaneseForm "冊褓"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/518A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8913#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78691> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/518A#s78691-1> .
+<https://realcdh.github.io/kanjigo-lod/k/518A#f78691> a ontolex:Form ;
+    ontolex:writtenRep "책보"@ko, "冊褓"@ko-Hani ;
+    ontolex:phoneticRep "책뽀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/518A#s78691-1> a ontolex:LexicalSense ;
+    skos:definition "本を包むのに用いる風呂敷。"@ja ;
+    kg:japaneseEquivalent "本の風呂敷"@ja ;
+    kg:englishEquivalent "wrapping cloth"@en .

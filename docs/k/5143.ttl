@@ -1,0 +1,371 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5143.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5143#kanji> a kg:Kanji ;
+    rdfs:label "元"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552833 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120370000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5143#r1>, <https://realcdh.github.io/kanjigo-lod/k/5143#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#r1> a kg:SoundPair ;
+    kg:onyomi "ゲン"@ja-Kana ;
+    kg:hangul "원"@ko ;
+    kg:wordCount 34 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5143#r2> a kg:SoundPair ;
+    kg:onyomi "ガン"@ja-Kana ;
+    kg:hangul "원"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w70306> a ontolex:Word ;
+    rdfs:label "원체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f70306> ;
+    kg:japaneseForm "元体"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70306> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s70306-1>, <https://realcdh.github.io/kanjigo-lod/k/5143#s70306-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f70306> a ontolex:Form ;
+    ontolex:writtenRep "원체"@ko, "元體"@ko-Hani ;
+    ontolex:phoneticRep "원체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s70306-1> a ontolex:LexicalSense ;
+    skos:definition "目立つほど飛び切り。"@ja ;
+    kg:japaneseEquivalent "格段に"@ja, "殊に"@ja ;
+    kg:englishEquivalent "extraordinarily; prominently"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s70306-2> a ontolex:LexicalSense ;
+    skos:definition "初めから。"@ja ;
+    kg:japaneseEquivalent "元々"@ja, "そもそも"@ja, "元来"@ja ;
+    kg:englishEquivalent "basically; by birth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69601> a ontolex:Word ;
+    rdfs:label "원흉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69601> ;
+    kg:japaneseForm "元兇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5147#kanji> ;
+    kg:japaneseReading "げんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69601> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E5%85%87> ;
+    kg:jmdictEntry "1578360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69601-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69601> a ontolex:Form ;
+    ontolex:writtenRep "원흉"@ko, "元兇"@ko-Hani ;
+    ontolex:phoneticRep "원흉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69601-1> a ontolex:LexicalSense ;
+    skos:definition "悪党のかしら。"@ja ;
+    kg:japaneseEquivalent "元凶"@ja, "元兇"@ja ;
+    kg:englishEquivalent "ringleader"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69811> a ontolex:Word ;
+    rdfs:label "원사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69811> ;
+    kg:japaneseForm "元士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "げんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69811> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69811-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69811> a ontolex:Form ;
+    ontolex:writtenRep "원사"@ko, "元士"@ko-Hani ;
+    ontolex:phoneticRep "원사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69811-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊で、准尉の下、上士の上で、下士官階級で一番高い階級。"@ja ;
+    kg:japaneseEquivalent "元士"@ja ;
+    kg:englishEquivalent "sergeant major"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69953> a ontolex:Word ;
+    rdfs:label "원수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69953> ;
+    kg:japaneseForm "元帥"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E25#kanji> ;
+    kg:japaneseReading "げんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69953> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E5%B8%A5> ;
+    kg:jmdictEntry "1260890" ;
+    kg:japaneseLexeme wd:L1825892 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69953-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69953> a ontolex:Form ;
+    ontolex:writtenRep "원수"@ko, "元帥"@ko-Hani ;
+    ontolex:phoneticRep "원수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69953-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊で一番高い階級。"@ja ;
+    kg:japaneseEquivalent "元帥"@ja ;
+    kg:englishEquivalent "marshal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69845> a ontolex:Word ;
+    rdfs:label "원년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69845> ;
+    kg:japaneseForm "元年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "がんねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69845> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E5%B9%B4> ;
+    kg:jmdictEntry "1261020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69845-1>, <https://realcdh.github.io/kanjigo-lod/k/5143#s69845-2>, <https://realcdh.github.io/kanjigo-lod/k/5143#s69845-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69845> a ontolex:Form ;
+    ontolex:writtenRep "원년"@ko, "元年"@ko-Hani ;
+    ontolex:phoneticRep "원년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69845-1> a ontolex:LexicalSense ;
+    skos:definition "帝王が即位した第1年。また、即位した翌年。"@ja ;
+    kg:japaneseEquivalent "元年"@ja ;
+    kg:englishEquivalent "the first year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69845-2> a ontolex:LexicalSense ;
+    skos:definition "建国の第1年。"@ja ;
+    kg:japaneseEquivalent "元年"@ja ;
+    kg:englishEquivalent "the first year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69845-3> a ontolex:LexicalSense ;
+    skos:definition "ある物事の出発点になる最初の年。"@ja ;
+    kg:japaneseEquivalent "元年"@ja ;
+    kg:englishEquivalent "the first year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69846> a ontolex:Word ;
+    rdfs:label "원단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69846> ;
+    kg:japaneseForm "元旦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E6#kanji> ;
+    kg:japaneseReading "がんたん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69846> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E6%97%A6> ;
+    kg:jmdictEntry "1260950" ;
+    kg:japaneseLexeme wd:L711264 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69846-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69846> a ontolex:Form ;
+    ontolex:writtenRep "원단"@ko, "元旦"@ko-Hani ;
+    ontolex:phoneticRep "원단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69846-1> a ontolex:LexicalSense ;
+    skos:definition "陰暦1月1日の朝。"@ja ;
+    kg:japaneseEquivalent "元旦"@ja, "元朝"@ja ;
+    kg:englishEquivalent "morning of the New Year&apos;s Day"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69842> a ontolex:Word ;
+    rdfs:label "원기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69842> ;
+    kg:japaneseForm "元気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "げんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69842> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E6%B0%97> ;
+    kg:jmdictEntry "1260720" ;
+    kg:japaneseLexeme wd:L1554535 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69842-1>, <https://realcdh.github.io/kanjigo-lod/k/5143#s69842-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69842> a ontolex:Form ;
+    ontolex:writtenRep "원기"@ko, "元氣"@ko-Hani ;
+    ontolex:phoneticRep "원기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69842-1> a ontolex:LexicalSense ;
+    skos:definition "何かを成すために心と体を動かす力。"@ja ;
+    kg:japaneseEquivalent "元気"@ja ;
+    kg:englishEquivalent "energy; vitality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69842-2> a ontolex:LexicalSense ;
+    skos:definition "万物生成の根本となる精気。"@ja ;
+    kg:japaneseEquivalent "元気"@ja ;
+    kg:englishEquivalent "spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w70291> a ontolex:Word ;
+    rdfs:label "원조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f70291> ;
+    kg:japaneseForm "元祖"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7956#kanji> ;
+    kg:japaneseReading "がんそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70291> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E7%A5%96> ;
+    kg:jmdictEntry "1260940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s70291-1>, <https://realcdh.github.io/kanjigo-lod/k/5143#s70291-2>, <https://realcdh.github.io/kanjigo-lod/k/5143#s70291-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f70291> a ontolex:Form ;
+    ontolex:writtenRep "원조"@ko, "元祖"@ko-Hani ;
+    ontolex:phoneticRep "원조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s70291-1> a ontolex:LexicalSense ;
+    skos:definition "一家系の最初の人。"@ja ;
+    kg:japaneseEquivalent "元祖"@ja, "始祖"@ja ;
+    kg:englishEquivalent "founder of a family; first forefather"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s70291-2> a ontolex:LexicalSense ;
+    skos:definition "ある物事を最初に始めた人。"@ja ;
+    kg:japaneseEquivalent "元祖"@ja, "始祖"@ja, "鼻祖"@ja ;
+    kg:englishEquivalent "originator; father; progenitor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s70291-3> a ontolex:LexicalSense ;
+    skos:definition "ある物事の始まりとして認められる最初の物事。"@ja ;
+    kg:japaneseEquivalent "元祖"@ja ;
+    kg:englishEquivalent "prototype"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69951> a ontolex:Word ;
+    rdfs:label "원소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69951> ;
+    kg:japaneseForm "元素"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> ;
+    kg:japaneseReading "げんそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69951> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E7%B4%A0> ;
+    kg:jmdictEntry "1592840" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562407> ;
+    kg:japaneseLexeme wd:L1815072 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69951-1>, <https://realcdh.github.io/kanjigo-lod/k/5143#s69951-2>, <https://realcdh.github.io/kanjigo-lod/k/5143#s69951-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69951> a ontolex:Form ;
+    ontolex:writtenRep "원소"@ko, "元素"@ko-Hani ;
+    ontolex:phoneticRep "원소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69951-1> a ontolex:LexicalSense ;
+    skos:definition "数学で集合を構成する一つ一つのもの。"@ja ;
+    kg:japaneseEquivalent "要素"@ja, "元"@ja ;
+    kg:englishEquivalent "element"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69951-2> a ontolex:LexicalSense ;
+    skos:definition "哲学で、万物の根源となる恒常不変の構成要素。"@ja ;
+    kg:japaneseEquivalent "元素"@ja ;
+    kg:englishEquivalent "element"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69951-3> a ontolex:LexicalSense ;
+    skos:definition "科学で、すべての物質を構成する基本要素。"@ja ;
+    kg:japaneseEquivalent "元素"@ja ;
+    kg:englishEquivalent "element"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69854> a ontolex:Word ;
+    rdfs:label "원로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69854> ;
+    kg:japaneseForm "元老"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8001#kanji> ;
+    kg:japaneseReading "げんろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69854> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E8%80%81> ;
+    kg:jmdictEntry "1261090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69854-1>, <https://realcdh.github.io/kanjigo-lod/k/5143#s69854-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69854> a ontolex:Form ;
+    ontolex:writtenRep "원로"@ko, "元老"@ko-Hani ;
+    ontolex:phoneticRep "월로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69854-1> a ontolex:LexicalSense ;
+    skos:definition "ある分野で長い間その仕事に携わり、経験と業績が多い人。"@ja ;
+    kg:japaneseEquivalent "元老"@ja, "ベテラン"@ja ;
+    kg:englishEquivalent "elder; doyen"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69854-2> a ontolex:LexicalSense ;
+    skos:definition "昔、年齢や官位、徳望の高い官吏。"@ja ;
+    kg:japaneseEquivalent "元老"@ja ;
+    kg:englishEquivalent "senior official; senior statesman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69841> a ontolex:Word ;
+    rdfs:label "원금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69841> ;
+    kg:japaneseForm "元金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "がんきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69841> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E9%87%91> ;
+    kg:jmdictEntry "1578370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69841-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69841> a ontolex:Form ;
+    ontolex:writtenRep "원금"@ko, "元金"@ko-Hani ;
+    ontolex:phoneticRep "원금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69841-1> a ontolex:LexicalSense ;
+    skos:definition "金銭の貸借や預金で、利子が付いていない元の金。"@ja ;
+    kg:japaneseEquivalent "元金"@ja ;
+    kg:englishEquivalent "principal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69954> a ontolex:Word ;
+    rdfs:label "원수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69954> ;
+    kg:japaneseForm "元首"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9996#kanji> ;
+    kg:japaneseReading "げんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69954> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E9%A6%96> ;
+    kg:jmdictEntry "1260870" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562411> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69954-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69954> a ontolex:Form ;
+    ontolex:writtenRep "원수"@ko, "元首"@ko-Hani ;
+    ontolex:phoneticRep "원수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69954-1> a ontolex:LexicalSense ;
+    skos:definition "一国で最高の権力を有して、国を統治する人。"@ja ;
+    kg:japaneseEquivalent "元首"@ja ;
+    kg:englishEquivalent "head of state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69862> a ontolex:Word ;
+    rdfs:label "원리금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69862> ;
+    kg:japaneseForm "元利金"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69862> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69862-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69862> a ontolex:Form ;
+    ontolex:writtenRep "원리금"@ko, "元利金"@ko-Hani ;
+    ontolex:phoneticRep "월리금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69862-1> a ontolex:LexicalSense ;
+    skos:definition "元金と利息。"@ja ;
+    kg:japaneseEquivalent "元利"@ja ;
+    kg:englishEquivalent "principal and interest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5143#w69952> a ontolex:MultiwordExpression ;
+    rdfs:label "원소 기호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5143#f69952> ;
+    kg:japaneseForm "元素記号"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:japaneseReading "げんそきごう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69952> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E7%B4%A0%E8%A8%98%E5%8F%B7> ;
+    kg:jmdictEntry "2169030" ;
+    ontolex:denotes wd:Q102500 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5143#s69952-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5143#f69952> a ontolex:Form ;
+    ontolex:writtenRep "원소 기호"@ko, "元素記號"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5143#s69952-1> a ontolex:LexicalSense ;
+    skos:definition "元素を簡単に表すために一つか二つのローマ字で書く記号。"@ja ;
+    kg:japaneseEquivalent "元素記号"@ja ;
+    kg:englishEquivalent "element symbol"@en .

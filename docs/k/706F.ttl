@@ -1,0 +1,127 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/706F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/706F#kanji> a kg:Kanji ;
+    rdfs:label "灯"@ja ;
+    kg:koreanForm "燈"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54882134 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141450000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/706F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/706F#r1> a kg:SoundPair ;
+    kg:onyomi "トウ"@ja-Kana ;
+    kg:hangul "등"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/706F#w49993> a ontolex:Word ;
+    rdfs:label "등"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/706F#f49993> ;
+    kg:japaneseForm "灯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/706F#kanji> ;
+    kg:japaneseReading "とう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49993> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%81%AF> ;
+    kg:jmdictEntry "2519570" ;
+    kg:japaneseLexeme wd:L1557157 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/706F#s49993-1> .
+<https://realcdh.github.io/kanjigo-lod/k/706F#f49993> a ontolex:Form ;
+    ontolex:writtenRep "등"@ko, "燈"@ko-Hani ;
+    ontolex:phoneticRep "등"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/706F#s49993-1> a ontolex:LexicalSense ;
+    skos:definition "明かりをつけて、暗い所を明るくするために使う器具。"@ja ;
+    kg:japaneseEquivalent "灯"@ja, "明かり"@ja ;
+    kg:englishEquivalent "lamp"@en .
+<https://realcdh.github.io/kanjigo-lod/k/706F#w50044> a ontolex:Word ;
+    rdfs:label "등대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/706F#f50044> ;
+    kg:japaneseForm "灯台"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/706F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    kg:japaneseReading "とうだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=50044> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%81%AF%E5%8F%B0> ;
+    kg:jmdictEntry "1448730" ;
+    ontolex:denotes wd:Q39715 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573146> ;
+    kg:japaneseLexeme wd:L1417495 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/706F#s50044-1>, <https://realcdh.github.io/kanjigo-lod/k/706F#s50044-2> .
+<https://realcdh.github.io/kanjigo-lod/k/706F#f50044> a ontolex:Form ;
+    ontolex:writtenRep "등대"@ko, "燈臺"@ko-Hani ;
+    ontolex:phoneticRep "등대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/706F#s50044-1> a ontolex:LexicalSense ;
+    skos:definition "夜、船が安全に運航できるように案内するため、島や海辺に築き、灯火で信号を送る高い建物。"@ja ;
+    kg:japaneseEquivalent "灯台"@ja ;
+    kg:englishEquivalent "lighthouse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/706F#s50044-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 進むべき道を照らす人や事実。"@ja ;
+    kg:japaneseEquivalent "灯台"@ja ;
+    kg:englishEquivalent "lighthouse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/706F#w49113> a ontolex:Word ;
+    rdfs:label "등유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/706F#f49113> ;
+    kg:japaneseForm "灯油"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/706F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CB9#kanji> ;
+    kg:japaneseReading "とうゆ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49113> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%81%AF%E6%B2%B9> ;
+    kg:jmdictEntry "1448760" ;
+    ontolex:denotes wd:Q4492184 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01195146> ;
+    kg:japaneseLexeme wd:L1417493 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/706F#s49113-1>, <https://realcdh.github.io/kanjigo-lod/k/706F#s49113-2> .
+<https://realcdh.github.io/kanjigo-lod/k/706F#f49113> a ontolex:Form ;
+    ontolex:writtenRep "등유"@ko, "燈油"@ko-Hani ;
+    ontolex:phoneticRep "등유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/706F#s49113-1> a ontolex:LexicalSense ;
+    skos:definition "灯火をつけたり、暖炉を焚いたりする時に用いる、原油を蒸留してできた油。"@ja ;
+    kg:japaneseEquivalent "灯油"@ja ;
+    kg:englishEquivalent "kerosene"@en .
+<https://realcdh.github.io/kanjigo-lod/k/706F#s49113-2> a ontolex:LexicalSense ;
+    skos:definition "灯火をつけるのに用いる油。"@ja ;
+    kg:japaneseEquivalent "灯油"@ja ;
+    kg:englishEquivalent "lamp oil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/706F#w49114> a ontolex:Word ;
+    rdfs:label "등잔"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/706F#f49114> ;
+    kg:japaneseForm "灯盞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/706F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76DE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49114> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/706F#s49114-1> .
+<https://realcdh.github.io/kanjigo-lod/k/706F#f49114> a ontolex:Form ;
+    ontolex:writtenRep "등잔"@ko, "燈盞"@ko-Hani ;
+    ontolex:phoneticRep "등잔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/706F#s49114-1> a ontolex:LexicalSense ;
+    skos:definition "油を入れて火を灯すのに用いる皿。"@ja ;
+    kg:japaneseEquivalent "油皿"@ja, "灯蓋"@ja ;
+    kg:englishEquivalent "lamp"@en .

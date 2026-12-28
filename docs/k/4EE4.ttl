@@ -1,0 +1,110 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EE4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji> a kg:Kanji ;
+    rdfs:label "令"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884639 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141960000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4EE4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#r1> a kg:SoundPair ;
+    kg:onyomi "レイ"@ja-Kana ;
+    kg:hangul "령"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "영"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#w68442> a ontolex:Word ;
+    rdfs:label "영장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE4#f68442> ;
+    kg:japaneseForm "令状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "れいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68442> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A4%E7%8A%B6> ;
+    kg:jmdictEntry "1556200" ;
+    ontolex:denotes wd:Q2477326 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569366> ;
+    kg:japaneseLexeme wd:L1508637 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE4#s68442-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#s68442-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#f68442> a ontolex:Form ;
+    ontolex:writtenRep "영장"@ko, "令狀"@ko-Hani ;
+    ontolex:phoneticRep "영짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#s68442-1> a ontolex:LexicalSense ;
+    skos:definition "一定の年齢になった男性に対し、兵役につくことを要求する入隊命令書。"@ja ;
+    kg:japaneseEquivalent "令状"@ja ;
+    kg:englishEquivalent "draft notice; draft card"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#s68442-2> a ontolex:LexicalSense ;
+    skos:definition "刑事事件で、人や物に対する逮捕、拘束、押収などを承諾する内容の命令書。"@ja ;
+    kg:japaneseEquivalent "令状"@ja ;
+    kg:englishEquivalent "warrant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#w67669> a ontolex:Word ;
+    rdfs:label "영감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE4#f67669> ;
+    kg:japaneseForm "令監"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67669> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-2>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-3>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-4> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#f67669> a ontolex:Form ;
+    ontolex:writtenRep "영감"@ko, "令監"@ko-Hani ;
+    ontolex:phoneticRep "영ː감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-1> a ontolex:LexicalSense ;
+    skos:definition "社会的な地位の高い人を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "先生"@ja ;
+    kg:englishEquivalent "lord; sir"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-2> a ontolex:LexicalSense ;
+    skos:definition "年齢の高い夫婦間で、妻が夫を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "宿六"@ja ;
+    kg:englishEquivalent "husband"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-3> a ontolex:LexicalSense ;
+    skos:definition "年齢の高い男性を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "お爺さん"@ja ;
+    kg:englishEquivalent "elderly man"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#s67669-4> a ontolex:LexicalSense ;
+    skos:definition "昔、高麗・朝鮮時代の官吏の階級を表す18品階の5番目である正三品と4番目の従二品の官吏。"@ja ;
+    kg:japaneseEquivalent "ヨンガム"@ja ;
+    kg:englishEquivalent "high official; government dignitary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#w68001> a ontolex:Word ;
+    rdfs:label "영부인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE4#f68001> ;
+    kg:japaneseForm "令夫人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "れいふじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68001> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A4%E5%A4%AB%E4%BA%BA> ;
+    kg:jmdictEntry "1556260" ;
+    kg:japaneseLexeme wd:L1508647 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE4#s68001-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#f68001> a ontolex:Form ;
+    ontolex:writtenRep "영부인"@ko, "令夫人"@ko-Hani ;
+    ontolex:phoneticRep "영부인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE4#s68001-1> a ontolex:LexicalSense ;
+    skos:definition "他人の妻を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "令夫人"@ja, "令閨"@ja, "令室"@ja ;
+    kg:englishEquivalent "his wife; Mrs."@en .

@@ -1,0 +1,203 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8F9E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> a kg:Kanji ;
+    rdfs:label "辞"@ja ;
+    kg:koreanForm "辭"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879809 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140900000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8F9E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#r1> a kg:SoundPair ;
+    kg:onyomi "ジ"@ja-Kana ;
+    kg:hangul "사"@ko ;
+    kg:wordCount 22 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w61329> a ontolex:Word ;
+    rdfs:label "사전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f61329> ;
+    kg:japaneseForm "辞典"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5178#kanji> ;
+    kg:japaneseReading "じてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61329> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%9E%E5%85%B8> ;
+    kg:jmdictEntry "1595270" ;
+    ontolex:denotes wd:Q23622 ;
+    kg:japaneseLexeme wd:L1457207 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s61329-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f61329> a ontolex:Form ;
+    ontolex:writtenRep "사전"@ko, "辭典"@ko-Hani ;
+    ontolex:phoneticRep "사전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s61329-1> a ontolex:LexicalSense ;
+    skos:definition "言葉を集めて一定の順序に従って載せ、その発音・意味・語源・用法などを説明した本。"@ja ;
+    kg:japaneseEquivalent "辞典"@ja, "辞書"@ja, "字引"@ja ;
+    kg:englishEquivalent "dictionary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w15910> a ontolex:Word ;
+    rdfs:label "사표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f15910> ;
+    kg:japaneseForm "辞表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "じひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15910> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%9E%E8%A1%A8> ;
+    kg:jmdictEntry "1319010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s15910-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f15910> a ontolex:Form ;
+    ontolex:writtenRep "사표"@ko, "辭表"@ko-Hani ;
+    ontolex:phoneticRep "사표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s15910-1> a ontolex:LexicalSense ;
+    skos:definition "職場などで受け持っていた仕事・職責を辞めるという旨を書いた文書。"@ja ;
+    kg:japaneseEquivalent "辞表"@ja ;
+    kg:englishEquivalent "resignation; letter of resignation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w61235> a ontolex:Word ;
+    rdfs:label "사임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f61235> ;
+    kg:japaneseForm "辞任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "じにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61235> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%9E%E4%BB%BB> ;
+    kg:jmdictEntry "1319000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s61235-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f61235> a ontolex:Form ;
+    ontolex:writtenRep "사임"@ko, "辭任"@ko-Hani ;
+    ontolex:phoneticRep "사임"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s61235-1> a ontolex:LexicalSense ;
+    skos:definition "務めていた職を、自ら申し出て辞めること。"@ja ;
+    kg:japaneseEquivalent "辞任"@ja ;
+    kg:englishEquivalent "resignation; retirement; stepping down"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w61696> a ontolex:Word ;
+    rdfs:label "사의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f61696> ;
+    kg:japaneseForm "辞意"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji> ;
+    kg:japaneseReading "じい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61696> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%9E%E6%84%8F> ;
+    kg:jmdictEntry "1318960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s61696-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f61696> a ontolex:Form ;
+    ontolex:writtenRep "사의"@ko, "辭意"@ko-Hani ;
+    ontolex:phoneticRep "사의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s61696-1> a ontolex:LexicalSense ;
+    skos:definition "受け持っていた仕事をやめて退こうとする気持ち。"@ja ;
+    kg:japaneseEquivalent "辞意"@ja ;
+    kg:englishEquivalent "intention to resign; intention to retire"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w61292> a ontolex:Word ;
+    rdfs:label "사직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f61292> ;
+    kg:japaneseForm "辞職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "じしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61292> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%9E%E8%81%B7> ;
+    kg:jmdictEntry "1318980" ;
+    kg:japaneseLexeme wd:L1411327 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s61292-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f61292> a ontolex:Form ;
+    ontolex:writtenRep "사직"@ko, "辭職"@ko-Hani ;
+    ontolex:phoneticRep "사직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s61292-1> a ontolex:LexicalSense ;
+    skos:definition "自ら仕事を辞めて退くこと。"@ja ;
+    kg:japaneseEquivalent "辞職"@ja ;
+    kg:englishEquivalent "resignation; stepping down"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w61497> a ontolex:Word ;
+    rdfs:label "사양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f61497> ;
+    kg:japaneseForm "辞譲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B72#kanji> ;
+    kg:japaneseReading "じじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61497> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%9E%E8%AD%B2> ;
+    kg:jmdictEntry "1733750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s61497-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f61497> a ontolex:Form ;
+    ontolex:writtenRep "사양"@ko, "辭讓"@ko-Hani ;
+    ontolex:phoneticRep "사양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s61497-1> a ontolex:LexicalSense ;
+    skos:definition "謙遜して受け取らないか応じないこと。また、他人に譲ること。"@ja ;
+    kg:japaneseEquivalent "辞譲"@ja, "謙譲"@ja, "遠慮"@ja ;
+    kg:englishEquivalent "refusal; declining"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w61360> a ontolex:Word ;
+    rdfs:label "사퇴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f61360> ;
+    kg:japaneseForm "辞退"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9000#kanji> ;
+    kg:japaneseReading "じたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61360> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%9E%E9%80%80> ;
+    kg:jmdictEntry "1318990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s61360-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f61360> a ontolex:Form ;
+    ontolex:writtenRep "사퇴"@ko, "辭退"@ko-Hani ;
+    ontolex:phoneticRep "사퇴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s61360-1> a ontolex:LexicalSense ;
+    skos:definition "職位・職責を辞めて退くこと。"@ja ;
+    kg:japaneseEquivalent "辞退"@ja ;
+    kg:englishEquivalent "resignation; stepping down"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#w61293> a ontolex:Word ;
+    rdfs:label "사직서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F9E#f61293> ;
+    kg:japaneseForm "辞職書"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61293> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F9E#s61293-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#f61293> a ontolex:Form ;
+    ontolex:writtenRep "사직서"@ko, "辭職書"@ko-Hani ;
+    ontolex:phoneticRep "사직써"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F9E#s61293-1> a ontolex:LexicalSense ;
+    skos:definition "辞職を願い出る書類。"@ja ;
+    kg:japaneseEquivalent "辞職願"@ja, "退職願"@ja ;
+    kg:englishEquivalent "letter of resignation; resignation"@en .

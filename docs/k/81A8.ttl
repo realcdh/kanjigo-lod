@@ -1,0 +1,50 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81A8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81A8#kanji> a kg:Kanji ;
+    rdfs:label "膨"@ja ;
+    skos:exactMatch wd:Q55814568 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/81A8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/81A8#r1> a kg:SoundPair ;
+    kg:onyomi "ボウ"@ja-Kana ;
+    kg:hangul "팽"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/81A8#w81061> a ontolex:Word ;
+    rdfs:label "팽창"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/81A8#f81061> ;
+    kg:japaneseForm "膨脹"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/81A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8139#kanji> ;
+    kg:japaneseReading "ぼうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81061> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%86%A8%E8%84%B9> ;
+    kg:jmdictEntry "1520010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/81A8#s81061-1>, <https://realcdh.github.io/kanjigo-lod/k/81A8#s81061-2> .
+<https://realcdh.github.io/kanjigo-lod/k/81A8#f81061> a ontolex:Form ;
+    ontolex:writtenRep "팽창"@ko, "膨脹"@ko-Hani ;
+    ontolex:phoneticRep "팽창"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/81A8#s81061-1> a ontolex:LexicalSense ;
+    skos:definition "膨れて大きくなること。"@ja ;
+    kg:japaneseEquivalent "膨張"@ja ;
+    kg:englishEquivalent "expansion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/81A8#s81061-2> a ontolex:LexicalSense ;
+    skos:definition "数量が増大すること。また、規模や勢力が大きくなること。"@ja ;
+    kg:japaneseEquivalent "膨張"@ja ;
+    kg:englishEquivalent "growth; rise"@en .

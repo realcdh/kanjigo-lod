@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/69AE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/69AE#kanji> a kg:Kanji ;
+    rdfs:label "榮"@ja ;
+    skos:exactMatch wd:Q109750648 .
+<https://realcdh.github.io/kanjigo-lod/k/69AE#w68735> a ontolex:Word ;
+    rdfs:label "영산강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/69AE#f68735> ;
+    kg:japaneseForm "榮山江"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/69AE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C5F#kanji> ;
+    kg:japaneseReading "よんさんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68735> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/69AE#s68735-1> .
+<https://realcdh.github.io/kanjigo-lod/k/69AE#f68735> a ontolex:Form ;
+    ontolex:writtenRep "영산강"@ko, "榮山江"@ko-Hani ;
+    ontolex:phoneticRep "영산강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/69AE#s68735-1> a ontolex:LexicalSense ;
+    skos:definition "韓国の全羅南道(チョルラナムド)から始まり、全羅南道の西部地域を経て黄海(ファンヘ)に至る川。流域に肥沃な平野があって主に米を栽培する。"@ja ;
+    kg:japaneseEquivalent "榮山江"@ja ;
+    kg:englishEquivalent "Yeongsangang River"@en .

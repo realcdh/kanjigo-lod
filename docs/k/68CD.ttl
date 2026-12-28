@@ -1,0 +1,70 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/68CD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/68CD#kanji> a kg:Kanji ;
+    rdfs:label "棍"@ja ;
+    skos:exactMatch wd:Q109750260 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/68CD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#r1> a kg:SoundPair ;
+    kg:onyomi "コン"@ja-Kana ;
+    kg:hangul "곤"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#w27671> a ontolex:Word ;
+    rdfs:label "곤봉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/68CD#f27671> ;
+    kg:japaneseForm "棍棒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/68CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/68D2#kanji> ;
+    kg:japaneseReading "こんぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%8D%E6%A3%92> ;
+    kg:jmdictEntry "1568240" ;
+    ontolex:denotes wd:Q392326 ;
+    kg:japaneseLexeme wd:L1829903 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/68CD#s27671-1>, <https://realcdh.github.io/kanjigo-lod/k/68CD#s27671-2> .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#f27671> a ontolex:Form ;
+    ontolex:writtenRep "곤봉"@ko, "棍棒"@ko-Hani ;
+    ontolex:phoneticRep "곤봉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#s27671-1> a ontolex:LexicalSense ;
+    skos:definition "木などで短めに作った棒。"@ja ;
+    kg:japaneseEquivalent "棍棒"@ja ;
+    kg:englishEquivalent "club; stick; billy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#s27671-2> a ontolex:LexicalSense ;
+    skos:definition "体操に用いられる短い棒状の運動器具またはそれを使う運動。"@ja ;
+    kg:japaneseEquivalent "棍棒"@ja ;
+    kg:englishEquivalent "gymnastic club"@en .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#w27678> a ontolex:Word ;
+    rdfs:label "곤장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/68CD#f27678> ;
+    kg:japaneseForm "棍杖"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/68CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6756#kanji> ;
+    kg:japaneseReading "こんじゃん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27678> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/68CD#s27678-1> .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#f27678> a ontolex:Form ;
+    ontolex:writtenRep "곤장"@ko, "棍杖"@ko-Hani ;
+    ontolex:phoneticRep "곤장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/68CD#s27678-1> a ontolex:LexicalSense ;
+    skos:definition "昔、罪を犯した人の尻や大腿部を打つのに使われた木製の平たい道具。"@ja ;
+    kg:japaneseEquivalent "棍杖"@ja ;
+    kg:englishEquivalent "gonjang"@en .

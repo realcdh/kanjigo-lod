@@ -1,0 +1,150 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7565.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7565#kanji> a kg:Kanji ;
+    rdfs:label "略"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901690 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151900000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7565#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7565#r1> a kg:SoundPair ;
+    kg:onyomi "リャク"@ja-Kana ;
+    kg:hangul "략"@ko ;
+    kg:wordCount 29 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" ;
+    kg:initialForm "약"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7565#w66971> a ontolex:Word ;
+    rdfs:label "약도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7565#f66971> ;
+    kg:japaneseForm "略図"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> ;
+    kg:japaneseReading "りゃくず"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66971> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%A5%E5%9B%B3> ;
+    kg:jmdictEntry "1810220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7565#s66971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7565#f66971> a ontolex:Form ;
+    ontolex:writtenRep "약도"@ko, "略圖"@ko-Hani ;
+    ontolex:phoneticRep "약또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7565#s66971-1> a ontolex:LexicalSense ;
+    skos:definition "要所だけを簡単にかいた地図。"@ja ;
+    kg:japaneseEquivalent "略図"@ja ;
+    kg:englishEquivalent "rough map"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7565#w66999> a ontolex:Word ;
+    rdfs:label "약자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7565#f66999> ;
+    kg:japaneseForm "略字"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji> ;
+    kg:japaneseReading "りゃくじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66999> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%A5%E5%AD%97> ;
+    kg:jmdictEntry "1552000" ;
+    kg:japaneseLexeme wd:L1505991 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7565#s66999-1>, <https://realcdh.github.io/kanjigo-lod/k/7565#s66999-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7565#f66999> a ontolex:Form ;
+    ontolex:writtenRep "약자"@ko, "略字"@ko-Hani ;
+    ontolex:phoneticRep "약짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7565#s66999-1> a ontolex:LexicalSense ;
+    skos:definition "複雑な漢字を簡略にした文字。"@ja ;
+    kg:japaneseEquivalent "略字"@ja ;
+    kg:englishEquivalent "abbreviation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7565#s66999-2> a ontolex:LexicalSense ;
+    skos:definition "単語や句からいくつかの音節をとって簡略化した語。"@ja ;
+    kg:japaneseEquivalent "略語"@ja ;
+    kg:englishEquivalent "acronym"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7565#w17434> a ontolex:Word ;
+    rdfs:label "약식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7565#f17434> ;
+    kg:japaneseForm "略式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "りゃくしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17434> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%A5%E5%BC%8F> ;
+    kg:jmdictEntry "1552010" ;
+    kg:japaneseLexeme wd:L1506022 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7565#s17434-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7565#f17434> a ontolex:Form ;
+    ontolex:writtenRep "약식"@ko, "略式"@ko-Hani ;
+    ontolex:phoneticRep "약씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7565#s17434-1> a ontolex:LexicalSense ;
+    skos:definition "正式な手続きの一部を省略して簡単にした方式。"@ja ;
+    kg:japaneseEquivalent "略式"@ja, "略儀"@ja ;
+    kg:englishEquivalent "informality; simplicity; casualness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7565#w66972> a ontolex:Word ;
+    rdfs:label "약력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7565#f66972> ;
+    kg:japaneseForm "略歴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji> ;
+    kg:japaneseReading "りゃくれき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66972> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%A5%E6%AD%B4> ;
+    kg:jmdictEntry "1552070" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7565#s66972-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7565#f66972> a ontolex:Form ;
+    ontolex:writtenRep "약력"@ko, "略歷"@ko-Hani ;
+    ontolex:phoneticRep "양녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7565#s66972-1> a ontolex:LexicalSense ;
+    skos:definition "重要な経歴だけを簡略に記した履歴。"@ja ;
+    kg:japaneseEquivalent "略歴"@ja ;
+    kg:englishEquivalent "profile; brief personal history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7565#w66995> a ontolex:Word ;
+    rdfs:label "약어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7565#f66995> ;
+    kg:japaneseForm "略語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "りゃくご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66995> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%95%A5%E8%AA%9E> ;
+    kg:jmdictEntry "1551990" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569819> ;
+    kg:japaneseLexeme wd:L1506029 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7565#s66995-1>, <https://realcdh.github.io/kanjigo-lod/k/7565#s66995-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7565#f66995> a ontolex:Form ;
+    ontolex:writtenRep "약어"@ko, "略語"@ko-Hani ;
+    ontolex:phoneticRep "야거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7565#s66995-1> a ontolex:LexicalSense ;
+    skos:definition "単語の一部が省略された語。"@ja ;
+    kg:japaneseEquivalent "略語"@ja ;
+    kg:englishEquivalent "abbreviation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7565#s66995-2> a ontolex:LexicalSense ;
+    skos:definition "二つ以上の単語から成る語からいくつかの音節をとって簡略化した語。"@ja ;
+    kg:japaneseEquivalent "略語"@ja ;
+    kg:englishEquivalent "acronym"@en .

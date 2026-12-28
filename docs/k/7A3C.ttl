@@ -1,0 +1,72 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A3C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#kanji> a kg:Kanji ;
+    rdfs:label "稼"@ja ;
+    skos:exactMatch wd:Q55766024 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7A3C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#r1> a kg:SoundPair ;
+    kg:onyomi "カ"@ja-Kana ;
+    kg:hangul "가"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#w28180> a ontolex:Word ;
+    rdfs:label "가동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A3C#f28180> ;
+    kg:japaneseForm "稼動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "かどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28180> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%BC%E5%8B%95> ;
+    kg:jmdictEntry "1590520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A3C#s28180-1>, <https://realcdh.github.io/kanjigo-lod/k/7A3C#s28180-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#f28180> a ontolex:Form ;
+    ontolex:writtenRep "가동"@ko, "稼動"@ko-Hani ;
+    ontolex:phoneticRep "가동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#s28180-1> a ontolex:LexicalSense ;
+    skos:definition "機械などを動かして働くこと。また、機械などを動かして働かせること。"@ja ;
+    kg:japaneseEquivalent "稼動"@ja, "稼働"@ja ;
+    kg:englishEquivalent "operation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#s28180-2> a ontolex:LexicalSense ;
+    skos:definition "組織などが構成されて仕事に取り込むこと。また、組織などを構成して働かせること。"@ja ;
+    kg:japaneseEquivalent "稼動"@ja, "稼働"@ja, "発足"@ja, "取り組み"@ja ;
+    kg:englishEquivalent "operation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#w601288> a ontolex:Word ;
+    rdfs:label "가동률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A3C#f601288> ;
+    kg:japaneseForm "稼働率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "かどうりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601288> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%BC%E5%8B%95%E7%8E%87> ;
+    kg:jmdictEntry "1613800" ;
+    kg:japaneseLexeme wd:L1831483 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A3C#s601288-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#f601288> a ontolex:Form ;
+    ontolex:writtenRep "가동률"@ko, "稼動率"@ko-Hani ;
+    ontolex:phoneticRep "가동뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A3C#s601288-1> a ontolex:LexicalSense ;
+    skos:definition "機械を動かして働ける最大時間と、実際に動かして働いた時間の比率。"@ja ;
+    kg:japaneseEquivalent "稼働率"@ja ;
+    kg:englishEquivalent "operation rate"@en .

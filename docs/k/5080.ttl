@@ -1,0 +1,43 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5080.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5080#kanji> a kg:Kanji ;
+    rdfs:label "傀"@ja ;
+    skos:exactMatch wd:Q109737675 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5080#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5080#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "괴"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5080#w30852> a ontolex:Word ;
+    rdfs:label "괴뢰군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5080#f30852> ;
+    kg:japaneseForm "傀儡軍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5080#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5121#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    kg:japaneseReading "かいらいぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30852> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5080#s30852-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5080#f30852> a ontolex:Form ;
+    ontolex:writtenRep "괴뢰군"@ko, "傀儡軍"@ko-Hani ;
+    ontolex:phoneticRep "괴ː뢰군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5080#s30852-1> a ontolex:LexicalSense ;
+    skos:definition "操り人形のように、他人の言いなりになって動く軍隊。"@ja ;
+    kg:japaneseEquivalent "傀儡軍"@ja ;
+    kg:englishEquivalent "puppet army"@en .

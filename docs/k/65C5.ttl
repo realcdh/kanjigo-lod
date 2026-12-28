@@ -1,0 +1,505 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65C5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65C5#kanji> a kg:Kanji ;
+    rdfs:label "旅"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875324 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131930000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/65C5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#r1> a kg:SoundPair ;
+    kg:onyomi "リョ"@ja-Kana ;
+    kg:hangul "려"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" ;
+    kg:initialForm "여"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70992> a ontolex:Word ;
+    rdfs:label "여권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70992> ;
+    kg:japaneseForm "旅券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "りょけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70992> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E5%88%B8> ;
+    kg:jmdictEntry "1553160" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569844> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70992-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70992> a ontolex:Form ;
+    ontolex:writtenRep "여권"@ko, "旅券"@ko-Hani ;
+    ontolex:phoneticRep "여꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70992-1> a ontolex:LexicalSense ;
+    skos:definition "外国に旅行・滞在する人の身分や国籍を証明し、相手国にその人の保護を依頼する文書。"@ja ;
+    kg:japaneseEquivalent "旅券"@ja, "パスポート"@ja ;
+    kg:englishEquivalent "passport"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w28026> a ontolex:Word ;
+    rdfs:label "여행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f28026> ;
+    kg:japaneseForm "旅行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "りょこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28026> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E8%A1%8C> ;
+    kg:jmdictEntry "1553170" ;
+    ontolex:denotes wd:Q61509 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569845> ;
+    kg:japaneseLexeme wd:L614916 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s28026-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f28026> a ontolex:Form ;
+    ontolex:writtenRep "여행"@ko, "旅行"@ko-Hani ;
+    ontolex:phoneticRep "여행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s28026-1> a ontolex:LexicalSense ;
+    skos:definition "家を離れて他の地域や外国の各所を見物しながら行きまわること。"@ja ;
+    kg:japaneseEquivalent "旅行"@ja, "旅"@ja ;
+    kg:englishEquivalent "travel; trip"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70722> a ontolex:Word ;
+    rdfs:label "여행지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70722> ;
+    kg:japaneseForm "旅行地"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70722> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70722-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70722> a ontolex:Form ;
+    ontolex:writtenRep "여행지"@ko, "旅行地"@ko-Hani ;
+    ontolex:phoneticRep "여행지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70722-1> a ontolex:LexicalSense ;
+    skos:definition "旅行に行く先。"@ja ;
+    kg:japaneseEquivalent "旅行先"@ja ;
+    kg:englishEquivalent "travel destination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70716> a ontolex:Word ;
+    rdfs:label "여행사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70716> ;
+    kg:japaneseForm "旅行社"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "りょこうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70716> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E8%A1%8C%E7%A4%BE> ;
+    kg:jmdictEntry "2530400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70716-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70716> a ontolex:Form ;
+    ontolex:writtenRep "여행사"@ko, "旅行社"@ko-Hani ;
+    ontolex:phoneticRep "여행사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70716-1> a ontolex:LexicalSense ;
+    skos:definition "旅行に必要とされる交通・宿泊・観光案内などの業務を行う会社。"@ja ;
+    kg:japaneseEquivalent "旅行代理店"@ja, "旅行会社"@ja ;
+    kg:englishEquivalent "travel agency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70988> a ontolex:Word ;
+    rdfs:label "여관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70988> ;
+    kg:japaneseForm "旅館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "りょかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70988> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E9%A4%A8> ;
+    kg:jmdictEntry "1553130" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569841> ;
+    kg:japaneseLexeme wd:L1152409 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70988-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70988> a ontolex:Form ;
+    ontolex:writtenRep "여관"@ko, "旅館"@ko-Hani ;
+    ontolex:phoneticRep "여관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70988-1> a ontolex:LexicalSense ;
+    skos:definition "旅人から一定金額を受け取って宿泊できる部屋を提供する宿泊施設。"@ja ;
+    kg:japaneseEquivalent "旅館"@ja, "宿屋"@ja ;
+    kg:englishEquivalent "inn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70714> a ontolex:Word ;
+    rdfs:label "여행객"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70714> ;
+    kg:japaneseForm "旅行客"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji> ;
+    kg:japaneseReading "りょこうきゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70714> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E8%A1%8C%E5%AE%A2> ;
+    kg:jmdictEntry "2827202" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70714-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70714> a ontolex:Form ;
+    ontolex:writtenRep "여행객"@ko, "旅行客"@ko-Hani ;
+    ontolex:phoneticRep "여행객"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70714-1> a ontolex:LexicalSense ;
+    skos:definition "旅をするために来た客。"@ja ;
+    kg:japaneseEquivalent "旅客"@ja ;
+    kg:englishEquivalent "travelers; tourists"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70713> a ontolex:Word ;
+    rdfs:label "여행가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70713> ;
+    kg:japaneseForm "旅行家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "りょこうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70713> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E8%A1%8C%E5%AE%B6> ;
+    kg:jmdictEntry "1839230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70713-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70713> a ontolex:Form ;
+    ontolex:writtenRep "여행가"@ko, "旅行家"@ko-Hani ;
+    ontolex:phoneticRep "여행가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70713-1> a ontolex:LexicalSense ;
+    skos:definition "旅行を趣味ではなく職業とし、専門にする人。"@ja ;
+    kg:japaneseEquivalent "旅行家"@ja ;
+    kg:englishEquivalent "professional traveler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70719> a ontolex:Word ;
+    rdfs:label "여행용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70719> ;
+    kg:japaneseForm "旅行用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "りょこうよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70719> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70719-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70719> a ontolex:Form ;
+    ontolex:writtenRep "여행용"@ko, "旅行用"@ko-Hani ;
+    ontolex:phoneticRep "여행뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70719-1> a ontolex:LexicalSense ;
+    skos:definition "旅行に用いられること。また、そのような物品。"@ja ;
+    kg:japaneseEquivalent "旅行用"@ja ;
+    kg:englishEquivalent "being for travel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70720> a ontolex:Word ;
+    rdfs:label "여행자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70720> ;
+    kg:japaneseForm "旅行者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "りょこうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70720> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E8%A1%8C%E8%80%85> ;
+    kg:jmdictEntry "1553180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70720-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70720> a ontolex:Form ;
+    ontolex:writtenRep "여행자"@ko, "旅行者"@ko-Hani ;
+    ontolex:phoneticRep "여행자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70720-1> a ontolex:LexicalSense ;
+    skos:definition "旅行をする人。"@ja ;
+    kg:japaneseEquivalent "旅行者"@ja ;
+    kg:englishEquivalent "traveler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70715> a ontolex:Word ;
+    rdfs:label "여행담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70715> ;
+    kg:japaneseForm "旅行談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "りょこうだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70715> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70715-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70715> a ontolex:Form ;
+    ontolex:writtenRep "여행담"@ko, "旅行談"@ko-Hani ;
+    ontolex:phoneticRep "여행담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70715-1> a ontolex:LexicalSense ;
+    skos:definition "旅行をしながら経験して感じたことに関する話。"@ja ;
+    kg:japaneseEquivalent "旅行談"@ja ;
+    kg:englishEquivalent "account of travel; travelog"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w28206> a ontolex:Word ;
+    rdfs:label "여관비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f28206> ;
+    kg:japaneseForm "旅館費"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28206> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s28206-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f28206> a ontolex:Form ;
+    ontolex:writtenRep "여관비"@ko, "旅館費"@ko-Hani ;
+    ontolex:phoneticRep "여관비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s28206-1> a ontolex:LexicalSense ;
+    skos:definition "旅館に泊まるためにかかる費用。"@ja ;
+    kg:japaneseEquivalent "宿泊費"@ja, "宿泊費用"@ja ;
+    kg:englishEquivalent "room charge; lodging expense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70978> a ontolex:Word ;
+    rdfs:label "여객"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70978> ;
+    kg:japaneseForm "旅客"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji> ;
+    kg:japaneseReading "りょかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70978> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E5%AE%A2> ;
+    kg:jmdictEntry "1553140" ;
+    ontolex:denotes wd:Q319604 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569840> ;
+    kg:japaneseLexeme wd:L1506124 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70978-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70978> a ontolex:Form ;
+    ontolex:writtenRep "여객"@ko, "旅客"@ko-Hani ;
+    ontolex:phoneticRep "여객"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70978-1> a ontolex:LexicalSense ;
+    skos:definition "列車・航空機・船舶などを利用して旅をする人。"@ja ;
+    kg:japaneseEquivalent "旅客"@ja ;
+    kg:englishEquivalent "passenger"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w22749> a ontolex:Word ;
+    rdfs:label "여정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f22749> ;
+    kg:japaneseForm "旅情"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60C5#kanji> ;
+    kg:japaneseReading "りょじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22749> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E6%83%85> ;
+    kg:jmdictEntry "1839340" ;
+    kg:japaneseLexeme wd:L1506125 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s22749-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f22749> a ontolex:Form ;
+    ontolex:writtenRep "여정"@ko, "旅情"@ko-Hani ;
+    ontolex:phoneticRep "여정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s22749-1> a ontolex:LexicalSense ;
+    skos:definition "旅に出て感じる、寂しくて物悲しい思い。"@ja ;
+    kg:japaneseEquivalent "旅情"@ja, "旅心"@ja ;
+    kg:englishEquivalent "melancholy of travel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w28211> a ontolex:Word ;
+    rdfs:label "여독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f28211> ;
+    kg:japaneseForm "旅毒"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BD2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28211> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s28211-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f28211> a ontolex:Form ;
+    ontolex:writtenRep "여독"@ko, "旅毒"@ko-Hani ;
+    ontolex:phoneticRep "여독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s28211-1> a ontolex:LexicalSense ;
+    skos:definition "旅行による病や疲れ。"@ja ;
+    kg:japaneseEquivalent "旅の疲れ"@ja ;
+    kg:englishEquivalent "fatigue from travel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70660> a ontolex:Word ;
+    rdfs:label "여정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70660> ;
+    kg:japaneseForm "旅程"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0B#kanji> ;
+    kg:japaneseReading "りょてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70660> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E7%A8%8B> ;
+    kg:jmdictEntry "1553240" ;
+    kg:japaneseLexeme wd:L1037648 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70660-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70660> a ontolex:Form ;
+    ontolex:writtenRep "여정"@ko, "旅程"@ko-Hani ;
+    ontolex:phoneticRep "여정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70660-1> a ontolex:LexicalSense ;
+    skos:definition "旅行の道程や日程。"@ja ;
+    kg:japaneseEquivalent "旅程"@ja ;
+    kg:englishEquivalent "journey; itinerary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w22747> a ontolex:Word ;
+    rdfs:label "여장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f22747> ;
+    kg:japaneseForm "旅装"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji> ;
+    kg:japaneseReading "りょそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22747> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E8%A3%85> ;
+    kg:jmdictEntry "1645000" ;
+    kg:japaneseLexeme wd:L1506129 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s22747-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f22747> a ontolex:Form ;
+    ontolex:writtenRep "여장"@ko, "旅裝"@ko-Hani ;
+    ontolex:phoneticRep "여장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s22747-1> a ontolex:LexicalSense ;
+    skos:definition "旅行をする時に準備する物品や服装。"@ja ;
+    kg:japaneseEquivalent "旅装"@ja, "旅支度"@ja ;
+    kg:englishEquivalent "travel outfit; travel gear"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w22685> a ontolex:Word ;
+    rdfs:label "여비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f22685> ;
+    kg:japaneseForm "旅費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "りょひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22685> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E8%B2%BB> ;
+    kg:jmdictEntry "1553250" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569838> ;
+    kg:japaneseLexeme wd:L1529882 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s22685-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f22685> a ontolex:Form ;
+    ontolex:writtenRep "여비"@ko, "旅費"@ko-Hani ;
+    ontolex:phoneticRep "여비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s22685-1> a ontolex:LexicalSense ;
+    skos:definition "旅をするのに必要な費用。"@ja ;
+    kg:japaneseEquivalent "旅費"@ja, "路用"@ja ;
+    kg:englishEquivalent "travel expenses"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70658> a ontolex:Word ;
+    rdfs:label "여인숙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70658> ;
+    kg:japaneseForm "旅人宿"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70658> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70658-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70658> a ontolex:Form ;
+    ontolex:writtenRep "여인숙"@ko, "旅人宿"@ko-Hani ;
+    ontolex:phoneticRep "여인숙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70658-1> a ontolex:LexicalSense ;
+    skos:definition "小規模で施設があまり良くないため宿泊料が安い旅館。"@ja ;
+    kg:japaneseEquivalent "宿屋"@ja, "旅宿"@ja ;
+    kg:englishEquivalent "inn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70979> a ontolex:Word ;
+    rdfs:label "여객기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70979> ;
+    kg:japaneseForm "旅客機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "りょかくき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70979> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E5%AE%A2%E6%A9%9F> ;
+    kg:jmdictEntry "1553150" ;
+    ontolex:denotes wd:Q210932 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/001097546> ;
+    kg:japaneseLexeme wd:L1829305 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70979-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70979> a ontolex:Form ;
+    ontolex:writtenRep "여객기"@ko, "旅客機"@ko-Hani ;
+    ontolex:phoneticRep "여객끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70979-1> a ontolex:LexicalSense ;
+    skos:definition "人を乗せて輸送するための飛行機。"@ja ;
+    kg:japaneseEquivalent "旅客機"@ja ;
+    kg:englishEquivalent "airliner; passenger plane"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70980> a ontolex:Word ;
+    rdfs:label "여객선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70980> ;
+    kg:japaneseForm "旅客船"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8239#kanji> ;
+    kg:japaneseReading "りょかくせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70980> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%85%E5%AE%A2%E8%88%B9> ;
+    kg:jmdictEntry "2013570" ;
+    ontolex:denotes wd:Q2055880 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70980-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70980> a ontolex:Form ;
+    ontolex:writtenRep "여객선"@ko, "旅客船"@ko-Hani ;
+    ontolex:phoneticRep "여객썬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70980-1> a ontolex:LexicalSense ;
+    skos:definition "旅客を輸送する船舶。"@ja ;
+    kg:japaneseEquivalent "旅客船"@ja ;
+    kg:englishEquivalent "passenger ship; passenger boat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70989> a ontolex:Word ;
+    rdfs:label "여관방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70989> ;
+    kg:japaneseForm "旅館房"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70989> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70989> a ontolex:Form ;
+    ontolex:writtenRep "여관방"@ko, "旅館房"@ko-Hani ;
+    ontolex:phoneticRep "여관빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70989-1> a ontolex:LexicalSense ;
+    skos:definition "旅館で宿泊客が泊まる部屋。"@ja ;
+    kg:japaneseEquivalent "客室"@ja, "旅館の部屋"@ja ;
+    kg:englishEquivalent "room of inn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#w70721> a ontolex:MultiwordExpression ;
+    rdfs:label "여행자 수표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65C5#f70721> ;
+    kg:japaneseForm "旅行者手票"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70721> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65C5#s70721-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#f70721> a ontolex:Form ;
+    ontolex:writtenRep "여행자 수표"@ko, "旅行者手票"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/65C5#s70721-1> a ontolex:LexicalSense ;
+    skos:definition "海外旅行に行った人が外国で現金の代わりに使える小切手。"@ja ;
+    kg:japaneseEquivalent "旅行小切手"@ja, "トラブラーズチェック"@ja ;
+    kg:englishEquivalent "traveler's check"@en .

@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/72FC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/72FC#kanji> a kg:Kanji ;
+    rdfs:label "狼"@ja ;
+    skos:exactMatch wd:Q109753918 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/72FC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/72FC#r1> a kg:SoundPair ;
+    kg:onyomi "ロウ"@ja-Kana ;
+    kg:hangul "랑"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "낭"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/72FC#w41273> a ontolex:Word ;
+    rdfs:label "낭패"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/72FC#f41273> ;
+    kg:japaneseForm "狼狽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/72FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72FD#kanji> ;
+    kg:japaneseReading "ろうばい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41273> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%8B%BC%E7%8B%BD> ;
+    kg:jmdictEntry "1560960" ;
+    kg:japaneseLexeme wd:L1230918 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/72FC#s41273-1> .
+<https://realcdh.github.io/kanjigo-lod/k/72FC#f41273> a ontolex:Form ;
+    ontolex:writtenRep "낭패"@ko, "狼狽"@ko-Hani ;
+    ontolex:phoneticRep "낭ː패"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/72FC#s41273-1> a ontolex:LexicalSense ;
+    skos:definition "事が計画や期待通りにならず、困った状況に陥ること。"@ja ;
+    kg:japaneseEquivalent "狼狽"@ja ;
+    kg:englishEquivalent "abject failure; big trouble"@en .
+<https://realcdh.github.io/kanjigo-lod/k/72FC#w26291> a ontolex:Word ;
+    rdfs:label "낭패감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/72FC#f26291> ;
+    kg:japaneseForm "狼狽感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/72FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "ろうばいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26291> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/72FC#s26291-1> .
+<https://realcdh.github.io/kanjigo-lod/k/72FC#f26291> a ontolex:Form ;
+    ontolex:writtenRep "낭패감"@ko, "狼狽感"@ko-Hani ;
+    ontolex:phoneticRep "낭ː패감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/72FC#s26291-1> a ontolex:LexicalSense ;
+    skos:definition "計画したことが失敗するか、もしくは期待外れである感じ。"@ja ;
+    kg:japaneseEquivalent "狼狽感"@ja ;
+    kg:englishEquivalent "despair; frustration"@en .

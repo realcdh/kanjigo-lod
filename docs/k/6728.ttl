@@ -1,0 +1,580 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6728.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6728#kanji> a kg:Kanji ;
+    rdfs:label "木"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q3594983 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110730000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6728#r1>, <https://realcdh.github.io/kanjigo-lod/k/6728#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#r1> a kg:SoundPair ;
+    kg:onyomi "モク"@ja-Kana ;
+    kg:hangul "목"@ko ;
+    kg:wordCount 22 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6728#r2> a kg:SoundPair ;
+    kg:onyomi "ボク"@ja-Kana ;
+    kg:hangul "목"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55874> a ontolex:Word ;
+    rdfs:label "목요일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55874> ;
+    kg:japaneseForm "木曜日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "もくようび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55874> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9B%9C%E6%97%A5> ;
+    kg:jmdictEntry "1534890" ;
+    ontolex:denotes wd:Q129 ;
+    kg:koreanLexeme wd:L991851 ;
+    kg:japaneseLexeme wd:L626151 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55874-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55874> a ontolex:Form ;
+    ontolex:writtenRep "목요일"@ko, "木曜日"@ko-Hani ;
+    ontolex:phoneticRep "모교일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55874-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日を基準にした一週の第4日。"@ja ;
+    kg:japaneseEquivalent "木曜日"@ja ;
+    kg:englishEquivalent "Thursday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w89651> a ontolex:Word ;
+    rdfs:label "목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f89651> ;
+    kg:japaneseForm "木"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji> ;
+    kg:japaneseReading "もく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89651> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8> ;
+    kg:jmdictEntry "2248570" ;
+    kg:koreanLexeme wd:L1327520 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s89651-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f89651> a ontolex:Form ;
+    ontolex:writtenRep "목"@ko, "木"@ko-Hani ;
+    ontolex:phoneticRep "목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s89651-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日を基準にした一週の第4日。"@ja ;
+    kg:japaneseEquivalent "木"@ja ;
+    kg:englishEquivalent "Thursday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55872> a ontolex:Word ;
+    rdfs:label "목수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55872> ;
+    kg:japaneseForm "木手"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55872> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55872-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55872> a ontolex:Form ;
+    ontolex:writtenRep "목수"@ko, "木手"@ko-Hani ;
+    ontolex:phoneticRep "목쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55872-1> a ontolex:LexicalSense ;
+    skos:definition "木造の家屋を建てたり、家具などの木製品を作る人。"@ja ;
+    kg:japaneseEquivalent "大工"@ja ;
+    kg:englishEquivalent "carpenter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55833> a ontolex:Word ;
+    rdfs:label "목각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55833> ;
+    kg:japaneseForm "木刻"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/523B#kanji> ;
+    kg:japaneseReading "もっこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55833> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E5%88%BB> ;
+    kg:jmdictEntry "2828608" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55833-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55833> a ontolex:Form ;
+    ontolex:writtenRep "목각"@ko, "木刻"@ko-Hani ;
+    ontolex:phoneticRep "목깍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55833-1> a ontolex:LexicalSense ;
+    skos:definition "木に絵や字などを刻んだり、木を彫って作ること。また、そのもの。"@ja ;
+    kg:japaneseEquivalent "木彫り"@ja ;
+    kg:englishEquivalent "woodcarving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55852> a ontolex:Word ;
+    rdfs:label "목기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55852> ;
+    kg:japaneseForm "木器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "もっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55852> ;
+    ontolex:denotes wd:Q11240926 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567776> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55852-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55852> a ontolex:Form ;
+    ontolex:writtenRep "목기"@ko, "木器"@ko-Hani ;
+    ontolex:phoneticRep "목끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55852-1> a ontolex:LexicalSense ;
+    skos:definition "木材で作った器。"@ja ;
+    kg:japaneseEquivalent "木器"@ja ;
+    kg:englishEquivalent "wooden bowl"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55961> a ontolex:Word ;
+    rdfs:label "목탑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55961> ;
+    kg:japaneseForm "木塔"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5854#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55961> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55961-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55961> a ontolex:Form ;
+    ontolex:writtenRep "목탑"@ko, "木塔"@ko-Hani ;
+    ontolex:phoneticRep "목탑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55961-1> a ontolex:LexicalSense ;
+    skos:definition "木で造った塔。"@ja ;
+    kg:japaneseEquivalent "木造塔"@ja ;
+    kg:englishEquivalent "wooden pagoda; wooden tower"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55846> a ontolex:Word ;
+    rdfs:label "목공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55846> ;
+    kg:japaneseForm "木工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "もっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55846> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E5%B7%A5> ;
+    kg:jmdictEntry "1641940" ;
+    ontolex:denotes wd:Q816871 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567777> ;
+    kg:japaneseLexeme wd:L1829643 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55846-1>, <https://realcdh.github.io/kanjigo-lod/k/6728#s55846-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55846> a ontolex:Form ;
+    ontolex:writtenRep "목공"@ko, "木工"@ko-Hani ;
+    ontolex:phoneticRep "목꽁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55846-1> a ontolex:LexicalSense ;
+    skos:definition "木材で家具などの物を作ること。"@ja ;
+    kg:japaneseEquivalent "木工"@ja ;
+    kg:englishEquivalent "capentry; woodwork"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55846-2> a ontolex:LexicalSense ;
+    skos:definition "木材で家具などの物を作る人。"@ja ;
+    kg:japaneseEquivalent "木工"@ja, "大工"@ja ;
+    kg:englishEquivalent "carpenter; builder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w56054> a ontolex:Word ;
+    rdfs:label "목조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f56054> ;
+    kg:japaneseForm "木彫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F6B#kanji> ;
+    kg:japaneseReading "もくちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56054> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E5%BD%AB> ;
+    kg:jmdictEntry "1534770" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567801> ;
+    kg:japaneseLexeme wd:L1829648 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s56054-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f56054> a ontolex:Form ;
+    ontolex:writtenRep "목조"@ko, "木彫"@ko-Hani ;
+    ontolex:phoneticRep "목쪼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s56054-1> a ontolex:LexicalSense ;
+    skos:definition "木材に模様を刻んだり、木材を彫って物を作ること。また、その作品。"@ja ;
+    kg:japaneseEquivalent "木彫"@ja ;
+    kg:englishEquivalent "woodcarving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55881> a ontolex:Word ;
+    rdfs:label "목재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55881> ;
+    kg:japaneseForm "木材"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji> ;
+    kg:japaneseReading "もくざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55881> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9D%90> ;
+    kg:jmdictEntry "1534660" ;
+    ontolex:denotes wd:Q287 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567803> ;
+    kg:japaneseLexeme wd:L1547836 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55881-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55881> a ontolex:Form ;
+    ontolex:writtenRep "목재"@ko, "木材"@ko-Hani ;
+    ontolex:phoneticRep "목째"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55881-1> a ontolex:LexicalSense ;
+    skos:definition "家屋を建てたり、家具を作る時に用いる木の材料。"@ja ;
+    kg:japaneseEquivalent "木材"@ja ;
+    kg:englishEquivalent "lumber"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55958> a ontolex:Word ;
+    rdfs:label "목침"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55958> ;
+    kg:japaneseForm "木枕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6795#kanji> ;
+    kg:japaneseReading "きまくら"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55958> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9E%95> ;
+    kg:jmdictEntry "2831451" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55958-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55958> a ontolex:Form ;
+    ontolex:writtenRep "목침"@ko, "木枕"@ko-Hani ;
+    ontolex:phoneticRep "목침"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55958-1> a ontolex:LexicalSense ;
+    skos:definition "木材を削って作った枕。"@ja ;
+    kg:japaneseEquivalent "木枕"@ja, "箱枕"@ja ;
+    kg:englishEquivalent "wooden pillow"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55960> a ontolex:Word ;
+    rdfs:label "목탄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55960> ;
+    kg:japaneseForm "木炭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70AD#kanji> ;
+    kg:japaneseReading "もくたん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55960> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E7%82%AD> ;
+    kg:jmdictEntry "1534750" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567799> ;
+    kg:japaneseLexeme wd:L1829660 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55960-1>, <https://realcdh.github.io/kanjigo-lod/k/6728#s55960-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55960> a ontolex:Form ;
+    ontolex:writtenRep "목탄"@ko, "木炭"@ko-Hani ;
+    ontolex:phoneticRep "목탄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55960-1> a ontolex:LexicalSense ;
+    skos:definition "燃料として使用するために木を火で焼いて作った黒色のかたまり。"@ja ;
+    kg:japaneseEquivalent "木炭"@ja ;
+    kg:englishEquivalent "charcoal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55960-2> a ontolex:LexicalSense ;
+    skos:definition "木を火で焼いて絵を描く時に用いる棒状の材料。"@ja ;
+    kg:japaneseEquivalent "木炭"@ja ;
+    kg:englishEquivalent "charcoal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55870> a ontolex:Word ;
+    rdfs:label "목석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55870> ;
+    kg:japaneseForm "木石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "ぼくせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55870> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E7%9F%B3> ;
+    kg:jmdictEntry "1534710" ;
+    kg:japaneseLexeme wd:L1547835 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55870-1>, <https://realcdh.github.io/kanjigo-lod/k/6728#s55870-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55870> a ontolex:Form ;
+    ontolex:writtenRep "목석"@ko, "木石"@ko-Hani ;
+    ontolex:phoneticRep "목썩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55870-1> a ontolex:LexicalSense ;
+    skos:definition "木と石。"@ja ;
+    kg:japaneseEquivalent "木石"@ja ;
+    kg:englishEquivalent "wood and stone"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55870-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 感情をなかなか見せず、無愛想な人。"@ja ;
+    kg:japaneseEquivalent "木石"@ja ;
+    kg:englishEquivalent "stony;  hardhearted"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55968> a ontolex:Word ;
+    rdfs:label "목화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55968> ;
+    kg:japaneseForm "木花"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55968> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55968-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55968> a ontolex:Form ;
+    ontolex:writtenRep "목화"@ko, "木花"@ko-Hani ;
+    ontolex:phoneticRep "모콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55968-1> a ontolex:LexicalSense ;
+    skos:definition "秋に白や黄色の花が咲き、果実が熟すと殻の中から綿の原料となる白い毛がついている種子を出す作物。"@ja ;
+    kg:japaneseEquivalent "綿"@ja ;
+    kg:englishEquivalent "cotton"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55953> a ontolex:Word ;
+    rdfs:label "목초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55953> ;
+    kg:japaneseForm "木草"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8349#kanji> ;
+    kg:reorderedForm "草木"@ja ;
+    kg:japaneseReading "きくさ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55953> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E8%8D%89> ;
+    kg:jmdictEntry "2847122" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55953-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55953> a ontolex:Form ;
+    ontolex:writtenRep "목초"@ko, "木草"@ko-Hani ;
+    ontolex:phoneticRep "목초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55953-1> a ontolex:LexicalSense ;
+    skos:definition "木と草。"@ja ;
+    kg:japaneseEquivalent "草木"@ja ;
+    kg:englishEquivalent "trees and plants; vegetation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55890> a ontolex:Word ;
+    rdfs:label "목제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55890> ;
+    kg:japaneseForm "木製"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88FD#kanji> ;
+    kg:japaneseReading "もくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E8%A3%BD> ;
+    kg:jmdictEntry "1534690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55890> a ontolex:Form ;
+    ontolex:writtenRep "목제"@ko, "木製"@ko-Hani ;
+    ontolex:phoneticRep "목쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55890-1> a ontolex:LexicalSense ;
+    skos:definition "木材で物を作ること。また、そのもの。"@ja ;
+    kg:japaneseEquivalent "木製"@ja ;
+    kg:englishEquivalent "being wooden"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55892> a ontolex:Word ;
+    rdfs:label "목질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55892> ;
+    kg:japaneseForm "木質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "もくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55892> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E8%B3%AA> ;
+    kg:jmdictEntry "1807690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55892-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55892> a ontolex:Form ;
+    ontolex:writtenRep "목질"@ko, "木質"@ko-Hani ;
+    ontolex:phoneticRep "목찔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55892-1> a ontolex:LexicalSense ;
+    skos:definition "木材としての木の質や木の硬い性質。"@ja ;
+    kg:japaneseEquivalent "木質"@ja ;
+    kg:englishEquivalent "quality of wood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55959> a ontolex:Word ;
+    rdfs:label "목탁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55959> ;
+    kg:japaneseForm "木鐸"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9438#kanji> ;
+    kg:japaneseReading "ぼくたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55959> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E9%90%B8> ;
+    kg:jmdictEntry "1807760" ;
+    kg:japaneseLexeme wd:L1224132 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55959-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55959> a ontolex:Form ;
+    ontolex:writtenRep "목탁"@ko, "木鐸"@ko-Hani ;
+    ontolex:phoneticRep "목탁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55959-1> a ontolex:LexicalSense ;
+    skos:definition "お寺で使う、木材を丸く削って中を空っぽにし、小さい棒で叩くと音がするように作ったもの。"@ja ;
+    kg:japaneseEquivalent "木魚"@ja ;
+    kg:englishEquivalent "wooden fish"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w90985> a ontolex:Word ;
+    rdfs:label "목마"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f90985> ;
+    kg:japaneseForm "木馬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99AC#kanji> ;
+    kg:japaneseReading "もくば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90985> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E9%A6%AC> ;
+    kg:jmdictEntry "1534820" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s90985-1>, <https://realcdh.github.io/kanjigo-lod/k/6728#s90985-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f90985> a ontolex:Form ;
+    ontolex:writtenRep "목마"@ko, "木馬"@ko-Hani ;
+    ontolex:phoneticRep "몽마"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s90985-1> a ontolex:LexicalSense ;
+    skos:definition "主に子供の娯楽や馬乗りの練習などに使うため、木を削って馬の形に作ったもの。"@ja ;
+    kg:japaneseEquivalent "木馬"@ja ;
+    kg:englishEquivalent "wooden horse; rocking horse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s90985-2> a ontolex:LexicalSense ;
+    skos:definition "器械体操に使う、馬の形に作った器具。"@ja ;
+    kg:japaneseEquivalent "跳馬"@ja ;
+    kg:englishEquivalent "pommel horse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55847> a ontolex:Word ;
+    rdfs:label "목공소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55847> ;
+    kg:japaneseForm "木工所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "もっこうじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55847> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E5%B7%A5%E6%89%80> ;
+    kg:jmdictEntry "1807110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55847-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55847> a ontolex:Form ;
+    ontolex:writtenRep "목공소"@ko, "木工所"@ko-Hani ;
+    ontolex:phoneticRep "목꽁소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55847-1> a ontolex:LexicalSense ;
+    skos:definition "木材を材料に家具など、様々なものを作るところ。"@ja ;
+    kg:japaneseEquivalent "木工所"@ja ;
+    kg:englishEquivalent "carpenter's shop"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55848> a ontolex:Word ;
+    rdfs:label "목공예"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55848> ;
+    kg:japaneseForm "木工芸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji> ;
+    kg:japaneseReading "もっこうげい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55848> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E5%B7%A5%E8%8A%B8> ;
+    kg:jmdictEntry "2401700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55848-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55848> a ontolex:Form ;
+    ontolex:writtenRep "목공예"@ko, "木工藝"@ko-Hani ;
+    ontolex:phoneticRep "목꽁예"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55848-1> a ontolex:LexicalSense ;
+    skos:definition "木材が材料の美しい作品や実用的な物。また、その加工技術。"@ja ;
+    kg:japaneseEquivalent "木工芸"@ja ;
+    kg:englishEquivalent "woodcraft"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55963> a ontolex:Word ;
+    rdfs:label "목판본"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55963> ;
+    kg:japaneseForm "木版本"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7248#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55963> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55963-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55963> a ontolex:Form ;
+    ontolex:writtenRep "목판본"@ko, "木版本"@ko-Hani ;
+    ontolex:phoneticRep "목판본"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55963-1> a ontolex:LexicalSense ;
+    skos:definition "字や絵を彫った木の板で印刷した書物。"@ja ;
+    kg:japaneseEquivalent "木板本"@ja ;
+    kg:englishEquivalent "block book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55964> a ontolex:Word ;
+    rdfs:label "목판화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55964> ;
+    kg:japaneseForm "木版画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7248#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "もくはんが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55964> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E7%89%88%E7%94%BB> ;
+    kg:jmdictEntry "1534840" ;
+    ontolex:denotes wd:Q173242 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567789> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55964-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55964> a ontolex:Form ;
+    ontolex:writtenRep "목판화"@ko, "木版畫"@ko-Hani ;
+    ontolex:phoneticRep "목판화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55964-1> a ontolex:LexicalSense ;
+    skos:definition "木版に刻んで刷った絵。"@ja ;
+    kg:japaneseEquivalent "木版画"@ja ;
+    kg:englishEquivalent "woodcut"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55891> a ontolex:Word ;
+    rdfs:label "목제품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55891> ;
+    kg:japaneseForm "木製品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "もくせいひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55891> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E8%A3%BD%E5%93%81> ;
+    kg:jmdictEntry "1534700" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567796> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55891-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55891> a ontolex:Form ;
+    ontolex:writtenRep "목제품"@ko, "木製品"@ko-Hani ;
+    ontolex:phoneticRep "목쩨품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55891-1> a ontolex:LexicalSense ;
+    skos:definition "木材で作った品物。"@ja ;
+    kg:japaneseEquivalent "木製品"@ja ;
+    kg:englishEquivalent "wooden goods"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6728#w55849> a ontolex:MultiwordExpression ;
+    rdfs:label "목관 악기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6728#f55849> ;
+    kg:japaneseForm "木管楽器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "もっかんがっき"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55849> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E7%AE%A1%E6%A5%BD%E5%99%A8> ;
+    kg:jmdictEntry "1534600" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567774> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6728#s55849-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6728#f55849> a ontolex:Form ;
+    ontolex:writtenRep "목관 악기"@ko, "木管樂器"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6728#s55849-1> a ontolex:LexicalSense ;
+    skos:definition "木製の管楽器で、口で吹くことで管内の空気を振動させて鳴らす楽器。"@ja ;
+    kg:japaneseEquivalent "木管楽器"@ja ;
+    kg:englishEquivalent "wood wind"@en .

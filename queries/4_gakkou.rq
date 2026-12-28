@@ -1,0 +1,11 @@
+# 「学」を含み、JMdictにない漢字語
+PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?漢字 ?韓国語 (GROUP_CONCAT(DISTINCT ?t; separator="、") AS ?訳) WHERE {
+  ?k rdfs:label "学"@ja .
+  ?w kg:character ?k ; kg:matchType kg:NotInJMdict ;
+     kg:japaneseForm ?漢字 ; rdfs:label ?韓国語 ; ontolex:sense/kg:japaneseEquivalent ?t .
+} GROUP BY ?w ?漢字 ?韓国語 ORDER BY ?漢字

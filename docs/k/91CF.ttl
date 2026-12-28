@@ -1,0 +1,148 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/91CF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> a kg:Kanji ;
+    rdfs:label "量"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884625 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141930000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/91CF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#r1> a kg:SoundPair ;
+    kg:onyomi "リョウ"@ja-Kana ;
+    kg:hangul "량"@ko ;
+    kg:wordCount 95 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "양"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#w74915> a ontolex:Word ;
+    rdfs:label "량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CF#f74915> ;
+    kg:japaneseForm "量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "りょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74915> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8F> ;
+    kg:jmdictEntry "1554640" ;
+    kg:japaneseLexeme wd:L1082268 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CF#s74915-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#f74915> a ontolex:Form ;
+    ontolex:writtenRep "량"@ko, "量"@ko-Hani ;
+    ontolex:phoneticRep "량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#s74915-1> a ontolex:LexicalSense ;
+    skos:definition "「分量」や「数量」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "量"@ja ;
+    kg:englishEquivalent "amount"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#w62881> a ontolex:Word ;
+    rdfs:label "양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CF#f62881> ;
+    kg:japaneseForm "量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "りょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62881> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8F> ;
+    kg:jmdictEntry "1554640" ;
+    kg:japaneseLexeme wd:L1082268 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CF#s62881-1>, <https://realcdh.github.io/kanjigo-lod/k/91CF#s62881-2>, <https://realcdh.github.io/kanjigo-lod/k/91CF#s62881-3> .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#f62881> a ontolex:Form ;
+    ontolex:writtenRep "양"@ko, "量"@ko-Hani ;
+    ontolex:phoneticRep "양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#s62881-1> a ontolex:LexicalSense ;
+    skos:definition "数えたり、はかったりできる分量・数量。"@ja ;
+    kg:japaneseEquivalent "量"@ja ;
+    kg:englishEquivalent "quantity; amount"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#s62881-2> a ontolex:LexicalSense ;
+    skos:definition "「分量」や「数量」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "量"@ja ;
+    kg:englishEquivalent "quantity; amount"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#s62881-3> a ontolex:LexicalSense ;
+    skos:definition "食物を食べられる分量の限界。"@ja ;
+    kg:japaneseEquivalent "量"@ja ;
+    kg:englishEquivalent "maximum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#w17467> a ontolex:Word ;
+    rdfs:label "양산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CF#f17467> ;
+    kg:japaneseForm "量産"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    kg:japaneseReading "りょうさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17467> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8F%E7%94%A3> ;
+    kg:jmdictEntry "1554660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CF#s17467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#f17467> a ontolex:Form ;
+    ontolex:writtenRep "양산"@ko, "量産"@ko-Hani ;
+    ontolex:phoneticRep "양산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#s17467-1> a ontolex:LexicalSense ;
+    skos:definition "大量に作ること。"@ja ;
+    kg:japaneseEquivalent "量産"@ja, "大量生産"@ja, "マスプロダクション"@ja, "マスプロ"@ja ;
+    kg:englishEquivalent "mass production"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#w67228> a ontolex:Word ;
+    rdfs:label "양적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CF#f67228> ;
+    kg:japaneseForm "量的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りょうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67228> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8F%E7%9A%84> ;
+    kg:jmdictEntry "1554700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CF#s67228-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#f67228> a ontolex:Form ;
+    ontolex:writtenRep "양적"@ko, "量的"@ko-Hani ;
+    ontolex:phoneticRep "양쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#s67228-1> a ontolex:LexicalSense ;
+    skos:definition "数えたりはかったりできる物事と関連したこと。"@ja ;
+    kg:japaneseEquivalent "量的"@ja ;
+    kg:englishEquivalent "being quantitative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#w67227> a ontolex:Word ;
+    rdfs:label "양적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CF#f67227> ;
+    kg:japaneseForm "量的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りょうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67227> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8F%E7%9A%84> ;
+    kg:jmdictEntry "1554700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CF#s67227-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#f67227> a ontolex:Form ;
+    ontolex:writtenRep "양적"@ko, "量的"@ko-Hani ;
+    ontolex:phoneticRep "양쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CF#s67227-1> a ontolex:LexicalSense ;
+    skos:definition "数えたりはかったりできる物事と関連したさま。"@ja ;
+    kg:japaneseEquivalent "量的"@ja ;
+    kg:englishEquivalent "quantitative"@en .

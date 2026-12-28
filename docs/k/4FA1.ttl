@@ -1,0 +1,247 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4FA1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> a kg:Kanji ;
+    rdfs:label "価"@ja ;
+    kg:koreanForm "價"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901221 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150170000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4FA1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#r1> a kg:SoundPair ;
+    kg:onyomi "カ"@ja-Kana ;
+    kg:hangul "가"@ko ;
+    kg:wordCount 41 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w62450> a ontolex:Word ;
+    rdfs:label "가격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f62450> ;
+    kg:japaneseForm "価格"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji> ;
+    kg:japaneseReading "かかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62450> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%A1%E6%A0%BC> ;
+    kg:jmdictEntry "1189500" ;
+    ontolex:denotes wd:Q160151 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564705> ;
+    kg:japaneseLexeme wd:L1021113 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s62450-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f62450> a ontolex:Form ;
+    ontolex:writtenRep "가격"@ko, "價格"@ko-Hani ;
+    ontolex:phoneticRep "가격"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s62450-1> a ontolex:LexicalSense ;
+    skos:definition "品物の価値を金で表したもの。"@ja ;
+    kg:japaneseEquivalent "価格"@ja, "値段"@ja, "値打ち"@ja, "プライス"@ja ;
+    kg:englishEquivalent "price"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w27761> a ontolex:Word ;
+    rdfs:label "가격표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f27761> ;
+    kg:japaneseForm "価格表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "かかくひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27761> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%A1%E6%A0%BC%E8%A1%A8> ;
+    kg:jmdictEntry "1189580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s27761-1>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#s27761-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f27761> a ontolex:Form ;
+    ontolex:writtenRep "가격표"@ko, "價格表"@ko-Hani ;
+    ontolex:phoneticRep "가격표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s27761-1> a ontolex:LexicalSense ;
+    skos:definition "商品の値段やサービスの価格が見やすいように書いておく表。"@ja ;
+    kg:japaneseEquivalent "価格表"@ja ;
+    kg:englishEquivalent "price list; price table"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s27761-2> a ontolex:LexicalSense ;
+    skos:definition "商品につけたり、つけておいたりするふだ。"@ja ;
+    kg:japaneseEquivalent "値札"@ja ;
+    kg:englishEquivalent "price tag"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w15090> a ontolex:Word ;
+    rdfs:label "가치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f15090> ;
+    kg:japaneseForm "価値"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5024#kanji> ;
+    kg:japaneseReading "かち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15090> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%A1%E5%80%A4> ;
+    kg:jmdictEntry "1189600" ;
+    ontolex:denotes wd:Q878143 ;
+    kg:japaneseLexeme wd:L1408131 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s15090-1>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#s15090-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f15090> a ontolex:Form ;
+    ontolex:writtenRep "가치"@ko, "價値"@ko-Hani ;
+    ontolex:phoneticRep "가치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s15090-1> a ontolex:LexicalSense ;
+    skos:definition "値打ち。または貴重さの度合い。"@ja ;
+    kg:japaneseEquivalent "価値"@ja ;
+    kg:englishEquivalent "value"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s15090-2> a ontolex:LexicalSense ;
+    skos:definition "意味や重要性。"@ja ;
+    kg:japaneseEquivalent "価値"@ja ;
+    kg:englishEquivalent "value; worth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w15035> a ontolex:Word ;
+    rdfs:label "가치관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f15035> ;
+    kg:japaneseForm "価値観"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5024#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji> ;
+    kg:japaneseReading "かちかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15035> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%A1%E5%80%A4%E8%A6%B3> ;
+    kg:jmdictEntry "1189610" ;
+    ontolex:denotes wd:Q194112 ;
+    kg:japaneseLexeme wd:L1565964 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s15035-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f15035> a ontolex:Form ;
+    ontolex:writtenRep "가치관"@ko, "價値觀"@ko-Hani ;
+    ontolex:phoneticRep "가치관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s15035-1> a ontolex:LexicalSense ;
+    skos:definition "物事の価値を評価する際に持つ態度や判断の基準。"@ja ;
+    kg:japaneseEquivalent "価値観"@ja ;
+    kg:englishEquivalent "values"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w600018> a ontolex:Word ;
+    rdfs:label "가격대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f600018> ;
+    kg:japaneseForm "価格帯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2F#kanji> ;
+    kg:japaneseReading "かかくたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600018> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%A1%E6%A0%BC%E5%B8%AF> ;
+    kg:jmdictEntry "1189570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s600018-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f600018> a ontolex:Form ;
+    ontolex:writtenRep "가격대"@ko, "價格帶"@ko-Hani ;
+    ontolex:phoneticRep "가격때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s600018-1> a ontolex:LexicalSense ;
+    skos:definition "物やサービスなどの価格の範囲。"@ja ;
+    kg:japaneseEquivalent "価格帯"@ja ;
+    kg:englishEquivalent "price range"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w15065> a ontolex:MultiwordExpression ;
+    rdfs:label "가격 인상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f15065> ;
+    kg:japaneseForm "価格引上"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F15#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji> ;
+    kg:japaneseReading "かかくひきあげ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15065> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s15065-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f15065> a ontolex:Form ;
+    ontolex:writtenRep "가격 인상"@ko, "價格引上"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s15065-1> a ontolex:LexicalSense ;
+    skos:definition "値段や料金を高くすること。"@ja ;
+    kg:japaneseEquivalent "値上げ"@ja, "価格引き上げ"@ja ;
+    kg:englishEquivalent "price increase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w15082> a ontolex:MultiwordExpression ;
+    rdfs:label "가격 인하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f15082> ;
+    kg:japaneseForm "価格引下"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F15#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji> ;
+    kg:japaneseReading "かかくひきさげ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15082> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s15082-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f15082> a ontolex:Form ;
+    ontolex:writtenRep "가격 인하"@ko, "價格引下"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s15082-1> a ontolex:LexicalSense ;
+    skos:definition "値段や料金を安くすること。"@ja ;
+    kg:japaneseEquivalent "値下げ"@ja, "価格引き下げ"@ja ;
+    kg:englishEquivalent "price decrease; price reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w27753> a ontolex:MultiwordExpression ;
+    rdfs:label "가격 파괴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f27753> ;
+    kg:japaneseForm "価格破壊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58CA#kanji> ;
+    kg:japaneseReading "かかくはかい"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27753> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%A1%E6%A0%BC%E7%A0%B4%E5%A3%8A> ;
+    kg:jmdictEntry "2139600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s27753-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f27753> a ontolex:Form ;
+    ontolex:writtenRep "가격 파괴"@ko, "價格破壞"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s27753-1> a ontolex:LexicalSense ;
+    skos:definition "通常知られた価格に比べて物の価格を極めて安くすること。"@ja ;
+    kg:japaneseEquivalent "価格破壊"@ja, "激安"@ja ;
+    kg:englishEquivalent "price slashing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w14509> a ontolex:MultiwordExpression ;
+    rdfs:label "가치 중립"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f14509> ;
+    kg:japaneseForm "価値中立"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5024#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> ;
+    kg:japaneseReading "かちちゅうりつ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14509> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s14509-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f14509> a ontolex:Form ;
+    ontolex:writtenRep "가치 중립"@ko, "價値中立"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s14509-1> a ontolex:LexicalSense ;
+    skos:definition "一つの価値観に偏らず、中立的な態度をとること。"@ja ;
+    kg:japaneseEquivalent "価値中立"@ja ;
+    kg:englishEquivalent "value neutrality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#w14966> a ontolex:MultiwordExpression ;
+    rdfs:label "가치 판단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FA1#f14966> ;
+    kg:japaneseForm "価値判断"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5024#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5224#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji> ;
+    kg:japaneseReading "かちはんだん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14966> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%A1%E5%80%A4%E5%88%A4%E6%96%AD> ;
+    kg:jmdictEntry "1718990" ;
+    kg:japaneseLexeme wd:L1835315 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FA1#s14966-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#f14966> a ontolex:Form ;
+    ontolex:writtenRep "가치 판단"@ko, "價値判斷"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4FA1#s14966-1> a ontolex:LexicalSense ;
+    skos:definition "主観によって物事の価値を判断すること。"@ja ;
+    kg:japaneseEquivalent "価値判断"@ja ;
+    kg:englishEquivalent "value judgment; valuation"@en .

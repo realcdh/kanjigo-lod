@@ -1,0 +1,73 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60F9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60F9#kanji> a kg:Kanji ;
+    rdfs:label "惹"@ja ;
+    skos:exactMatch wd:Q109747068 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/60F9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#r1> a kg:SoundPair ;
+    kg:onyomi "ジャク"@ja-Kana ;
+    kg:hangul "야"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#w14287> a ontolex:Word ;
+    rdfs:label "야단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60F9#f14287> ;
+    kg:japaneseForm "惹端"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60F9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AEF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14287> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60F9#s14287-1>, <https://realcdh.github.io/kanjigo-lod/k/60F9#s14287-2>, <https://realcdh.github.io/kanjigo-lod/k/60F9#s14287-3> .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#f14287> a ontolex:Form ;
+    ontolex:writtenRep "야단"@ko, "惹端"@ko-Hani ;
+    ontolex:phoneticRep "야ː단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#s14287-1> a ontolex:LexicalSense ;
+    skos:definition "何かを理由にひどく騒ぐこと。"@ja ;
+    kg:japaneseEquivalent "大騒ぎ"@ja ;
+    kg:englishEquivalent "uproar; tumult; clamor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#s14287-2> a ontolex:LexicalSense ;
+    skos:definition "相手のよくない言動を大声で責めること。"@ja ;
+    kg:japaneseEquivalent "叱り"@ja, "呵り"@ja, "叱責"@ja ;
+    kg:englishEquivalent "scolding; chiding; rebuke"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#s14287-3> a ontolex:LexicalSense ;
+    skos:definition "非常に困難なこと。"@ja ;
+    kg:japaneseEquivalent "大変"@ja ;
+    kg:englishEquivalent "trouble; predicament; quandary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#w90305> a ontolex:Word ;
+    rdfs:label "야기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60F9#f90305> ;
+    kg:japaneseForm "惹起"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60F9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8D77#kanji> ;
+    kg:japaneseReading "じゃっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90305> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%83%B9%E8%B5%B7> ;
+    kg:jmdictEntry "1617260" ;
+    kg:japaneseLexeme wd:L1224172 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60F9#s90305-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#f90305> a ontolex:Form ;
+    ontolex:writtenRep "야기"@ko, "惹起"@ko-Hani ;
+    ontolex:phoneticRep "야ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60F9#s90305-1> a ontolex:LexicalSense ;
+    skos:definition "事件や問題などを引き起こすこと。"@ja ;
+    kg:japaneseEquivalent "惹起"@ja ;
+    kg:englishEquivalent "causing; bringing about; leading to"@en .

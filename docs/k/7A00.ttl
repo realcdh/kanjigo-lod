@@ -1,0 +1,54 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A00.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A00#kanji> a kg:Kanji ;
+    rdfs:label "稀"@ja ;
+    skos:exactMatch wd:Q109755988 .
+<https://realcdh.github.io/kanjigo-lod/k/7A00#w600816> a ontolex:Word ;
+    rdfs:label "희귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A00#f600816> ;
+    kg:japaneseForm "稀貴"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB4#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600816> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A00#s600816-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A00#f600816> a ontolex:Form ;
+    ontolex:writtenRep "희귀"@ko, "稀貴"@ko-Hani ;
+    ontolex:phoneticRep "히귀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A00#s600816-1> a ontolex:LexicalSense ;
+    skos:definition "ありふれてなくて、極めて特異であったり貴重であること。"@ja ;
+    kg:japaneseEquivalent "珍しさ"@ja, "稀"@ja ;
+    kg:englishEquivalent "rareness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A00#w88473> a ontolex:Word ;
+    rdfs:label "희귀종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A00#f88473> ;
+    kg:japaneseForm "稀貴種"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88473> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A00#s88473-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A00#f88473> a ontolex:Form ;
+    ontolex:writtenRep "희귀종"@ko, "稀貴種"@ko-Hani ;
+    ontolex:phoneticRep "히귀종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A00#s88473-1> a ontolex:LexicalSense ;
+    skos:definition "数が少なくて簡単には出会えない、非常に珍しい物や品種。"@ja ;
+    kg:japaneseEquivalent "希少種"@ja ;
+    kg:englishEquivalent "rare species; rare variety"@en .

@@ -1,0 +1,502 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/533B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/533B#kanji> a kg:Kanji ;
+    rdfs:label "医"@ja ;
+    kg:koreanForm "醫"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54872607 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130040000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/533B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#r1> a kg:SoundPair ;
+    kg:onyomi "イ"@ja-Kana ;
+    kg:hangul "의"@ko ;
+    kg:wordCount 35 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w20256> a ontolex:Word ;
+    rdfs:label "의사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f20256> ;
+    kg:japaneseForm "医師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "いし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20256> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%B8%AB> ;
+    kg:jmdictEntry "1159930" ;
+    ontolex:denotes wd:Q39631 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564249> ;
+    kg:japaneseLexeme wd:L615947 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s20256-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f20256> a ontolex:Form ;
+    ontolex:writtenRep "의사"@ko, "醫師"@ko-Hani ;
+    ontolex:phoneticRep "의사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s20256-1> a ontolex:LexicalSense ;
+    skos:definition "一定の資格をもち、病気の診察や治療を職業とする人。"@ja ;
+    kg:japaneseEquivalent "医師"@ja, "医者"@ja ;
+    kg:englishEquivalent "doctor; physician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71670> a ontolex:Word ;
+    rdfs:label "의료비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71670> ;
+    kg:japaneseForm "医療費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "いりょうひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71670> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E7%99%82%E8%B2%BB> ;
+    kg:jmdictEntry "1930280" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564232> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71670-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71670> a ontolex:Form ;
+    ontolex:writtenRep "의료비"@ko, "醫療費"@ko-Hani ;
+    ontolex:phoneticRep "의료비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71670-1> a ontolex:LexicalSense ;
+    skos:definition "けがや病気の治療にかかる費用。"@ja ;
+    kg:japaneseEquivalent "医療費"@ja ;
+    kg:englishEquivalent "medical expenses; medical bill"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71669> a ontolex:MultiwordExpression ;
+    rdfs:label "의료 보험"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71669> ;
+    kg:japaneseForm "医療保険"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967A#kanji> ;
+    kg:japaneseReading "いりょうほけん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71669> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E7%99%82%E4%BF%9D%E9%99%BA> ;
+    kg:jmdictEntry "1160250" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00985220> ;
+    kg:japaneseLexeme wd:L1826476 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71669-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71669> a ontolex:Form ;
+    ontolex:writtenRep "의료 보험"@ko, "醫療保險"@ko-Hani ;
+    ontolex:phoneticRep "의료보험"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71669-1> a ontolex:LexicalSense ;
+    skos:definition "けがしたり病気になったりした時、治療を受けることができるようにしてくれたり治療費用を軽減してくれたりする社会保険。"@ja ;
+    kg:japaneseEquivalent "医療保険"@ja ;
+    kg:englishEquivalent "medical insurance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71656> a ontolex:Word ;
+    rdfs:label "의대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71656> ;
+    kg:japaneseForm "医大"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji> ;
+    kg:japaneseReading "いだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71656> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%A4%A7> ;
+    kg:jmdictEntry "1160030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71656-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71656> a ontolex:Form ;
+    ontolex:writtenRep "의대"@ko, "醫大"@ko-Hani ;
+    ontolex:phoneticRep "의대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71656-1> a ontolex:LexicalSense ;
+    skos:definition "「医科大学」の略。"@ja ;
+    kg:japaneseEquivalent "医大"@ja, "医学部"@ja ;
+    kg:englishEquivalent "medical college"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w24104> a ontolex:Word ;
+    rdfs:label "의학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f24104> ;
+    kg:japaneseForm "医学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "いがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24104> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%AD%A6> ;
+    kg:jmdictEntry "1159810" ;
+    ontolex:denotes wd:Q11190 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563899> ;
+    kg:japaneseLexeme wd:L1319325 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s24104-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f24104> a ontolex:Form ;
+    ontolex:writtenRep "의학"@ko, "醫學"@ko-Hani ;
+    ontolex:phoneticRep "의학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s24104-1> a ontolex:LexicalSense ;
+    skos:definition "人の疾病を治療・予防する方法や理論、技術などを研究する学問。"@ja ;
+    kg:japaneseEquivalent "医学"@ja ;
+    kg:englishEquivalent "medicine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71666> a ontolex:Word ;
+    rdfs:label "의료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71666> ;
+    kg:japaneseForm "医療"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji> ;
+    kg:japaneseReading "いりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71666> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E7%99%82> ;
+    kg:jmdictEntry "1160140" ;
+    ontolex:denotes wd:Q31207 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564231> ;
+    kg:japaneseLexeme wd:L1291395 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71666-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71666> a ontolex:Form ;
+    ontolex:writtenRep "의료"@ko, "醫療"@ko-Hani ;
+    ontolex:phoneticRep "의료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71666-1> a ontolex:LexicalSense ;
+    skos:definition "医学に関する技術でけがや病気を治療すること。"@ja ;
+    kg:japaneseEquivalent "医療"@ja ;
+    kg:englishEquivalent "medical care; medical service; medical treatment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71644> a ontolex:Word ;
+    rdfs:label "의과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71644> ;
+    kg:japaneseForm "医科"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> ;
+    kg:japaneseReading "いか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71644> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E7%A7%91> ;
+    kg:jmdictEntry "1159770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71644-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71644> a ontolex:Form ;
+    ontolex:writtenRep "의과"@ko, "醫科"@ko-Hani ;
+    ontolex:phoneticRep "의꽈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71644-1> a ontolex:LexicalSense ;
+    skos:definition "大学で、人間の疾病を治療して予防する方法や理論、技術などを研究する学科。"@ja ;
+    kg:japaneseEquivalent "医科"@ja ;
+    kg:englishEquivalent "medical course"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71886> a ontolex:Word ;
+    rdfs:label "의술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71886> ;
+    kg:japaneseForm "医術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "いじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71886> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E8%A1%93> ;
+    kg:jmdictEntry "1160000" ;
+    kg:japaneseLexeme wd:L1320200 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71886-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71886> a ontolex:Form ;
+    ontolex:writtenRep "의술"@ko, "醫術"@ko-Hani ;
+    ontolex:phoneticRep "의술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71886-1> a ontolex:LexicalSense ;
+    skos:definition "病気やけがを治す技術。また、医学に関する技術。"@ja ;
+    kg:japaneseEquivalent "医術"@ja ;
+    kg:englishEquivalent "medical technique; art of medicine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71854> a ontolex:Word ;
+    rdfs:label "의원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71854> ;
+    kg:japaneseForm "医院"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9662#kanji> ;
+    kg:japaneseReading "いいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71854> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E9%99%A2> ;
+    kg:jmdictEntry "1159730" ;
+    kg:japaneseLexeme wd:L1319018 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71854-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71854> a ontolex:Form ;
+    ontolex:writtenRep "의원"@ko, "醫院"@ko-Hani ;
+    ontolex:phoneticRep "의원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71854-1> a ontolex:LexicalSense ;
+    skos:definition "病院よりは施設の規模が小さくて、診療施設を設けて患者の診察や治療を行う所。"@ja ;
+    kg:japaneseEquivalent "医院"@ja ;
+    kg:englishEquivalent "clinic; medical office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71918> a ontolex:Word ;
+    rdfs:label "의예과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71918> ;
+    kg:japaneseForm "医予科"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E88#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> ;
+    kg:japaneseReading "いよか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71918> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71918-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71918> a ontolex:Form ;
+    ontolex:writtenRep "의예과"@ko, "醫豫科"@ko-Hani ;
+    ontolex:phoneticRep "의예꽈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71918-1> a ontolex:LexicalSense ;
+    skos:definition "医学部で本科に入る前に教科過程に必要な予備知識を学ぶ2年間の大学課程。"@ja ;
+    kg:japaneseEquivalent "医予科"@ja ;
+    kg:englishEquivalent "premedical; pre-med"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71676> a ontolex:Word ;
+    rdfs:label "의무실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71676> ;
+    kg:japaneseForm "医務室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "いむしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71676> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%8B%99%E5%AE%A4> ;
+    kg:jmdictEntry "1160090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71676-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71676> a ontolex:Form ;
+    ontolex:writtenRep "의무실"@ko, "醫務室"@ko-Hani ;
+    ontolex:phoneticRep "의무실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71676-1> a ontolex:LexicalSense ;
+    skos:definition "応急患者や軽い負傷者を治療するために軍隊に設置した施設。"@ja ;
+    kg:japaneseEquivalent "医務室"@ja ;
+    kg:englishEquivalent "infirmary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71428> a ontolex:Word ;
+    rdfs:label "의학도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71428> ;
+    kg:japaneseForm "医学徒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F92#kanji> ;
+    kg:japaneseReading "いがくと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71428> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71428-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71428> a ontolex:Form ;
+    ontolex:writtenRep "의학도"@ko, "醫學徒"@ko-Hani ;
+    ontolex:phoneticRep "의학또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71428-1> a ontolex:LexicalSense ;
+    skos:definition "医学を研究する学生や学者。"@ja ;
+    kg:japaneseEquivalent "医学徒"@ja ;
+    kg:englishEquivalent "medical student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71427> a ontolex:Word ;
+    rdfs:label "의학계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71427> ;
+    kg:japaneseForm "医学界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "いがくかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71427> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%AD%A6%E7%95%8C> ;
+    kg:jmdictEntry "1159820" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71427-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71427> a ontolex:Form ;
+    ontolex:writtenRep "의학계"@ko, "醫學界"@ko-Hani ;
+    ontolex:phoneticRep "의학꼐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71427-1> a ontolex:LexicalSense ;
+    skos:definition "医学関連の仕事をする人たちの活動分野。"@ja ;
+    kg:japaneseEquivalent "医学界"@ja ;
+    kg:englishEquivalent "medical world; medical circles"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71432> a ontolex:Word ;
+    rdfs:label "의학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71432> ;
+    kg:japaneseForm "医学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71432> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "2830245" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71432-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71432> a ontolex:Form ;
+    ontolex:writtenRep "의학적"@ko, "醫學的"@ko-Hani ;
+    ontolex:phoneticRep "의학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71432-1> a ontolex:LexicalSense ;
+    skos:definition "医学に基づいたり医学に関したりすること。"@ja ;
+    kg:japaneseEquivalent "医学的"@ja ;
+    kg:englishEquivalent "being medical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71431> a ontolex:Word ;
+    rdfs:label "의학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71431> ;
+    kg:japaneseForm "医学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71431> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "2830245" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71431-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71431> a ontolex:Form ;
+    ontolex:writtenRep "의학적"@ko, "醫學的"@ko-Hani ;
+    ontolex:phoneticRep "의학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71431-1> a ontolex:LexicalSense ;
+    skos:definition "医学に基づいたり医学に関したりするさま。"@ja ;
+    kg:japaneseEquivalent "医学的"@ja ;
+    kg:englishEquivalent "medical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71430> a ontolex:Word ;
+    rdfs:label "의학자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71430> ;
+    kg:japaneseForm "医学者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "いがくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71430> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E5%AD%A6%E8%80%85> ;
+    kg:jmdictEntry "1930250" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01187573> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71430-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71430> a ontolex:Form ;
+    ontolex:writtenRep "의학자"@ko, "醫學者"@ko-Hani ;
+    ontolex:phoneticRep "의학짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71430-1> a ontolex:LexicalSense ;
+    skos:definition "医学を専門的に研究する人。"@ja ;
+    kg:japaneseEquivalent "医学者"@ja ;
+    kg:englishEquivalent "medical man; medical scientist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w90660> a ontolex:Word ;
+    rdfs:label "의료인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f90660> ;
+    kg:japaneseForm "医療人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90660> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s90660-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f90660> a ontolex:Form ;
+    ontolex:writtenRep "의료인"@ko, "醫療人"@ko-Hani ;
+    ontolex:phoneticRep "의료인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s90660-1> a ontolex:LexicalSense ;
+    skos:definition "病気の治療を職業とする人。"@ja ;
+    kg:japaneseEquivalent "医療職"@ja, "医療者"@ja, "医療従事者"@ja ;
+    kg:englishEquivalent "health care provider; healthcare worker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71668> a ontolex:Word ;
+    rdfs:label "의료기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71668> ;
+    kg:japaneseForm "医療器"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71668> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71668-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71668> a ontolex:Form ;
+    ontolex:writtenRep "의료기"@ko, "醫療器"@ko-Hani ;
+    ontolex:phoneticRep "의료기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71668-1> a ontolex:LexicalSense ;
+    skos:definition "けがや病気の治療に用いる器具。"@ja ;
+    kg:japaneseEquivalent "医療器具"@ja ;
+    kg:englishEquivalent "medical instrument; medical appliance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71667> a ontolex:Word ;
+    rdfs:label "의료계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71667> ;
+    kg:japaneseForm "医療界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "いりょうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71667> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71667-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71667> a ontolex:Form ;
+    ontolex:writtenRep "의료계"@ko, "醫療界"@ko-Hani ;
+    ontolex:phoneticRep "의료계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71667-1> a ontolex:LexicalSense ;
+    skos:definition "医療関連の仕事をする人たちの活動分野。"@ja ;
+    kg:japaneseEquivalent "医療界"@ja ;
+    kg:englishEquivalent "medical world; medical circles"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71671> a ontolex:Word ;
+    rdfs:label "의료진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71671> ;
+    kg:japaneseForm "医療陣"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9663#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71671> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71671> a ontolex:Form ;
+    ontolex:writtenRep "의료진"@ko, "醫療陣"@ko-Hani ;
+    ontolex:phoneticRep "의료진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71671-1> a ontolex:LexicalSense ;
+    skos:definition "けがをしたり病気にかかったりした人を専門的に治療する人たちの集団。"@ja ;
+    kg:japaneseEquivalent "医療チーム"@ja ;
+    kg:englishEquivalent "medical team"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w71906> a ontolex:Word ;
+    rdfs:label "의약품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f71906> ;
+    kg:japaneseForm "医薬品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "いやくひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71906> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BB%E8%96%AC%E5%93%81> ;
+    kg:jmdictEntry "1160110" ;
+    ontolex:denotes wd:Q12140 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564334> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s71906-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f71906> a ontolex:Form ;
+    ontolex:writtenRep "의약품"@ko, "醫藥品"@ko-Hani ;
+    ontolex:phoneticRep "의약품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s71906-1> a ontolex:LexicalSense ;
+    skos:definition "病気を治すために使う薬品。"@ja ;
+    kg:japaneseEquivalent "医薬品"@ja ;
+    kg:englishEquivalent "pharmaceuticals; medical supplies; medicines"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533B#w600203> a ontolex:Word ;
+    rdfs:label "의료원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533B#f600203> ;
+    kg:japaneseForm "医療院"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9662#kanji> ;
+    kg:japaneseReading "いりょういん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600203> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533B#s600203-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533B#f600203> a ontolex:Form ;
+    ontolex:writtenRep "의료원"@ko, "醫療院"@ko-Hani ;
+    ontolex:phoneticRep "의료원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533B#s600203-1> a ontolex:LexicalSense ;
+    skos:definition "医学技術を通じて患者を診察したり治療するのに必要な施設を備えたところ。"@ja ;
+    kg:japaneseEquivalent "医療院"@ja, "医療機関"@ja ;
+    kg:englishEquivalent "medical center"@en .

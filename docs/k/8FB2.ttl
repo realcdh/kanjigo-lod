@@ -1,0 +1,942 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8FB2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji> a kg:Kanji ;
+    rdfs:label "農"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875034 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131460000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8FB2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#r1> a kg:SoundPair ;
+    kg:onyomi "ノウ"@ja-Kana ;
+    kg:hangul "농"@ko ;
+    kg:wordCount 48 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w66305> a ontolex:Word ;
+    rdfs:label "농사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f66305> ;
+    kg:japaneseForm "農事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "のうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66305> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E4%BA%8B> ;
+    kg:jmdictEntry "1827100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s66305-1>, <https://realcdh.github.io/kanjigo-lod/k/8FB2#s66305-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f66305> a ontolex:Form ;
+    ontolex:writtenRep "농사"@ko, "農事"@ko-Hani ;
+    ontolex:phoneticRep "농사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s66305-1> a ontolex:LexicalSense ;
+    skos:definition "穀物や野菜などを栽培して収穫すること。"@ja ;
+    kg:japaneseEquivalent "農事"@ja, "農業"@ja, "農作業"@ja ;
+    kg:englishEquivalent "farming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s66305-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 子どもを産んで育てること。"@ja ;
+    kg:japaneseEquivalent "出産と育児"@ja ;
+    kg:englishEquivalent "rearing up; raising"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w28582> a ontolex:Word ;
+    rdfs:label "농부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f28582> ;
+    kg:japaneseForm "農夫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    kg:japaneseReading "のうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28582> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%A4%AB> ;
+    kg:jmdictEntry "1470760" ;
+    kg:japaneseLexeme wd:L1316698 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s28582-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f28582> a ontolex:Form ;
+    ontolex:writtenRep "농부"@ko, "農夫"@ko-Hani ;
+    ontolex:phoneticRep "농부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s28582-1> a ontolex:LexicalSense ;
+    skos:definition "農作業を職業としてする人。"@ja ;
+    kg:japaneseEquivalent "農夫"@ja, "農婦"@ja ;
+    kg:englishEquivalent "farmer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w83179> a ontolex:Word ;
+    rdfs:label "농촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f83179> ;
+    kg:japaneseForm "農村"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    kg:japaneseReading "のうそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83179> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%9D%91> ;
+    kg:jmdictEntry "1470730" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568708> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s83179-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f83179> a ontolex:Form ;
+    ontolex:writtenRep "농촌"@ko, "農村"@ko-Hani ;
+    ontolex:phoneticRep "농촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s83179-1> a ontolex:LexicalSense ;
+    skos:definition "主に農業を営む人が集まって暮らす村落。"@ja ;
+    kg:japaneseEquivalent "農村"@ja ;
+    kg:englishEquivalent "farming village; rural area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w62413> a ontolex:Word ;
+    rdfs:label "농업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f62413> ;
+    kg:japaneseForm "農業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "のうぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62413> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%A5%AD> ;
+    kg:jmdictEntry "1470660" ;
+    ontolex:denotes wd:Q11451 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568603> ;
+    kg:japaneseLexeme wd:L1314687 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s62413-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f62413> a ontolex:Form ;
+    ontolex:writtenRep "농업"@ko, "農業"@ko-Hani ;
+    ontolex:phoneticRep "농업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s62413-1> a ontolex:LexicalSense ;
+    skos:definition "農作業をすること。また、それを行う職業。"@ja ;
+    kg:japaneseEquivalent "農業"@ja ;
+    kg:englishEquivalent "agriculture; farming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w28581> a ontolex:Word ;
+    rdfs:label "농민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f28581> ;
+    kg:japaneseForm "農民"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "のうみん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28581> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%B0%91> ;
+    kg:jmdictEntry "1470770" ;
+    ontolex:denotes wd:Q838811 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568670> ;
+    kg:japaneseLexeme wd:L1316874 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s28581-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f28581> a ontolex:Form ;
+    ontolex:writtenRep "농민"@ko, "農民"@ko-Hani ;
+    ontolex:phoneticRep "농민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s28581-1> a ontolex:LexicalSense ;
+    skos:definition "仕事として農業を営む人。"@ja ;
+    kg:japaneseEquivalent "農民"@ja ;
+    kg:englishEquivalent "farmer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w24426> a ontolex:Word ;
+    rdfs:label "농사법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f24426> ;
+    kg:japaneseForm "農事法"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24426> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s24426-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f24426> a ontolex:Form ;
+    ontolex:writtenRep "농사법"@ko, "農事法"@ko-Hani ;
+    ontolex:phoneticRep "농사뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s24426-1> a ontolex:LexicalSense ;
+    skos:definition "農作の方法。"@ja ;
+    kg:japaneseEquivalent "農法"@ja ;
+    kg:englishEquivalent "agricultural methods"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w28584> a ontolex:Word ;
+    rdfs:label "농산물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f28584> ;
+    kg:japaneseForm "農産物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "のうさんぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E7%94%A3%E7%89%A9> ;
+    kg:jmdictEntry "1470710" ;
+    ontolex:denotes wd:Q1913301 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568695> ;
+    kg:japaneseLexeme wd:L1314710 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s28584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f28584> a ontolex:Form ;
+    ontolex:writtenRep "농산물"@ko, "農産物"@ko-Hani ;
+    ontolex:phoneticRep "농산물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s28584-1> a ontolex:LexicalSense ;
+    skos:definition "米、野菜、果物など農業によって生産される物。"@ja ;
+    kg:japaneseEquivalent "農産物"@ja, "作物"@ja ;
+    kg:englishEquivalent "produce"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w90454> a ontolex:MultiwordExpression ;
+    rdfs:label "농촌 활동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f90454> ;
+    kg:japaneseForm "農村活動"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90454> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s90454-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f90454> a ontolex:Form ;
+    ontolex:writtenRep "농촌 활동"@ko, "農村活動"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s90454-1> a ontolex:LexicalSense ;
+    skos:definition "大学生たちが夏休み期間に農村に滞在しながら農民の仕事を手伝うボランティア活動。"@ja ;
+    kg:japaneseEquivalent "農村ボランティア活動"@ja ;
+    kg:englishEquivalent "volunteer work at a farm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45253> a ontolex:Word ;
+    rdfs:label "농원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45253> ;
+    kg:japaneseForm "農園"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji> ;
+    kg:japaneseReading "のうえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45253> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%9C%92> ;
+    kg:jmdictEntry "1470610" ;
+    kg:japaneseLexeme wd:L1314647 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45253-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45253> a ontolex:Form ;
+    ontolex:writtenRep "농원"@ko, "農園"@ko-Hani ;
+    ontolex:phoneticRep "농원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45253-1> a ontolex:LexicalSense ;
+    skos:definition "野菜や果物、植物を栽培する農場。"@ja ;
+    kg:japaneseEquivalent "農園"@ja, "農場"@ja, "ファーム"@ja ;
+    kg:englishEquivalent "farm; plantation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45263> a ontolex:Word ;
+    rdfs:label "농토"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45263> ;
+    kg:japaneseForm "農土"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/571F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45263> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45263-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45263> a ontolex:Form ;
+    ontolex:writtenRep "농토"@ko, "農土"@ko-Hani ;
+    ontolex:phoneticRep "농토"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45263-1> a ontolex:LexicalSense ;
+    skos:definition "農業に使う土地。"@ja ;
+    kg:japaneseEquivalent "農地"@ja, "農耕地"@ja ;
+    kg:englishEquivalent "farmland; agricultural land"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45256> a ontolex:Word ;
+    rdfs:label "농지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45256> ;
+    kg:japaneseForm "農地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "のうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45256> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%9C%B0> ;
+    kg:jmdictEntry "1470740" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568724> ;
+    kg:japaneseLexeme wd:L1524179 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45256-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45256> a ontolex:Form ;
+    ontolex:writtenRep "농지"@ko, "農地"@ko-Hani ;
+    ontolex:phoneticRep "농지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45256-1> a ontolex:LexicalSense ;
+    skos:definition "農業に使う土地。"@ja ;
+    kg:japaneseEquivalent "農地"@ja, "農耕地"@ja ;
+    kg:englishEquivalent "farmland"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w23894> a ontolex:Word ;
+    rdfs:label "농장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f23894> ;
+    kg:japaneseForm "農場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "のうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23894> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%A0%B4> ;
+    kg:jmdictEntry "1470720" ;
+    ontolex:denotes wd:Q131596 ;
+    kg:japaneseLexeme wd:L1314713 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s23894-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f23894> a ontolex:Form ;
+    ontolex:writtenRep "농장"@ko, "農場"@ko-Hani ;
+    ontolex:phoneticRep "농장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s23894-1> a ontolex:LexicalSense ;
+    skos:definition "土地、機具、家畜などの農作業に必要なものを揃えて、農業を営む所。"@ja ;
+    kg:japaneseEquivalent "農場"@ja ;
+    kg:englishEquivalent "farm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45265> a ontolex:Word ;
+    rdfs:label "농학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45265> ;
+    kg:japaneseForm "農学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "のうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45265> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%AD%A6> ;
+    kg:jmdictEntry "1470630" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568596> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45265-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45265> a ontolex:Form ;
+    ontolex:writtenRep "농학"@ko, "農學"@ko-Hani ;
+    ontolex:phoneticRep "농학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45265-1> a ontolex:LexicalSense ;
+    skos:definition "農業に関して研究する学問。"@ja ;
+    kg:japaneseEquivalent "農学"@ja ;
+    kg:englishEquivalent "agriculture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43790> a ontolex:Word ;
+    rdfs:label "농가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43790> ;
+    kg:japaneseForm "農家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "のうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43790> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%AE%B6> ;
+    kg:jmdictEntry "1470620" ;
+    kg:japaneseLexeme wd:L1314656 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43790-1>, <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43790-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43790> a ontolex:Form ;
+    ontolex:writtenRep "농가"@ko, "農家"@ko-Hani ;
+    ontolex:phoneticRep "농가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43790-1> a ontolex:LexicalSense ;
+    skos:definition "農業に携わる人の家庭。"@ja ;
+    kg:japaneseEquivalent "農家"@ja ;
+    kg:englishEquivalent "farming family"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43790-2> a ontolex:LexicalSense ;
+    skos:definition "農業をする人が住む家。"@ja ;
+    kg:japaneseEquivalent "農家"@ja ;
+    kg:englishEquivalent "farmhouse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43797> a ontolex:Word ;
+    rdfs:label "농공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43797> ;
+    kg:japaneseForm "農工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "のうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43797> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%B7%A5> ;
+    kg:jmdictEntry "1470670" ;
+    kg:japaneseLexeme wd:L1314705 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43797-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43797> a ontolex:Form ;
+    ontolex:writtenRep "농공"@ko, "農工"@ko-Hani ;
+    ontolex:phoneticRep "농공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43797-1> a ontolex:LexicalSense ;
+    skos:definition "農業と工業。"@ja ;
+    kg:japaneseEquivalent "農工"@ja ;
+    kg:englishEquivalent "agriculture and industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43839> a ontolex:Word ;
+    rdfs:label "농악"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43839> ;
+    kg:japaneseForm "農楽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji> ;
+    kg:japaneseReading "のうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43839> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43839-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43839> a ontolex:Form ;
+    ontolex:writtenRep "농악"@ko, "農樂"@ko-Hani ;
+    ontolex:phoneticRep "농악"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43839-1> a ontolex:LexicalSense ;
+    skos:definition "主に農村で一緒に作業をする時や節日に演奏する韓国の伝統民俗音楽。"@ja ;
+    kg:japaneseEquivalent "農楽"@ja ;
+    kg:englishEquivalent "nong-ak; instrumental farm music"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43815> a ontolex:Word ;
+    rdfs:label "농법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43815> ;
+    kg:japaneseForm "農法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "のうほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43815> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%B3%95> ;
+    kg:jmdictEntry "1827120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43815-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43815> a ontolex:Form ;
+    ontolex:writtenRep "농법"@ko, "農法"@ko-Hani ;
+    ontolex:phoneticRep "농뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43815-1> a ontolex:LexicalSense ;
+    skos:definition "農作の方法。"@ja ;
+    kg:japaneseEquivalent "農法"@ja ;
+    kg:englishEquivalent "farming methods"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w24446> a ontolex:Word ;
+    rdfs:label "농활"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f24446> ;
+    kg:japaneseForm "農活"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24446> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s24446-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f24446> a ontolex:Form ;
+    ontolex:writtenRep "농활"@ko, "農活"@ko-Hani ;
+    ontolex:phoneticRep "농활"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s24446-1> a ontolex:LexicalSense ;
+    skos:definition "大学生が休みの時に農村に滞在しながら農民の農作業を助ける奉仕活動。"@ja ;
+    kg:englishEquivalent "volunteer activities for rural communities"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43792> a ontolex:Word ;
+    rdfs:label "농경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43792> ;
+    kg:japaneseForm "農耕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8015#kanji> ;
+    kg:japaneseReading "のうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43792> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E8%80%95> ;
+    kg:jmdictEntry "1470680" ;
+    kg:japaneseLexeme wd:L1314699 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43792-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43792> a ontolex:Form ;
+    ontolex:writtenRep "농경"@ko, "農耕"@ko-Hani ;
+    ontolex:phoneticRep "농경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43792-1> a ontolex:LexicalSense ;
+    skos:definition "田畑を耕すこと。"@ja ;
+    kg:japaneseEquivalent "農耕"@ja ;
+    kg:englishEquivalent "cultivation; agriculture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43843> a ontolex:Word ;
+    rdfs:label "농약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43843> ;
+    kg:japaneseForm "農薬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85AC#kanji> ;
+    kg:japaneseReading "のうやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43843> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E8%96%AC> ;
+    kg:jmdictEntry "1470780" ;
+    ontolex:denotes wd:Q131656 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568653> ;
+    kg:japaneseLexeme wd:L1833139 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43843-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43843> a ontolex:Form ;
+    ontolex:writtenRep "농약"@ko, "農藥"@ko-Hani ;
+    ontolex:phoneticRep "농약"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43843-1> a ontolex:LexicalSense ;
+    skos:definition "農作物に害を及ぼす虫、雑草などを取り除く薬剤。"@ja ;
+    kg:japaneseEquivalent "農薬"@ja ;
+    kg:englishEquivalent "agricultural chemicals; agrichemicals"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w24414> a ontolex:Word ;
+    rdfs:label "농군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f24414> ;
+    kg:japaneseForm "農軍"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24414> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s24414-1>, <https://realcdh.github.io/kanjigo-lod/k/8FB2#s24414-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f24414> a ontolex:Form ;
+    ontolex:writtenRep "농군"@ko, "農軍"@ko-Hani ;
+    ontolex:phoneticRep "농군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s24414-1> a ontolex:LexicalSense ;
+    skos:definition "農事を業とする人。"@ja ;
+    kg:japaneseEquivalent "農夫"@ja ;
+    kg:englishEquivalent "farmer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s24414-2> a ontolex:LexicalSense ;
+    skos:definition "農民で組織された軍隊や軍人。"@ja ;
+    kg:englishEquivalent "peasant soldier; peasant army"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43796> a ontolex:Word ;
+    rdfs:label "농고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43796> ;
+    kg:japaneseForm "農高"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AD8#kanji> ;
+    kg:japaneseReading "のうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43796> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E9%AB%98> ;
+    kg:jmdictEntry "2616860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43796-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43796> a ontolex:Form ;
+    ontolex:writtenRep "농고"@ko, "農高"@ko-Hani ;
+    ontolex:phoneticRep "농고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43796-1> a ontolex:LexicalSense ;
+    skos:definition "「農業高等学校」の略。"@ja ;
+    kg:japaneseEquivalent "農高"@ja ;
+    kg:englishEquivalent "agricultural high school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45255> a ontolex:Word ;
+    rdfs:label "농작물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45255> ;
+    kg:japaneseForm "農作物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "のうさくぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45255> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E4%BD%9C%E7%89%A9> ;
+    kg:jmdictEntry "1827050" ;
+    ontolex:denotes wd:Q235352 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45255-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45255> a ontolex:Form ;
+    ontolex:writtenRep "농작물"@ko, "農作物"@ko-Hani ;
+    ontolex:phoneticRep "농장물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45255-1> a ontolex:LexicalSense ;
+    skos:definition "田畑に植え栽培する穀物や野菜。"@ja ;
+    kg:japaneseEquivalent "農作物"@ja, "作物"@ja ;
+    kg:englishEquivalent "crop; produce"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43804> a ontolex:Word ;
+    rdfs:label "농기구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43804> ;
+    kg:japaneseForm "農器具"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5177#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43804> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43804-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43804> a ontolex:Form ;
+    ontolex:writtenRep "농기구"@ko, "農器具"@ko-Hani ;
+    ontolex:phoneticRep "농기구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43804-1> a ontolex:LexicalSense ;
+    skos:definition "農作業に用いられる道具。"@ja ;
+    kg:japaneseEquivalent "農機具"@ja ;
+    kg:englishEquivalent "agricultural implements; farming implements"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w24440> a ontolex:Word ;
+    rdfs:label "농장주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f24440> ;
+    kg:japaneseForm "農場主"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "のうじょうしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24440> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E5%A0%B4%E4%B8%BB> ;
+    kg:jmdictEntry "2037130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s24440-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f24440> a ontolex:Form ;
+    ontolex:writtenRep "농장주"@ko, "農場主"@ko-Hani ;
+    ontolex:phoneticRep "농장주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s24440-1> a ontolex:LexicalSense ;
+    skos:definition "農場の所有者。"@ja ;
+    kg:japaneseEquivalent "農場主"@ja ;
+    kg:englishEquivalent "farmland proprietor; planter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45240> a ontolex:Word ;
+    rdfs:label "농업국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45240> ;
+    kg:japaneseForm "農業国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "のうぎょうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45240> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%A5%AD%E5%9B%BD> ;
+    kg:jmdictEntry "1827230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45240-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45240> a ontolex:Form ;
+    ontolex:writtenRep "농업국"@ko, "農業國"@ko-Hani ;
+    ontolex:phoneticRep "농업꾹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45240-1> a ontolex:LexicalSense ;
+    skos:definition "国の経済活動において農業が基本であり主要事業である国。"@ja ;
+    kg:japaneseEquivalent "農業国"@ja ;
+    kg:englishEquivalent "agricultural country; farming country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43841> a ontolex:Word ;
+    rdfs:label "농악대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43841> ;
+    kg:japaneseForm "農楽隊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/968A#kanji> ;
+    kg:japaneseReading "のうがくたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43841> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43841-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43841> a ontolex:Form ;
+    ontolex:writtenRep "농악대"@ko, "農樂隊"@ko-Hani ;
+    ontolex:phoneticRep "농악때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43841-1> a ontolex:LexicalSense ;
+    skos:definition "農楽を演奏する人々の群れ。"@ja ;
+    kg:japaneseEquivalent "農楽隊"@ja ;
+    kg:englishEquivalent "nong-akdae; instrumental farm music band"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43803> a ontolex:Word ;
+    rdfs:label "농기계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43803> ;
+    kg:japaneseForm "農機械"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/68B0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43803> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43803-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43803> a ontolex:Form ;
+    ontolex:writtenRep "농기계"@ko, "農機械"@ko-Hani ;
+    ontolex:phoneticRep "농기계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43803-1> a ontolex:LexicalSense ;
+    skos:definition "農作業に用いられる機械。"@ja ;
+    kg:japaneseEquivalent "農業機械"@ja ;
+    kg:englishEquivalent "farm machine; agricultural machine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43813> a ontolex:Word ;
+    rdfs:label "농민군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43813> ;
+    kg:japaneseForm "農民軍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    kg:japaneseReading "のうみんぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43813> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43813-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43813> a ontolex:Form ;
+    ontolex:writtenRep "농민군"@ko, "農民軍"@ko-Hani ;
+    ontolex:phoneticRep "농민군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43813-1> a ontolex:LexicalSense ;
+    skos:definition "農民らによって組織された軍隊。また、その軍人。"@ja ;
+    kg:japaneseEquivalent "農民軍"@ja, "一揆軍"@ja ;
+    kg:englishEquivalent "peasant army"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w24430> a ontolex:Word ;
+    rdfs:label "농수산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f24430> ;
+    kg:japaneseForm "農水産"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    kg:japaneseReading "のうすいさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24430> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%B0%B4%E7%94%A3> ;
+    kg:jmdictEntry "2060940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s24430-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f24430> a ontolex:Form ;
+    ontolex:writtenRep "농수산"@ko, "農水産"@ko-Hani ;
+    ontolex:phoneticRep "농수산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s24430-1> a ontolex:LexicalSense ;
+    skos:definition "農業と水産業。"@ja ;
+    kg:japaneseEquivalent "農水産"@ja ;
+    kg:englishEquivalent "agriculture and fisheries"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45235> a ontolex:Word ;
+    rdfs:label "농어촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45235> ;
+    kg:japaneseForm "農漁村"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    kg:japaneseReading "のうぎょそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45235> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%BC%81%E6%9D%91> ;
+    kg:jmdictEntry "2784790" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45235-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45235> a ontolex:Form ;
+    ontolex:writtenRep "농어촌"@ko, "農漁村"@ko-Hani ;
+    ontolex:phoneticRep "농어촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45235-1> a ontolex:LexicalSense ;
+    skos:definition "農村と漁村。"@ja ;
+    kg:japaneseEquivalent "農漁村"@ja ;
+    kg:englishEquivalent "agricultural and fishing villages"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43847> a ontolex:Word ;
+    rdfs:label "농어민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43847> ;
+    kg:japaneseForm "農漁民"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "のうぎょみん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43847> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%BC%81%E6%B0%91> ;
+    kg:jmdictEntry "1900920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43847-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43847> a ontolex:Form ;
+    ontolex:writtenRep "농어민"@ko, "農漁民"@ko-Hani ;
+    ontolex:phoneticRep "농어민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43847-1> a ontolex:LexicalSense ;
+    skos:definition "農民と漁民。"@ja ;
+    kg:japaneseEquivalent "農漁民"@ja ;
+    kg:englishEquivalent "farmers and fishermen"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43814> a ontolex:Word ;
+    rdfs:label "농번기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43814> ;
+    kg:japaneseForm "農繁期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "のうはんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43814> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E7%B9%81%E6%9C%9F> ;
+    kg:jmdictEntry "1643250" ;
+    kg:japaneseLexeme wd:L1316691 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43814-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43814> a ontolex:Form ;
+    ontolex:writtenRep "농번기"@ko, "農繁期"@ko-Hani ;
+    ontolex:phoneticRep "농번기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43814-1> a ontolex:LexicalSense ;
+    skos:definition "農作業が大変忙しい時期。"@ja ;
+    kg:japaneseEquivalent "農繁期"@ja, "農時"@ja, "農期"@ja ;
+    kg:englishEquivalent "farmers´ busy season"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43795> a ontolex:Word ;
+    rdfs:label "농경지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43795> ;
+    kg:japaneseForm "農耕地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8015#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "のうこうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43795> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E8%80%95%E5%9C%B0> ;
+    kg:jmdictEntry "2553000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43795-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43795> a ontolex:Form ;
+    ontolex:writtenRep "농경지"@ko, "農耕地"@ko-Hani ;
+    ontolex:phoneticRep "농경지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43795-1> a ontolex:LexicalSense ;
+    skos:definition "農業をするための土地。"@ja ;
+    kg:japaneseEquivalent "農耕地"@ja, "農地"@ja ;
+    kg:englishEquivalent "farmland; cultivated land"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45281> a ontolex:Word ;
+    rdfs:label "농한기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45281> ;
+    kg:japaneseForm "農閑期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9591#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "のうかんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45281> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E9%96%91%E6%9C%9F> ;
+    kg:jmdictEntry "1470640" ;
+    kg:japaneseLexeme wd:L727666 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45281-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45281> a ontolex:Form ;
+    ontolex:writtenRep "농한기"@ko, "農閑期"@ko-Hani ;
+    ontolex:phoneticRep "농한기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45281-1> a ontolex:LexicalSense ;
+    skos:definition "農作業がひまで時間的余裕のある時期。"@ja ;
+    kg:japaneseEquivalent "農閑期"@ja ;
+    kg:englishEquivalent "agricultural off-season"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45249> a ontolex:Word ;
+    rdfs:label "농업용수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45249> ;
+    kg:japaneseForm "農業用水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "のうぎょうようすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45249> ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568654> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45249-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45249> a ontolex:Form ;
+    ontolex:writtenRep "농업용수"@ko, "農業用水"@ko-Hani ;
+    ontolex:phoneticRep "농엄뇽수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45249-1> a ontolex:LexicalSense ;
+    skos:definition "農業のため田畑に必要な全ての水。"@ja ;
+    kg:japaneseEquivalent "農業用水"@ja ;
+    kg:englishEquivalent "agricultural water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w90452> a ontolex:Word ;
+    rdfs:label "농수산업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f90452> ;
+    kg:japaneseForm "農水産業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "のうすいさんぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90452> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s90452-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f90452> a ontolex:Form ;
+    ontolex:writtenRep "농수산업"@ko, "農水産業"@ko-Hani ;
+    ontolex:phoneticRep "농수사넙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s90452-1> a ontolex:LexicalSense ;
+    skos:definition "農業と水産業。"@ja ;
+    kg:japaneseEquivalent "農水産業"@ja ;
+    kg:englishEquivalent "agriculture and fisheries"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w43837> a ontolex:Word ;
+    rdfs:label "농수산물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f43837> ;
+    kg:japaneseForm "農水産物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "のうすいさんぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43837> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s43837-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f43837> a ontolex:Form ;
+    ontolex:writtenRep "농수산물"@ko, "農水産物"@ko-Hani ;
+    ontolex:phoneticRep "농수산물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s43837-1> a ontolex:LexicalSense ;
+    skos:definition "農産物と水産物。"@ja ;
+    kg:japaneseEquivalent "農水産物"@ja ;
+    kg:englishEquivalent "agricultural and marine products"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45259> a ontolex:Word ;
+    rdfs:label "농축산물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45259> ;
+    kg:japaneseForm "農畜産物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/755C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "のうちくさんぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45259> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45259-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45259> a ontolex:Form ;
+    ontolex:writtenRep "농축산물"@ko, "農畜産物"@ko-Hani ;
+    ontolex:phoneticRep "농축싼물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45259-1> a ontolex:LexicalSense ;
+    skos:definition "農業をしたり家畜を育てて生産した全てのもの。"@ja ;
+    kg:japaneseEquivalent "農畜産物"@ja ;
+    kg:englishEquivalent "agro-livestock products"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45239> a ontolex:MultiwordExpression ;
+    rdfs:label "농업 협동조합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45239> ;
+    kg:japaneseForm "農業協同組合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5354#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "のうぎょうきょうどうくみあい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45239> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88> ;
+    kg:jmdictEntry "1827240" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568629> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45239-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45239> a ontolex:Form ;
+    ontolex:writtenRep "농업 협동조합"@ko, "農業協同組合"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45239-1> a ontolex:LexicalSense ;
+    skos:definition "農業を発展させて農村地域の所得を向上させるために、加入した農民の生産活動や経済活動を支援する全国レベルの団体。"@ja ;
+    kg:japaneseEquivalent "農業協同組合"@ja, "農協"@ja ;
+    kg:englishEquivalent "agricultural cooperative association"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w45238> a ontolex:MultiwordExpression ;
+    rdfs:label "농업 고등학교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f45238> ;
+    kg:japaneseForm "農業高等学校"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AD8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B49#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6821#kanji> ;
+    kg:japaneseReading "のうぎょうこうとうがっこう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45238> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%B2%E6%A5%AD%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1> ;
+    kg:jmdictEntry "2616850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s45238-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f45238> a ontolex:Form ;
+    ontolex:writtenRep "농업 고등학교"@ko, "農業高等學校"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s45238-1> a ontolex:LexicalSense ;
+    skos:definition "農産物の栽培・加工および家畜の飼育など、農業に関する実際の業務や知識を教える高校。"@ja ;
+    kg:japaneseEquivalent "農業高校"@ja, "農業高等学校"@ja ;
+    kg:englishEquivalent "agriculture high school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#w600639> a ontolex:Word ;
+    rdfs:label "농업인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FB2#f600639> ;
+    kg:japaneseForm "農業人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "のうぎょうじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600639> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FB2#s600639-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#f600639> a ontolex:Form ;
+    ontolex:writtenRep "농업인"@ko, "農業人"@ko-Hani ;
+    ontolex:phoneticRep "농어빈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FB2#s600639-1> a ontolex:LexicalSense ;
+    skos:definition "農業を職業として働く人。"@ja ;
+    kg:japaneseEquivalent "農業人"@ja, "農業者"@ja ;
+    kg:englishEquivalent "farmer"@en .

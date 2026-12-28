@@ -1,0 +1,93 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7891.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7891#kanji> a kg:Kanji ;
+    rdfs:label "碑"@ja ;
+    skos:exactMatch wd:Q55766008 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7891#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7891#r1> a kg:SoundPair ;
+    kg:onyomi "ヒ"@ja-Kana ;
+    kg:hangul "비"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7891#w60652> a ontolex:Word ;
+    rdfs:label "비석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7891#f60652> ;
+    kg:japaneseForm "碑石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7891#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "ひせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60652> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A2%91%E7%9F%B3> ;
+    kg:jmdictEntry "1751880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7891#s60652-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7891#f60652> a ontolex:Form ;
+    ontolex:writtenRep "비석"@ko, "碑石"@ko-Hani ;
+    ontolex:phoneticRep "비석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7891#s60652-1> a ontolex:LexicalSense ;
+    skos:definition "石に文字を刻んで建てたもの。"@ja ;
+    kg:japaneseEquivalent "碑石"@ja, "石碑"@ja ;
+    kg:englishEquivalent "tombstone; monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7891#w25660> a ontolex:Word ;
+    rdfs:label "비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7891#f25660> ;
+    kg:japaneseForm "碑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7891#kanji> ;
+    kg:japaneseReading "ひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25660> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A2%91> ;
+    kg:jmdictEntry "1702990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7891#s25660-1>, <https://realcdh.github.io/kanjigo-lod/k/7891#s25660-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7891#f25660> a ontolex:Form ;
+    ontolex:writtenRep "비"@ko, "碑"@ko-Hani ;
+    ontolex:phoneticRep "비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7891#s25660-1> a ontolex:LexicalSense ;
+    skos:definition "歴史的な事件を記念するため、文字を刻んだ石。"@ja ;
+    kg:japaneseEquivalent "碑"@ja, "石碑"@ja ;
+    kg:englishEquivalent "tombstone; monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7891#s25660-2> a ontolex:LexicalSense ;
+    skos:definition "「記念して建てたもの」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "碑"@ja ;
+    kg:englishEquivalent "monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7891#w60747> a ontolex:Word ;
+    rdfs:label "비명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7891#f60747> ;
+    kg:japaneseForm "碑銘"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7891#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9298#kanji> ;
+    kg:japaneseReading "ひめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60747> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A2%91%E9%8A%98> ;
+    kg:jmdictEntry "1483970" ;
+    kg:japaneseLexeme wd:L1417643 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7891#s60747-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7891#f60747> a ontolex:Form ;
+    ontolex:writtenRep "비명"@ko, "碑銘"@ko-Hani ;
+    ontolex:phoneticRep "비명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7891#s60747-1> a ontolex:LexicalSense ;
+    skos:definition "石碑に彫り刻んだ文字。"@ja ;
+    kg:japaneseEquivalent "碑銘"@ja ;
+    kg:englishEquivalent "epigraph"@en .

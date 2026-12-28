@@ -1,0 +1,107 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77DB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77DB#kanji> a kg:Kanji ;
+    rdfs:label "矛"@ja ;
+    skos:exactMatch wd:Q55765762 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/77DB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#r1> a kg:SoundPair ;
+    kg:onyomi "ム"@ja-Kana ;
+    kg:hangul "모"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#w55975> a ontolex:Word ;
+    rdfs:label "모순"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77DB#f55975> ;
+    kg:japaneseForm "矛盾"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76FE#kanji> ;
+    kg:japaneseReading "むじゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55975> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9F%9B%E7%9B%BE> ;
+    kg:jmdictEntry "1531090" ;
+    ontolex:denotes wd:Q363948 ;
+    kg:japaneseLexeme wd:L1037330 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77DB#s55975-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#f55975> a ontolex:Form ;
+    ontolex:writtenRep "모순"@ko, "矛盾"@ko-Hani ;
+    ontolex:phoneticRep "모순"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#s55975-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄の前後、または2つの事実が互いにそぐわず、つじつまが合わないこと。"@ja ;
+    kg:japaneseEquivalent "矛盾"@ja ;
+    kg:englishEquivalent "contradiction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#w55972> a ontolex:Word ;
+    rdfs:label "모순성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77DB#f55972> ;
+    kg:japaneseForm "矛盾性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76FE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "むじゅんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55972> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9F%9B%E7%9B%BE%E6%80%A7> ;
+    kg:jmdictEntry "2828985" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77DB#s55972-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#f55972> a ontolex:Form ;
+    ontolex:writtenRep "모순성"@ko, "矛盾性"@ko-Hani ;
+    ontolex:phoneticRep "모순썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#s55972-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄の前後、または2つの事実が互いにそぐわず、つじつまが合わない性質。"@ja ;
+    kg:japaneseEquivalent "矛盾性"@ja ;
+    kg:englishEquivalent "inconsistency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#w55971> a ontolex:Word ;
+    rdfs:label "모순적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77DB#f55971> ;
+    kg:japaneseForm "矛盾的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76FE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "むじゅんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55971> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77DB#s55971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#f55971> a ontolex:Form ;
+    ontolex:writtenRep "모순적"@ko, "矛盾的"@ko-Hani ;
+    ontolex:phoneticRep "모순적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#s55971-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄の前後、または二つの事実が互いにそぐわず、つじつまが合わないこと。"@ja ;
+    kg:japaneseEquivalent "矛盾的"@ja ;
+    kg:englishEquivalent "being contradictory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#w55973> a ontolex:Word ;
+    rdfs:label "모순적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77DB#f55973> ;
+    kg:japaneseForm "矛盾的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76FE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "むじゅんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55973> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77DB#s55973-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#f55973> a ontolex:Form ;
+    ontolex:writtenRep "모순적"@ko, "矛盾的"@ko-Hani ;
+    ontolex:phoneticRep "모순적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77DB#s55973-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄の前後、または二つの事実が互いにそぐわず、つじつまが合わないさま。"@ja ;
+    kg:japaneseEquivalent "矛盾的"@ja ;
+    kg:englishEquivalent "contradicting; contradictory"@en .

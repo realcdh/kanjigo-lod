@@ -1,0 +1,882 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D41.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D41#kanji> a kg:Kanji ;
+    rdfs:label "流"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875319 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131920000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6D41#r1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#r1> a kg:SoundPair ;
+    kg:onyomi "リュウ"@ja-Kana ;
+    kg:hangul "류"@ko ;
+    kg:wordCount 67 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" ;
+    kg:initialForm "유"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#r2> a kg:SoundPair ;
+    kg:onyomi "ル"@ja-Kana ;
+    kg:hangul "류"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" ;
+    kg:initialForm "유"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70900> a ontolex:Word ;
+    rdfs:label "유행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70900> ;
+    kg:japaneseForm "流行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "りゅうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70900> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E8%A1%8C> ;
+    kg:jmdictEntry "1585110" ;
+    ontolex:denotes wd:Q13427002 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569891> ;
+    kg:japaneseLexeme wd:L1291141 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70900-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70900-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70900> a ontolex:Form ;
+    ontolex:writtenRep "유행"@ko, "流行"@ko-Hani ;
+    ontolex:phoneticRep "유행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70900-1> a ontolex:LexicalSense ;
+    skos:definition "伝染病が世の中に広まること。"@ja ;
+    kg:japaneseEquivalent "流行"@ja, "流行り"@ja ;
+    kg:englishEquivalent "outbreak"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70900-2> a ontolex:LexicalSense ;
+    skos:definition "何かが広くもてはやされ、社会全体に広まること。"@ja ;
+    kg:japaneseEquivalent "流行"@ja, "流行り"@ja ;
+    kg:englishEquivalent "fashion; trend"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70233> a ontolex:Word ;
+    rdfs:label "유통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70233> ;
+    kg:japaneseForm "流通"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji> ;
+    kg:japaneseReading "りゅうつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70233> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E9%80%9A> ;
+    kg:jmdictEntry "1552440" ;
+    ontolex:denotes wd:Q867147 ;
+    kg:japaneseLexeme wd:L1397343 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70233-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70233-2>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70233-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70233> a ontolex:Form ;
+    ontolex:writtenRep "유통"@ko, "流通"@ko-Hani ;
+    ontolex:phoneticRep "유통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70233-1> a ontolex:LexicalSense ;
+    skos:definition "空気などが滞ることなく、流れ通じること。"@ja ;
+    kg:japaneseEquivalent "流通"@ja ;
+    kg:englishEquivalent "circulation; ventilation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70233-2> a ontolex:LexicalSense ;
+    skos:definition "貨幣や物品などが広く使われること。"@ja ;
+    kg:japaneseEquivalent "流通"@ja ;
+    kg:englishEquivalent "circulation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70233-3> a ontolex:LexicalSense ;
+    skos:definition "商品が生産者から消費者に渡るまで、いくつかの段階で取引される活動。"@ja ;
+    kg:japaneseEquivalent "流通"@ja ;
+    kg:englishEquivalent "distribution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w71019> a ontolex:Word ;
+    rdfs:label "유행병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f71019> ;
+    kg:japaneseForm "流行病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "りゅうこうびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71019> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E8%A1%8C%E7%97%85> ;
+    kg:jmdictEntry "1835010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s71019-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s71019-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f71019> a ontolex:Form ;
+    ontolex:writtenRep "유행병"@ko, "流行病"@ko-Hani ;
+    ontolex:phoneticRep "유행뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s71019-1> a ontolex:LexicalSense ;
+    skos:definition "ある地域に広がって、多くの人々に伝染する病気。"@ja ;
+    kg:japaneseEquivalent "流行病"@ja, "流行り病"@ja, "疫病"@ja ;
+    kg:englishEquivalent "epidemic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s71019-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)良くない流行にむやみに従う傾向。"@ja ;
+    kg:englishEquivalent "blind follower"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w71022> a ontolex:Word ;
+    rdfs:label "유행어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f71022> ;
+    kg:japaneseForm "流行語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "りゅうこうご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71022> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E8%A1%8C%E8%AA%9E> ;
+    kg:jmdictEntry "1624480" ;
+    ontolex:denotes wd:Q11147959 ;
+    kg:japaneseLexeme wd:L1291140 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s71022-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f71022> a ontolex:Form ;
+    ontolex:writtenRep "유행어"@ko, "流行語"@ko-Hani ;
+    ontolex:phoneticRep "유행어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s71022-1> a ontolex:LexicalSense ;
+    skos:definition "ある一時期に多くの人々によって盛んに使用される言葉。"@ja ;
+    kg:japaneseEquivalent "流行語"@ja, "流行り言葉"@ja ;
+    kg:englishEquivalent "fad word; buzzword; in-word"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70401> a ontolex:Word ;
+    rdfs:label "유입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70401> ;
+    kg:japaneseForm "流入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "りゅうにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70401> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%85%A5> ;
+    kg:jmdictEntry "1552510" ;
+    kg:japaneseLexeme wd:L1523058 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-2>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-3>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-4>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-5> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70401> a ontolex:Form ;
+    ontolex:writtenRep "유입"@ko, "流入"@ko-Hani ;
+    ontolex:phoneticRep "유입"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-1> a ontolex:LexicalSense ;
+    skos:definition "液体、気体、熱などが流れ込むこと。"@ja ;
+    kg:japaneseEquivalent "流入"@ja ;
+    kg:englishEquivalent "inflow; influx"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-2> a ontolex:LexicalSense ;
+    skos:definition "金、財物などが入り込むこと。"@ja ;
+    kg:japaneseEquivalent "流入"@ja ;
+    kg:englishEquivalent "inflow; influx"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-3> a ontolex:LexicalSense ;
+    skos:definition "文化、思想などが入り込むこと。"@ja ;
+    kg:japaneseEquivalent "流入"@ja ;
+    kg:englishEquivalent "influx"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-4> a ontolex:LexicalSense ;
+    skos:definition "人が集まること。"@ja ;
+    kg:japaneseEquivalent "流入"@ja ;
+    kg:englishEquivalent "influx"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70401-5> a ontolex:LexicalSense ;
+    skos:definition "病菌などが入り込むこと。"@ja ;
+    kg:japaneseEquivalent "流入"@ja ;
+    kg:englishEquivalent "influx"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70211> a ontolex:Word ;
+    rdfs:label "유출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70211> ;
+    kg:japaneseForm "流出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "りゅうしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70211> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%87%BA> ;
+    kg:jmdictEntry "1552350" ;
+    kg:japaneseLexeme wd:L1522159 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70211-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70211-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70211> a ontolex:Form ;
+    ontolex:writtenRep "유출"@ko, "流出"@ko-Hani ;
+    ontolex:phoneticRep "유출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70211-1> a ontolex:LexicalSense ;
+    skos:definition "内部に集まっていたものが外部に流れてしまうこと。また、流してしまうこと。"@ja ;
+    kg:japaneseEquivalent "流出"@ja ;
+    kg:englishEquivalent "spill"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70211-2> a ontolex:LexicalSense ;
+    skos:definition "大事な物や情報などが不法に外部に漏れてしまうこと。また、それらを漏らすこと。"@ja ;
+    kg:japaneseEquivalent "流出"@ja ;
+    kg:englishEquivalent "leakage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w72451> a ontolex:Word ;
+    rdfs:label "유동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f72451> ;
+    kg:japaneseForm "流動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "りゅうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72451> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%8B%95> ;
+    kg:jmdictEntry "1552460" ;
+    kg:japaneseLexeme wd:L1523975 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s72451-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s72451-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f72451> a ontolex:Form ;
+    ontolex:writtenRep "유동"@ko, "流動"@ko-Hani ;
+    ontolex:phoneticRep "유동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72451-1> a ontolex:LexicalSense ;
+    skos:definition "液体や電流などが流れ動くこと。"@ja ;
+    kg:japaneseEquivalent "流動"@ja ;
+    kg:englishEquivalent "flow; circulation; running"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72451-2> a ontolex:LexicalSense ;
+    skos:definition "絶えず動いたり変わること。"@ja ;
+    kg:japaneseEquivalent "流動"@ja ;
+    kg:englishEquivalent "floating; flow; flux"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70586> a ontolex:Word ;
+    rdfs:label "유역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70586> ;
+    kg:japaneseForm "流域"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57DF#kanji> ;
+    kg:japaneseReading "りゅういき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70586> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%9F%9F> ;
+    kg:jmdictEntry "1552230" ;
+    ontolex:denotes wd:Q166620 ;
+    kg:japaneseLexeme wd:L1830187 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70586-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70586> a ontolex:Form ;
+    ontolex:writtenRep "유역"@ko, "流域"@ko-Hani ;
+    ontolex:phoneticRep "유역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70586-1> a ontolex:LexicalSense ;
+    skos:definition "川の影響を受ける川の周辺地域。"@ja ;
+    kg:japaneseEquivalent "流域"@ja ;
+    kg:englishEquivalent "basin; river valley"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70551> a ontolex:Word ;
+    rdfs:label "유실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70551> ;
+    kg:japaneseForm "流失"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5931#kanji> ;
+    kg:japaneseReading "りゅうしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70551> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%A4%B1> ;
+    kg:jmdictEntry "1618770" ;
+    kg:japaneseLexeme wd:L1524991 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70551-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70551> a ontolex:Form ;
+    ontolex:writtenRep "유실"@ko, "流失"@ko-Hani ;
+    ontolex:phoneticRep "유실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70551-1> a ontolex:LexicalSense ;
+    skos:definition "水に押し流されてなくなること。"@ja ;
+    kg:japaneseEquivalent "流失"@ja ;
+    kg:englishEquivalent "being swept away; loss in water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70239> a ontolex:Word ;
+    rdfs:label "유포"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70239> ;
+    kg:japaneseForm "流布"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E03#kanji> ;
+    kg:japaneseReading "るふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70239> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%B8%83> ;
+    kg:jmdictEntry "1552540" ;
+    kg:japaneseLexeme wd:L1226499 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70239-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70239> a ontolex:Form ;
+    ontolex:writtenRep "유포"@ko, "流布"@ko-Hani ;
+    ontolex:phoneticRep "유포"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70239-1> a ontolex:LexicalSense ;
+    skos:definition "世間に広まること。または世間に広めること。"@ja ;
+    kg:japaneseEquivalent "流布"@ja ;
+    kg:englishEquivalent "circulation; spread"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70532> a ontolex:Word ;
+    rdfs:label "유성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70532> ;
+    kg:japaneseForm "流星"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/661F#kanji> ;
+    kg:japaneseReading "りゅうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70532> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E6%98%9F> ;
+    kg:jmdictEntry "1552370" ;
+    ontolex:denotes wd:Q131136 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569905> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70532-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70532> a ontolex:Form ;
+    ontolex:writtenRep "유성"@ko, "流星"@ko-Hani ;
+    ontolex:phoneticRep "유성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70532-1> a ontolex:LexicalSense ;
+    skos:definition "宇宙から地球に入ってくる途中で空気にぶつかって明るい光を放ちながら落ちる物体。"@ja ;
+    kg:japaneseEquivalent "流星"@ja ;
+    kg:englishEquivalent "meteor; shooting star"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w91075> a ontolex:Word ;
+    rdfs:label "유찰"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f91075> ;
+    kg:japaneseForm "流札"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91075> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s91075-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f91075> a ontolex:Form ;
+    ontolex:writtenRep "유찰"@ko, "流札"@ko-Hani ;
+    ontolex:phoneticRep "유찰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s91075-1> a ontolex:LexicalSense ;
+    skos:definition "競売や競争入札などで物や仕事の落札者が決まらず無効になること。"@ja ;
+    kg:japaneseEquivalent "入札却下"@ja, "入札無効"@ja ;
+    kg:englishEquivalent "failure in bidding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70540> a ontolex:Word ;
+    rdfs:label "유수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70540> ;
+    kg:japaneseForm "流水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "りゅうすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70540> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E6%B0%B4> ;
+    kg:jmdictEntry "1552360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70540-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70540> a ontolex:Form ;
+    ontolex:writtenRep "유수"@ko, "流水"@ko-Hani ;
+    ontolex:phoneticRep "유수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70540-1> a ontolex:LexicalSense ;
+    skos:definition "流れる水。"@ja ;
+    kg:japaneseEquivalent "流水"@ja ;
+    kg:englishEquivalent "running water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70238> a ontolex:Word ;
+    rdfs:label "유파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70238> ;
+    kg:japaneseForm "流派"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji> ;
+    kg:japaneseReading "りゅうは"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70238> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E6%B4%BE> ;
+    kg:jmdictEntry "1552520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70238-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70238> a ontolex:Form ;
+    ontolex:writtenRep "유파"@ko, "流派"@ko-Hani ;
+    ontolex:phoneticRep "유파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70238-1> a ontolex:LexicalSense ;
+    skos:definition "主に学界や芸術界で、考えや傾向が似ている人で構成された集団。"@ja ;
+    kg:japaneseEquivalent "流派"@ja ;
+    kg:englishEquivalent "school; sect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70436> a ontolex:Word ;
+    rdfs:label "유랑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70436> ;
+    kg:japaneseForm "流浪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D6A#kanji> ;
+    kg:japaneseReading "るろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70436> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E6%B5%AA> ;
+    kg:jmdictEntry "1552590" ;
+    kg:japaneseLexeme wd:L1227426 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70436-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70436> a ontolex:Form ;
+    ontolex:writtenRep "유랑"@ko, "流浪"@ko-Hani ;
+    ontolex:phoneticRep "유랑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70436-1> a ontolex:LexicalSense ;
+    skos:definition "住むところを定めず、さまよい歩くこと。"@ja ;
+    kg:japaneseEquivalent "流浪"@ja ;
+    kg:englishEquivalent "wandering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70711> a ontolex:Word ;
+    rdfs:label "유산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70711> ;
+    kg:japaneseForm "流産"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    kg:japaneseReading "りゅうざん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70711> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E7%94%A3> ;
+    kg:jmdictEntry "1552340" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569917> ;
+    kg:japaneseLexeme wd:L1291142 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70711-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70711-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70711> a ontolex:Form ;
+    ontolex:writtenRep "유산"@ko, "流産"@ko-Hani ;
+    ontolex:phoneticRep "유산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70711-1> a ontolex:LexicalSense ;
+    skos:definition "胎児が出産予定日の前に死んでしまうこと。"@ja ;
+    kg:japaneseEquivalent "流産"@ja ;
+    kg:englishEquivalent "miscarriage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70711-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）計画、または推進していたことがうまくいかず途中でだめになること。"@ja ;
+    kg:japaneseEquivalent "御流れ"@ja, "流産"@ja ;
+    kg:englishEquivalent "failure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70623> a ontolex:Word ;
+    rdfs:label "유용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70623> ;
+    kg:japaneseForm "流用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "りゅうよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70623> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E7%94%A8> ;
+    kg:jmdictEntry "1552550" ;
+    kg:japaneseLexeme wd:L1506090 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70623-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70623> a ontolex:Form ;
+    ontolex:writtenRep "유용"@ko, "流用"@ko-Hani ;
+    ontolex:phoneticRep "유용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70623-1> a ontolex:LexicalSense ;
+    skos:definition "他人の物や使途が定まっている物を別のことに用いること。"@ja ;
+    kg:japaneseEquivalent "流用"@ja ;
+    kg:englishEquivalent "misuse; diversion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70818> a ontolex:Word ;
+    rdfs:label "유혈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70818> ;
+    kg:japaneseForm "流血"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8840#kanji> ;
+    kg:japaneseReading "りゅうけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70818> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E8%A1%80> ;
+    kg:jmdictEntry "1552290" ;
+    kg:japaneseLexeme wd:L1291156 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70818-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70818> a ontolex:Form ;
+    ontolex:writtenRep "유혈"@ko, "流血"@ko-Hani ;
+    ontolex:phoneticRep "유혈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70818-1> a ontolex:LexicalSense ;
+    skos:definition "ある事故や事件で人々が血を流すこと。また、人々が流した血。"@ja ;
+    kg:japaneseEquivalent "流血"@ja ;
+    kg:englishEquivalent "bloodshed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70538> a ontolex:Word ;
+    rdfs:label "유속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70538> ;
+    kg:japaneseForm "流速"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901F#kanji> ;
+    kg:japaneseReading "りゅうそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70538> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E9%80%9F> ;
+    kg:jmdictEntry "1835080" ;
+    ontolex:denotes wd:Q5462119 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70538-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70538> a ontolex:Form ;
+    ontolex:writtenRep "유속"@ko, "流速"@ko-Hani ;
+    ontolex:phoneticRep "유속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70538-1> a ontolex:LexicalSense ;
+    skos:definition "水などの液体が流れる速度。"@ja ;
+    kg:japaneseEquivalent "流速"@ja ;
+    kg:englishEquivalent "velocity of flowing fluid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w72452> a ontolex:Word ;
+    rdfs:label "유동성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f72452> ;
+    kg:japaneseForm "流動性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "りゅうどうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72452> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%8B%95%E6%80%A7> ;
+    kg:jmdictEntry "1552480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s72452-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s72452-2>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s72452-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f72452> a ontolex:Form ;
+    ontolex:writtenRep "유동성"@ko, "流動性"@ko-Hani ;
+    ontolex:phoneticRep "유동썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72452-1> a ontolex:LexicalSense ;
+    skos:definition "液体のように流れ動く性質。"@ja ;
+    kg:japaneseEquivalent "流動性"@ja ;
+    kg:englishEquivalent "fluidity; liquidity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72452-2> a ontolex:LexicalSense ;
+    skos:definition "状況や場合によって変えられる性質。"@ja ;
+    kg:japaneseEquivalent "流動性"@ja ;
+    kg:englishEquivalent "flexibility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72452-3> a ontolex:LexicalSense ;
+    skos:definition "資産や債券を貨幣に代える容易さの度合。"@ja ;
+    kg:japaneseEquivalent "流動性"@ja ;
+    kg:englishEquivalent "liquidity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w72455> a ontolex:Word ;
+    rdfs:label "유동적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f72455> ;
+    kg:japaneseForm "流動的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りゅうどうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72455> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%8B%95%E7%9A%84> ;
+    kg:jmdictEntry "1552490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s72455-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f72455> a ontolex:Form ;
+    ontolex:writtenRep "유동적"@ko, "流動的"@ko-Hani ;
+    ontolex:phoneticRep "유동적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72455-1> a ontolex:LexicalSense ;
+    skos:definition "絶えず流れ動いたり変わること。"@ja ;
+    kg:japaneseEquivalent "流動的"@ja ;
+    kg:englishEquivalent "being fluid; being mobile; being flexible"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w72454> a ontolex:Word ;
+    rdfs:label "유동적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f72454> ;
+    kg:japaneseForm "流動的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りゅうどうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72454> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%8B%95%E7%9A%84> ;
+    kg:jmdictEntry "1552490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s72454-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f72454> a ontolex:Form ;
+    ontolex:writtenRep "유동적"@ko, "流動的"@ko-Hani ;
+    ontolex:phoneticRep "유동적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72454-1> a ontolex:LexicalSense ;
+    skos:definition "絶えず流れ動いたり変わるさま。"@ja ;
+    kg:japaneseEquivalent "流動的"@ja ;
+    kg:englishEquivalent "fluid; mobile; flexible"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w72453> a ontolex:Word ;
+    rdfs:label "유동식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f72453> ;
+    kg:japaneseForm "流動食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "りゅうどうしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72453> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E5%8B%95%E9%A3%9F> ;
+    kg:jmdictEntry "1645050" ;
+    ontolex:denotes wd:Q4117015 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s72453-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f72453> a ontolex:Form ;
+    ontolex:writtenRep "유동식"@ko, "流動食"@ko-Hani ;
+    ontolex:phoneticRep "유동식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s72453-1> a ontolex:LexicalSense ;
+    skos:definition "粥、重湯、スープなどのように、ゆるくて消化しやすい食べ物。"@ja ;
+    kg:japaneseEquivalent "流動食"@ja ;
+    kg:englishEquivalent "liquid food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70409> a ontolex:Word ;
+    rdfs:label "유창성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70409> ;
+    kg:japaneseForm "流暢性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66A2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "りゅうちょうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70409> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70409-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70409> a ontolex:Form ;
+    ontolex:writtenRep "유창성"@ko, "流暢性"@ko-Hani ;
+    ontolex:phoneticRep "유창썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70409-1> a ontolex:LexicalSense ;
+    skos:definition "よどみなく話したり何かを読んだりする能力。"@ja ;
+    kg:japaneseEquivalent "流暢性"@ja ;
+    kg:englishEquivalent "fluency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70437> a ontolex:Word ;
+    rdfs:label "유랑민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70437> ;
+    kg:japaneseForm "流浪民"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D6A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "るろうのたみ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70437> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E6%B5%AA%E3%81%AE%E6%B0%91> ;
+    kg:jmdictEntry "1552600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70437-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70437-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70437> a ontolex:Form ;
+    ontolex:writtenRep "유랑민"@ko, "流浪民"@ko-Hani ;
+    ontolex:phoneticRep "유랑민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70437-1> a ontolex:LexicalSense ;
+    skos:definition "住むところを定めず、さまよい歩く人。"@ja ;
+    kg:japaneseEquivalent "流民"@ja, "流氓"@ja, "流浪の民"@ja ;
+    kg:englishEquivalent "vagabond"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70437-2> a ontolex:LexicalSense ;
+    skos:definition "群れを成してあてどもなくさすらう民族。"@ja ;
+    kg:japaneseEquivalent "流民"@ja, "流氓"@ja, "流浪の民"@ja ;
+    kg:englishEquivalent "nomads"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70530> a ontolex:Word ;
+    rdfs:label "유선형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70530> ;
+    kg:japaneseForm "流線型"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/578B#kanji> ;
+    kg:japaneseReading "りゅうせんけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70530> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E7%B7%9A%E5%9E%8B> ;
+    kg:jmdictEntry "1664580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70530-1>, <https://realcdh.github.io/kanjigo-lod/k/6D41#s70530-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70530> a ontolex:Form ;
+    ontolex:writtenRep "유선형"@ko, "流線型"@ko-Hani ;
+    ontolex:phoneticRep "유선형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70530-1> a ontolex:LexicalSense ;
+    skos:definition "水や空気の抵抗を小さくするために、前端は丸くて後端は尖った形。"@ja ;
+    kg:japaneseEquivalent "流線形"@ja ;
+    kg:englishEquivalent "streamlined form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70530-2> a ontolex:LexicalSense ;
+    skos:definition "穏やかな曲線で構成される形。また、その形のもの。"@ja ;
+    kg:japaneseEquivalent "流線形"@ja ;
+    kg:englishEquivalent "streamlined form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w71021> a ontolex:Word ;
+    rdfs:label "유행성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f71021> ;
+    kg:japaneseForm "流行性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "りゅうこうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71021> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E8%A1%8C%E6%80%A7> ;
+    kg:jmdictEntry "2017190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s71021-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f71021> a ontolex:Form ;
+    ontolex:writtenRep "유행성"@ko, "流行性"@ko-Hani ;
+    ontolex:phoneticRep "유행썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s71021-1> a ontolex:LexicalSense ;
+    skos:definition "主に疾病が短時間で広がる性質。"@ja ;
+    kg:japaneseEquivalent "流行性"@ja ;
+    kg:englishEquivalent "epidemic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70899> a ontolex:Word ;
+    rdfs:label "유행가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70899> ;
+    kg:japaneseForm "流行歌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    kg:japaneseReading "りゅうこうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70899> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E8%A1%8C%E6%AD%8C> ;
+    kg:jmdictEntry "1552320" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569892> ;
+    kg:japaneseLexeme wd:L1530356 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70899-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70899> a ontolex:Form ;
+    ontolex:writtenRep "유행가"@ko, "流行歌"@ko-Hani ;
+    ontolex:phoneticRep "유행가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70899-1> a ontolex:LexicalSense ;
+    skos:definition "ある一時期に高い人気を得て、多くの人々がよく聞いて歌う歌。"@ja ;
+    kg:japaneseEquivalent "流行歌"@ja ;
+    kg:englishEquivalent "popular song"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w601403> a ontolex:Word ;
+    rdfs:label "유통업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f601403> ;
+    kg:japaneseForm "流通業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "りゅうつうぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601403> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s601403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f601403> a ontolex:Form ;
+    ontolex:writtenRep "유통업"@ko, "流通業"@ko-Hani ;
+    ontolex:phoneticRep "유통업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s601403-1> a ontolex:LexicalSense ;
+    skos:definition "商品などが生産者から消費者に至るまでの様々な段階で取引される活動を担う産業。"@ja ;
+    kg:japaneseEquivalent "流通業"@ja ;
+    kg:englishEquivalent "distribution industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70236> a ontolex:Word ;
+    rdfs:label "유통망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70236> ;
+    kg:japaneseForm "流通網"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB2#kanji> ;
+    kg:japaneseReading "りゅうつうもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70236> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E9%80%9A%E7%B6%B2> ;
+    kg:jmdictEntry "2832250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70236-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70236> a ontolex:Form ;
+    ontolex:writtenRep "유통망"@ko, "流通網"@ko-Hani ;
+    ontolex:phoneticRep "유통망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70236-1> a ontolex:LexicalSense ;
+    skos:definition "商品が生産者から消費者の手に渡るまで、各段階での取引などの経路の体系。"@ja ;
+    kg:japaneseEquivalent "流通網"@ja, "流通ネットワーク"@ja ;
+    kg:englishEquivalent "distribution network"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70592> a ontolex:Word ;
+    rdfs:label "유언비어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70592> ;
+    kg:japaneseForm "流言蜚語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/871A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "りゅうげんひご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70592> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E8%A8%80%E8%9C%9A%E8%AA%9E> ;
+    kg:jmdictEntry "1552300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70592-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70592> a ontolex:Form ;
+    ontolex:writtenRep "유언비어"@ko, "流言蜚語"@ko-Hani ;
+    ontolex:phoneticRep "유언비어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70592-1> a ontolex:LexicalSense ;
+    skos:definition "確実な根拠のない噂。"@ja ;
+    kg:japaneseEquivalent "流言飛語"@ja, "流言蜚語"@ja, "デマ"@ja ;
+    kg:englishEquivalent "rumor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70232> a ontolex:MultiwordExpression ;
+    rdfs:label "유통 기한"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70232> ;
+    kg:japaneseForm "流通期限"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9650#kanji> ;
+    kg:japaneseReading "りゅうつうきげん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70232> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70232-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70232> a ontolex:Form ;
+    ontolex:writtenRep "유통 기한"@ko, "流通期限"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70232-1> a ontolex:LexicalSense ;
+    skos:definition "主に食品など、時間が経過したら傷んだり変質するような商品が市中に流通される期限。"@ja ;
+    kg:japaneseEquivalent "賞味期限"@ja, "流通期限"@ja ;
+    kg:englishEquivalent "expiration date; shelf life"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70234> a ontolex:MultiwordExpression ;
+    rdfs:label "유통 경로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70234> ;
+    kg:japaneseForm "流通経路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D4C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "りゅうつうけいろ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70234> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%81%E9%80%9A%E7%B5%8C%E8%B7%AF> ;
+    kg:jmdictEntry "1948430" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01172535> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70234-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70234> a ontolex:Form ;
+    ontolex:writtenRep "유통 경로"@ko, "流通經路"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70234-1> a ontolex:LexicalSense ;
+    skos:definition "商品が生産者から消費者の手に渡るまで、各段階での取引などの経路。"@ja ;
+    kg:japaneseEquivalent "流通経路"@ja, "流通チャンネル"@ja ;
+    kg:englishEquivalent "distribution channel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70901> a ontolex:MultiwordExpression ;
+    rdfs:label "유행성 감기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70901> ;
+    kg:japaneseForm "流行性感気"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70901> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70901-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70901> a ontolex:Form ;
+    ontolex:writtenRep "유행성 감기"@ko, "流行性感氣"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70901-1> a ontolex:LexicalSense ;
+    skos:definition "人から移りやすい風邪。"@ja ;
+    kg:japaneseEquivalent "流行性感冒"@ja, "流行り風邪"@ja ;
+    kg:englishEquivalent "influenza; flu"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70416> a ontolex:Word ;
+    rdfs:label "유배"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70416> ;
+    kg:japaneseForm "流配"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/914D#kanji> ;
+    kg:reorderedForm "配流"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70416> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70416-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70416> a ontolex:Form ;
+    ontolex:writtenRep "유배"@ko, "流配"@ko-Hani ;
+    ontolex:phoneticRep "유배"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70416-1> a ontolex:LexicalSense ;
+    skos:definition "昔、刑罰として罪人が辺地・離れ島に送られること。"@ja ;
+    kg:japaneseEquivalent "流刑"@ja, "配流"@ja ;
+    kg:englishEquivalent "exile; banishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#w70419> a ontolex:Word ;
+    rdfs:label "유배지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D41#f70419> ;
+    kg:japaneseForm "流配地"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/914D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70419> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D41#s70419-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#f70419> a ontolex:Form ;
+    ontolex:writtenRep "유배지"@ko, "流配地"@ko-Hani ;
+    ontolex:phoneticRep "유배지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D41#s70419-1> a ontolex:LexicalSense ;
+    skos:definition "昔、罪人が刑罰として一定期間流されていた場所。"@ja ;
+    kg:japaneseEquivalent "配所"@ja, "謫所"@ja ;
+    kg:englishEquivalent "place of exile"@en .

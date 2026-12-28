@@ -1,0 +1,290 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/970A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/970A#kanji> a kg:Kanji ;
+    rdfs:label "霊"@ja ;
+    kg:koreanForm "靈"@ko-Hani ;
+    skos:exactMatch wd:Q55851789 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/970A#r1>, <https://realcdh.github.io/kanjigo-lod/k/970A#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#r1> a kg:SoundPair ;
+    kg:onyomi "レイ"@ja-Kana ;
+    kg:hangul "령"@ko ;
+    kg:wordCount 18 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "영"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/970A#r2> a kg:SoundPair ;
+    kg:onyomi "リョウ"@ja-Kana ;
+    kg:hangul "령"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w14109> a ontolex:Word ;
+    rdfs:label "영혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f14109> ;
+    kg:japaneseForm "霊魂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B42#kanji> ;
+    kg:japaneseReading "れいこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14109> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E9%AD%82> ;
+    kg:jmdictEntry "1557790" ;
+    ontolex:denotes wd:Q9165 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569351> ;
+    kg:japaneseLexeme wd:L1833828 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s14109-1>, <https://realcdh.github.io/kanjigo-lod/k/970A#s14109-2> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f14109> a ontolex:Form ;
+    ontolex:writtenRep "영혼"@ko, "靈魂"@ko-Hani ;
+    ontolex:phoneticRep "영혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s14109-1> a ontolex:LexicalSense ;
+    skos:definition "死者の肉体から出た魂。"@ja ;
+    kg:japaneseEquivalent "霊"@ja, "御霊"@ja, "霊魂"@ja ;
+    kg:englishEquivalent "soul; spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s14109-2> a ontolex:LexicalSense ;
+    skos:definition "肉体に宿って活動ができるようにする精神的な実体。"@ja ;
+    kg:japaneseEquivalent "霊魂"@ja, "霊"@ja, "魂"@ja ;
+    kg:englishEquivalent "spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w91852> a ontolex:Word ;
+    rdfs:label "영"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f91852> ;
+    kg:japaneseForm "霊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji> ;
+    kg:japaneseReading "れい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91852> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A> ;
+    kg:jmdictEntry "1557730" ;
+    kg:japaneseLexeme wd:L1319703 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s91852-1>, <https://realcdh.github.io/kanjigo-lod/k/970A#s91852-2> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f91852> a ontolex:Form ;
+    ontolex:writtenRep "영"@ko, "靈"@ko-Hani ;
+    ontolex:phoneticRep "영"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s91852-1> a ontolex:LexicalSense ;
+    skos:definition "民俗で超自然的な存在として祭るすべての神。"@ja ;
+    kg:japaneseEquivalent "霊"@ja, "御霊"@ja, "神霊"@ja ;
+    kg:englishEquivalent "god; deity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s91852-2> a ontolex:LexicalSense ;
+    skos:definition "死者の肉体から出た魂。"@ja ;
+    kg:japaneseEquivalent "霊"@ja, "御霊"@ja, "霊魂"@ja ;
+    kg:englishEquivalent "spirit; soul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w68435> a ontolex:Word ;
+    rdfs:label "영전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f68435> ;
+    kg:japaneseForm "霊前"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    kg:japaneseReading "れいぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68435> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E5%89%8D> ;
+    kg:jmdictEntry "1758630" ;
+    kg:japaneseLexeme wd:L1531111 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s68435-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f68435> a ontolex:Form ;
+    ontolex:writtenRep "영전"@ko, "靈前"@ko-Hani ;
+    ontolex:phoneticRep "영전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s68435-1> a ontolex:LexicalSense ;
+    skos:definition "故人の遺体を納めた棺や、名前・写真を置いて死者の霊を祭った場所の前。"@ja ;
+    kg:japaneseEquivalent "霊前"@ja, "御霊の前"@ja ;
+    kg:englishEquivalent "being in front of the spirit of the deceased"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w67670> a ontolex:Word ;
+    rdfs:label "영감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f67670> ;
+    kg:japaneseForm "霊感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "れいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67670> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E6%84%9F> ;
+    kg:jmdictEntry "1557770" ;
+    kg:japaneseLexeme wd:L1258433 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s67670-1>, <https://realcdh.github.io/kanjigo-lod/k/970A#s67670-2> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f67670> a ontolex:Form ;
+    ontolex:writtenRep "영감"@ko, "靈感"@ko-Hani ;
+    ontolex:phoneticRep "영감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s67670-1> a ontolex:LexicalSense ;
+    skos:definition "不思議で妙な予感や感じ。"@ja ;
+    kg:japaneseEquivalent "霊感"@ja ;
+    kg:englishEquivalent "mysterious feeling; queer foreboding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s67670-2> a ontolex:LexicalSense ;
+    skos:definition "創造的な活動に関する奇抜でいい考え。"@ja ;
+    kg:japaneseEquivalent "霊感"@ja, "インスピレーション"@ja, "閃き"@ja ;
+    kg:englishEquivalent "inspiration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w21977> a ontolex:Word ;
+    rdfs:label "영적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f21977> ;
+    kg:japaneseForm "霊的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "れいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21977> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E7%9A%84> ;
+    kg:jmdictEntry "1557840" ;
+    kg:japaneseLexeme wd:L1258431 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s21977-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f21977> a ontolex:Form ;
+    ontolex:writtenRep "영적"@ko, "靈的"@ko-Hani ;
+    ontolex:phoneticRep "영쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s21977-1> a ontolex:LexicalSense ;
+    skos:definition "精神・霊に関すること。"@ja ;
+    kg:japaneseEquivalent "霊的"@ja ;
+    kg:englishEquivalent "being spiritual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w21973> a ontolex:Word ;
+    rdfs:label "영적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f21973> ;
+    kg:japaneseForm "霊的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "れいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21973> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E7%9A%84> ;
+    kg:jmdictEntry "1557840" ;
+    kg:japaneseLexeme wd:L1258431 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s21973-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f21973> a ontolex:Form ;
+    ontolex:writtenRep "영적"@ko, "靈的"@ko-Hani ;
+    ontolex:phoneticRep "영쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s21973-1> a ontolex:LexicalSense ;
+    skos:definition "精神・霊に関するさま。"@ja ;
+    kg:japaneseEquivalent "霊的"@ja ;
+    kg:englishEquivalent "spiritual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w21997> a ontolex:Word ;
+    rdfs:label "영지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f21997> ;
+    kg:japaneseForm "霊芝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/829D#kanji> ;
+    kg:japaneseReading "れいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21997> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E8%8A%9D> ;
+    kg:jmdictEntry "1916430" ;
+    ontolex:denotes wd:Q271098 ;
+    kg:japaneseLexeme wd:L1531107 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s21997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f21997> a ontolex:Form ;
+    ontolex:writtenRep "영지"@ko, "靈芝"@ko-Hani ;
+    ontolex:phoneticRep "영지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s21997-1> a ontolex:LexicalSense ;
+    skos:definition "10センチほどの茎に心臓の模様をした丸い傘がついていて、暗紫色で光沢がある薬用のキノコ。"@ja ;
+    kg:japaneseEquivalent "霊芝"@ja, "マンネンタケ"@ja ;
+    kg:englishEquivalent "Reishi mushroom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w68535> a ontolex:Word ;
+    rdfs:label "영험"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f68535> ;
+    kg:japaneseForm "霊験"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9A13#kanji> ;
+    kg:japaneseReading "れいげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68535> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E9%A8%93> ;
+    kg:jmdictEntry "1643990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s68535-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f68535> a ontolex:Form ;
+    ontolex:writtenRep "영험"@ko, "靈驗"@ko-Hani ;
+    ontolex:phoneticRep "영험"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s68535-1> a ontolex:LexicalSense ;
+    skos:definition "人間の求めに応じてその祈願どおりに出現する不思議な現象。"@ja ;
+    kg:japaneseEquivalent "霊験"@ja, "利益"@ja ;
+    kg:englishEquivalent "miraculous efficacy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w68411> a ontolex:Word ;
+    rdfs:label "영안실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f68411> ;
+    kg:japaneseForm "霊安室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "れいあんしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68411> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E5%AE%89%E5%AE%A4> ;
+    kg:jmdictEntry "1557740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s68411-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f68411> a ontolex:Form ;
+    ontolex:writtenRep "영안실"@ko, "靈安室"@ko-Hani ;
+    ontolex:phoneticRep "영안실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s68411-1> a ontolex:LexicalSense ;
+    skos:definition "病院で、遺体を安置しておく所。"@ja ;
+    kg:japaneseEquivalent "霊安室"@ja ;
+    kg:englishEquivalent "mortuary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w67678> a ontolex:Word ;
+    rdfs:label "영구차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f67678> ;
+    kg:japaneseForm "霊柩車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "れいきゅうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67678> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E6%9F%A9%E8%BB%8A> ;
+    kg:jmdictEntry "1557910" ;
+    ontolex:denotes wd:Q855743 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00576035> ;
+    kg:japaneseLexeme wd:L1833823 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s67678-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f67678> a ontolex:Form ;
+    ontolex:writtenRep "영구차"@ko, "靈柩車"@ko-Hani ;
+    ontolex:phoneticRep "영구차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s67678-1> a ontolex:LexicalSense ;
+    skos:definition "葬儀に用いる、遺体を納めた棺を運ぶための車。"@ja ;
+    kg:japaneseEquivalent "霊柩車"@ja, "柩車"@ja, "霊車"@ja ;
+    kg:englishEquivalent "hearse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/970A#w68431> a ontolex:Word ;
+    rdfs:label "영장류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970A#f68431> ;
+    kg:japaneseForm "霊長類"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji>, <https://realcdh.github.io/kanjigo-lod/k/985E#kanji> ;
+    kg:japaneseReading "れいちょうるい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68431> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%8A%E9%95%B7%E9%A1%9E> ;
+    kg:jmdictEntry "1557830" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569360> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970A#s68431-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970A#f68431> a ontolex:Form ;
+    ontolex:writtenRep "영장류"@ko, "靈長類"@ko-Hani ;
+    ontolex:phoneticRep "영장뉴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970A#s68431-1> a ontolex:LexicalSense ;
+    skos:definition "人間やサルのように、最も進化した動物に属するグループ。"@ja ;
+    kg:japaneseEquivalent "霊長類"@ja ;
+    kg:englishEquivalent "primates"@en .

@@ -1,0 +1,945 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8001.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8001#kanji> a kg:Kanji ;
+    rdfs:label "老"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884690 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040142000000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8001#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#r1> a kg:SoundPair ;
+    kg:onyomi "ロウ"@ja-Kana ;
+    kg:hangul "로"@ko ;
+    kg:wordCount 45 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" ;
+    kg:initialForm "노"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w63641> a ontolex:Word ;
+    rdfs:label "노인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f63641> ;
+    kg:japaneseForm "老人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ろうじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63641> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E4%BA%BA> ;
+    kg:jmdictEntry "1561090" ;
+    kg:japaneseLexeme wd:L711182 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s63641-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f63641> a ontolex:Form ;
+    ontolex:writtenRep "노인"@ko, "老人"@ko-Hani ;
+    ontolex:phoneticRep "노ː인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s63641-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって老いた人。"@ja ;
+    kg:japaneseEquivalent "お年寄り"@ja, "老人"@ja, "シルバー"@ja, "高齢者"@ja ;
+    kg:englishEquivalent "old person; the aged; senior citizen"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42880> a ontolex:Word ;
+    rdfs:label "노약자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42880> ;
+    kg:japaneseForm "老弱者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ろうじゃくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42880> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42880-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42880> a ontolex:Form ;
+    ontolex:writtenRep "노약자"@ko, "老弱者"@ko-Hani ;
+    ontolex:phoneticRep "노ː약짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42880-1> a ontolex:LexicalSense ;
+    skos:definition "年老いて弱い人。"@ja ;
+    kg:japaneseEquivalent "老弱者"@ja ;
+    kg:englishEquivalent "elderly or infirm people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42881> a ontolex:Word ;
+    rdfs:label "노약자석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42881> ;
+    kg:japaneseForm "老弱者席"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42881> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42881-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42881> a ontolex:Form ;
+    ontolex:writtenRep "노약자석"@ko, "老弱者席"@ko-Hani ;
+    ontolex:phoneticRep "노ː약짜석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42881-1> a ontolex:LexicalSense ;
+    skos:definition "バスや地下鉄といった公共の場で、年老いて弱い人のために設けた座席。"@ja ;
+    kg:japaneseEquivalent "シルバーシート"@ja ;
+    kg:englishEquivalent "seat for the elderly and infirm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42873> a ontolex:Word ;
+    rdfs:label "노승"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42873> ;
+    kg:japaneseForm "老僧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50E7#kanji> ;
+    kg:japaneseReading "ろうそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42873> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%83%A7> ;
+    kg:jmdictEntry "1840710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42873-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42873> a ontolex:Form ;
+    ontolex:writtenRep "노승"@ko, "老僧"@ko-Hani ;
+    ontolex:phoneticRep "노ː승"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42873-1> a ontolex:LexicalSense ;
+    skos:definition "年をとった僧。"@ja ;
+    kg:japaneseEquivalent "老僧"@ja ;
+    kg:englishEquivalent "old Buddhist monk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42943> a ontolex:Word ;
+    rdfs:label "노형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42943> ;
+    kg:japaneseForm "老兄"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5144#kanji> ;
+    lexinfo:partOfSpeech lexinfo:pronoun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42943> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42943-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42943> a ontolex:Form ;
+    ontolex:writtenRep "노형"@ko, "老兄"@ko-Hani ;
+    ontolex:phoneticRep "노ː형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42943-1> a ontolex:LexicalSense ;
+    skos:definition "初対面、またはそれほど親しくない関係の成人男性の間で、相手を敬っていう語。"@ja ;
+    kg:englishEquivalent "nohyeong"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w90446> a ontolex:Word ;
+    rdfs:label "노병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f90446> ;
+    kg:japaneseForm "老兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "ろうへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90446> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%85%B5> ;
+    kg:jmdictEntry "1840540" ;
+    kg:japaneseLexeme wd:L1531432 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s90446-1>, <https://realcdh.github.io/kanjigo-lod/k/8001#s90446-2>, <https://realcdh.github.io/kanjigo-lod/k/8001#s90446-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f90446> a ontolex:Form ;
+    ontolex:writtenRep "노병"@ko, "老兵"@ko-Hani ;
+    ontolex:phoneticRep "노ː병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s90446-1> a ontolex:LexicalSense ;
+    skos:definition "年取った兵士。"@ja ;
+    kg:japaneseEquivalent "老兵"@ja ;
+    kg:englishEquivalent "old soldier"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s90446-2> a ontolex:LexicalSense ;
+    skos:definition "経験が豊かで老熟した兵士。"@ja ;
+    kg:japaneseEquivalent "老兵"@ja ;
+    kg:englishEquivalent "veteran"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s90446-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) ある事に長く従事して経験が多く、熟練している人。"@ja ;
+    kg:japaneseEquivalent "老兵"@ja, "ベテラン"@ja ;
+    kg:englishEquivalent "veteran; expert"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42933> a ontolex:Word ;
+    rdfs:label "노화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42933> ;
+    kg:japaneseForm "老化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "ろうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42933> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%8C%96> ;
+    kg:jmdictEntry "1612310" ;
+    ontolex:denotes wd:Q332154 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569638> ;
+    kg:japaneseLexeme wd:L1831529 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42933-1>, <https://realcdh.github.io/kanjigo-lod/k/8001#s42933-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42933> a ontolex:Form ;
+    ontolex:writtenRep "노화"@ko, "老化"@ko-Hani ;
+    ontolex:phoneticRep "노ː화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42933-1> a ontolex:LexicalSense ;
+    skos:definition "年をとり、体の構造や機能が衰える現象。"@ja ;
+    kg:japaneseEquivalent "老化"@ja ;
+    kg:englishEquivalent "aging"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42933-2> a ontolex:LexicalSense ;
+    skos:definition "時間が経つに従って、性質が変わって機能が衰えること。"@ja ;
+    kg:japaneseEquivalent "老化"@ja ;
+    kg:englishEquivalent "deterioration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w40147> a ontolex:Word ;
+    rdfs:label "노망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f40147> ;
+    kg:japaneseForm "老妄"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5984#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40147> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s40147-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f40147> a ontolex:Form ;
+    ontolex:writtenRep "노망"@ko, "老妄"@ko-Hani ;
+    ontolex:phoneticRep "노ː망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s40147-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって気が抜けて、言葉や行動が正常でない状態。"@ja ;
+    kg:japaneseEquivalent "ぼけ"@ja, "老耄"@ja, "耄碌"@ja ;
+    kg:englishEquivalent "dotage; senility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42939> a ontolex:Word ;
+    rdfs:label "노파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42939> ;
+    kg:japaneseForm "老婆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A46#kanji> ;
+    kg:japaneseReading "ろうば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42939> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%A9%86> ;
+    kg:jmdictEntry "1561130" ;
+    kg:japaneseLexeme wd:L1531444 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42939-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42939> a ontolex:Form ;
+    ontolex:writtenRep "노파"@ko, "老婆"@ko-Hani ;
+    ontolex:phoneticRep "노ː파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42939-1> a ontolex:LexicalSense ;
+    skos:definition "年をとった女性。"@ja ;
+    kg:japaneseEquivalent "老婆"@ja ;
+    kg:englishEquivalent "old woman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24224> a ontolex:Word ;
+    rdfs:label "노장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24224> ;
+    kg:japaneseForm "老将"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C06#kanji> ;
+    kg:japaneseReading "ろうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24224> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%B0%86> ;
+    kg:jmdictEntry "1840620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24224-1>, <https://realcdh.github.io/kanjigo-lod/k/8001#s24224-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24224> a ontolex:Form ;
+    ontolex:writtenRep "노장"@ko, "老將"@ko-Hani ;
+    ontolex:phoneticRep "노ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24224-1> a ontolex:LexicalSense ;
+    skos:definition "年とった将軍。"@ja ;
+    kg:japaneseEquivalent "老将"@ja ;
+    kg:englishEquivalent "old commander"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24224-2> a ontolex:LexicalSense ;
+    skos:definition "ある分野に関する経験が豊富で、とても老練な人。"@ja ;
+    kg:japaneseEquivalent "老将"@ja ;
+    kg:englishEquivalent "veteran"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24197> a ontolex:Word ;
+    rdfs:label "노소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24197> ;
+    kg:japaneseForm "老少"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C11#kanji> ;
+    kg:japaneseReading "ろうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24197> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%B0%91> ;
+    kg:jmdictEntry "1840460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24197-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24197> a ontolex:Form ;
+    ontolex:writtenRep "노소"@ko, "老少"@ko-Hani ;
+    ontolex:phoneticRep "노ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24197-1> a ontolex:LexicalSense ;
+    skos:definition "老人と若者。"@ja ;
+    kg:japaneseEquivalent "老少"@ja, "老若"@ja ;
+    kg:englishEquivalent "young and old"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w20562> a ontolex:Word ;
+    rdfs:label "노년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f20562> ;
+    kg:japaneseForm "老年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "ろうねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20562> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%B9%B4> ;
+    kg:jmdictEntry "1644640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s20562-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f20562> a ontolex:Form ;
+    ontolex:writtenRep "노년"@ko, "老年"@ko-Hani ;
+    ontolex:phoneticRep "노ː년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s20562-1> a ontolex:LexicalSense ;
+    skos:definition "老いた年。または、年老いた時。"@ja ;
+    kg:japaneseEquivalent "老年"@ja ;
+    kg:englishEquivalent "old age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42957> a ontolex:Word ;
+    rdfs:label "노후"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42957> ;
+    kg:japaneseForm "老後"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8C#kanji> ;
+    kg:japaneseReading "ろうご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42957> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%BE%8C> ;
+    kg:jmdictEntry "1561040" ;
+    kg:japaneseLexeme wd:L1328805 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42957-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42957> a ontolex:Form ;
+    ontolex:writtenRep "노후"@ko, "老後"@ko-Hani ;
+    ontolex:phoneticRep "노ː후"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42957-1> a ontolex:LexicalSense ;
+    skos:definition "老いた後。"@ja ;
+    kg:japaneseEquivalent "老後"@ja ;
+    kg:englishEquivalent "one's old age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42954> a ontolex:Word ;
+    rdfs:label "노환"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42954> ;
+    kg:japaneseForm "老患"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji> ;
+    kg:japaneseReading "ろうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42954> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42954-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42954> a ontolex:Form ;
+    ontolex:writtenRep "노환"@ko, "老患"@ko-Hani ;
+    ontolex:phoneticRep "노ː환"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42954-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって体が衰えて生じる病気の尊敬語。"@ja ;
+    kg:japaneseEquivalent "老患"@ja, "老病"@ja, "老いの病"@ja ;
+    kg:englishEquivalent "senility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24234> a ontolex:Word ;
+    rdfs:label "노후"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24234> ;
+    kg:japaneseForm "老朽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/673D#kanji> ;
+    kg:japaneseReading "ろうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24234> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E6%9C%BD> ;
+    kg:jmdictEntry "1561030" ;
+    kg:japaneseLexeme wd:L1328781 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24234-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24234> a ontolex:Form ;
+    ontolex:writtenRep "노후"@ko, "老朽"@ko-Hani ;
+    ontolex:phoneticRep "노ː후"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24234-1> a ontolex:LexicalSense ;
+    skos:definition "施設や物などが古くなること。"@ja ;
+    kg:japaneseEquivalent "老朽"@ja ;
+    kg:englishEquivalent "being worn out; being time-worn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24200> a ontolex:Word ;
+    rdfs:label "노송"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24200> ;
+    kg:japaneseForm "老松"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677E#kanji> ;
+    kg:japaneseReading "ろうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24200> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E6%9D%BE> ;
+    kg:jmdictEntry "1840600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24200-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24200> a ontolex:Form ;
+    ontolex:writtenRep "노송"@ko, "老松"@ko-Hani ;
+    ontolex:phoneticRep "노ː송"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24200-1> a ontolex:LexicalSense ;
+    skos:definition "老いた松の木。"@ja ;
+    kg:japaneseEquivalent "老松"@ja, "古松"@ja ;
+    kg:englishEquivalent "old pine tree"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42831> a ontolex:Word ;
+    rdfs:label "노모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42831> ;
+    kg:japaneseForm "老母"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    kg:japaneseReading "ろうぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42831> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E6%AF%8D> ;
+    kg:jmdictEntry "1634700" ;
+    kg:japaneseLexeme wd:L1556684 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42831-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42831> a ontolex:Form ;
+    ontolex:writtenRep "노모"@ko, "老母"@ko-Hani ;
+    ontolex:phoneticRep "노ː모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42831-1> a ontolex:LexicalSense ;
+    skos:definition "年とった母親。"@ja ;
+    kg:japaneseEquivalent "老母"@ja ;
+    kg:englishEquivalent "old mother"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w91825> a ontolex:Word ;
+    rdfs:label "노산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f91825> ;
+    kg:japaneseForm "老産"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91825> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s91825-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f91825> a ontolex:Form ;
+    ontolex:writtenRep "노산"@ko, "老産"@ko-Hani ;
+    ontolex:phoneticRep "노ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s91825-1> a ontolex:LexicalSense ;
+    skos:definition "高い年齢で子供を生むこと。"@ja ;
+    kg:japaneseEquivalent "高年齢出産"@ja, "高齢出産"@ja ;
+    kg:englishEquivalent "delivery in one's old age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42876> a ontolex:Word ;
+    rdfs:label "노안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42876> ;
+    kg:japaneseForm "老眼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/773C#kanji> ;
+    kg:japaneseReading "ろうがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42876> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E7%9C%BC> ;
+    kg:jmdictEntry "1612320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42876-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42876> a ontolex:Form ;
+    ontolex:writtenRep "노안"@ko, "老眼"@ko-Hani ;
+    ontolex:phoneticRep "노ː안"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42876-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって視力が悪くなること。また、その目。"@ja ;
+    kg:japaneseEquivalent "老眼"@ja, "老視"@ja ;
+    kg:englishEquivalent "farsightedness due to old age; presbyopia"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42890> a ontolex:Word ;
+    rdfs:label "노옹"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42890> ;
+    kg:japaneseForm "老翁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FC1#kanji> ;
+    kg:japaneseReading "ろうおう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E7%BF%81> ;
+    kg:jmdictEntry "1561020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42890> a ontolex:Form ;
+    ontolex:writtenRep "노옹"@ko, "老翁"@ko-Hani ;
+    ontolex:phoneticRep "노ː옹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42890-1> a ontolex:LexicalSense ;
+    skos:definition "年をとった男性。"@ja ;
+    kg:japaneseEquivalent "老翁"@ja, "翁"@ja ;
+    kg:englishEquivalent "old man"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24201> a ontolex:Word ;
+    rdfs:label "노쇠"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24201> ;
+    kg:japaneseForm "老衰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8870#kanji> ;
+    kg:japaneseReading "ろうすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24201> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E8%A1%B0> ;
+    kg:jmdictEntry "1561120" ;
+    kg:japaneseLexeme wd:L1328838 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24201-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24201> a ontolex:Form ;
+    ontolex:writtenRep "노쇠"@ko, "老衰"@ko-Hani ;
+    ontolex:phoneticRep "노ː쇠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24201-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって体の気力が弱くなること。"@ja ;
+    kg:japaneseEquivalent "老衰"@ja ;
+    kg:englishEquivalent "decrepitude; infirmity of old age; senility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42908> a ontolex:Word ;
+    rdfs:label "노친"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42908> ;
+    kg:japaneseForm "老親"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89AA#kanji> ;
+    kg:japaneseReading "ろうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42908> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E8%A6%AA> ;
+    kg:jmdictEntry "2849561" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42908-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42908> a ontolex:Form ;
+    ontolex:writtenRep "노친"@ko, "老親"@ko-Hani ;
+    ontolex:phoneticRep "노ː친"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42908-1> a ontolex:LexicalSense ;
+    skos:definition "年老いた両親。"@ja ;
+    kg:japaneseEquivalent "老親"@ja ;
+    kg:englishEquivalent "old parents"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w20552> a ontolex:Word ;
+    rdfs:label "노구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f20552> ;
+    kg:japaneseForm "老軀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EC0#kanji> ;
+    kg:japaneseReading "ろうく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20552> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E8%BB%80> ;
+    kg:jmdictEntry "1840840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s20552-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f20552> a ontolex:Form ;
+    ontolex:writtenRep "노구"@ko, "老軀"@ko-Hani ;
+    ontolex:phoneticRep "노ː구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s20552-1> a ontolex:LexicalSense ;
+    skos:definition "年老いた体。または、老人の体。"@ja ;
+    kg:japaneseEquivalent "老躯"@ja, "老体"@ja ;
+    kg:englishEquivalent "old body; old bones"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24151> a ontolex:Word ;
+    rdfs:label "노령"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24151> ;
+    kg:japaneseForm "老齢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9F62#kanji> ;
+    kg:japaneseReading "ろうれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24151> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E9%BD%A2> ;
+    kg:jmdictEntry "1561150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24151-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24151> a ontolex:Form ;
+    ontolex:writtenRep "노령"@ko, "老齡"@ko-Hani ;
+    ontolex:phoneticRep "노ː령"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24151-1> a ontolex:LexicalSense ;
+    skos:definition "老いた年齢。"@ja ;
+    kg:japaneseEquivalent "高齢"@ja, "老齢"@ja ;
+    kg:englishEquivalent "old age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42894> a ontolex:Word ;
+    rdfs:label "노인장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42894> ;
+    kg:japaneseForm "老人丈"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E08#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42894> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42894-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42894> a ontolex:Form ;
+    ontolex:writtenRep "노인장"@ko, "老人丈"@ko-Hani ;
+    ontolex:phoneticRep "노ː인장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42894-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって老いた人を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "ご老体"@ja, "お年寄り"@ja ;
+    kg:englishEquivalent "elderly person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24214> a ontolex:Word ;
+    rdfs:label "노인정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24214> ;
+    kg:japaneseForm "老人亭"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EAD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24214> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24214-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24214> a ontolex:Form ;
+    ontolex:writtenRep "노인정"@ko, "老人亭"@ko-Hani ;
+    ontolex:phoneticRep "노ː인정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24214-1> a ontolex:LexicalSense ;
+    skos:definition "老人たちが集まって休憩できるように建てた建物や部屋。"@ja ;
+    kg:englishEquivalent "senior citizen center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42888> a ontolex:Word ;
+    rdfs:label "노인층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42888> ;
+    kg:japaneseForm "老人層"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42888> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42888-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42888> a ontolex:Form ;
+    ontolex:writtenRep "노인층"@ko, "老人層"@ko-Hani ;
+    ontolex:phoneticRep "노ː인층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42888-1> a ontolex:LexicalSense ;
+    skos:definition "社会構成員のうち、年をとって老いた人々。"@ja ;
+    kg:japaneseEquivalent "高齢層"@ja, "老年層"@ja ;
+    kg:englishEquivalent "elderly people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42907> a ontolex:Word ;
+    rdfs:label "노처녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42907> ;
+    kg:japaneseForm "老処女"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42907> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42907-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42907> a ontolex:Form ;
+    ontolex:writtenRep "노처녀"@ko, "老處女"@ko-Hani ;
+    ontolex:phoneticRep "노ː처녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42907-1> a ontolex:LexicalSense ;
+    skos:definition "結婚適齢期がはるかに過ぎたが、結婚していない女性。"@ja ;
+    kg:japaneseEquivalent "オールドミス"@ja, "老嬢"@ja ;
+    kg:englishEquivalent "old maid; spinster"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42897> a ontolex:Word ;
+    rdfs:label "노장파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42897> ;
+    kg:japaneseForm "老壮派"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji> ;
+    kg:japaneseReading "ろうそうは"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42897> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42897-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42897> a ontolex:Form ;
+    ontolex:writtenRep "노장파"@ko, "老壯派"@ko-Hani ;
+    ontolex:phoneticRep "노ː장파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42897-1> a ontolex:LexicalSense ;
+    skos:definition "ある組織や団体の中で、主に年をとった老年層と壮年層の人がひとつの勢力を成している群れ。"@ja ;
+    kg:japaneseEquivalent "老壮派"@ja ;
+    kg:englishEquivalent "old folks; veterans"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42835> a ontolex:Word ;
+    rdfs:label "노부부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42835> ;
+    kg:japaneseForm "老夫婦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji> ;
+    kg:japaneseReading "ろうふうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42835> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%A4%AB%E5%A9%A6> ;
+    kg:jmdictEntry "1628250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42835-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42835> a ontolex:Form ;
+    ontolex:writtenRep "노부부"@ko, "老夫婦"@ko-Hani ;
+    ontolex:phoneticRep "노ː부부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42835-1> a ontolex:LexicalSense ;
+    skos:definition "年とった夫婦。"@ja ;
+    kg:japaneseEquivalent "老夫婦"@ja ;
+    kg:englishEquivalent "old couple"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24175> a ontolex:Word ;
+    rdfs:label "노망기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24175> ;
+    kg:japaneseForm "老妄気"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5984#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24175> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24175-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24175> a ontolex:Form ;
+    ontolex:writtenRep "노망기"@ko, "老妄氣"@ko-Hani ;
+    ontolex:phoneticRep "노ː망끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24175-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって意識がはっきりせず、言葉や行動が正常でない気配。"@ja ;
+    kg:japaneseEquivalent "ぼけ"@ja ;
+    kg:englishEquivalent "senility; second childhood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42932> a ontolex:Word ;
+    rdfs:label "노파심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42932> ;
+    kg:japaneseForm "老婆心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A46#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "ろうばしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42932> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%A9%86%E5%BF%83> ;
+    kg:jmdictEntry "1561140" ;
+    kg:japaneseLexeme wd:L1230919 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42932-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42932> a ontolex:Form ;
+    ontolex:writtenRep "노파심"@ko, "老婆心"@ko-Hani ;
+    ontolex:phoneticRep "노ː파심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42932-1> a ontolex:LexicalSense ;
+    skos:definition "過度に人のことを心配する気持ち。"@ja ;
+    kg:japaneseEquivalent "老婆心"@ja, "老婆心切"@ja ;
+    kg:englishEquivalent "excessive solicitude; solicitude for another´s welfare"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24181> a ontolex:Word ;
+    rdfs:label "노부인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24181> ;
+    kg:japaneseForm "老婦人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ろうふじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24181> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%A9%A6%E4%BA%BA> ;
+    kg:jmdictEntry "2158370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24181-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24181> a ontolex:Form ;
+    ontolex:writtenRep "노부인"@ko, "老婦人"@ko-Hani ;
+    ontolex:phoneticRep "노ː부인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24181-1> a ontolex:LexicalSense ;
+    skos:definition "年とった婦人を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "老婦人"@ja ;
+    kg:englishEquivalent "old lady"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w40082> a ontolex:Word ;
+    rdfs:label "노년층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f40082> ;
+    kg:japaneseForm "老年層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "ろうねんそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40082> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s40082-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f40082> a ontolex:Form ;
+    ontolex:writtenRep "노년층"@ko, "老年層"@ko-Hani ;
+    ontolex:phoneticRep "노ː년층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s40082-1> a ontolex:LexicalSense ;
+    skos:definition "社会構成員のうち、老年期にある人々。"@ja ;
+    kg:japaneseEquivalent "老年層"@ja ;
+    kg:englishEquivalent "elderly people; aged people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w40081> a ontolex:Word ;
+    rdfs:label "노년기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f40081> ;
+    kg:japaneseForm "老年期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "ろうねんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40081> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%B9%B4%E6%9C%9F> ;
+    kg:jmdictEntry "2510550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s40081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f40081> a ontolex:Form ;
+    ontolex:writtenRep "노년기"@ko, "老年期"@ko-Hani ;
+    ontolex:phoneticRep "노ː년기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s40081-1> a ontolex:LexicalSense ;
+    skos:definition "年をとって生理的な機能が低下し、衰える時期。"@ja ;
+    kg:japaneseEquivalent "老年期"@ja ;
+    kg:englishEquivalent "senescent period; senescence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42938> a ontolex:Word ;
+    rdfs:label "노폐물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42938> ;
+    kg:japaneseForm "老廃物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "ろうはいぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42938> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E5%BB%83%E7%89%A9> ;
+    kg:jmdictEntry "1840690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42938-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42938> a ontolex:Form ;
+    ontolex:writtenRep "노폐물"@ko, "老廢物"@ko-Hani ;
+    ontolex:phoneticRep "노ː폐물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42938-1> a ontolex:LexicalSense ;
+    skos:definition "生物の体に入ってきた多くの物質のうち、必要なものを吸収して使った後の残り物。"@ja ;
+    kg:japaneseEquivalent "老廃物"@ja ;
+    kg:englishEquivalent "waste matter; body waste"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24180> a ontolex:Word ;
+    rdfs:label "노부모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24180> ;
+    kg:japaneseForm "老父母"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    kg:japaneseReading "ろうふぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24180> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24180-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24180> a ontolex:Form ;
+    ontolex:writtenRep "노부모"@ko, "老父母"@ko-Hani ;
+    ontolex:phoneticRep "노ː부모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24180-1> a ontolex:LexicalSense ;
+    skos:definition "老年の父母。"@ja ;
+    kg:japaneseEquivalent "老父母"@ja ;
+    kg:englishEquivalent "aged parents; elderly parents"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42896> a ontolex:Word ;
+    rdfs:label "노익장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42896> ;
+    kg:japaneseForm "老益壮"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42896> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42896-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42896> a ontolex:Form ;
+    ontolex:writtenRep "노익장"@ko, "老益壯"@ko-Hani ;
+    ontolex:phoneticRep "노ː익짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42896-1> a ontolex:LexicalSense ;
+    skos:definition "年はとったが、意欲や力はますますよくなること。または、そのような状態。"@ja ;
+    kg:englishEquivalent "green old age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24209> a ontolex:Word ;
+    rdfs:label "노신사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24209> ;
+    kg:japaneseForm "老紳士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D33#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "ろうしんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24209> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%80%81%E7%B4%B3%E5%A3%AB> ;
+    kg:jmdictEntry "2269540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24209-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24209> a ontolex:Form ;
+    ontolex:writtenRep "노신사"@ko, "老紳士"@ko-Hani ;
+    ontolex:phoneticRep "노ː신사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24209-1> a ontolex:LexicalSense ;
+    skos:definition "老年の紳士。"@ja ;
+    kg:japaneseEquivalent "老紳士"@ja ;
+    kg:englishEquivalent "old gentleman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42916> a ontolex:Word ;
+    rdfs:label "노총각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42916> ;
+    kg:japaneseForm "老総角"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DCF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42916> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42916-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42916> a ontolex:Form ;
+    ontolex:writtenRep "노총각"@ko, "老總角"@ko-Hani ;
+    ontolex:phoneticRep "노ː총각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42916-1> a ontolex:LexicalSense ;
+    skos:definition "結婚適齢期がはるかに過ぎたが、結婚していない男性。"@ja ;
+    kg:englishEquivalent "old bachelor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w42865> a ontolex:Word ;
+    rdfs:label "노쇠기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f42865> ;
+    kg:japaneseForm "老衰期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8870#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "ろうすいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42865> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s42865-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f42865> a ontolex:Form ;
+    ontolex:writtenRep "노쇠기"@ko, "老衰期"@ko-Hani ;
+    ontolex:phoneticRep "노ː쇠기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s42865-1> a ontolex:LexicalSense ;
+    skos:definition "老いて体の力が衰える時期。"@ja ;
+    kg:japaneseEquivalent "老衰期"@ja ;
+    kg:englishEquivalent "senescence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w40120> a ontolex:Word ;
+    rdfs:label "노련미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f40120> ;
+    kg:japaneseForm "老錬味"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/932C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5473#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40120> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s40120-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f40120> a ontolex:Form ;
+    ontolex:writtenRep "노련미"@ko, "老鍊味"@ko-Hani ;
+    ontolex:phoneticRep "노ː련미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s40120-1> a ontolex:LexicalSense ;
+    skos:definition "多数の経験から出る上達した腕前の味わいや趣。"@ja ;
+    kg:japaneseEquivalent "老巧さ"@ja, "老練さ"@ja ;
+    kg:englishEquivalent "skillfulness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24156> a ontolex:Word ;
+    rdfs:label "노령화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24156> ;
+    kg:japaneseForm "老齢化"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24156> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24156-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24156> a ontolex:Form ;
+    ontolex:writtenRep "노령화"@ko, "老齡化"@ko-Hani ;
+    ontolex:phoneticRep "노ː령화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24156-1> a ontolex:LexicalSense ;
+    skos:definition "全人口に占める65歳以上の老年人口の割合が増加する現象。"@ja ;
+    kg:japaneseEquivalent "人口老齢化"@ja, "高齢化"@ja ;
+    kg:englishEquivalent "aging; graying"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8001#w24154> a ontolex:Word ;
+    rdfs:label "노령층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8001#f24154> ;
+    kg:japaneseForm "老齢層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "ろうれいそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24154> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8001#s24154-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8001#f24154> a ontolex:Form ;
+    ontolex:writtenRep "노령층"@ko, "老齡層"@ko-Hani ;
+    ontolex:phoneticRep "노ː령층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8001#s24154-1> a ontolex:LexicalSense ;
+    skos:definition "老人で構成される社会的な階層。"@ja ;
+    kg:japaneseEquivalent "老齢層"@ja, "高齢層"@ja ;
+    kg:englishEquivalent "aged population"@en .

@@ -1,0 +1,78 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9665.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9665#kanji> a kg:Kanji ;
+    rdfs:label "陥"@ja ;
+    kg:koreanForm "陷"@ko-Hani ;
+    skos:exactMatch wd:Q55814916 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9665#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9665#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "함"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/9665#w84270> a ontolex:Word ;
+    rdfs:label "함몰"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9665#f84270> ;
+    kg:japaneseForm "陥没"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9665#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CA1#kanji> ;
+    kg:japaneseReading "かんぼつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84270> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A5%E6%B2%A1> ;
+    kg:jmdictEntry "1216140" ;
+    kg:japaneseLexeme wd:L1548931 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9665#s84270-1>, <https://realcdh.github.io/kanjigo-lod/k/9665#s84270-2>, <https://realcdh.github.io/kanjigo-lod/k/9665#s84270-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9665#f84270> a ontolex:Form ;
+    ontolex:writtenRep "함몰"@ko, "陷沒"@ko-Hani ;
+    ontolex:phoneticRep "함ː몰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9665#s84270-1> a ontolex:LexicalSense ;
+    skos:definition "水中や地中に落ち込むこと。"@ja ;
+    kg:japaneseEquivalent "陥没"@ja, "落ち込み"@ja ;
+    kg:englishEquivalent "sinking; collapse; cave-in"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9665#s84270-2> a ontolex:LexicalSense ;
+    skos:definition "物事が壊れて滅びること。また、壊して滅ぼすこと。"@ja ;
+    kg:japaneseEquivalent "没落"@ja, "陥落"@ja ;
+    kg:englishEquivalent "destruction; ruin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9665#s84270-3> a ontolex:LexicalSense ;
+    skos:definition "ある力により、表面が周囲より低く落ち込むこと。"@ja ;
+    kg:japaneseEquivalent "陥没"@ja, "落ち込み"@ja, "窪み"@ja, "凹み"@ja ;
+    kg:englishEquivalent "sinking; dent; depression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9665#w84265> a ontolex:Word ;
+    rdfs:label "함락"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9665#f84265> ;
+    kg:japaneseForm "陥落"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9665#kanji>, <https://realcdh.github.io/kanjigo-lod/k/843D#kanji> ;
+    kg:japaneseReading "かんらく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84265> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%A5%E8%90%BD> ;
+    kg:jmdictEntry "1216150" ;
+    kg:japaneseLexeme wd:L1548937 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9665#s84265-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9665#f84265> a ontolex:Form ;
+    ontolex:writtenRep "함락"@ko, "陷落"@ko-Hani ;
+    ontolex:phoneticRep "함ː낙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9665#s84265-1> a ontolex:LexicalSense ;
+    skos:definition "敵の城・軍事施設などを攻撃して落とすこと。"@ja ;
+    kg:japaneseEquivalent "陥落"@ja ;
+    kg:englishEquivalent "fall; capture; collapse"@en .

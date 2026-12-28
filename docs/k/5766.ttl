@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5766.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5766#kanji> a kg:Kanji ;
+    rdfs:label "坦"@ja ;
+    skos:exactMatch wd:Q109739844 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5766#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5766#r1> a kg:SoundPair ;
+    kg:onyomi "タン"@ja-Kana ;
+    kg:hangul "탄"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5766#w81477> a ontolex:Word ;
+    rdfs:label "탄탄대로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5766#f81477> ;
+    kg:japaneseForm "坦坦大路"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5766#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81477> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5766#s81477-1>, <https://realcdh.github.io/kanjigo-lod/k/5766#s81477-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5766#f81477> a ontolex:Form ;
+    ontolex:writtenRep "탄탄대로"@ko, "坦坦大路"@ko-Hani ;
+    ontolex:phoneticRep "탄ː탄대로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5766#s81477-1> a ontolex:LexicalSense ;
+    skos:definition "傾斜や険しい所がない、平らで広い大通り。"@ja ;
+    kg:japaneseEquivalent "坦坦たる道"@ja ;
+    kg:englishEquivalent "flat road; wide road"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5766#s81477-2> a ontolex:LexicalSense ;
+    skos:definition "難しさなどのない、順調な状来。"@ja ;
+    kg:japaneseEquivalent "とんとん拍子の道程"@ja, "バラ色の将来"@ja ;
+    kg:englishEquivalent "promising future"@en .

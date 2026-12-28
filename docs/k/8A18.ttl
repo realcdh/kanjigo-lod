@@ -1,0 +1,818 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A18.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A18#kanji> a kg:Kanji ;
+    rdfs:label "記"@ja ;
+    kg:koreanForm "紀"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q3595015 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120250000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A18#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 72 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38812> a ontolex:Word ;
+    rdfs:label "기억"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38812> ;
+    kg:japaneseForm "記憶"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61B6#kanji> ;
+    kg:japaneseReading "きおく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38812> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E6%86%B6> ;
+    kg:jmdictEntry "1223150" ;
+    ontolex:denotes wd:Q492 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565928> ;
+    kg:japaneseLexeme wd:L1339213 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38812> a ontolex:Form ;
+    ontolex:writtenRep "기억"@ko, "記憶"@ko-Hani ;
+    ontolex:phoneticRep "기억"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38812-1> a ontolex:LexicalSense ;
+    skos:definition "以前の姿、事実、知識、経験などを忘れなかったり、再び思い出すこと。"@ja ;
+    kg:japaneseEquivalent "記憶"@ja, "思い出"@ja, "覚え"@ja ;
+    kg:englishEquivalent "memory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w61280> a ontolex:Word ;
+    rdfs:label "기자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f61280> ;
+    kg:japaneseForm "記者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "きしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61280> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E8%80%85> ;
+    kg:jmdictEntry "1223250" ;
+    kg:japaneseLexeme wd:L1345281 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s61280-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f61280> a ontolex:Form ;
+    ontolex:writtenRep "기자"@ko, "記者"@ko-Hani ;
+    ontolex:phoneticRep "기자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s61280-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や雑誌、放送などに載せる記事を取材して書いたり編集したりする人。"@ja ;
+    kg:japaneseEquivalent "記者"@ja ;
+    kg:englishEquivalent "reporter; journalist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w17231> a ontolex:Word ;
+    rdfs:label "기사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f17231> ;
+    kg:japaneseForm "記事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "きじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17231> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E4%BA%8B> ;
+    kg:jmdictEntry "1223240" ;
+    kg:japaneseLexeme wd:L1344901 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s17231-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f17231> a ontolex:Form ;
+    ontolex:writtenRep "기사"@ko, "記事"@ko-Hani ;
+    ontolex:phoneticRep "기사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s17231-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や雑誌などである事実を知らせる文章。"@ja ;
+    kg:japaneseEquivalent "記事"@ja, "記事文"@ja ;
+    kg:englishEquivalent "article"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w32499> a ontolex:Word ;
+    rdfs:label "기록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f32499> ;
+    kg:japaneseForm "記録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "きろく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32499> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E9%8C%B2> ;
+    kg:jmdictEntry "1223440" ;
+    ontolex:denotes wd:Q13557414 ;
+    kg:japaneseLexeme wd:L1372232 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s32499-1>, <https://realcdh.github.io/kanjigo-lod/k/8A18#s32499-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f32499> a ontolex:Form ;
+    ontolex:writtenRep "기록"@ko, "記錄"@ko-Hani ;
+    ontolex:phoneticRep "기록"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s32499-1> a ontolex:LexicalSense ;
+    skos:definition "主に後日に残す目的で、ある事実や考えを書いたり映像にしたりして残すこと。また、そういう書き物や映像。"@ja ;
+    kg:japaneseEquivalent "記録"@ja ;
+    kg:englishEquivalent "record; documentation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s32499-2> a ontolex:LexicalSense ;
+    skos:definition "運動競技などで成績や結果などを等級や数値で示すこと。"@ja ;
+    kg:japaneseEquivalent "記録"@ja ;
+    kg:englishEquivalent "record"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38275> a ontolex:Word ;
+    rdfs:label "기사화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38275> ;
+    kg:japaneseForm "記事化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "きじか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38275> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38275-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38275> a ontolex:Form ;
+    ontolex:writtenRep "기사화"@ko, "記事化"@ko-Hani ;
+    ontolex:phoneticRep "기사화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38275-1> a ontolex:LexicalSense ;
+    skos:definition "ある事件や事実が新聞や放送、雑誌などの記事になること。また、そうすること。"@ja ;
+    kg:japaneseEquivalent "記事化"@ja ;
+    kg:englishEquivalent "writing an article about something"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38276> a ontolex:Word ;
+    rdfs:label "기사문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38276> ;
+    kg:japaneseForm "記事文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "きじぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38276> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E4%BA%8B%E6%96%87> ;
+    kg:jmdictEntry "1795340" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38276-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38276> a ontolex:Form ;
+    ontolex:writtenRep "기사문"@ko, "記事文"@ko-Hani ;
+    ontolex:phoneticRep "기사문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38276-1> a ontolex:LexicalSense ;
+    skos:definition "見て聞いた事実や情報を客観的に伝える文章。"@ja ;
+    kg:japaneseEquivalent "記事文"@ja, "記事"@ja ;
+    kg:englishEquivalent "descriptive writing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w32488> a ontolex:Word ;
+    rdfs:label "기념품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f32488> ;
+    kg:japaneseForm "記念品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "きねんひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32488> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%BF%B5%E5%93%81> ;
+    kg:jmdictEntry "1795360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s32488-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f32488> a ontolex:Form ;
+    ontolex:writtenRep "기념품"@ko, "紀念品"@ko-Hani ;
+    ontolex:phoneticRep "기념품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s32488-1> a ontolex:LexicalSense ;
+    skos:definition "記念に買ったり、あげる物。"@ja ;
+    kg:japaneseEquivalent "記念品"@ja, "お土産"@ja, "引出物"@ja ;
+    kg:englishEquivalent "souvenir"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w37828> a ontolex:Word ;
+    rdfs:label "기념식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f37828> ;
+    kg:japaneseForm "記念式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "きねんしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37828> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s37828-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f37828> a ontolex:Form ;
+    ontolex:writtenRep "기념식"@ko, "紀念式"@ko-Hani ;
+    ontolex:phoneticRep "기념식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37828-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄を記念するために行う儀式。"@ja ;
+    kg:japaneseEquivalent "記念式"@ja ;
+    kg:englishEquivalent "commemoration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w32487> a ontolex:Word ;
+    rdfs:label "기념일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f32487> ;
+    kg:japaneseForm "記念日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "きねんび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32487> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%BF%B5%E6%97%A5> ;
+    kg:jmdictEntry "1223380" ;
+    ontolex:denotes wd:Q1062856 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565819> ;
+    kg:japaneseLexeme wd:L1558026 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s32487-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f32487> a ontolex:Form ;
+    ontolex:writtenRep "기념일"@ko, "紀念日"@ko-Hani ;
+    ontolex:phoneticRep "기녀밀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s32487-1> a ontolex:LexicalSense ;
+    skos:definition "特別な出来事があって、毎年その出来事があったことを忘れずに思い出す日。"@ja ;
+    kg:japaneseEquivalent "記念日"@ja ;
+    kg:englishEquivalent "anniversary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w37824> a ontolex:Word ;
+    rdfs:label "기념물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f37824> ;
+    kg:japaneseForm "記念物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "きねんぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37824> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%BF%B5%E7%89%A9> ;
+    kg:jmdictEntry "1795350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s37824-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f37824> a ontolex:Form ;
+    ontolex:writtenRep "기념물"@ko, "紀念物"@ko-Hani ;
+    ontolex:phoneticRep "기념물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37824-1> a ontolex:LexicalSense ;
+    skos:definition "ある歴史的な出来事や人物などを記念するために作ったり保存する物。"@ja ;
+    kg:japaneseEquivalent "記念物"@ja ;
+    kg:englishEquivalent "monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w37825> a ontolex:Word ;
+    rdfs:label "기념비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f37825> ;
+    kg:japaneseForm "記念碑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7891#kanji> ;
+    kg:japaneseReading "きねんひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37825> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%BF%B5%E7%A2%91> ;
+    kg:jmdictEntry "1223390" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565820> ;
+    kg:japaneseLexeme wd:L1525748 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s37825-1>, <https://realcdh.github.io/kanjigo-lod/k/8A18#s37825-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f37825> a ontolex:Form ;
+    ontolex:writtenRep "기념비"@ko, "紀念碑"@ko-Hani ;
+    ontolex:phoneticRep "기념비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37825-1> a ontolex:LexicalSense ;
+    skos:definition "意義深い出来事や偉大な人物の業績を記念するために建てた碑。"@ja ;
+    kg:japaneseEquivalent "記念碑"@ja ;
+    kg:englishEquivalent "monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37825-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)人々が末永く忘れずに伝えるべき事実や人物、またはその業績。"@ja ;
+    kg:japaneseEquivalent "記念碑"@ja ;
+    kg:englishEquivalent "monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w37821> a ontolex:Word ;
+    rdfs:label "기념관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f37821> ;
+    kg:japaneseForm "記念館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "きねんかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37821> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%BF%B5%E9%A4%A8> ;
+    kg:jmdictEntry "1223350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s37821-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f37821> a ontolex:Form ;
+    ontolex:writtenRep "기념관"@ko, "紀念館"@ko-Hani ;
+    ontolex:phoneticRep "기념관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37821-1> a ontolex:LexicalSense ;
+    skos:definition "ある人物や歴史的な出来事を記念するために建てた建物。"@ja ;
+    kg:japaneseEquivalent "記念館"@ja, "博物館"@ja ;
+    kg:englishEquivalent "memorial hall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38802> a ontolex:Word ;
+    rdfs:label "기억력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38802> ;
+    kg:japaneseForm "記憶力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61B6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "きおくりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38802> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E6%86%B6%E5%8A%9B> ;
+    kg:jmdictEntry "1795410" ;
+    kg:japaneseLexeme wd:L1549006 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38802-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38802> a ontolex:Form ;
+    ontolex:writtenRep "기억력"@ko, "記憶力"@ko-Hani ;
+    ontolex:phoneticRep "기엉녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38802-1> a ontolex:LexicalSense ;
+    skos:definition "以前の姿、事実、知識、経験などを心や思いの中にしまっておいて思い出せる能力。"@ja ;
+    kg:japaneseEquivalent "記憶力"@ja, "物覚え"@ja ;
+    kg:englishEquivalent "memory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38064> a ontolex:Word ;
+    rdfs:label "기자단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38064> ;
+    kg:japaneseForm "記者団"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    kg:japaneseReading "きしゃだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38064> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E8%80%85%E5%9B%A3> ;
+    kg:jmdictEntry "1223270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38064-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38064> a ontolex:Form ;
+    ontolex:writtenRep "기자단"@ko, "記者團"@ko-Hani ;
+    ontolex:phoneticRep "기자단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38064-1> a ontolex:LexicalSense ;
+    skos:definition "政府機関などの取材を担当する記者からなる団体。"@ja ;
+    kg:japaneseEquivalent "記者団"@ja ;
+    kg:englishEquivalent "press corps"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w23790> a ontolex:Word ;
+    rdfs:label "기자실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f23790> ;
+    kg:japaneseForm "記者室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "きしゃしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23790> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E8%80%85%E5%AE%A4> ;
+    kg:jmdictEntry "2093370" ;
+    ontolex:denotes wd:Q10855741 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s23790-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f23790> a ontolex:Form ;
+    ontolex:writtenRep "기자실"@ko, "記者室"@ko-Hani ;
+    ontolex:phoneticRep "기자실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s23790-1> a ontolex:LexicalSense ;
+    skos:definition "政府機関などで、その所の取材をする記者のために設けておいた部屋。"@ja ;
+    kg:japaneseEquivalent "記者室"@ja ;
+    kg:englishEquivalent "pressroom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w37827> a ontolex:Word ;
+    rdfs:label "기념사진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f37827> ;
+    kg:japaneseForm "記念写真"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/771F#kanji> ;
+    kg:japaneseReading "きねんしゃしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37827> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%BF%B5%E5%86%99%E7%9C%9F> ;
+    kg:jmdictEntry "1919570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s37827-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f37827> a ontolex:Form ;
+    ontolex:writtenRep "기념사진"@ko, "紀念寫眞"@ko-Hani ;
+    ontolex:phoneticRep "기념사진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37827-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄に関する記憶を長く忘れずに保存するために撮る写真。"@ja ;
+    kg:japaneseEquivalent "記念写真"@ja, "記念撮影"@ja, "メモリアルフォト"@ja ;
+    kg:englishEquivalent "commemorative photograph"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w600855> a ontolex:Word ;
+    rdfs:label "기념행사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f600855> ;
+    kg:japaneseForm "記念行事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "きねんぎょうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600855> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s600855-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f600855> a ontolex:Form ;
+    ontolex:writtenRep "기념행사"@ko, "紀念行事"@ko-Hani ;
+    ontolex:phoneticRep "기념행사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s600855-1> a ontolex:LexicalSense ;
+    skos:definition "ある事を記念するための行事。"@ja ;
+    kg:japaneseEquivalent "記念行事"@ja ;
+    kg:englishEquivalent "commemorative event"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38814> a ontolex:MultiwordExpression ;
+    rdfs:label "기억 상실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38814> ;
+    kg:japaneseForm "記憶喪失"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61B6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/55AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5931#kanji> ;
+    kg:japaneseReading "きおくそうしつ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38814> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E6%86%B6%E5%96%AA%E5%A4%B1> ;
+    kg:jmdictEntry "1932830" ;
+    kg:japaneseLexeme wd:L1562028 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38814-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38814> a ontolex:Form ;
+    ontolex:writtenRep "기억 상실"@ko, "記憶喪失"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38814-1> a ontolex:LexicalSense ;
+    skos:definition "衝撃などによって、過去のある期間にあったことを思い出せないこと。また、その症状。"@ja ;
+    kg:japaneseEquivalent "記憶喪失"@ja ;
+    kg:englishEquivalent "amnesia"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38068> a ontolex:Word ;
+    rdfs:label "기입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38068> ;
+    kg:japaneseForm "記入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "きにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38068> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%85%A5> ;
+    kg:jmdictEntry "1223330" ;
+    kg:japaneseLexeme wd:L1347883 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38068> a ontolex:Form ;
+    ontolex:writtenRep "기입"@ko, "記入"@ko-Hani ;
+    ontolex:phoneticRep "기입"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38068-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実を決まった文書やノートなどに書くこと。"@ja ;
+    kg:japaneseEquivalent "記入"@ja, "書き込み"@ja ;
+    kg:englishEquivalent "filling in"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w32531> a ontolex:Word ;
+    rdfs:label "기호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f32531> ;
+    kg:japaneseForm "記号"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:japaneseReading "きごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32531> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E5%8F%B7> ;
+    kg:jmdictEntry "1223210" ;
+    ontolex:denotes wd:Q3695082 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00996764> ;
+    kg:japaneseLexeme wd:L1343836 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s32531-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f32531> a ontolex:Form ;
+    ontolex:writtenRep "기호"@ko, "記號"@ko-Hani ;
+    ontolex:phoneticRep "기호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s32531-1> a ontolex:LexicalSense ;
+    skos:definition "ある意味を表すために使う符号、文字、標識などの様々な表示。"@ja ;
+    kg:japaneseEquivalent "記号"@ja, "符号"@ja, "標識"@ja ;
+    kg:englishEquivalent "mark; sign"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38477> a ontolex:Word ;
+    rdfs:label "기표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38477> ;
+    kg:japaneseForm "記票"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38477> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38477-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38477> a ontolex:Form ;
+    ontolex:writtenRep "기표"@ko, "記票"@ko-Hani ;
+    ontolex:phoneticRep "기표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38477-1> a ontolex:LexicalSense ;
+    skos:definition "投票用紙に自分の意見を表示すること。"@ja ;
+    kg:japaneseEquivalent "投票記載"@ja ;
+    kg:englishEquivalent "balloting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w23798> a ontolex:Word ;
+    rdfs:label "기재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f23798> ;
+    kg:japaneseForm "記載"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F09#kanji> ;
+    kg:japaneseReading "きさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23798> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E8%BC%89> ;
+    kg:jmdictEntry "1223230" ;
+    kg:japaneseLexeme wd:L1344635 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s23798-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f23798> a ontolex:Form ;
+    ontolex:writtenRep "기재"@ko, "記載"@ko-Hani ;
+    ontolex:phoneticRep "기재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s23798-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実を文書などに書くこと。"@ja ;
+    kg:japaneseEquivalent "記載"@ja, "記述"@ja, "記録"@ja ;
+    kg:englishEquivalent "filling in"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38346> a ontolex:Word ;
+    rdfs:label "기술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38346> ;
+    kg:japaneseForm "記述"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FF0#kanji> ;
+    kg:japaneseReading "きじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38346> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E8%BF%B0> ;
+    kg:jmdictEntry "1223280" ;
+    kg:japaneseLexeme wd:L1345360 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38346-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38346> a ontolex:Form ;
+    ontolex:writtenRep "기술"@ko, "記述"@ko-Hani ;
+    ontolex:phoneticRep "기술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38346-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実をあるがままに書くこと。また、その記録。"@ja ;
+    kg:japaneseEquivalent "記述"@ja, "論述"@ja, "描写"@ja ;
+    kg:englishEquivalent "depiction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w37835> a ontolex:Word ;
+    rdfs:label "기념회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f37835> ;
+    kg:japaneseForm "記念会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "きねんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37835> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s37835-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f37835> a ontolex:Form ;
+    ontolex:writtenRep "기념회"@ko, "紀念會"@ko-Hani ;
+    ontolex:phoneticRep "기념회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37835-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄を記念するために開催する会合。"@ja ;
+    kg:japaneseEquivalent "記念会"@ja ;
+    kg:englishEquivalent "commemorative meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w37833> a ontolex:Word ;
+    rdfs:label "기념호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f37833> ;
+    kg:japaneseForm "記念号"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:japaneseReading "きねんごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37833> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s37833-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f37833> a ontolex:Form ;
+    ontolex:writtenRep "기념호"@ko, "紀念號"@ko-Hani ;
+    ontolex:phoneticRep "기념호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s37833-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や雑誌がある事柄を記念するために発行する特集号。"@ja ;
+    kg:japaneseEquivalent "記念号"@ja ;
+    kg:englishEquivalent "commemorative issue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w26189> a ontolex:Word ;
+    rdfs:label "기표소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f26189> ;
+    kg:japaneseForm "記票所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26189> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s26189-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f26189> a ontolex:Form ;
+    ontolex:writtenRep "기표소"@ko, "記票所"@ko-Hani ;
+    ontolex:phoneticRep "기표소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s26189-1> a ontolex:LexicalSense ;
+    skos:definition "投票をするとき、他の人が見ないように、自分の意思を表示して出せるように間仕切りしてある所。"@ja ;
+    kg:japaneseEquivalent "投票記載所"@ja ;
+    kg:englishEquivalent "polling booth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38130> a ontolex:Word ;
+    rdfs:label "기록문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38130> ;
+    kg:japaneseForm "記録文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "きろくぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38130> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38130-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38130> a ontolex:Form ;
+    ontolex:writtenRep "기록문"@ko, "記錄文"@ko-Hani ;
+    ontolex:phoneticRep "기롱문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38130-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実を記録した文章。"@ja ;
+    kg:japaneseEquivalent "記録文"@ja ;
+    kg:englishEquivalent "record"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w600710> a ontolex:Word ;
+    rdfs:label "기록물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f600710> ;
+    kg:japaneseForm "記録物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "きろくぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600710> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s600710-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f600710> a ontolex:Form ;
+    ontolex:writtenRep "기록물"@ko, "記錄物"@ko-Hani ;
+    ontolex:phoneticRep "기롱물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s600710-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実を記録した文、写真、絵など。"@ja ;
+    kg:japaneseEquivalent "記録物"@ja ;
+    kg:englishEquivalent "records"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38133> a ontolex:Word ;
+    rdfs:label "기록적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38133> ;
+    kg:japaneseForm "記録的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きろくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38133> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E9%8C%B2%E7%9A%84> ;
+    kg:jmdictEntry "1795450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38133-1>, <https://realcdh.github.io/kanjigo-lod/k/8A18#s38133-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38133> a ontolex:Form ;
+    ontolex:writtenRep "기록적"@ko, "記錄的"@ko-Hani ;
+    ontolex:phoneticRep "기록쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38133-1> a ontolex:LexicalSense ;
+    skos:definition "記録に残っていたり、または残るに値すること。"@ja ;
+    kg:japaneseEquivalent "記録的"@ja ;
+    kg:englishEquivalent "record-breaking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38133-2> a ontolex:LexicalSense ;
+    skos:definition "記録にかかわること。"@ja ;
+    kg:japaneseEquivalent "記録的"@ja ;
+    kg:englishEquivalent "record-related"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38134> a ontolex:Word ;
+    rdfs:label "기록적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38134> ;
+    kg:japaneseForm "記録的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きろくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38134> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E9%8C%B2%E7%9A%84> ;
+    kg:jmdictEntry "1795450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38134-1>, <https://realcdh.github.io/kanjigo-lod/k/8A18#s38134-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38134> a ontolex:Form ;
+    ontolex:writtenRep "기록적"@ko, "記錄的"@ko-Hani ;
+    ontolex:phoneticRep "기록쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38134-1> a ontolex:LexicalSense ;
+    skos:definition "記録に残っていたり、残るに値するさま。"@ja ;
+    kg:japaneseEquivalent "記録的"@ja ;
+    kg:englishEquivalent "record-breaking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38134-2> a ontolex:LexicalSense ;
+    skos:definition "記録にかかわるさま。"@ja ;
+    kg:japaneseEquivalent "記録的"@ja ;
+    kg:englishEquivalent "record-related"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38131> a ontolex:Word ;
+    rdfs:label "기록부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38131> ;
+    kg:japaneseForm "記録簿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C3F#kanji> ;
+    kg:japaneseReading "きろくぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38131> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38131-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38131> a ontolex:Form ;
+    ontolex:writtenRep "기록부"@ko, "記錄簿"@ko-Hani ;
+    ontolex:phoneticRep "기록뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38131-1> a ontolex:LexicalSense ;
+    skos:definition "ある内容を記録しておく本や書類。"@ja ;
+    kg:japaneseEquivalent "記録簿"@ja ;
+    kg:englishEquivalent "record book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38815> a ontolex:MultiwordExpression ;
+    rdfs:label "기억 장치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38815> ;
+    kg:japaneseForm "記憶装置"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61B6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6E#kanji> ;
+    kg:japaneseReading "きおくそうち"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38815> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E6%86%B6%E8%A3%85%E7%BD%AE> ;
+    kg:jmdictEntry "1223160" ;
+    ontolex:denotes wd:Q66221 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38815-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38815> a ontolex:Form ;
+    ontolex:writtenRep "기억 장치"@ko, "記憶裝置"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38815-1> a ontolex:LexicalSense ;
+    skos:definition "コンピュータをはじめとしたデジタル機器で、数値や命令などを記憶する装置。"@ja ;
+    kg:japaneseEquivalent "記憶装置"@ja ;
+    kg:englishEquivalent "memory; storage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38065> a ontolex:MultiwordExpression ;
+    rdfs:label "기자 회견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38065> ;
+    kg:japaneseForm "記者会見"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/898B#kanji> ;
+    kg:japaneseReading "きしゃかいけん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38065> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E8%80%85%E4%BC%9A%E8%A6%8B> ;
+    kg:jmdictEntry "1223260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38065-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38065> a ontolex:Form ;
+    ontolex:writtenRep "기자 회견"@ko, "記者會見"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38065-1> a ontolex:LexicalSense ;
+    skos:definition "記者たちを集めておいて、ある事件について公式の発表や解明を行うこと。"@ja ;
+    kg:japaneseEquivalent "記者会見"@ja ;
+    kg:englishEquivalent "press conference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w601531> a ontolex:MultiwordExpression ;
+    rdfs:label "기록 문학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f601531> ;
+    kg:japaneseForm "記録文学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "きろくぶんがく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601531> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E9%8C%B2%E6%96%87%E5%AD%A6> ;
+    kg:jmdictEntry "1795440" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565975> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s601531-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f601531> a ontolex:Form ;
+    ontolex:writtenRep "기록 문학"@ko, "記錄文學"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s601531-1> a ontolex:LexicalSense ;
+    skos:definition "文字で記録されて伝わる文学。"@ja ;
+    kg:japaneseEquivalent "記録文学"@ja ;
+    kg:englishEquivalent "recorded literature"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w38132> a ontolex:MultiwordExpression ;
+    rdfs:label "기록 영화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f38132> ;
+    kg:japaneseForm "記録映画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "きろくえいが"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38132> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E9%8C%B2%E6%98%A0%E7%94%BB> ;
+    kg:jmdictEntry "1223450" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565976> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s38132-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f38132> a ontolex:Form ;
+    ontolex:writtenRep "기록 영화"@ko, "記錄映畫"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s38132-1> a ontolex:LexicalSense ;
+    skos:definition "実在した事件や状況、自然現象などを記録した映画。"@ja ;
+    kg:japaneseEquivalent "記録映画"@ja, "ドキュメンタリーえいが"@ja ;
+    kg:englishEquivalent "documentary film"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#w89874> a ontolex:MultiwordExpression ;
+    rdfs:label "기억 상실증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A18#f89874> ;
+    kg:japaneseForm "記憶喪失症"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61B6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/55AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5931#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    kg:japaneseReading "きおくそうしつしょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89874> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%98%E6%86%B6%E5%96%AA%E5%A4%B1%E7%97%87> ;
+    kg:jmdictEntry "2749500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A18#s89874-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#f89874> a ontolex:Form ;
+    ontolex:writtenRep "기억 상실증"@ko, "記憶喪失症"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A18#s89874-1> a ontolex:LexicalSense ;
+    skos:definition "衝撃などによって、過去のある期間にあったことを思い出せない症状。"@ja ;
+    kg:japaneseEquivalent "記憶喪失症"@ja ;
+    kg:englishEquivalent "amnesia"@en .

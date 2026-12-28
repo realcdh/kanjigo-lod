@@ -1,0 +1,1114 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98DF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> a kg:Kanji ;
+    rdfs:label "食"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553159 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120830000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/98DF#r1>, <https://realcdh.github.io/kanjigo-lod/k/98DF#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#r1> a kg:SoundPair ;
+    kg:onyomi "ショク"@ja-Kana ;
+    kg:hangul "식"@ko ;
+    kg:wordCount 104 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#r2> a kg:SoundPair ;
+    kg:onyomi "ジキ"@ja-Kana ;
+    kg:hangul "식"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w29596> a ontolex:Word ;
+    rdfs:label "식사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f29596> ;
+    kg:japaneseForm "食事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "しょくじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29596> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E4%BA%8B> ;
+    kg:jmdictEntry "1358490" ;
+    ontolex:denotes wd:Q6460735 ;
+    kg:japaneseLexeme wd:L624425 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s29596-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f29596> a ontolex:Form ;
+    ontolex:writtenRep "식사"@ko, "食事"@ko-Hani ;
+    ontolex:phoneticRep "식싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s29596-1> a ontolex:LexicalSense ;
+    skos:definition "朝、昼、夜のように毎日一定の時間に飲食を食べること。また、その食べ物。"@ja ;
+    kg:japaneseEquivalent "食事"@ja ;
+    kg:englishEquivalent "meal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w26869> a ontolex:Word ;
+    rdfs:label "식탁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f26869> ;
+    kg:japaneseForm "食卓"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5353#kanji> ;
+    kg:japaneseReading "しょくたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26869> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%8D%93> ;
+    kg:jmdictEntry "1358530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s26869-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f26869> a ontolex:Form ;
+    ontolex:writtenRep "식탁"@ko, "食卓"@ko-Hani ;
+    ontolex:phoneticRep "식탁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s26869-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物を並べておいて、座って食べるときに使うテーブル。"@ja ;
+    kg:japaneseEquivalent "食卓"@ja ;
+    kg:englishEquivalent "dining table"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w71101> a ontolex:Word ;
+    rdfs:label "식구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f71101> ;
+    kg:japaneseForm "食口"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71101> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s71101-1>, <https://realcdh.github.io/kanjigo-lod/k/98DF#s71101-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f71101> a ontolex:Form ;
+    ontolex:writtenRep "식구"@ko, "食口"@ko-Hani ;
+    ontolex:phoneticRep "식꾸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s71101-1> a ontolex:LexicalSense ;
+    skos:definition "同じ家に一緒に住んでいる人。"@ja ;
+    kg:japaneseEquivalent "家族"@ja ;
+    kg:englishEquivalent "family member"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s71101-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある組織に属して一緒に働く人。"@ja ;
+    kg:japaneseEquivalent "家族"@ja ;
+    kg:englishEquivalent "family"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w66277> a ontolex:Word ;
+    rdfs:label "식품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f66277> ;
+    kg:japaneseForm "食品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "しょくひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66277> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%93%81> ;
+    kg:jmdictEntry "1358600" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572183> ;
+    kg:japaneseLexeme wd:L1553799 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s66277-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f66277> a ontolex:Form ;
+    ontolex:writtenRep "식품"@ko, "食品"@ko-Hani ;
+    ontolex:phoneticRep "식품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s66277-1> a ontolex:LexicalSense ;
+    skos:definition "人が食べる飲食物。"@ja ;
+    kg:japaneseEquivalent "食品"@ja ;
+    kg:englishEquivalent "food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w36693> a ontolex:Word ;
+    rdfs:label "식당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f36693> ;
+    kg:japaneseForm "食堂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5802#kanji> ;
+    kg:japaneseReading "しょくどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36693> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%A0%82> ;
+    kg:jmdictEntry "1358550" ;
+    ontolex:denotes wd:Q661199 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572159> ;
+    kg:japaneseLexeme wd:L626072 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s36693-1>, <https://realcdh.github.io/kanjigo-lod/k/98DF#s36693-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f36693> a ontolex:Form ;
+    ontolex:writtenRep "식당"@ko, "食堂"@ko-Hani ;
+    ontolex:phoneticRep "식땅"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s36693-1> a ontolex:LexicalSense ;
+    skos:definition "建物の中で食事をするように設備された部屋。"@ja ;
+    kg:japaneseEquivalent "食堂"@ja, "ダイニングルーム"@ja ;
+    kg:englishEquivalent "cafeteria; restaurant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s36693-2> a ontolex:LexicalSense ;
+    skos:definition "料理を作って客に売る店。"@ja ;
+    kg:japaneseEquivalent "食堂"@ja, "レストラン"@ja ;
+    kg:englishEquivalent "restaurant; eating place"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w65326> a ontolex:Word ;
+    rdfs:label "식초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f65326> ;
+    kg:japaneseForm "食醋"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/918B#kanji> ;
+    kg:japaneseReading "しょくず"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E9%86%8B> ;
+    kg:jmdictEntry "2703370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s65326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f65326> a ontolex:Form ;
+    ontolex:writtenRep "식초"@ko, "食醋"@ko-Hani ;
+    ontolex:phoneticRep "식초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s65326-1> a ontolex:LexicalSense ;
+    skos:definition "原料を発酵させて作る酸っぱい味の液体調味料。"@ja ;
+    kg:japaneseEquivalent "酢"@ja ;
+    kg:englishEquivalent "vinegar"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90754> a ontolex:Word ;
+    rdfs:label "식중독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90754> ;
+    kg:japaneseForm "食中毒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BD2#kanji> ;
+    kg:japaneseReading "しょくちゅうどく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90754> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E4%B8%AD%E6%AF%92> ;
+    kg:jmdictEntry "1609950" ;
+    ontolex:denotes wd:Q272002 ;
+    kg:japaneseLexeme wd:L1833986 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90754-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90754> a ontolex:Form ;
+    ontolex:writtenRep "식중독"@ko, "食中毒"@ko-Hani ;
+    ontolex:phoneticRep "식쭝독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90754-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物に入った毒性物質を食べてかかる病気。"@ja ;
+    kg:japaneseEquivalent "食中毒"@ja ;
+    kg:englishEquivalent "food poisoning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90718> a ontolex:Word ;
+    rdfs:label "식대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90718> ;
+    kg:japaneseForm "食代"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90718> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90718-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90718> a ontolex:Form ;
+    ontolex:writtenRep "식대"@ko, "食代"@ko-Hani ;
+    ontolex:phoneticRep "식때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90718-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物の値段。"@ja ;
+    kg:japaneseEquivalent "食事代"@ja ;
+    kg:englishEquivalent "food expenses"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w601729> a ontolex:Word ;
+    rdfs:label "식권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f601729> ;
+    kg:japaneseForm "食券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "しょっけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601729> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%88%B8> ;
+    kg:jmdictEntry "1358440" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s601729-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f601729> a ontolex:Form ;
+    ontolex:writtenRep "식권"@ko, "食券"@ko-Hani ;
+    ontolex:phoneticRep "식꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s601729-1> a ontolex:LexicalSense ;
+    skos:definition "食堂や飲食店などで出せば、料理と変えられる券。"@ja ;
+    kg:japaneseEquivalent "食券"@ja ;
+    kg:englishEquivalent "meal ticket"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90753> a ontolex:Word ;
+    rdfs:label "식전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90753> ;
+    kg:japaneseForm "食前"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    kg:japaneseReading "しょくぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90753> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%89%8D> ;
+    kg:jmdictEntry "1358520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90753-1>, <https://realcdh.github.io/kanjigo-lod/k/98DF#s90753-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90753> a ontolex:Form ;
+    ontolex:writtenRep "식전"@ko, "食前"@ko-Hani ;
+    ontolex:phoneticRep "식쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90753-1> a ontolex:LexicalSense ;
+    skos:definition "食事する前。"@ja ;
+    kg:japaneseEquivalent "食前"@ja ;
+    kg:englishEquivalent "being before meals"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90753-2> a ontolex:LexicalSense ;
+    skos:definition "朝食も食べる前の早朝。"@ja ;
+    kg:japaneseEquivalent "食前"@ja ;
+    kg:englishEquivalent "being before breakfast"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w13986> a ontolex:Word ;
+    rdfs:label "식기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f13986> ;
+    kg:japaneseForm "食器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "しょっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13986> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%99%A8> ;
+    kg:jmdictEntry "1358430" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572104> ;
+    kg:japaneseLexeme wd:L1557836 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s13986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f13986> a ontolex:Form ;
+    ontolex:writtenRep "식기"@ko, "食器"@ko-Hani ;
+    ontolex:phoneticRep "식끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s13986-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物を入れる器。"@ja ;
+    kg:japaneseEquivalent "食器"@ja ;
+    kg:englishEquivalent "dishes; tableware"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w66121> a ontolex:Word ;
+    rdfs:label "식후"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f66121> ;
+    kg:japaneseForm "食後"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8C#kanji> ;
+    kg:japaneseReading "しょくご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66121> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%BE%8C> ;
+    kg:jmdictEntry "1358450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s66121-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f66121> a ontolex:Form ;
+    ontolex:writtenRep "식후"@ko, "食後"@ko-Hani ;
+    ontolex:phoneticRep "시쿠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s66121-1> a ontolex:LexicalSense ;
+    skos:definition "食事の後。"@ja ;
+    kg:japaneseEquivalent "食後"@ja ;
+    kg:englishEquivalent "after a meal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90759> a ontolex:Word ;
+    rdfs:label "식판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90759> ;
+    kg:japaneseForm "食板"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90759> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90759-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90759> a ontolex:Form ;
+    ontolex:writtenRep "식판"@ko, "食板"@ko-Hani ;
+    ontolex:phoneticRep "식판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90759-1> a ontolex:LexicalSense ;
+    skos:definition "ご飯、汁、三つか四つのおかずを入れられるように仕切りを作ったお盆。"@ja ;
+    kg:japaneseEquivalent "食品トレー"@ja ;
+    kg:englishEquivalent "food tray"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w13990> a ontolex:Word ;
+    rdfs:label "식욕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f13990> ;
+    kg:japaneseForm "食欲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji> ;
+    kg:japaneseReading "しょくよく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13990> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E6%AC%B2> ;
+    kg:jmdictEntry "1358660" ;
+    ontolex:denotes wd:Q28578 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00842713> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s13990-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f13990> a ontolex:Form ;
+    ontolex:writtenRep "식욕"@ko, "食慾"@ko-Hani ;
+    ontolex:phoneticRep "시굑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s13990-1> a ontolex:LexicalSense ;
+    skos:definition "飲食を食べたがる欲望。"@ja ;
+    kg:japaneseEquivalent "食欲"@ja ;
+    kg:englishEquivalent "appetite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w13987> a ontolex:Word ;
+    rdfs:label "식량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f13987> ;
+    kg:japaneseForm "食糧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CE7#kanji> ;
+    kg:japaneseReading "しょくりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13987> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E7%B3%A7> ;
+    kg:jmdictEntry "1358690" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572217> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s13987-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f13987> a ontolex:Form ;
+    ontolex:writtenRep "식량"@ko, "食糧"@ko-Hani ;
+    ontolex:phoneticRep "싱냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s13987-1> a ontolex:LexicalSense ;
+    skos:definition "人が生きていく上で必要な食べ物。"@ja ;
+    kg:japaneseEquivalent "食糧"@ja ;
+    kg:englishEquivalent "food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90731> a ontolex:Word ;
+    rdfs:label "식비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90731> ;
+    kg:japaneseForm "食費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "しょくひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90731> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E8%B2%BB> ;
+    kg:jmdictEntry "1358590" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572182> ;
+    kg:japaneseLexeme wd:L1529809 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90731-1>, <https://realcdh.github.io/kanjigo-lod/k/98DF#s90731-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90731> a ontolex:Form ;
+    ontolex:writtenRep "식비"@ko, "食費"@ko-Hani ;
+    ontolex:phoneticRep "식삐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90731-1> a ontolex:LexicalSense ;
+    skos:definition "食事にかかる費用。"@ja ;
+    kg:japaneseEquivalent "食費"@ja ;
+    kg:englishEquivalent "food expenses"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90731-2> a ontolex:LexicalSense ;
+    skos:definition "食事をした後支払う費用。"@ja ;
+    kg:japaneseEquivalent "食費"@ja, "食事代"@ja ;
+    kg:englishEquivalent "payment for food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w601625> a ontolex:Word ;
+    rdfs:label "식사비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f601625> ;
+    kg:japaneseForm "食事費"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601625> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s601625-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f601625> a ontolex:Form ;
+    ontolex:writtenRep "식사비"@ko, "食事費"@ko-Hani ;
+    ontolex:phoneticRep "식싸비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s601625-1> a ontolex:LexicalSense ;
+    skos:definition "食事にかかる費用。"@ja ;
+    kg:japaneseEquivalent "食事代"@ja, "食費"@ja ;
+    kg:englishEquivalent "cost of a meal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w93380> a ontolex:Word ;
+    rdfs:label "식사량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f93380> ;
+    kg:japaneseForm "食事量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "しょくじりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93380> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s93380-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f93380> a ontolex:Form ;
+    ontolex:writtenRep "식사량"@ko, "食事量"@ko-Hani ;
+    ontolex:phoneticRep "식싸량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s93380-1> a ontolex:LexicalSense ;
+    skos:definition "食物を食べる量。"@ja ;
+    kg:japaneseEquivalent "食事量"@ja ;
+    kg:englishEquivalent "portion of food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90757> a ontolex:Word ;
+    rdfs:label "식탁보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90757> ;
+    kg:japaneseForm "食卓褓"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5353#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8913#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90757> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90757-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90757> a ontolex:Form ;
+    ontolex:writtenRep "식탁보"@ko, "食卓褓"@ko-Hani ;
+    ontolex:phoneticRep "식탁뽀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90757-1> a ontolex:LexicalSense ;
+    skos:definition "食卓に敷く風呂敷。"@ja ;
+    kg:japaneseEquivalent "テーブルクロス"@ja ;
+    kg:englishEquivalent "tablecloth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w13991> a ontolex:Word ;
+    rdfs:label "식품점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f13991> ;
+    kg:japaneseForm "食品店"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E97#kanji> ;
+    kg:japaneseReading "しょくひんてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13991> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%93%81%E5%BA%97> ;
+    kg:jmdictEntry "1839620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s13991-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f13991> a ontolex:Form ;
+    ontolex:writtenRep "식품점"@ko, "食品店"@ko-Hani ;
+    ontolex:phoneticRep "식품점"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s13991-1> a ontolex:LexicalSense ;
+    skos:definition "数種の食材を売る店。"@ja ;
+    kg:japaneseEquivalent "食品店"@ja ;
+    kg:englishEquivalent "grocery store"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90717> a ontolex:Word ;
+    rdfs:label "식당가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90717> ;
+    kg:japaneseForm "食堂街"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5802#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji> ;
+    kg:japaneseReading "しょくどうがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90717> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90717-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90717> a ontolex:Form ;
+    ontolex:writtenRep "식당가"@ko, "食堂街"@ko-Hani ;
+    ontolex:phoneticRep "식땅가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90717-1> a ontolex:LexicalSense ;
+    skos:definition "食堂がたくさん集まっている街。"@ja ;
+    kg:japaneseEquivalent "食堂街"@ja ;
+    kg:englishEquivalent "food street"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w13988> a ontolex:Word ;
+    rdfs:label "식료품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f13988> ;
+    kg:japaneseForm "食料品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "しょくりょうひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13988> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E6%96%99%E5%93%81> ;
+    kg:jmdictEntry "1358680" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572218> ;
+    kg:japaneseLexeme wd:L1555261 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s13988-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f13988> a ontolex:Form ;
+    ontolex:writtenRep "식료품"@ko, "食料品"@ko-Hani ;
+    ontolex:phoneticRep "싱뇨품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s13988-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物の材料になるもの。"@ja ;
+    kg:japaneseEquivalent "食料品"@ja ;
+    kg:englishEquivalent "food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w601732> a ontolex:Word ;
+    rdfs:label "식재료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f601732> ;
+    kg:japaneseForm "食材料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "しょくざいりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601732> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s601732-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f601732> a ontolex:Form ;
+    ontolex:writtenRep "식재료"@ko, "食材料"@ko-Hani ;
+    ontolex:phoneticRep "식째료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s601732-1> a ontolex:LexicalSense ;
+    skos:definition "料理を作るのに使う材料。"@ja ;
+    kg:japaneseEquivalent "食材"@ja, "食材料"@ja ;
+    kg:englishEquivalent "ingredients"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w65324> a ontolex:Word ;
+    rdfs:label "식용유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f65324> ;
+    kg:japaneseForm "食用油"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CB9#kanji> ;
+    kg:japaneseReading "しょくようあぶら"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65324> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E7%94%A8%E6%B2%B9> ;
+    kg:jmdictEntry "1839460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s65324-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f65324> a ontolex:Form ;
+    ontolex:writtenRep "식용유"@ko, "食用油"@ko-Hani ;
+    ontolex:phoneticRep "시굥뉴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s65324-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物を作るのに使う油。"@ja ;
+    kg:japaneseEquivalent "食用油"@ja, "サラダ油"@ja ;
+    kg:englishEquivalent "cooking oil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90715> a ontolex:Word ;
+    rdfs:label "식기세척기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90715> ;
+    kg:japaneseForm "食器洗滌機"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6ECC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90715> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90715-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90715> a ontolex:Form ;
+    ontolex:writtenRep "식기세척기"@ko, "食器洗滌機"@ko-Hani ;
+    ontolex:phoneticRep "식끼세척끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90715-1> a ontolex:LexicalSense ;
+    skos:definition "器やコップなどを洗う機械。"@ja ;
+    kg:japaneseEquivalent "食器洗い機"@ja ;
+    kg:englishEquivalent "dishwasher"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90716> a ontolex:Word ;
+    rdfs:label "식단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90716> ;
+    kg:japaneseForm "食単"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5358#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90716> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90716-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90716> a ontolex:Form ;
+    ontolex:writtenRep "식단"@ko, "食單"@ko-Hani ;
+    ontolex:phoneticRep "식딴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90716-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物の種類や手順を組んでおいた計画表。"@ja ;
+    kg:japaneseEquivalent "献立"@ja ;
+    kg:englishEquivalent "diet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90740> a ontolex:Word ;
+    rdfs:label "식염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90740> ;
+    kg:japaneseForm "食塩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5869#kanji> ;
+    kg:japaneseReading "しょくえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%A1%A9> ;
+    kg:jmdictEntry "1358410" ;
+    kg:japaneseLexeme wd:L1327826 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90740-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90740> a ontolex:Form ;
+    ontolex:writtenRep "식염"@ko, "食鹽"@ko-Hani ;
+    ontolex:phoneticRep "시겸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90740-1> a ontolex:LexicalSense ;
+    skos:definition "食べる塩。"@ja ;
+    kg:japaneseEquivalent "食塩"@ja ;
+    kg:englishEquivalent "table salt"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90733> a ontolex:Word ;
+    rdfs:label "식성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90733> ;
+    kg:japaneseForm "食性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "しょくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90733> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E6%80%A7> ;
+    kg:jmdictEntry "2104660" ;
+    ontolex:denotes wd:Q14819856 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90733-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90733> a ontolex:Form ;
+    ontolex:writtenRep "식성"@ko, "食性"@ko-Hani ;
+    ontolex:phoneticRep "식썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90733-1> a ontolex:LexicalSense ;
+    skos:definition "特定の食べ物を好んだり嫌がったりする気性。"@ja ;
+    kg:japaneseEquivalent "食性"@ja ;
+    kg:englishEquivalent "taste; preference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w601728> a ontolex:Word ;
+    rdfs:label "식감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f601728> ;
+    kg:japaneseForm "食感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "しょっかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601728> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E6%84%9F> ;
+    kg:jmdictEntry "1928680" ;
+    kg:japaneseLexeme wd:L1833996 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s601728-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f601728> a ontolex:Form ;
+    ontolex:writtenRep "식감"@ko, "食感"@ko-Hani ;
+    ontolex:phoneticRep "식깜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s601728-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物を食べたり噛んだりする時、口の中で感じられる感じ。"@ja ;
+    kg:japaneseEquivalent "食感"@ja ;
+    kg:englishEquivalent "texture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90723> a ontolex:Word ;
+    rdfs:label "식모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90723> ;
+    kg:japaneseForm "食母"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90723> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90723-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90723> a ontolex:Form ;
+    ontolex:writtenRep "식모"@ko, "食母"@ko-Hani ;
+    ontolex:phoneticRep "싱모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90723-1> a ontolex:LexicalSense ;
+    skos:definition "人の家に雇用され主に家事をする女。"@ja ;
+    kg:japaneseEquivalent "お手伝いさん"@ja ;
+    kg:englishEquivalent "housemaid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90735> a ontolex:Word ;
+    rdfs:label "식수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90735> ;
+    kg:japaneseForm "食水"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90735> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90735-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90735> a ontolex:Form ;
+    ontolex:writtenRep "식수"@ko, "食水"@ko-Hani ;
+    ontolex:phoneticRep "식쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90735-1> a ontolex:LexicalSense ;
+    skos:definition "飲む水。また、飲める水。"@ja ;
+    kg:japaneseEquivalent "飲み水"@ja ;
+    kg:englishEquivalent "drinking water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90734> a ontolex:Word ;
+    rdfs:label "식솔"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90734> ;
+    kg:japaneseForm "食率"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90734> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90734-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90734> a ontolex:Form ;
+    ontolex:writtenRep "식솔"@ko, "食率"@ko-Hani ;
+    ontolex:phoneticRep "식쏠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90734-1> a ontolex:LexicalSense ;
+    skos:definition "一家についている人々。"@ja ;
+    kg:japaneseEquivalent "家族"@ja ;
+    kg:englishEquivalent "mouths to feed; family"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90743> a ontolex:Word ;
+    rdfs:label "식용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90743> ;
+    kg:japaneseForm "食用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "しょくよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90743> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E7%94%A8> ;
+    kg:jmdictEntry "1358650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90743-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90743> a ontolex:Form ;
+    ontolex:writtenRep "식용"@ko, "食用"@ko-Hani ;
+    ontolex:phoneticRep "시굥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90743-1> a ontolex:LexicalSense ;
+    skos:definition "食べるものに用いること。また、そのもの。"@ja ;
+    kg:japaneseEquivalent "食用"@ja ;
+    kg:englishEquivalent "being edible"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90755> a ontolex:Word ;
+    rdfs:label "식충"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90755> ;
+    kg:japaneseForm "食虫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/866B#kanji> ;
+    kg:japaneseReading "しょくちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90755> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E8%99%AB> ;
+    kg:jmdictEntry "1839500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90755-1>, <https://realcdh.github.io/kanjigo-lod/k/98DF#s90755-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90755> a ontolex:Form ;
+    ontolex:writtenRep "식충"@ko, "食蟲"@ko-Hani ;
+    ontolex:phoneticRep "식충"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90755-1> a ontolex:LexicalSense ;
+    skos:definition "昆虫を捕らえて食うこと。"@ja ;
+    kg:japaneseEquivalent "食虫"@ja ;
+    kg:englishEquivalent "eating insects"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90755-2> a ontolex:LexicalSense ;
+    skos:definition "定職もなく遊び暮らす者を非難していう語。"@ja ;
+    kg:japaneseEquivalent "穀潰し"@ja, "五穀潰し"@ja ;
+    kg:englishEquivalent "glutton; pig; good-for-nothing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90758> a ontolex:Word ;
+    rdfs:label "식탐"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90758> ;
+    kg:japaneseForm "食貪"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CAA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90758> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90758-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90758> a ontolex:Form ;
+    ontolex:writtenRep "식탐"@ko, "食貪"@ko-Hani ;
+    ontolex:phoneticRep "식탐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90758-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物に対する欲深さ。"@ja ;
+    kg:japaneseEquivalent "食い意地"@ja ;
+    kg:englishEquivalent "gluttony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90719> a ontolex:Word ;
+    rdfs:label "식도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90719> ;
+    kg:japaneseForm "食道"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji> ;
+    kg:japaneseReading "しょくどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90719> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E9%81%93> ;
+    kg:jmdictEntry "1358570" ;
+    ontolex:denotes wd:Q173710 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572160> ;
+    kg:japaneseLexeme wd:L1834010 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90719-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90719> a ontolex:Form ;
+    ontolex:writtenRep "식도"@ko, "食道"@ko-Hani ;
+    ontolex:phoneticRep "식또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90719-1> a ontolex:LexicalSense ;
+    skos:definition "喉に飲み込んだ食べ物を胃まで送る消化器官。"@ja ;
+    kg:japaneseEquivalent "食道"@ja ;
+    kg:englishEquivalent "gullet; esophagus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90745> a ontolex:Word ;
+    rdfs:label "식음"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90745> ;
+    kg:japaneseForm "食飲"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98F2#kanji> ;
+    kg:reorderedForm "飲食"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90745> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90745-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90745> a ontolex:Form ;
+    ontolex:writtenRep "식음"@ko, "食飮"@ko-Hani ;
+    ontolex:phoneticRep "시금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90745-1> a ontolex:LexicalSense ;
+    skos:definition "飲み食い。また、そのこと。"@ja ;
+    kg:japaneseEquivalent "飲食"@ja ;
+    kg:englishEquivalent "eating and drinking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90749> a ontolex:Word ;
+    rdfs:label "식인종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90749> ;
+    kg:japaneseForm "食人種"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    kg:japaneseReading "しょくじんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90749> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E4%BA%BA%E7%A8%AE> ;
+    kg:jmdictEntry "1839420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90749-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90749> a ontolex:Form ;
+    ontolex:writtenRep "식인종"@ko, "食人種"@ko-Hani ;
+    ontolex:phoneticRep "시긴종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90749-1> a ontolex:LexicalSense ;
+    skos:definition "人を食べる風習を持つ種族。"@ja ;
+    kg:japaneseEquivalent "人食い人種"@ja ;
+    kg:englishEquivalent "cannibal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w601730> a ontolex:Word ;
+    rdfs:label "식단표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f601730> ;
+    kg:japaneseForm "食単表"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5358#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601730> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s601730-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f601730> a ontolex:Form ;
+    ontolex:writtenRep "식단표"@ko, "食單表"@ko-Hani ;
+    ontolex:phoneticRep "식딴표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s601730-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間の間、食べる料理の種類と順番を組んでおいた計画表。"@ja ;
+    kg:japaneseEquivalent "献立表"@ja ;
+    kg:englishEquivalent "table of meals"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w86866> a ontolex:Word ;
+    rdfs:label "식곤증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f86866> ;
+    kg:japaneseForm "食困症"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86866> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s86866-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f86866> a ontolex:Form ;
+    ontolex:writtenRep "식곤증"@ko, "食困症"@ko-Hani ;
+    ontolex:phoneticRep "식꼰쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s86866-1> a ontolex:LexicalSense ;
+    skos:definition "食後に体がけだるくなって眠気がさす症状。"@ja ;
+    kg:japaneseEquivalent "食後の眠気"@ja ;
+    kg:englishEquivalent "drowsiness after a meal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90741> a ontolex:Word ;
+    rdfs:label "식염수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90741> ;
+    kg:japaneseForm "食塩水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5869#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "しょくえんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90741> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E5%A1%A9%E6%B0%B4> ;
+    kg:jmdictEntry "1839760" ;
+    kg:japaneseLexeme wd:L1327825 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90741-1>, <https://realcdh.github.io/kanjigo-lod/k/98DF#s90741-2> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90741> a ontolex:Form ;
+    ontolex:writtenRep "식염수"@ko, "食鹽水"@ko-Hani ;
+    ontolex:phoneticRep "시겸수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90741-1> a ontolex:LexicalSense ;
+    skos:definition "水に食塩を溶かしたもの。"@ja ;
+    kg:japaneseEquivalent "食塩水"@ja, "塩水"@ja ;
+    kg:englishEquivalent "salted water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90741-2> a ontolex:LexicalSense ;
+    skos:definition "体液と同じ濃度にした水。"@ja ;
+    kg:japaneseEquivalent "食塩水"@ja, "生理食塩水"@ja ;
+    kg:englishEquivalent "saline solution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w13989> a ontolex:Word ;
+    rdfs:label "식생활"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f13989> ;
+    kg:japaneseForm "食生活"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji> ;
+    kg:japaneseReading "しょくせいかつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13989> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E7%94%9F%E6%B4%BB> ;
+    kg:jmdictEntry "1358510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572225> ;
+    kg:japaneseLexeme wd:L1834000 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s13989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f13989> a ontolex:Form ;
+    ontolex:writtenRep "식생활"@ko, "食生活"@ko-Hani ;
+    ontolex:phoneticRep "식쌩활"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s13989-1> a ontolex:LexicalSense ;
+    skos:definition "飲食を食べることや飲食と関連する生活。"@ja ;
+    kg:japaneseEquivalent "食生活"@ja ;
+    kg:englishEquivalent "diet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w93379> a ontolex:Word ;
+    rdfs:label "식량난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f93379> ;
+    kg:japaneseForm "食糧難"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CE7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    kg:japaneseReading "しょくりょうなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93379> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E7%B3%A7%E9%9B%A3> ;
+    kg:jmdictEntry "2842338" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s93379-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f93379> a ontolex:Form ;
+    ontolex:writtenRep "식량난"@ko, "食糧難"@ko-Hani ;
+    ontolex:phoneticRep "싱냥난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s93379-1> a ontolex:LexicalSense ;
+    skos:definition "食物が乏しくて生じる困難さ。"@ja ;
+    kg:japaneseEquivalent "食糧難"@ja ;
+    kg:englishEquivalent "food shortage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90738> a ontolex:Word ;
+    rdfs:label "식습관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90738> ;
+    kg:japaneseForm "食習慣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6163#kanji> ;
+    kg:japaneseReading "しょくしゅうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90738> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E7%BF%92%E6%85%A3> ;
+    kg:jmdictEntry "2260830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90738-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90738> a ontolex:Form ;
+    ontolex:writtenRep "식습관"@ko, "食習慣"@ko-Hani ;
+    ontolex:phoneticRep "식씁꽌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90738-1> a ontolex:LexicalSense ;
+    skos:definition "飲食を食べることと関連する習慣。"@ja ;
+    kg:japaneseEquivalent "食習慣"@ja ;
+    kg:englishEquivalent "eating habits; diet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90720> a ontolex:Word ;
+    rdfs:label "식도락"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90720> ;
+    kg:japaneseForm "食道楽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji> ;
+    kg:japaneseReading "くいどうらく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90720> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E9%81%93%E6%A5%BD> ;
+    kg:jmdictEntry "1839690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90720-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90720> a ontolex:Form ;
+    ontolex:writtenRep "식도락"@ko, "食道樂"@ko-Hani ;
+    ontolex:phoneticRep "식또락"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90720-1> a ontolex:LexicalSense ;
+    skos:definition "おいしい料理を色々食べることを楽しみにすること。"@ja ;
+    kg:japaneseEquivalent "食い道楽"@ja ;
+    kg:englishEquivalent "gourmandism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90746> a ontolex:Word ;
+    rdfs:label "식음료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90746> ;
+    kg:japaneseForm "食飲料"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90746> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90746-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90746> a ontolex:Form ;
+    ontolex:writtenRep "식음료"@ko, "食飮料"@ko-Hani ;
+    ontolex:phoneticRep "시금뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90746-1> a ontolex:LexicalSense ;
+    skos:definition "食べたり飲んだりするために作られたもの。"@ja ;
+    kg:japaneseEquivalent "食料飲料"@ja ;
+    kg:englishEquivalent "food and beverage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90742> a ontolex:MultiwordExpression ;
+    rdfs:label "식욕 부진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90742> ;
+    kg:japaneseForm "食欲不振"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/632F#kanji> ;
+    kg:japaneseReading "しょくよくふしん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90742> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E6%AC%B2%E4%B8%8D%E6%8C%AF> ;
+    kg:jmdictEntry "1995640" ;
+    kg:japaneseLexeme wd:L1833997 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90742-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90742> a ontolex:Form ;
+    ontolex:writtenRep "식욕 부진"@ko, "食慾不振"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90742-1> a ontolex:LexicalSense ;
+    skos:definition "食べたい欲求が減少すること。また、その症状。"@ja ;
+    kg:japaneseEquivalent "食欲不振"@ja ;
+    kg:englishEquivalent "lack of appetite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90721> a ontolex:Word ;
+    rdfs:label "식도락가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90721> ;
+    kg:japaneseForm "食道楽家"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90721> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90721-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90721> a ontolex:Form ;
+    ontolex:writtenRep "식도락가"@ko, "食道樂家"@ko-Hani ;
+    ontolex:phoneticRep "식또락까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90721-1> a ontolex:LexicalSense ;
+    skos:definition "おいしい料理を色々食べることを楽しみにする人。"@ja ;
+    kg:japaneseEquivalent "グルメ"@ja ;
+    kg:englishEquivalent "gourmand"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w90748> a ontolex:MultiwordExpression ;
+    rdfs:label "식이 요법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f90748> ;
+    kg:japaneseForm "食餌療法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/990C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "しょくじりょうほう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90748> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%9F%E9%A4%8C%E7%99%82%E6%B3%95> ;
+    kg:jmdictEntry "1839800" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572234> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s90748-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f90748> a ontolex:Form ;
+    ontolex:writtenRep "식이 요법"@ko, "食餌療法"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s90748-1> a ontolex:LexicalSense ;
+    skos:definition "食物の種類や分量などを調節することで疾病を治療したり予防する療法。"@ja ;
+    kg:japaneseEquivalent "食餌療法"@ja ;
+    kg:englishEquivalent "dietary therapy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#w66120> a ontolex:Word ;
+    rdfs:label "식혜"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98DF#f66120> ;
+    kg:japaneseForm "食醯"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91AF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66120> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98DF#s66120-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#f66120> a ontolex:Form ;
+    ontolex:writtenRep "식혜"@ko, "食醯"@ko-Hani ;
+    ontolex:phoneticRep "시켸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98DF#s66120-1> a ontolex:LexicalSense ;
+    skos:definition "麦芽から抽出した水にご飯を入れて発酵させた後、飯粒が浮き上がったら砂糖を加えて煮詰めたものを冷やして飲む甘味のある韓国の伝統飲料。"@ja ;
+    kg:japaneseEquivalent "シケ"@ja, "甘酒"@ja ;
+    kg:englishEquivalent "sikhye; sweet rice punch"@en .

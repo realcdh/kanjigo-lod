@@ -1,0 +1,125 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CBF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#kanji> a kg:Kanji ;
+    rdfs:label "沿"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911382 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160080000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6CBF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#r1> a kg:SoundPair ;
+    kg:onyomi "エン"@ja-Kana ;
+    kg:hangul "연"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#w67518> a ontolex:Word ;
+    rdfs:label "연안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBF#f67518> ;
+    kg:japaneseForm "沿岸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5CB8#kanji> ;
+    kg:japaneseReading "えんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67518> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BF%E5%B2%B8> ;
+    kg:jmdictEntry "1176740" ;
+    kg:japaneseLexeme wd:L1327906 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBF#s67518-1>, <https://realcdh.github.io/kanjigo-lod/k/6CBF#s67518-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#f67518> a ontolex:Form ;
+    ontolex:writtenRep "연안"@ko, "沿岸"@ko-Hani ;
+    ontolex:phoneticRep "여난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#s67518-1> a ontolex:LexicalSense ;
+    skos:definition "陸地の、海・川・湖などに沿った部分。"@ja ;
+    kg:japaneseEquivalent "沿岸"@ja ;
+    kg:englishEquivalent "coast; shore"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#s67518-2> a ontolex:LexicalSense ;
+    skos:definition "海・川・湖などの、陸地に沿った部分。"@ja ;
+    kg:japaneseEquivalent "沿岸"@ja ;
+    kg:englishEquivalent "shore; riverside"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#w67794> a ontolex:Word ;
+    rdfs:label "연해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBF#f67794> ;
+    kg:japaneseForm "沿海"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji> ;
+    kg:japaneseReading "えんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67794> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BF%E6%B5%B7> ;
+    kg:jmdictEntry "1176720" ;
+    kg:japaneseLexeme wd:L1327900 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBF#s67794-1>, <https://realcdh.github.io/kanjigo-lod/k/6CBF#s67794-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#f67794> a ontolex:Form ;
+    ontolex:writtenRep "연해"@ko, "沿海"@ko-Hani ;
+    ontolex:phoneticRep "연해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#s67794-1> a ontolex:LexicalSense ;
+    skos:definition "陸地に沿った海の部分。"@ja ;
+    kg:japaneseEquivalent "沿海"@ja ;
+    kg:englishEquivalent "coastal area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#s67794-2> a ontolex:LexicalSense ;
+    skos:definition "海に沿った陸地の部分。"@ja ;
+    kg:japaneseEquivalent "沿海"@ja ;
+    kg:englishEquivalent "inshore; onshore"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#w67798> a ontolex:Word ;
+    rdfs:label "연혁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBF#f67798> ;
+    kg:japaneseForm "沿革"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9769#kanji> ;
+    kg:japaneseReading "えんかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67798> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BF%E9%9D%A9> ;
+    kg:jmdictEntry "1176730" ;
+    kg:japaneseLexeme wd:L1020968 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBF#s67798-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#f67798> a ontolex:Form ;
+    ontolex:writtenRep "연혁"@ko, "沿革"@ko-Hani ;
+    ontolex:phoneticRep "연ː혁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#s67798-1> a ontolex:LexicalSense ;
+    skos:definition "ある組織や制度などが移り変わってきた過程。"@ja ;
+    kg:japaneseEquivalent "沿革"@ja ;
+    kg:englishEquivalent "history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#w68925> a ontolex:Word ;
+    rdfs:label "연해주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBF#f68925> ;
+    kg:japaneseForm "沿海州"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DDE#kanji> ;
+    kg:japaneseReading "えんかいしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68925> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BF%E6%B5%B7%E5%B7%9E> ;
+    kg:jmdictEntry "1735990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBF#s68925-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#f68925> a ontolex:Form ;
+    ontolex:writtenRep "연해주"@ko, "沿海州"@ko-Hani ;
+    ontolex:phoneticRep "연해주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBF#s68925-1> a ontolex:LexicalSense ;
+    skos:definition "ロシアの南東端にある地方。豆満(トゥマン)江を境に北韓と国境を成していて、大韓帝国(テハンジェクク)時代に朝鮮(チョソン)の人たちが多く亡命し、現在も多くの同胞が住んでいる。"@ja ;
+    kg:japaneseEquivalent "沿海州"@ja ;
+    kg:englishEquivalent "Yeonhaeju"@en .

@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BE4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#kanji> a kg:Kanji ;
+    rdfs:label "篤"@ja ;
+    skos:exactMatch wd:Q55814504 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7BE4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#r1> a kg:SoundPair ;
+    kg:onyomi "トク"@ja-Kana ;
+    kg:hangul "독"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#w48539> a ontolex:Word ;
+    rdfs:label "독지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BE4#f48539> ;
+    kg:japaneseForm "篤志"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD7#kanji> ;
+    kg:japaneseReading "とくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48539> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%A4%E5%BF%97> ;
+    kg:jmdictEntry "1717300" ;
+    kg:japaneseLexeme wd:L1417884 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BE4#s48539-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#f48539> a ontolex:Form ;
+    ontolex:writtenRep "독지"@ko, "篤志"@ko-Hani ;
+    ontolex:phoneticRep "독찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#s48539-1> a ontolex:LexicalSense ;
+    skos:definition "他人を助け、思いやる心。"@ja ;
+    kg:japaneseEquivalent "篤志"@ja ;
+    kg:englishEquivalent "benevolence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#w48540> a ontolex:Word ;
+    rdfs:label "독지가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BE4#f48540> ;
+    kg:japaneseForm "篤志家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "とくしか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48540> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%A4%E5%BF%97%E5%AE%B6> ;
+    kg:jmdictEntry "1455480" ;
+    kg:japaneseLexeme wd:L1417886 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BE4#s48540-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#f48540> a ontolex:Form ;
+    ontolex:writtenRep "독지가"@ko, "篤志家"@ko-Hani ;
+    ontolex:phoneticRep "독찌가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BE4#s48540-1> a ontolex:LexicalSense ;
+    skos:definition "困難な人を助けるなど、社会的によいことに参加したりお金を寄付する人。"@ja ;
+    kg:japaneseEquivalent "篤志家"@ja ;
+    kg:englishEquivalent "benefactor"@en .

@@ -1,0 +1,666 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A08.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A08#kanji> a kg:Kanji ;
+    rdfs:label "計"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552832 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120360000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A08#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#r1> a kg:SoundPair ;
+    kg:onyomi "ケイ"@ja-Kana ;
+    kg:hangul "계"@ko ;
+    kg:wordCount 67 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w26229> a ontolex:Word ;
+    rdfs:label "계산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f26229> ;
+    kg:japaneseForm "計算"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji> ;
+    kg:japaneseReading "けいさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26229> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%AE%97> ;
+    kg:jmdictEntry "1252140" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565378> ;
+    kg:japaneseLexeme wd:L1403599 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-1>, <https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-2>, <https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-3>, <https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-4> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f26229> a ontolex:Form ;
+    ontolex:writtenRep "계산"@ko, "計算"@ko-Hani ;
+    ontolex:phoneticRep "계ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-1> a ontolex:LexicalSense ;
+    skos:definition "数を数えたり、足し算・引き算・掛け算・割り算などの勘定をすること。"@ja ;
+    kg:japaneseEquivalent "計算"@ja, "勘定"@ja ;
+    kg:englishEquivalent "calculation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-2> a ontolex:LexicalSense ;
+    skos:definition "ある事柄を予め予想したり考慮すること。"@ja ;
+    kg:japaneseEquivalent "計算"@ja ;
+    kg:englishEquivalent "estimation; reckoning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-3> a ontolex:LexicalSense ;
+    skos:definition "物の値段や費用を出すこと。"@ja ;
+    kg:japaneseEquivalent "計算"@ja, "勘定"@ja ;
+    kg:englishEquivalent "paying; picking up the tab"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26229-4> a ontolex:LexicalSense ;
+    skos:definition "ある事が自分に利益なのか損害なのか、考えをめぐらすこと。"@ja ;
+    kg:japaneseEquivalent "計算"@ja ;
+    kg:englishEquivalent "reckoning; calculation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w22573> a ontolex:MultiwordExpression ;
+    rdfs:label "계좌 번호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f22573> ;
+    kg:japaneseForm "計座番号"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22573> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s22573-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f22573> a ontolex:Form ;
+    ontolex:writtenRep "계좌 번호"@ko, "計座番號"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s22573-1> a ontolex:LexicalSense ;
+    skos:definition "金融機関が顧客の口座ごとに与えた固有の番号。"@ja ;
+    kg:japaneseEquivalent "口座番号"@ja ;
+    kg:englishEquivalent "account number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w22565> a ontolex:Word ;
+    rdfs:label "계좌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f22565> ;
+    kg:japaneseForm "計座"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22565> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s22565-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f22565> a ontolex:Form ;
+    ontolex:writtenRep "계좌"@ko, "計座"@ko-Hani ;
+    ontolex:phoneticRep "계ː좌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s22565-1> a ontolex:LexicalSense ;
+    skos:definition "金融機関が顧客の貯蓄や貸し出し状況などを計算して記したもの。"@ja ;
+    kg:japaneseEquivalent "口座"@ja ;
+    kg:englishEquivalent "account"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w23330> a ontolex:Word ;
+    rdfs:label "계획도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f23330> ;
+    kg:japaneseForm "計画図"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> ;
+    kg:japaneseReading "けいかくず"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23330> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s23330-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f23330> a ontolex:Form ;
+    ontolex:writtenRep "계획도"@ko, "計劃圖"@ko-Hani ;
+    ontolex:phoneticRep "계ː획또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s23330-1> a ontolex:LexicalSense ;
+    skos:definition "設計で製作図を作る時に使用する基礎的な図面。"@ja ;
+    kg:japaneseEquivalent "計画図"@ja ;
+    kg:englishEquivalent "scheme drawing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w23334> a ontolex:Word ;
+    rdfs:label "계획성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f23334> ;
+    kg:japaneseForm "計画性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "けいかくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23334> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%94%BB%E6%80%A7> ;
+    kg:jmdictEntry "1769530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s23334-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f23334> a ontolex:Form ;
+    ontolex:writtenRep "계획성"@ko, "計劃性"@ko-Hani ;
+    ontolex:phoneticRep "계ː획썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s23334-1> a ontolex:LexicalSense ;
+    skos:definition "計画を立ててそれに従って仕事を処理する性質。"@ja ;
+    kg:japaneseEquivalent "計画性"@ja ;
+    kg:englishEquivalent "propensity to plan ahead"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w23332> a ontolex:Word ;
+    rdfs:label "계획서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f23332> ;
+    kg:japaneseForm "計画書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "けいかくしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23332> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%94%BB%E6%9B%B8> ;
+    kg:jmdictEntry "2531370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s23332-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f23332> a ontolex:Form ;
+    ontolex:writtenRep "계획서"@ko, "計劃書"@ko-Hani ;
+    ontolex:phoneticRep "계ː획써"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s23332-1> a ontolex:LexicalSense ;
+    skos:definition "計画した内容を書いた文書。"@ja ;
+    kg:japaneseEquivalent "計画書"@ja ;
+    kg:englishEquivalent "written plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w27959> a ontolex:Word ;
+    rdfs:label "계획안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f27959> ;
+    kg:japaneseForm "計画案"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:japaneseReading "けいかくあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27959> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%94%BB%E6%A1%88> ;
+    kg:jmdictEntry "1252110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s27959-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f27959> a ontolex:Form ;
+    ontolex:writtenRep "계획안"@ko, "計劃案"@ko-Hani ;
+    ontolex:phoneticRep "계ː회간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s27959-1> a ontolex:LexicalSense ;
+    skos:definition "計画についての枠組みや内容を盛り込んだ書類。また、その内容。"@ja ;
+    kg:japaneseEquivalent "計画案"@ja ;
+    kg:englishEquivalent "schedule; plan; blueprint"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w27962> a ontolex:Word ;
+    rdfs:label "계획자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f27962> ;
+    kg:japaneseForm "計画者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "けいかくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27962> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%94%BB%E8%80%85> ;
+    kg:jmdictEntry "1769520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s27962-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f27962> a ontolex:Form ;
+    ontolex:writtenRep "계획자"@ko, "計劃者"@ko-Hani ;
+    ontolex:phoneticRep "계ː획짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s27962-1> a ontolex:LexicalSense ;
+    skos:definition "計画を立てる人。"@ja ;
+    kg:japaneseEquivalent "計画者"@ja ;
+    kg:englishEquivalent "projector; promoter; planner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w27967> a ontolex:Word ;
+    rdfs:label "계획표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f27967> ;
+    kg:japaneseForm "計画表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "けいかくひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27967> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s27967-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f27967> a ontolex:Form ;
+    ontolex:writtenRep "계획표"@ko, "計劃表"@ko-Hani ;
+    ontolex:phoneticRep "계ː획표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s27967-1> a ontolex:LexicalSense ;
+    skos:definition "これからするべき事や方法を前もって決めて書いた表。"@ja ;
+    kg:japaneseEquivalent "計画表"@ja, "プラン"@ja ;
+    kg:englishEquivalent "planning chart"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w26231> a ontolex:Word ;
+    rdfs:label "계산대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f26231> ;
+    kg:japaneseForm "計算台"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26231> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s26231-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f26231> a ontolex:Form ;
+    ontolex:writtenRep "계산대"@ko, "計算臺"@ko-Hani ;
+    ontolex:phoneticRep "계ː산대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26231-1> a ontolex:LexicalSense ;
+    skos:definition "店や銀行で計算をするために備えておいた施設。"@ja ;
+    kg:japaneseEquivalent "カウンター"@ja, "レジ"@ja, "勘定台"@ja ;
+    kg:englishEquivalent "cash register; checkout; counter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w26234> a ontolex:Word ;
+    rdfs:label "계산서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f26234> ;
+    kg:japaneseForm "計算書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "けいさんしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26234> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%AE%97%E6%9B%B8> ;
+    kg:jmdictEntry "1252180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s26234-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f26234> a ontolex:Form ;
+    ontolex:writtenRep "계산서"@ko, "計算書"@ko-Hani ;
+    ontolex:phoneticRep "계ː산서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26234-1> a ontolex:LexicalSense ;
+    skos:definition "商品の代金を書いた紙。また、料金の詳しい内訳を書き記した紙。"@ja ;
+    kg:japaneseEquivalent "勘定書き"@ja, "計算書"@ja ;
+    kg:englishEquivalent "check; bill"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w26233> a ontolex:Word ;
+    rdfs:label "계산법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f26233> ;
+    kg:japaneseForm "計算法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "けいさんほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26233> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s26233-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f26233> a ontolex:Form ;
+    ontolex:writtenRep "계산법"@ko, "計算法"@ko-Hani ;
+    ontolex:phoneticRep "계ː산뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26233-1> a ontolex:LexicalSense ;
+    skos:definition "数を数える方法。"@ja ;
+    kg:japaneseEquivalent "計算法"@ja ;
+    kg:englishEquivalent "calculation method"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w26236> a ontolex:Word ;
+    rdfs:label "계산적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f26236> ;
+    kg:japaneseForm "計算的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいさんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26236> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s26236-1>, <https://realcdh.github.io/kanjigo-lod/k/8A08#s26236-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f26236> a ontolex:Form ;
+    ontolex:writtenRep "계산적"@ko, "計算的"@ko-Hani ;
+    ontolex:phoneticRep "계ː산적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26236-1> a ontolex:LexicalSense ;
+    skos:definition "数を数えるのに関すること。"@ja ;
+    kg:japaneseEquivalent "計算的"@ja ;
+    kg:englishEquivalent "being calculative; being computational"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26236-2> a ontolex:LexicalSense ;
+    skos:definition "利得や損害を考えること。"@ja ;
+    kg:japaneseEquivalent "計算的"@ja ;
+    kg:englishEquivalent "being calculating"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w26235> a ontolex:Word ;
+    rdfs:label "계산적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f26235> ;
+    kg:japaneseForm "計算的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいさんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26235> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s26235-1>, <https://realcdh.github.io/kanjigo-lod/k/8A08#s26235-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f26235> a ontolex:Form ;
+    ontolex:writtenRep "계산적"@ko, "計算的"@ko-Hani ;
+    ontolex:phoneticRep "계ː산적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26235-1> a ontolex:LexicalSense ;
+    skos:definition "数を数えるのに関するさま。"@ja ;
+    kg:japaneseEquivalent "計算的"@ja ;
+    kg:englishEquivalent "computational; calculating"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s26235-2> a ontolex:LexicalSense ;
+    skos:definition "利益や損害を考えるさま。"@ja ;
+    kg:japaneseEquivalent "計算的"@ja ;
+    kg:englishEquivalent "calculating"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w17685> a ontolex:Word ;
+    rdfs:label "계산표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f17685> ;
+    kg:japaneseForm "計算表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "けいさんひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17685> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s17685-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f17685> a ontolex:Form ;
+    ontolex:writtenRep "계산표"@ko, "計算表"@ko-Hani ;
+    ontolex:phoneticRep "계ː산표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s17685-1> a ontolex:LexicalSense ;
+    skos:definition "計算した内容を詳細に記した表。"@ja ;
+    kg:japaneseEquivalent "計算表"@ja ;
+    kg:englishEquivalent "calculation table"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w14874> a ontolex:Word ;
+    rdfs:label "계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f14874> ;
+    kg:japaneseForm "計"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji> ;
+    kg:japaneseReading "けい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14874> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88> ;
+    kg:jmdictEntry "1252050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s14874-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f14874> a ontolex:Form ;
+    ontolex:writtenRep "계"@ko, "計"@ko-Hani ;
+    ontolex:phoneticRep "계ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s14874-1> a ontolex:LexicalSense ;
+    skos:definition "ひとつにまとめて計算すること。また、そのように計算した値。"@ja ;
+    kg:japaneseEquivalent "計"@ja, "合計"@ja, "総計"@ja, "集計"@ja ;
+    kg:englishEquivalent "total; sum total"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w15270> a ontolex:Word ;
+    rdfs:label "계기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f15270> ;
+    kg:japaneseForm "計器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "けいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15270> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E5%99%A8> ;
+    kg:jmdictEntry "1252130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s15270-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f15270> a ontolex:Form ;
+    ontolex:writtenRep "계기"@ko, "計器"@ko-Hani ;
+    ontolex:phoneticRep "계ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s15270-1> a ontolex:LexicalSense ;
+    skos:definition "長さ、面積、重さ、量などや温度、時間、強度などを計る器具や装置。"@ja ;
+    kg:japaneseEquivalent "計器"@ja, "度量衡"@ja, "メーター"@ja ;
+    kg:englishEquivalent "meter; scale; instrument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w600538> a ontolex:Word ;
+    rdfs:label "계정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f600538> ;
+    kg:japaneseForm "計定"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600538> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s600538-1>, <https://realcdh.github.io/kanjigo-lod/k/8A08#s600538-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f600538> a ontolex:Form ;
+    ontolex:writtenRep "계정"@ko, "計定"@ko-Hani ;
+    ontolex:phoneticRep "계ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s600538-1> a ontolex:LexicalSense ;
+    skos:definition "資産、負債、資本の増加と減少を種類別、性質別に帳簿に記録し、計算するために設定した単位。"@ja ;
+    kg:japaneseEquivalent "勘定"@ja ;
+    kg:englishEquivalent "account"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s600538-2> a ontolex:LexicalSense ;
+    skos:definition "インターネット上で利用者の身分を示すことができる固有の体系。"@ja ;
+    kg:japaneseEquivalent "アカウント"@ja ;
+    kg:englishEquivalent "account"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w15194> a ontolex:Word ;
+    rdfs:label "계교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f15194> ;
+    kg:japaneseForm "計巧"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15194> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s15194-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f15194> a ontolex:Form ;
+    ontolex:writtenRep "계교"@ko, "計巧"@ko-Hani ;
+    ontolex:phoneticRep "계ː교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s15194-1> a ontolex:LexicalSense ;
+    skos:definition "考えて企てた悪知恵。"@ja ;
+    kg:japaneseEquivalent "計略"@ja, "策略"@ja, "企み"@ja ;
+    kg:englishEquivalent "scheme; trick"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w22643> a ontolex:Word ;
+    rdfs:label "계측"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f22643> ;
+    kg:japaneseForm "計測"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E2C#kanji> ;
+    kg:japaneseReading "けいそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22643> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E6%B8%AC> ;
+    kg:jmdictEntry "1252230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s22643-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f22643> a ontolex:Form ;
+    ontolex:writtenRep "계측"@ko, "計測"@ko-Hani ;
+    ontolex:phoneticRep "계ː측"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s22643-1> a ontolex:LexicalSense ;
+    skos:definition "装置を使って、時間・大きさ・長さ・量などを測って数値で示すこと。"@ja ;
+    kg:japaneseEquivalent "計測"@ja ;
+    kg:englishEquivalent "measuring; measurement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w25653> a ontolex:Word ;
+    rdfs:label "계략"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f25653> ;
+    kg:japaneseForm "計略"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7565#kanji> ;
+    kg:japaneseReading "けいりゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25653> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%95%A5> ;
+    kg:jmdictEntry "1252250" ;
+    kg:japaneseLexeme wd:L1407627 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s25653-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f25653> a ontolex:Form ;
+    ontolex:writtenRep "계략"@ko, "計略"@ko-Hani ;
+    ontolex:phoneticRep "계ː략"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s25653-1> a ontolex:LexicalSense ;
+    skos:definition "あることを達成するために考え出した知恵。"@ja ;
+    kg:japaneseEquivalent "計略"@ja, "策略"@ja, "作戦"@ja, "謀略"@ja ;
+    kg:englishEquivalent "trick; plot; scheme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w22635> a ontolex:Word ;
+    rdfs:label "계책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f22635> ;
+    kg:japaneseForm "計策"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji> ;
+    kg:japaneseReading "けいさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22635> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s22635-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f22635> a ontolex:Form ;
+    ontolex:writtenRep "계책"@ko, "計策"@ko-Hani ;
+    ontolex:phoneticRep "계ː책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s22635-1> a ontolex:LexicalSense ;
+    skos:definition "あることを達成するために考え出した手段と方法。"@ja ;
+    kg:japaneseEquivalent "計策"@ja, "計画"@ja, "策略"@ja, "謀略"@ja ;
+    kg:englishEquivalent "stratagem; trick; plan; scheme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w25655> a ontolex:Word ;
+    rdfs:label "계량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f25655> ;
+    kg:japaneseForm "計量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "けいりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25655> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E9%87%8F> ;
+    kg:jmdictEntry "1252260" ;
+    kg:japaneseLexeme wd:L1532073 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s25655-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f25655> a ontolex:Form ;
+    ontolex:writtenRep "계량"@ko, "計量"@ko-Hani ;
+    ontolex:phoneticRep "계ː량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s25655-1> a ontolex:LexicalSense ;
+    skos:definition "数量を計ること。また、体積や重さなどを計ること。"@ja ;
+    kg:japaneseEquivalent "計量"@ja, "称量"@ja, "計測"@ja, "測定"@ja ;
+    kg:englishEquivalent "weighing; measuring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w15347> a ontolex:Word ;
+    rdfs:label "계기판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f15347> ;
+    kg:japaneseForm "計器板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "けいきばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15347> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E5%99%A8%E6%9D%BF> ;
+    kg:jmdictEntry "2476640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s15347-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f15347> a ontolex:Form ;
+    ontolex:writtenRep "계기판"@ko, "計器板"@ko-Hani ;
+    ontolex:phoneticRep "계ː기판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s15347-1> a ontolex:LexicalSense ;
+    skos:definition "機械の作動状態を表示したり、計る目盛りの刻まれた板。"@ja ;
+    kg:japaneseEquivalent "計器板"@ja, "計器盤"@ja, "ダッシュボード"@ja ;
+    kg:englishEquivalent "instrument board; dashboard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w17733> a ontolex:Word ;
+    rdfs:label "계수기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f17733> ;
+    kg:japaneseForm "計数器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "けいすうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17733> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E6%95%B0%E5%99%A8> ;
+    kg:jmdictEntry "2352600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s17733-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f17733> a ontolex:Form ;
+    ontolex:writtenRep "계수기"@ko, "計數器"@ko-Hani ;
+    ontolex:phoneticRep "계ː수기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s17733-1> a ontolex:LexicalSense ;
+    skos:definition "硬貨と紙幣を数えたり、数を数える時に使う機械。"@ja ;
+    kg:japaneseEquivalent "計数機"@ja ;
+    kg:englishEquivalent "counting machine; automatic counter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w25657> a ontolex:Word ;
+    rdfs:label "계량기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f25657> ;
+    kg:japaneseForm "計量器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "けいりょうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25657> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E9%87%8F%E5%99%A8> ;
+    kg:jmdictEntry "1769590" ;
+    kg:japaneseLexeme wd:L1407630 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s25657-1>, <https://realcdh.github.io/kanjigo-lod/k/8A08#s25657-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f25657> a ontolex:Form ;
+    ontolex:writtenRep "계량기"@ko, "計量器"@ko-Hani ;
+    ontolex:phoneticRep "계ː량기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s25657-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間使ったガス、水道、電気などの量を測る道具。"@ja ;
+    kg:japaneseEquivalent "計量器"@ja ;
+    kg:englishEquivalent "meter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s25657-2> a ontolex:LexicalSense ;
+    skos:definition "体積や重さなどを計る道具。"@ja ;
+    kg:japaneseEquivalent "計量器"@ja ;
+    kg:englishEquivalent "gauge; measuring device"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w25671> a ontolex:Word ;
+    rdfs:label "계량적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f25671> ;
+    kg:japaneseForm "計量的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいりょうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E9%87%8F%E7%9A%84> ;
+    kg:jmdictEntry "2656540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s25671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f25671> a ontolex:Form ;
+    ontolex:writtenRep "계량적"@ko, "計量的"@ko-Hani ;
+    ontolex:phoneticRep "계ː량적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s25671-1> a ontolex:LexicalSense ;
+    skos:definition "数量を計ること。"@ja ;
+    kg:japaneseEquivalent "計量的"@ja, "量的"@ja ;
+    kg:englishEquivalent "counting; measuring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w25669> a ontolex:Word ;
+    rdfs:label "계량적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f25669> ;
+    kg:japaneseForm "計量的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けいりょうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25669> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E9%87%8F%E7%9A%84> ;
+    kg:jmdictEntry "2656540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s25669-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f25669> a ontolex:Form ;
+    ontolex:writtenRep "계량적"@ko, "計量的"@ko-Hani ;
+    ontolex:phoneticRep "계ː량적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s25669-1> a ontolex:LexicalSense ;
+    skos:definition "数量を計るさま。"@ja ;
+    kg:japaneseEquivalent "計量的"@ja, "量的"@ja ;
+    kg:englishEquivalent "counting; measuring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#w23328> a ontolex:MultiwordExpression ;
+    rdfs:label "계획 경제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A08#f23328> ;
+    kg:japaneseForm "計画経済"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D4C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E08#kanji> ;
+    kg:japaneseReading "けいかくけいざい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23328> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%88%E7%94%BB%E7%B5%8C%E6%B8%88> ;
+    kg:jmdictEntry "1769550" ;
+    ontolex:denotes wd:Q189724 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565342> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A08#s23328-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#f23328> a ontolex:Form ;
+    ontolex:writtenRep "계획 경제"@ko, "計劃經濟"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A08#s23328-1> a ontolex:LexicalSense ;
+    skos:definition "国家の計画に従って行われる経済活動。"@ja ;
+    kg:japaneseEquivalent "計画経済"@ja ;
+    kg:englishEquivalent "planned economy"@en .

@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B30.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B30#kanji> a kg:Kanji ;
+    rdfs:label "嬰"@ja ;
+    skos:exactMatch wd:Q109741169 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B30#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B30#r1> a kg:SoundPair ;
+    kg:onyomi "エイ"@ja-Kana ;
+    kg:hangul "영"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B30#w21890> a ontolex:Word ;
+    rdfs:label "영아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B30#f21890> ;
+    kg:japaneseForm "嬰児"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B30#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji> ;
+    kg:japaneseReading "えいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AC%B0%E5%85%90> ;
+    kg:jmdictEntry "1173630" ;
+    kg:japaneseLexeme wd:L1326661 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B30#s21890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B30#f21890> a ontolex:Form ;
+    ontolex:writtenRep "영아"@ko, "嬰兒"@ko-Hani ;
+    ontolex:phoneticRep "영아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B30#s21890-1> a ontolex:LexicalSense ;
+    skos:definition "乳を飲んでいる時期の幼い子。"@ja ;
+    kg:japaneseEquivalent "嬰児"@ja, "乳児"@ja, "乳飲み子"@ja ;
+    kg:englishEquivalent "infant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B30#w601757> a ontolex:Word ;
+    rdfs:label "영유아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B30#f601757> ;
+    kg:japaneseForm "嬰幼児"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B30#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E7C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601757> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B30#s601757-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B30#f601757> a ontolex:Form ;
+    ontolex:writtenRep "영유아"@ko, "嬰幼兒"@ko-Hani ;
+    ontolex:phoneticRep "영뉴아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B30#s601757-1> a ontolex:LexicalSense ;
+    skos:definition "乳児と幼児を合わせた呼び名。"@ja ;
+    kg:japaneseEquivalent "乳幼児"@ja ;
+    kg:englishEquivalent "infant"@en .

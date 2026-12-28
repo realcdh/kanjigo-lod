@@ -1,0 +1,73 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7070.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7070#kanji> a kg:Kanji ;
+    rdfs:label "灰"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911385 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160110000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7070#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7070#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "회"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7070#w73242> a ontolex:Word ;
+    rdfs:label "회색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7070#f73242> ;
+    kg:japaneseForm "灰色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7070#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "はいいろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73242> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%81%B0%E8%89%B2> ;
+    kg:jmdictEntry "1201970" ;
+    ontolex:denotes wd:Q42519 ;
+    kg:japaneseLexeme wd:L1523902 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7070#s73242-1>, <https://realcdh.github.io/kanjigo-lod/k/7070#s73242-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7070#f73242> a ontolex:Form ;
+    ontolex:writtenRep "회색"@ko, "灰色"@ko-Hani ;
+    ontolex:phoneticRep "회색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7070#s73242-1> a ontolex:LexicalSense ;
+    skos:definition "黒と白の中間で、灰の色のような色。"@ja ;
+    kg:japaneseEquivalent "灰色"@ja ;
+    kg:englishEquivalent "gray"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7070#s73242-2> a ontolex:LexicalSense ;
+    skos:definition "「政治的・思想的な傾向をはっきり表さない状態」を比喩的にいう語。"@ja ;
+    kg:japaneseEquivalent "灰色"@ja ;
+    kg:englishEquivalent "gray"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7070#w90081> a ontolex:Word ;
+    rdfs:label "회칠"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7070#f90081> ;
+    kg:japaneseForm "灰漆"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7070#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F06#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90081> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7070#s90081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7070#f90081> a ontolex:Form ;
+    ontolex:writtenRep "회칠"@ko, "灰漆"@ko-Hani ;
+    ontolex:phoneticRep "회칠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7070#s90081-1> a ontolex:LexicalSense ;
+    skos:definition "石灰を塗ること。"@ja ;
+    kg:japaneseEquivalent "漆喰"@ja ;
+    kg:englishEquivalent "whitewashing"@en .

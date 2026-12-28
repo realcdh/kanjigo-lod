@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51F9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51F9#kanji> a kg:Kanji ;
+    rdfs:label "凹"@ja ;
+    skos:exactMatch wd:Q55407955 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/51F9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/51F9#r1> a kg:SoundPair ;
+    kg:onyomi "オウ"@ja-Kana ;
+    kg:hangul "요"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/51F9#w68899> a ontolex:Word ;
+    rdfs:label "요철"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51F9#f68899> ;
+    kg:japaneseForm "凹凸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51F9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51F8#kanji> ;
+    kg:japaneseReading "おうとつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68899> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%B9%E5%87%B8> ;
+    kg:jmdictEntry "1179280" ;
+    kg:japaneseLexeme wd:L1329613 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51F9#s68899-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51F9#f68899> a ontolex:Form ;
+    ontolex:writtenRep "요철"@ko, "凹凸"@ko-Hani ;
+    ontolex:phoneticRep "요철"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51F9#s68899-1> a ontolex:LexicalSense ;
+    skos:definition "でっぱりとへこみ。"@ja ;
+    kg:japaneseEquivalent "凹凸"@ja, "凸凹"@ja ;
+    kg:englishEquivalent "being bumpy; being uneven"@en .

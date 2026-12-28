@@ -1,0 +1,209 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/690D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/690D#kanji> a kg:Kanji ;
+    rdfs:label "植"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874848 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130970000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/690D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#r1> a kg:SoundPair ;
+    kg:onyomi "ショク"@ja-Kana ;
+    kg:hangul "식"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w65315> a ontolex:Word ;
+    rdfs:label "식물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f65315> ;
+    kg:japaneseForm "植物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "しょくぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65315> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A4%8D%E7%89%A9> ;
+    kg:jmdictEntry "1357300" ;
+    ontolex:denotes wd:Q756 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572119> ;
+    kg:japaneseLexeme wd:L688300 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s65315-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f65315> a ontolex:Form ;
+    ontolex:writtenRep "식물"@ko, "植物"@ko-Hani ;
+    ontolex:phoneticRep "싱물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s65315-1> a ontolex:LexicalSense ;
+    skos:definition "草、木のように自らの力で動けない生命体。"@ja ;
+    kg:japaneseEquivalent "植物"@ja ;
+    kg:englishEquivalent "plant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w90724> a ontolex:Word ;
+    rdfs:label "식물원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f90724> ;
+    kg:japaneseForm "植物園"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji> ;
+    kg:japaneseReading "しょくぶつえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90724> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A4%8D%E7%89%A9%E5%9C%92> ;
+    kg:jmdictEntry "1357310" ;
+    ontolex:denotes wd:Q167346 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572139> ;
+    kg:japaneseLexeme wd:L1829963 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s90724-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f90724> a ontolex:Form ;
+    ontolex:writtenRep "식물원"@ko, "植物園"@ko-Hani ;
+    ontolex:phoneticRep "싱무뤈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s90724-1> a ontolex:LexicalSense ;
+    skos:definition "植物を研究し、植物について知らせるため、多くの種類の植物を集めて育てる所。"@ja ;
+    kg:japaneseEquivalent "植物園"@ja ;
+    kg:englishEquivalent "botanical garden"@en .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w90736> a ontolex:Word ;
+    rdfs:label "식수대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f90736> ;
+    kg:japaneseForm "植樹帯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A39#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2F#kanji> ;
+    kg:japaneseReading "しょくじゅたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90736> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s90736-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f90736> a ontolex:Form ;
+    ontolex:writtenRep "식수대"@ko, "植樹帶"@ko-Hani ;
+    ontolex:phoneticRep "식쑤대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s90736-1> a ontolex:LexicalSense ;
+    skos:definition "街路樹を植えるために街頭や広場などに設けた場所。"@ja ;
+    kg:japaneseEquivalent "植樹帯"@ja ;
+    kg:englishEquivalent "planting strip; planting belt"@en .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w90727> a ontolex:Word ;
+    rdfs:label "식민지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f90727> ;
+    kg:japaneseForm "植民地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "しょくみんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90727> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A4%8D%E6%B0%91%E5%9C%B0> ;
+    kg:jmdictEntry "1357350" ;
+    ontolex:denotes wd:Q133156 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572202> ;
+    kg:japaneseLexeme wd:L1829951 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s90727-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f90727> a ontolex:Form ;
+    ontolex:writtenRep "식민지"@ko, "植民地"@ko-Hani ;
+    ontolex:phoneticRep "싱민지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s90727-1> a ontolex:LexicalSense ;
+    skos:definition "強国の他国に政治的かつ経済的に支配される国。"@ja ;
+    kg:japaneseEquivalent "植民地"@ja ;
+    kg:englishEquivalent "colony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w90726> a ontolex:Word ;
+    rdfs:label "식물학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f90726> ;
+    kg:japaneseForm "植物学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "しょくぶつがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90726> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A4%8D%E7%89%A9%E5%AD%A6> ;
+    kg:jmdictEntry "1788520" ;
+    ontolex:denotes wd:Q441 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572140> ;
+    kg:japaneseLexeme wd:L1829965 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s90726-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f90726> a ontolex:Form ;
+    ontolex:writtenRep "식물학"@ko, "植物學"@ko-Hani ;
+    ontolex:phoneticRep "싱물학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s90726-1> a ontolex:LexicalSense ;
+    skos:definition "生物学の一分野で植物を研究する学問。"@ja ;
+    kg:japaneseEquivalent "植物学"@ja ;
+    kg:englishEquivalent "botany; phytology"@en .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w90218> a ontolex:Word ;
+    rdfs:label "식물성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f90218> ;
+    kg:japaneseForm "植物性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "しょくぶつせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90218> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A4%8D%E7%89%A9%E6%80%A7> ;
+    kg:jmdictEntry "2464000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s90218-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f90218> a ontolex:Form ;
+    ontolex:writtenRep "식물성"@ko, "植物性"@ko-Hani ;
+    ontolex:phoneticRep "싱물썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s90218-1> a ontolex:LexicalSense ;
+    skos:definition "植物体固有の性質。"@ja ;
+    kg:japaneseEquivalent "植物性"@ja ;
+    kg:englishEquivalent "being vegetable"@en .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w90725> a ontolex:Word ;
+    rdfs:label "식물인간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f90725> ;
+    kg:japaneseForm "植物人間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "しょくぶつにんげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90725> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A4%8D%E7%89%A9%E4%BA%BA%E9%96%93> ;
+    kg:jmdictEntry "1357320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s90725-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f90725> a ontolex:Form ;
+    ontolex:writtenRep "식물인간"@ko, "植物人間"@ko-Hani ;
+    ontolex:phoneticRep "싱무린간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s90725-1> a ontolex:LexicalSense ;
+    skos:definition "脳の怪我で意識がなく体が動けないが、呼吸と消化、吸収などの機能は維持している患者。"@ja ;
+    kg:japaneseEquivalent "植物人間"@ja ;
+    kg:englishEquivalent "person in a vegetative state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/690D#w67874> a ontolex:Word ;
+    rdfs:label "식목일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/690D#f67874> ;
+    kg:japaneseForm "植木日"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/690D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67874> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/690D#s67874-1> .
+<https://realcdh.github.io/kanjigo-lod/k/690D#f67874> a ontolex:Form ;
+    ontolex:writtenRep "식목일"@ko, "植木日"@ko-Hani ;
+    ontolex:phoneticRep "싱목일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/690D#s67874-1> a ontolex:LexicalSense ;
+    skos:definition "木をたくさん植え、よく育てることを勧めるために定めた記念日。4月5日。"@ja ;
+    kg:japaneseEquivalent "植樹祭"@ja ;
+    kg:englishEquivalent "Arbor Day"@en .

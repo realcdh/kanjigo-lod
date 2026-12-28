@@ -1,0 +1,789 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63A5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63A5#kanji> a kg:Kanji ;
+    rdfs:label "接"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901480 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151200000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/63A5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#r1> a kg:SoundPair ;
+    kg:onyomi "セツ"@ja-Kana ;
+    kg:hangul "접"@ko ;
+    kg:wordCount 64 ;
+    kg:tail kg:TailT ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77459> a ontolex:Word ;
+    rdfs:label "접수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77459> ;
+    kg:japaneseForm "接受"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53D7#kanji> ;
+    kg:japaneseReading "せつじゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77459> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%8F%97> ;
+    kg:jmdictEntry "1385430" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77459-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s77459-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77459> a ontolex:Form ;
+    ontolex:writtenRep "접수"@ko, "接受"@ko-Hani ;
+    ontolex:phoneticRep "접쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77459-1> a ontolex:LexicalSense ;
+    skos:definition "申し込みや申し出などを言葉や文書で受けること。"@ja ;
+    kg:japaneseEquivalent "受付"@ja ;
+    kg:englishEquivalent "receiving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77459-2> a ontolex:LexicalSense ;
+    skos:definition "金や物などを受けること。"@ja ;
+    kg:japaneseEquivalent "受付"@ja ;
+    kg:englishEquivalent "receiving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77450> a ontolex:Word ;
+    rdfs:label "접속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77450> ;
+    kg:japaneseForm "接続"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D9A#kanji> ;
+    kg:japaneseReading "せつぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77450> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%B6%9A> ;
+    kg:jmdictEntry "1385480" ;
+    kg:japaneseLexeme wd:L1828783 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77450-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s77450-2>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s77450-3> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77450> a ontolex:Form ;
+    ontolex:writtenRep "접속"@ko, "接續"@ko-Hani ;
+    ontolex:phoneticRep "접쏙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77450-1> a ontolex:LexicalSense ;
+    skos:definition "つなぐこと。"@ja ;
+    kg:japaneseEquivalent "接続"@ja ;
+    kg:englishEquivalent "connection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77450-2> a ontolex:LexicalSense ;
+    skos:definition "いくつかの装備を物理的に、または電子回路でつなぐこと。"@ja ;
+    kg:japaneseEquivalent "接続"@ja ;
+    kg:englishEquivalent "connection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77450-3> a ontolex:LexicalSense ;
+    skos:definition "コンピューターで、いくつかのプロセッサーと記憶装置の間を物理的に、または電子回路でつなぐこと。"@ja ;
+    kg:japaneseEquivalent "接続"@ja ;
+    kg:englishEquivalent "connection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w31737> a ontolex:Word ;
+    rdfs:label "접촉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f31737> ;
+    kg:japaneseForm "接触"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji> ;
+    kg:japaneseReading "せっしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31737> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E8%A7%A6> ;
+    kg:jmdictEntry "1385450" ;
+    kg:japaneseLexeme wd:L1829006 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s31737-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s31737-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f31737> a ontolex:Form ;
+    ontolex:writtenRep "접촉"@ko, "接觸"@ko-Hani ;
+    ontolex:phoneticRep "접촉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s31737-1> a ontolex:LexicalSense ;
+    skos:definition "触れ合うこと。"@ja ;
+    kg:japaneseEquivalent "接触"@ja ;
+    kg:englishEquivalent "contact"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s31737-2> a ontolex:LexicalSense ;
+    skos:definition "近寄ったり会ったりすること。"@ja ;
+    kg:japaneseEquivalent "接触"@ja ;
+    kg:englishEquivalent "contact"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w31723> a ontolex:Word ;
+    rdfs:label "접근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f31723> ;
+    kg:japaneseForm "接近"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji> ;
+    kg:japaneseReading "せっきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31723> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E8%BF%91> ;
+    kg:jmdictEntry "1385370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s31723-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s31723-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f31723> a ontolex:Form ;
+    ontolex:writtenRep "접근"@ko, "接近"@ko-Hani ;
+    ontolex:phoneticRep "접끈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s31723-1> a ontolex:LexicalSense ;
+    skos:definition "近くに寄ること。"@ja ;
+    kg:japaneseEquivalent "接近"@ja ;
+    kg:englishEquivalent "access; approach"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s31723-2> a ontolex:LexicalSense ;
+    skos:definition "親しくて近い関係になること。"@ja ;
+    kg:japaneseEquivalent "接近"@ja ;
+    kg:englishEquivalent "approach"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77464> a ontolex:Word ;
+    rdfs:label "접수처"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77464> ;
+    kg:japaneseForm "接受処"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51E6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77464> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77464-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77464> a ontolex:Form ;
+    ontolex:writtenRep "접수처"@ko, "接受處"@ko-Hani ;
+    ontolex:phoneticRep "접쑤처"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77464-1> a ontolex:LexicalSense ;
+    skos:definition "処理する文書や金などを受け取る業務をする所。"@ja ;
+    kg:japaneseEquivalent "受付場所"@ja ;
+    kg:englishEquivalent "application office; complaint office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77463> a ontolex:Word ;
+    rdfs:label "접수창구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77463> ;
+    kg:japaneseForm "接受窓口"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A93#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77463> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77463-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77463> a ontolex:Form ;
+    ontolex:writtenRep "접수창구"@ko, "接受窓口"@ko-Hani ;
+    ontolex:phoneticRep "접쑤창구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77463-1> a ontolex:LexicalSense ;
+    skos:definition "公共機関などで、受付の事務を執るために小さい窓や台を設けた所。"@ja ;
+    kg:japaneseEquivalent "受付窓口"@ja ;
+    kg:englishEquivalent "application booth; application counter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77456> a ontolex:Word ;
+    rdfs:label "접수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77456> ;
+    kg:japaneseForm "接収"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji> ;
+    kg:japaneseReading "せっしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77456> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%8F%8E> ;
+    kg:jmdictEntry "1385440" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77456-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77456> a ontolex:Form ;
+    ontolex:writtenRep "접수"@ko, "接收"@ko-Hani ;
+    ontolex:phoneticRep "접쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77456-1> a ontolex:LexicalSense ;
+    skos:definition "権力を使って、強制的に個人の所有物を取り上げること。"@ja ;
+    kg:japaneseEquivalent "接収"@ja ;
+    kg:englishEquivalent "capture; confiscation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77490> a ontolex:Word ;
+    rdfs:label "접합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77490> ;
+    kg:japaneseForm "接合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "せつごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77490> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%90%88> ;
+    kg:jmdictEntry "1385400" ;
+    kg:japaneseLexeme wd:L1828782 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77490-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77490> a ontolex:Form ;
+    ontolex:writtenRep "접합"@ko, "接合"@ko-Hani ;
+    ontolex:phoneticRep "저팝 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77490-1> a ontolex:LexicalSense ;
+    skos:definition "つなぎ合わせること。また、つなぎ合わせられること。"@ja ;
+    kg:japaneseEquivalent "接合"@ja ;
+    kg:englishEquivalent "bond; replantation; joint"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75739> a ontolex:Word ;
+    rdfs:label "접경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75739> ;
+    kg:japaneseForm "接境"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75739> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75739-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75739> a ontolex:Form ;
+    ontolex:writtenRep "접경"@ko, "接境"@ko-Hani ;
+    ontolex:phoneticRep "접꼉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75739-1> a ontolex:LexicalSense ;
+    skos:definition "両地域の境界が接していること。また、その境界。"@ja ;
+    kg:japaneseEquivalent "境目"@ja, "境"@ja ;
+    kg:englishEquivalent "border; border area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75744> a ontolex:Word ;
+    rdfs:label "접대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75744> ;
+    kg:japaneseForm "接待"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji> ;
+    kg:japaneseReading "せったい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75744> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%BE%85> ;
+    kg:jmdictEntry "1385530" ;
+    ontolex:denotes wd:Q5172456 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577268> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75744-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75744> a ontolex:Form ;
+    ontolex:writtenRep "접대"@ko, "接待"@ko-Hani ;
+    ontolex:phoneticRep "접때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75744-1> a ontolex:LexicalSense ;
+    skos:definition "客を迎えて世話をしたりもてなしたりすること。"@ja ;
+    kg:japaneseEquivalent "接待"@ja ;
+    kg:englishEquivalent "entertainment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77471> a ontolex:Word ;
+    rdfs:label "접전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77471> ;
+    kg:japaneseForm "接戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "せっせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77471> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E6%88%A6> ;
+    kg:jmdictEntry "1385470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77471-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s77471-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77471> a ontolex:Form ;
+    ontolex:writtenRep "접전"@ko, "接戰"@ko-Hani ;
+    ontolex:phoneticRep "접쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77471-1> a ontolex:LexicalSense ;
+    skos:definition "試合や戦闘で戦い合うこと。また、その試合や戦闘。"@ja ;
+    kg:japaneseEquivalent "接戦"@ja ;
+    kg:englishEquivalent "engagement; match; clash"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77471-2> a ontolex:LexicalSense ;
+    skos:definition "互いに同じ程度の力をもっているため、勝敗がなかなか定まらない試合や戦闘。"@ja ;
+    kg:japaneseEquivalent "接戦"@ja ;
+    kg:englishEquivalent "close battle; close match"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77477> a ontolex:Word ;
+    rdfs:label "접착"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77477> ;
+    kg:japaneseForm "接着"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji> ;
+    kg:japaneseReading "せっちゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77477> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%9D%80> ;
+    kg:jmdictEntry "1385570" ;
+    ontolex:denotes wd:Q188666 ;
+    kg:japaneseLexeme wd:L1567104 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77477-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77477> a ontolex:Form ;
+    ontolex:writtenRep "접착"@ko, "接着"@ko-Hani ;
+    ontolex:phoneticRep "접착"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77477-1> a ontolex:LexicalSense ;
+    skos:definition "くっつくこと。また、くっつけること。"@ja ;
+    kg:japaneseEquivalent "接着"@ja ;
+    kg:englishEquivalent "sticking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77474> a ontolex:Word ;
+    rdfs:label "접종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77474> ;
+    kg:japaneseForm "接種"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    kg:japaneseReading "せっしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77474> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%A8%AE> ;
+    kg:jmdictEntry "1385420" ;
+    ontolex:denotes wd:Q1664296 ;
+    kg:japaneseLexeme wd:L1554147 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77474-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77474> a ontolex:Form ;
+    ontolex:writtenRep "접종"@ko, "接種"@ko-Hani ;
+    ontolex:phoneticRep "접쫑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77474-1> a ontolex:LexicalSense ;
+    skos:definition "病気の予防、治療、診断、実験などのために、病原菌や抗毒素、抗体などを人や動物の体内に入れること。また、そうする行為。"@ja ;
+    kg:japaneseEquivalent "接種"@ja ;
+    kg:englishEquivalent "inoculation; vaccination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77448> a ontolex:Word ;
+    rdfs:label "접선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77448> ;
+    kg:japaneseForm "接線"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji> ;
+    kg:japaneseReading "せっせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77448> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%B7%9A> ;
+    kg:jmdictEntry "1385110" ;
+    ontolex:denotes wd:Q131251 ;
+    kg:japaneseLexeme wd:L1829005 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77448-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s77448-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77448> a ontolex:Form ;
+    ontolex:writtenRep "접선"@ko, "接線"@ko-Hani ;
+    ontolex:phoneticRep "접썬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77448-1> a ontolex:LexicalSense ;
+    skos:definition "ある目的のために密かに会うこと。また、そうのような関係を結ぶこと。"@ja ;
+    kg:japaneseEquivalent "接触"@ja ;
+    kg:englishEquivalent "secret meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77448-2> a ontolex:LexicalSense ;
+    skos:definition "曲線や円のある点に接する直線。"@ja ;
+    kg:japaneseEquivalent "接線"@ja, "切線"@ja ;
+    kg:englishEquivalent "tangent line; tangent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75736> a ontolex:Word ;
+    rdfs:label "접견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75736> ;
+    kg:japaneseForm "接見"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/898B#kanji> ;
+    kg:japaneseReading "せっけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75736> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E8%A6%8B> ;
+    kg:jmdictEntry "1385390" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75736-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s75736-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75736> a ontolex:Form ;
+    ontolex:writtenRep "접견"@ko, "接見"@ko-Hani ;
+    ontolex:phoneticRep "접껸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75736-1> a ontolex:LexicalSense ;
+    skos:definition "公式的に客に会うこと。"@ja ;
+    kg:japaneseEquivalent "接見"@ja ;
+    kg:englishEquivalent "meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75736-2> a ontolex:LexicalSense ;
+    skos:definition "身体を拘束されている被疑者・被告人が外部の人に会うこと。"@ja ;
+    kg:japaneseEquivalent "接見"@ja ;
+    kg:englishEquivalent "meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77447> a ontolex:Word ;
+    rdfs:label "접사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77447> ;
+    kg:japaneseForm "接辞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    kg:japaneseReading "せつじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77447> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E8%BE%9E> ;
+    kg:jmdictEntry "1385410" ;
+    ontolex:denotes wd:Q62155 ;
+    kg:japaneseLexeme wd:L1829009 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77447-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77447> a ontolex:Form ;
+    ontolex:writtenRep "접사"@ko, "接辭"@ko-Hani ;
+    ontolex:phoneticRep "접싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77447-1> a ontolex:LexicalSense ;
+    skos:definition "単独で用いられず、語根や単語に付いて新しい単語を作る部分。"@ja ;
+    kg:japaneseEquivalent "接辞"@ja ;
+    kg:englishEquivalent "affix"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75740> a ontolex:Word ;
+    rdfs:label "접골"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75740> ;
+    kg:japaneseForm "接骨"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AA8#kanji> ;
+    kg:japaneseReading "せっこつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E9%AA%A8> ;
+    kg:jmdictEntry "1815260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75740-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75740> a ontolex:Form ;
+    ontolex:writtenRep "접골"@ko, "接骨"@ko-Hani ;
+    ontolex:phoneticRep "접꼴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75740-1> a ontolex:LexicalSense ;
+    skos:definition "くじいたり折れたりした骨をつなぎ合わすこと。"@ja ;
+    kg:japaneseEquivalent "接骨"@ja, "骨接ぎ"@ja, "骨継ぎ"@ja ;
+    kg:englishEquivalent "bone realignment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75734> a ontolex:Word ;
+    rdfs:label "접객업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75734> ;
+    kg:japaneseForm "接客業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "せっきゃくぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75734> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%AE%A2%E6%A5%AD> ;
+    kg:jmdictEntry "1815250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75734-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75734> a ontolex:Form ;
+    ontolex:writtenRep "접객업"@ko, "接客業"@ko-Hani ;
+    ontolex:phoneticRep "접깨겁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75734-1> a ontolex:LexicalSense ;
+    skos:definition "客の相手をし、もてなす営業。"@ja ;
+    kg:japaneseEquivalent "接客業"@ja ;
+    kg:englishEquivalent "hospitality industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75751> a ontolex:Word ;
+    rdfs:label "접미사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75751> ;
+    kg:japaneseForm "接尾辞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    kg:japaneseReading "せつびじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75751> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%B0%BE%E8%BE%9E> ;
+    kg:jmdictEntry "1385670" ;
+    ontolex:denotes wd:Q102047 ;
+    kg:japaneseLexeme wd:L1828998 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75751-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75751> a ontolex:Form ;
+    ontolex:writtenRep "접미사"@ko, "接尾辭"@ko-Hani ;
+    ontolex:phoneticRep "점미사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75751-1> a ontolex:LexicalSense ;
+    skos:definition "ある語の後ろに付いて、意味を添加して新しい単語を作る語。"@ja ;
+    kg:japaneseEquivalent "接尾辞"@ja, "接尾語"@ja ;
+    kg:englishEquivalent "suffix"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75745> a ontolex:Word ;
+    rdfs:label "접대부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75745> ;
+    kg:japaneseForm "接待婦"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji> ;
+    kg:japaneseReading "せったいふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75745> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%BE%85%E5%A9%A6> ;
+    kg:jmdictEntry "2855657" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75745-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75745> a ontolex:Form ;
+    ontolex:writtenRep "접대부"@ko, "接待婦"@ko-Hani ;
+    ontolex:phoneticRep "접때부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75745-1> a ontolex:LexicalSense ;
+    skos:definition "料理屋や酒場などで客の接待を職業とする人。"@ja ;
+    kg:japaneseEquivalent "接客婦"@ja, "商売人"@ja, "ホステス"@ja ;
+    kg:englishEquivalent "bar girl"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75746> a ontolex:Word ;
+    rdfs:label "접대비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75746> ;
+    kg:japaneseForm "接待費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "せったいひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75746> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E5%BE%85%E8%B2%BB> ;
+    kg:jmdictEntry "1815230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75746-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75746> a ontolex:Form ;
+    ontolex:writtenRep "접대비"@ko, "接待費"@ko-Hani ;
+    ontolex:phoneticRep "접때비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75746-1> a ontolex:LexicalSense ;
+    skos:definition "客を接待するのにかかる費用。"@ja ;
+    kg:japaneseEquivalent "接待費"@ja ;
+    kg:englishEquivalent "entertainment expenses"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77483> a ontolex:Word ;
+    rdfs:label "접착제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77483> ;
+    kg:japaneseForm "接着剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "せっちゃくざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77483> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%9D%80%E5%89%A4> ;
+    kg:jmdictEntry "1385580" ;
+    ontolex:denotes wd:Q131790 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570848> ;
+    kg:japaneseLexeme wd:L1829000 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77483-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77483> a ontolex:Form ;
+    ontolex:writtenRep "접착제"@ko, "接着劑"@ko-Hani ;
+    ontolex:phoneticRep "접착쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77483-1> a ontolex:LexicalSense ;
+    skos:definition "二つの物体を貼り合わせるために用いる物質。"@ja ;
+    kg:japaneseEquivalent "接着剤"@ja ;
+    kg:englishEquivalent "adhesive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77482> a ontolex:Word ;
+    rdfs:label "접착력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77482> ;
+    kg:japaneseForm "接着力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "せっちゃくりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77482> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%9D%80%E5%8A%9B> ;
+    kg:jmdictEntry "1385590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77482-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77482> a ontolex:Form ;
+    ontolex:writtenRep "접착력"@ko, "接着力"@ko-Hani ;
+    ontolex:phoneticRep "접창녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77482-1> a ontolex:LexicalSense ;
+    skos:definition "二つの物体がくっつく力。"@ja ;
+    kg:japaneseEquivalent "接着力"@ja ;
+    kg:englishEquivalent "adhesiveness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77454> a ontolex:Word ;
+    rdfs:label "접속사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77454> ;
+    kg:japaneseForm "接続詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "せつぞくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77454> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%B6%9A%E8%A9%9E> ;
+    kg:jmdictEntry "1385510" ;
+    ontolex:denotes wd:Q36484 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00576467> ;
+    kg:japaneseLexeme wd:L1829002 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77454-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s77454-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77454> a ontolex:Form ;
+    ontolex:writtenRep "접속사"@ko, "接續詞"@ko-Hani ;
+    ontolex:phoneticRep "접쏙싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77454-1> a ontolex:LexicalSense ;
+    skos:definition "前の体言や文を後ろの体言や文につないで後ろの言葉を修飾する副詞。"@ja ;
+    kg:japaneseEquivalent "接続詞"@ja ;
+    kg:englishEquivalent "conjunctive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77454-2> a ontolex:LexicalSense ;
+    skos:definition "語と語、句と句、節と節、文と文とを結びつける働きを持つ文の成分。"@ja ;
+    kg:japaneseEquivalent "接続詞"@ja ;
+    kg:englishEquivalent "conjunctive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77455> a ontolex:Word ;
+    rdfs:label "접속어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77455> ;
+    kg:japaneseForm "接続語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "せつぞくご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77455> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%B6%9A%E8%AA%9E> ;
+    kg:jmdictEntry "1385490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77455-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77455> a ontolex:Form ;
+    ontolex:writtenRep "접속어"@ko, "接續語"@ko-Hani ;
+    ontolex:phoneticRep "접쏘거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77455-1> a ontolex:LexicalSense ;
+    skos:definition "語と語、句と句、節と節、文と文とを結びつける働きを持つ文の成分。"@ja ;
+    kg:japaneseEquivalent "接続語"@ja ;
+    kg:englishEquivalent "conjunctive word"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75737> a ontolex:Word ;
+    rdfs:label "접견실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75737> ;
+    kg:japaneseForm "接見室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/898B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "せっけんしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75737> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75737-1>, <https://realcdh.github.io/kanjigo-lod/k/63A5#s75737-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75737> a ontolex:Form ;
+    ontolex:writtenRep "접견실"@ko, "接見室"@ko-Hani ;
+    ontolex:phoneticRep "접껸실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75737-1> a ontolex:LexicalSense ;
+    skos:definition "公式的に客に会う部屋。"@ja ;
+    kg:japaneseEquivalent "接見室"@ja ;
+    kg:englishEquivalent "meeting room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75737-2> a ontolex:LexicalSense ;
+    skos:definition "身体を拘束されている被疑者・被告人が外部の人に会う部屋。"@ja ;
+    kg:japaneseEquivalent "接見室"@ja ;
+    kg:englishEquivalent "meeting room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w600283> a ontolex:Word ;
+    rdfs:label "접촉자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f600283> ;
+    kg:japaneseForm "接触者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "せっしょくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600283> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E8%A7%A6%E8%80%85> ;
+    kg:jmdictEntry "2843599" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s600283-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f600283> a ontolex:Form ;
+    ontolex:writtenRep "접촉자"@ko, "接觸者"@ko-Hani ;
+    ontolex:phoneticRep "접촉짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s600283-1> a ontolex:LexicalSense ;
+    skos:definition "病菌に感染した患者や病菌を持っている人と近い距離で会った人。"@ja ;
+    kg:japaneseEquivalent "接触者"@ja ;
+    kg:englishEquivalent "contact person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77487> a ontolex:Word ;
+    rdfs:label "접촉면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77487> ;
+    kg:japaneseForm "接触面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "せっしょくめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77487> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77487-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77487> a ontolex:Form ;
+    ontolex:writtenRep "접촉면"@ko, "接觸面"@ko-Hani ;
+    ontolex:phoneticRep "접총면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77487-1> a ontolex:LexicalSense ;
+    skos:definition "触れ合う面。"@ja ;
+    kg:japaneseEquivalent "接触面"@ja ;
+    kg:englishEquivalent "contact surface"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75743> a ontolex:Word ;
+    rdfs:label "접근성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75743> ;
+    kg:japaneseForm "接近性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "せっきんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75743> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75743-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75743> a ontolex:Form ;
+    ontolex:writtenRep "접근성"@ko, "接近性"@ko-Hani ;
+    ontolex:phoneticRep "접끈썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75743-1> a ontolex:LexicalSense ;
+    skos:definition "交通手段などを利用して、特定の地域や施設に接近する可能性。"@ja ;
+    kg:japaneseEquivalent "接近性"@ja, "アクセス"@ja ;
+    kg:englishEquivalent "accessibility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w600282> a ontolex:Word ;
+    rdfs:label "접근법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f600282> ;
+    kg:japaneseForm "接近法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "せっきんほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600282> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s600282-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f600282> a ontolex:Form ;
+    ontolex:writtenRep "접근법"@ko, "接近法"@ko-Hani ;
+    ontolex:phoneticRep "접끈뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s600282-1> a ontolex:LexicalSense ;
+    skos:definition "ある問題を解決するために、問題そのものや解答に近づく方法。"@ja ;
+    kg:japaneseEquivalent "接近法"@ja, "アプローチ方法"@ja ;
+    kg:englishEquivalent "approach"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75748> a ontolex:Word ;
+    rdfs:label "접두사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75748> ;
+    kg:japaneseForm "接頭辞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    kg:japaneseReading "せっとうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75748> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E9%A0%AD%E8%BE%9E> ;
+    kg:jmdictEntry "1385640" ;
+    ontolex:denotes wd:Q134830 ;
+    kg:japaneseLexeme wd:L1828784 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75748-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75748> a ontolex:Form ;
+    ontolex:writtenRep "접두사"@ko, "接頭辭"@ko-Hani ;
+    ontolex:phoneticRep "접뚜사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75748-1> a ontolex:LexicalSense ;
+    skos:definition "他の語の前に付いて、意味を添加して新しい単語を作る語。"@ja ;
+    kg:japaneseEquivalent "接頭辞"@ja, "接頭語"@ja ;
+    kg:englishEquivalent "prefix"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w75735> a ontolex:Word ;
+    rdfs:label "접객업소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f75735> ;
+    kg:japaneseForm "接客業所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75735> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s75735-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f75735> a ontolex:Form ;
+    ontolex:writtenRep "접객업소"@ko, "接客業所"@ko-Hani ;
+    ontolex:phoneticRep "접깨겁쏘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s75735-1> a ontolex:LexicalSense ;
+    skos:definition "客をもてなすための営業をするところ。"@ja ;
+    kg:japaneseEquivalent "接客業"@ja ;
+    kg:englishEquivalent "hospitality establishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#w77515> a ontolex:MultiwordExpression ;
+    rdfs:label "접속 조사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A5#f77515> ;
+    kg:japaneseForm "接続助詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "せつぞくじょし"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77515> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A5%E7%B6%9A%E5%8A%A9%E8%A9%9E> ;
+    kg:jmdictEntry "1815280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A5#s77515-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#f77515> a ontolex:Form ;
+    ontolex:writtenRep "접속 조사"@ko, "接續助詞"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/63A5#s77515-1> a ontolex:LexicalSense ;
+    skos:definition "二つの単語をつなぐ働きをする助詞。"@ja ;
+    kg:japaneseEquivalent "接続助詞"@ja ;
+    kg:englishEquivalent "conjunctive postpositional particle"@en .

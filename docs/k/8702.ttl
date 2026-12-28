@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8702.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8702#kanji> a kg:Kanji ;
+    rdfs:label "蜂"@ja ;
+    skos:exactMatch wd:Q55851975 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8702#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8702#r1> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "봉"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8702#w59863> a ontolex:Word ;
+    rdfs:label "봉기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8702#f59863> ;
+    kg:japaneseForm "蜂起"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8702#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8D77#kanji> ;
+    kg:japaneseReading "ほうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59863> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%9C%82%E8%B5%B7> ;
+    kg:jmdictEntry "1729030" ;
+    kg:japaneseLexeme wd:L1273523 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8702#s59863-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8702#f59863> a ontolex:Form ;
+    ontolex:writtenRep "봉기"@ko, "蜂起"@ko-Hani ;
+    ontolex:phoneticRep "봉기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8702#s59863-1> a ontolex:LexicalSense ;
+    skos:definition "たくさんの人が政権に反対し、抗議の行動を起こすこと。"@ja ;
+    kg:japaneseEquivalent "蜂起"@ja ;
+    kg:englishEquivalent "uprising"@en .

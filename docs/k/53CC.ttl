@@ -1,0 +1,179 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53CC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53CC#kanji> a kg:Kanji ;
+    rdfs:label "双"@ja ;
+    kg:koreanForm "雙"@ko-Hani ;
+    skos:exactMatch wd:Q55408123 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53CC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "쌍"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#w16481> a ontolex:Word ;
+    rdfs:label "쌍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53CC#f16481> ;
+    kg:japaneseForm "双"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53CC#kanji> ;
+    kg:japaneseReading "そう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16481> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%8C> ;
+    kg:jmdictEntry "1398670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53CC#s16481-1>, <https://realcdh.github.io/kanjigo-lod/k/53CC#s16481-2>, <https://realcdh.github.io/kanjigo-lod/k/53CC#s16481-3> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#f16481> a ontolex:Form ;
+    ontolex:writtenRep "쌍"@ko, "雙"@ko-Hani ;
+    ontolex:phoneticRep "쌍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s16481-1> a ontolex:LexicalSense ;
+    skos:definition "二つ揃って一組になること。"@ja ;
+    kg:japaneseEquivalent "対"@ja, "ペア"@ja, "揃い"@ja ;
+    kg:englishEquivalent "pair"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s16481-2> a ontolex:LexicalSense ;
+    skos:definition "二つを一組にして数える単位。"@ja ;
+    kg:japaneseEquivalent "組"@ja, "番"@ja ;
+    kg:englishEquivalent "pair"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s16481-3> a ontolex:LexicalSense ;
+    skos:definition "「二つが一組になっている」の意を表す語。"@ja ;
+    kg:englishEquivalent "pair; couple; double"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#w66368> a ontolex:Word ;
+    rdfs:label "쌍안경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53CC#f66368> ;
+    kg:japaneseForm "双眼鏡"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53CC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/773C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/93E1#kanji> ;
+    kg:japaneseReading "そうがんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66368> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%8C%E7%9C%BC%E9%8F%A1> ;
+    kg:jmdictEntry "1398710" ;
+    ontolex:denotes wd:Q102626 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571366> ;
+    kg:japaneseLexeme wd:L1320957 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53CC#s66368-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#f66368> a ontolex:Form ;
+    ontolex:writtenRep "쌍안경"@ko, "雙眼鏡"@ko-Hani ;
+    ontolex:phoneticRep "쌍안경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s66368-1> a ontolex:LexicalSense ;
+    skos:definition "2個の望遠鏡をつなげ、遠方の物体を大きく見られるようにした器械。"@ja ;
+    kg:japaneseEquivalent "双眼鏡"@ja ;
+    kg:englishEquivalent "binoculars"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#w66361> a ontolex:Word ;
+    rdfs:label "쌍수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53CC#f66361> ;
+    kg:japaneseForm "双手"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53CC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    kg:japaneseReading "そうしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66361> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%8C%E6%89%8B> ;
+    kg:jmdictEntry "2839967" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53CC#s66361-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#f66361> a ontolex:Form ;
+    ontolex:writtenRep "쌍수"@ko, "雙手"@ko-Hani ;
+    ontolex:phoneticRep "쌍수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s66361-1> a ontolex:LexicalSense ;
+    skos:definition "右手と左手。"@ja ;
+    kg:japaneseEquivalent "双手"@ja, "両手"@ja, "もろて"@ja ;
+    kg:englishEquivalent "both hands; open arms"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#w66357> a ontolex:Word ;
+    rdfs:label "쌍방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53CC#f66357> ;
+    kg:japaneseForm "双方"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53CC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    kg:japaneseReading "そうほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66357> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%8C%E6%96%B9> ;
+    kg:jmdictEntry "1398940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53CC#s66357-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#f66357> a ontolex:Form ;
+    ontolex:writtenRep "쌍방"@ko, "雙方"@ko-Hani ;
+    ontolex:phoneticRep "쌍방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s66357-1> a ontolex:LexicalSense ;
+    skos:definition "互いに相手する両方。"@ja ;
+    kg:japaneseEquivalent "双方"@ja ;
+    kg:englishEquivalent "both parties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#w66360> a ontolex:Word ;
+    rdfs:label "쌍벽"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53CC#f66360> ;
+    kg:japaneseForm "双璧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53CC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/74A7#kanji> ;
+    kg:japaneseReading "そうへき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66360> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%8C%E7%92%A7> ;
+    kg:jmdictEntry "1398990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53CC#s66360-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#f66360> a ontolex:Form ;
+    ontolex:writtenRep "쌍벽"@ko, "雙璧"@ko-Hani ;
+    ontolex:phoneticRep "쌍벽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s66360-1> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）同じほど非常に優れた二人。"@ja ;
+    kg:japaneseEquivalent "双璧"@ja ;
+    kg:englishEquivalent "matchless twin stars"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#w66369> a ontolex:Word ;
+    rdfs:label "쌍화탕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53CC#f66369> ;
+    kg:japaneseForm "双和湯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53CC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/548C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E6F#kanji> ;
+    kg:japaneseReading "さんふぁたん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66369> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53CC#s66369-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#f66369> a ontolex:Form ;
+    ontolex:writtenRep "쌍화탕"@ko, "雙和湯"@ko-Hani ;
+    ontolex:phoneticRep "쌍화탕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s66369-1> a ontolex:LexicalSense ;
+    skos:definition "体の気運を補充するため、色々な薬草を入れて沸かした韓方薬。"@ja ;
+    kg:japaneseEquivalent "双和湯"@ja ;
+    kg:englishEquivalent "ssanghwatang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#w600471> a ontolex:Word ;
+    rdfs:label "쌍방향"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53CC#f600471> ;
+    kg:japaneseForm "双方向"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53CC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5411#kanji> ;
+    kg:japaneseReading "そうほうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600471> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%8C%E6%96%B9%E5%90%91> ;
+    kg:jmdictEntry "2011940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53CC#s600471-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#f600471> a ontolex:Form ;
+    ontolex:writtenRep "쌍방향"@ko, "雙方向"@ko-Hani ;
+    ontolex:phoneticRep "쌍방향"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53CC#s600471-1> a ontolex:LexicalSense ;
+    skos:definition "両方がお互いに向かって進む方向。"@ja ;
+    kg:japaneseEquivalent "双方向"@ja ;
+    kg:englishEquivalent "bidirectional"@en .

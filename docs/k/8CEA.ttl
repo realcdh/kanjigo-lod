@@ -1,0 +1,243 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CEA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> a kg:Kanji ;
+    rdfs:label "質"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901429 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150920000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CEA#r1>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#r1> a kg:SoundPair ;
+    kg:onyomi "シツ"@ja-Kana ;
+    kg:hangul "질"@ko ;
+    kg:wordCount 73 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#r2> a kg:SoundPair ;
+    kg:onyomi "チ"@ja-Kana ;
+    kg:hangul "질"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w63663> a ontolex:Word ;
+    rdfs:label "질문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f63663> ;
+    kg:japaneseForm "質問"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/554F#kanji> ;
+    kg:japaneseReading "しつもん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63663> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA%E5%95%8F> ;
+    kg:jmdictEntry "1320760" ;
+    ontolex:denotes wd:Q189756 ;
+    kg:japaneseLexeme wd:L673678 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s63663-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f63663> a ontolex:Form ;
+    ontolex:writtenRep "질문"@ko, "質問"@ko-Hani ;
+    ontolex:phoneticRep "질문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s63663-1> a ontolex:LexicalSense ;
+    skos:definition "知らない点や知りたい点を尋ねること。"@ja ;
+    kg:japaneseEquivalent "質問"@ja ;
+    kg:englishEquivalent "question"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w71545> a ontolex:Word ;
+    rdfs:label "질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f71545> ;
+    kg:japaneseForm "質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "しつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71545> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA> ;
+    kg:jmdictEntry "1320640" ;
+    kg:japaneseLexeme wd:L1313806 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s71545-1>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#s71545-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f71545> a ontolex:Form ;
+    ontolex:writtenRep "질"@ko, "質"@ko-Hani ;
+    ontolex:phoneticRep "질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s71545-1> a ontolex:LexicalSense ;
+    skos:definition "属性・価値・用途・等級などのような、事物の根本的な性質。"@ja ;
+    kg:japaneseEquivalent "質"@ja ;
+    kg:englishEquivalent "quality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s71545-2> a ontolex:LexicalSense ;
+    skos:definition "品性や人格などを成す人の根本的なたち。"@ja ;
+    kg:japaneseEquivalent "質"@ja, "素質"@ja, "資質"@ja ;
+    kg:englishEquivalent "character"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w83118> a ontolex:Word ;
+    rdfs:label "질문지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f83118> ;
+    kg:japaneseForm "質問紙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/554F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    kg:japaneseReading "しつもんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83118> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s83118-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f83118> a ontolex:Form ;
+    ontolex:writtenRep "질문지"@ko, "質問紙"@ko-Hani ;
+    ontolex:phoneticRep "질문지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s83118-1> a ontolex:LexicalSense ;
+    skos:definition "質問を書いた紙。"@ja ;
+    kg:japaneseEquivalent "質問紙"@ja, "質問用紙"@ja ;
+    kg:englishEquivalent "questionnaire"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w76184> a ontolex:Word ;
+    rdfs:label "질감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f76184> ;
+    kg:japaneseForm "質感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "しつかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76184> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA%E6%84%9F> ;
+    kg:jmdictEntry "1658700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s76184-1>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#s76184-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f76184> a ontolex:Form ;
+    ontolex:writtenRep "질감"@ko, "質感"@ko-Hani ;
+    ontolex:phoneticRep "질감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s76184-1> a ontolex:LexicalSense ;
+    skos:definition "ある材料から受ける独特の感じ。"@ja ;
+    kg:japaneseEquivalent "質感"@ja, "感触"@ja, "触り"@ja ;
+    kg:englishEquivalent "texture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s76184-2> a ontolex:LexicalSense ;
+    skos:definition "絵の具・キャンバス・画具などが作り出す、作品における材質的効果や材質感。"@ja ;
+    kg:japaneseEquivalent "マチエール"@ja ;
+    kg:englishEquivalent "texture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w78671> a ontolex:Word ;
+    rdfs:label "질의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f78671> ;
+    kg:japaneseForm "質疑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7591#kanji> ;
+    kg:japaneseReading "しつぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA%E7%96%91> ;
+    kg:jmdictEntry "1320680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s78671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f78671> a ontolex:Form ;
+    ontolex:writtenRep "질의"@ko, "質疑"@ko-Hani ;
+    ontolex:phoneticRep "지릐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s78671-1> a ontolex:LexicalSense ;
+    skos:definition "疑問点や知らない点を尋ねること。"@ja ;
+    kg:japaneseEquivalent "質疑"@ja ;
+    kg:englishEquivalent "question; inquiry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w29019> a ontolex:Word ;
+    rdfs:label "질적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f29019> ;
+    kg:japaneseForm "質的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29019> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA%E7%9A%84> ;
+    kg:jmdictEntry "1320720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s29019-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f29019> a ontolex:Form ;
+    ontolex:writtenRep "질적"@ko, "質的"@ko-Hani ;
+    ontolex:phoneticRep "질쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s29019-1> a ontolex:LexicalSense ;
+    skos:definition "物事の本質・属性・価値などと関係すること。"@ja ;
+    kg:japaneseEquivalent "質的"@ja ;
+    kg:englishEquivalent "quality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w29018> a ontolex:Word ;
+    rdfs:label "질적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f29018> ;
+    kg:japaneseForm "質的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29018> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA%E7%9A%84> ;
+    kg:jmdictEntry "1320720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s29018-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f29018> a ontolex:Form ;
+    ontolex:writtenRep "질적"@ko, "質的"@ko-Hani ;
+    ontolex:phoneticRep "질쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s29018-1> a ontolex:LexicalSense ;
+    skos:definition "物事の本質・属性・価値などと関係するさま。"@ja ;
+    kg:japaneseEquivalent "質的"@ja ;
+    kg:englishEquivalent "qualitative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w83116> a ontolex:Word ;
+    rdfs:label "질량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f83116> ;
+    kg:japaneseForm "質量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "しつりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83116> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA%E9%87%8F> ;
+    kg:jmdictEntry "1320790" ;
+    ontolex:denotes wd:Q11423 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571299> ;
+    kg:japaneseLexeme wd:L1749908 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s83116-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f83116> a ontolex:Form ;
+    ontolex:writtenRep "질량"@ko, "質量"@ko-Hani ;
+    ontolex:phoneticRep "질량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s83116-1> a ontolex:LexicalSense ;
+    skos:definition "物体の固有の量。"@ja ;
+    kg:japaneseEquivalent "質量"@ja ;
+    kg:englishEquivalent "mass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#w601433> a ontolex:Word ;
+    rdfs:label "질의응답"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CEA#f601433> ;
+    kg:japaneseForm "質疑応答"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7591#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FDC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji> ;
+    kg:japaneseReading "しつぎおうとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601433> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AA%E7%96%91%E5%BF%9C%E7%AD%94> ;
+    kg:jmdictEntry "1320690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CEA#s601433-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#f601433> a ontolex:Form ;
+    ontolex:writtenRep "질의응답"@ko, "質疑應答"@ko-Hani ;
+    ontolex:phoneticRep "지릐응답"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CEA#s601433-1> a ontolex:LexicalSense ;
+    skos:definition "疑わしい点や分からない点について、質問して答えること。"@ja ;
+    kg:japaneseEquivalent "質疑応答"@ja ;
+    kg:englishEquivalent "Q&A"@en .

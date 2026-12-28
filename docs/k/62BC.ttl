@@ -1,0 +1,88 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62BC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62BC#kanji> a kg:Kanji ;
+    rdfs:label "押"@ja ;
+    skos:exactMatch wd:Q55414532 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/62BC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#r1> a kg:SoundPair ;
+    kg:onyomi "オウ"@ja-Kana ;
+    kg:hangul "압"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#w66856> a ontolex:Word ;
+    rdfs:label "압수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62BC#f66856> ;
+    kg:japaneseForm "押収"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62BC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji> ;
+    kg:japaneseReading "おうしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66856> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%BC%E5%8F%8E> ;
+    kg:jmdictEntry "1180510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568977> ;
+    kg:japaneseLexeme wd:L1329125 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62BC#s66856-1>, <https://realcdh.github.io/kanjigo-lod/k/62BC#s66856-2> .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#f66856> a ontolex:Form ;
+    ontolex:writtenRep "압수"@ko, "押收"@ko-Hani ;
+    ontolex:phoneticRep "압쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#s66856-1> a ontolex:LexicalSense ;
+    skos:definition "裁判所や警察などの捜査機関が証拠の収集や調査を目的に、没収すべき物を強制的に取り上げること。"@ja ;
+    kg:japaneseEquivalent "押収"@ja ;
+    kg:englishEquivalent "confiscation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#s66856-2> a ontolex:LexicalSense ;
+    skos:definition "物品などを強制的に取り上げること。"@ja ;
+    kg:japaneseEquivalent "没収"@ja ;
+    kg:englishEquivalent "seizure; confiscation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#w25068> a ontolex:Word ;
+    rdfs:label "압류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62BC#f25068> ;
+    kg:japaneseForm "押留"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62BC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7559#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25068> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62BC#s25068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#f25068> a ontolex:Form ;
+    ontolex:writtenRep "압류"@ko, "押留"@ko-Hani ;
+    ontolex:phoneticRep "암뉴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#s25068-1> a ontolex:LexicalSense ;
+    skos:definition "法律によって債務者の所有した財産の使用とその処分を禁止すること。"@ja ;
+    kg:japaneseEquivalent "差し押え"@ja ;
+    kg:englishEquivalent "seizure; confiscation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#w66860> a ontolex:Word ;
+    rdfs:label "압정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62BC#f66860> ;
+    kg:japaneseForm "押釘"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62BC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D8#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66860> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62BC#s66860-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#f66860> a ontolex:Form ;
+    ontolex:writtenRep "압정"@ko, "押釘"@ko-Hani ;
+    ontolex:phoneticRep "압쩡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62BC#s66860-1> a ontolex:LexicalSense ;
+    skos:definition "大きくて平らな頭部に短い針を取り付け、主に指で頭部を押して固定させるピン。"@ja ;
+    kg:japaneseEquivalent "画鋲"@ja, "押しピン"@ja, "プッシュピン"@ja ;
+    kg:englishEquivalent "thumb tack; push pin"@en .

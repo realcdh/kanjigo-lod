@@ -1,0 +1,70 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9957.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9957#kanji> a kg:Kanji ;
+    rdfs:label "饗"@ja ;
+    skos:exactMatch wd:Q109768847 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9957#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9957#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "향"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9957#w85093> a ontolex:Word ;
+    rdfs:label "향연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9957#f85093> ;
+    kg:japaneseForm "饗宴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9957#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB4#kanji> ;
+    kg:japaneseReading "きょうえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85093> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A5%97%E5%AE%B4> ;
+    kg:jmdictEntry "1238630", "5740630" ;
+    ontolex:denotes wd:Q486727 ;
+    kg:japaneseLexeme wd:L1364751 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9957#s85093-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9957#f85093> a ontolex:Form ;
+    ontolex:writtenRep "향연"@ko, "饗宴"@ko-Hani ;
+    ontolex:phoneticRep "향ː연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9957#s85093-1> a ontolex:LexicalSense ;
+    skos:definition "客を手厚くもてなす宴会。"@ja ;
+    kg:japaneseEquivalent "饗宴"@ja, "供宴"@ja ;
+    kg:englishEquivalent "feast; banquet; party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9957#w85097> a ontolex:Word ;
+    rdfs:label "향응"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9957#f85097> ;
+    kg:japaneseForm "饗応"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9957#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FDC#kanji> ;
+    kg:japaneseReading "きょうおう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85097> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A5%97%E5%BF%9C> ;
+    kg:jmdictEntry "1238640" ;
+    kg:japaneseLexeme wd:L1364752 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9957#s85097-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9957#f85097> a ontolex:Form ;
+    ontolex:writtenRep "향응"@ko, "饗應"@ko-Hani ;
+    ontolex:phoneticRep "향ː응"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9957#s85097-1> a ontolex:LexicalSense ;
+    skos:definition "特別に手厚くもてなすこと。また、そのもてなし。"@ja ;
+    kg:japaneseEquivalent "饗応"@ja, "供応"@ja ;
+    kg:englishEquivalent "hospitable treatment; entertainment"@en .

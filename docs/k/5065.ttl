@@ -1,0 +1,332 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5065.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5065#kanji> a kg:Kanji ;
+    rdfs:label "健"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879493 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140610000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5065#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#r1> a kg:SoundPair ;
+    kg:onyomi "ケン"@ja-Kana ;
+    kg:hangul "건"@ko ;
+    kg:wordCount 18 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w36670> a ontolex:Word ;
+    rdfs:label "건강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f36670> ;
+    kg:japaneseForm "健康"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji> ;
+    kg:japaneseReading "けんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36670> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BA%B7> ;
+    kg:jmdictEntry "1256170" ;
+    ontolex:denotes wd:Q12147 ;
+    kg:japaneseLexeme wd:L1508315 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s36670-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f36670> a ontolex:Form ;
+    ontolex:writtenRep "건강"@ko, "健康"@ko-Hani ;
+    ontolex:phoneticRep "건ː강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s36670-1> a ontolex:LexicalSense ;
+    skos:definition "心身に異常のない丈夫な状態。"@ja ;
+    kg:japaneseEquivalent "健康"@ja ;
+    kg:englishEquivalent "health; wellbeing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w21616> a ontolex:MultiwordExpression ;
+    rdfs:label "건강 관리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f21616> ;
+    kg:japaneseForm "健康管理"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji> ;
+    kg:japaneseReading "けんこうかんり"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21616> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86> ;
+    kg:jmdictEntry "1934110" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565518> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s21616-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f21616> a ontolex:Form ;
+    ontolex:writtenRep "건강 관리"@ko, "健康管理"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s21616-1> a ontolex:LexicalSense ;
+    skos:definition "疾病を予防し、体を健康な状態に維持するために努力すること。"@ja ;
+    kg:japaneseEquivalent "健康管理"@ja ;
+    kg:englishEquivalent "health care; health management"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w21620> a ontolex:Word ;
+    rdfs:label "건강미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f21620> ;
+    kg:japaneseForm "健康美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "けんこうび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21620> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BA%B7%E7%BE%8E> ;
+    kg:jmdictEntry "1256250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s21620-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f21620> a ontolex:Form ;
+    ontolex:writtenRep "건강미"@ko, "健康美"@ko-Hani ;
+    ontolex:phoneticRep "건ː강미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s21620-1> a ontolex:LexicalSense ;
+    skos:definition "健康な身体から感じられる美しさ。"@ja ;
+    kg:japaneseEquivalent "健康美"@ja ;
+    kg:englishEquivalent "healthy beauty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w21723> a ontolex:Word ;
+    rdfs:label "건강식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f21723> ;
+    kg:japaneseForm "健康食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "けんこうしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21723> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s21723-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f21723> a ontolex:Form ;
+    ontolex:writtenRep "건강식"@ko, "健康食"@ko-Hani ;
+    ontolex:phoneticRep "건ː강식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s21723-1> a ontolex:LexicalSense ;
+    skos:definition "健康を維持したり回復させる目的で特別に用意した食事。"@ja ;
+    kg:japaneseEquivalent "健康食"@ja ;
+    kg:englishEquivalent "health food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w600526> a ontolex:MultiwordExpression ;
+    rdfs:label "건강 보험"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f600526> ;
+    kg:japaneseForm "健康保険"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967A#kanji> ;
+    kg:japaneseReading "けんこうほけん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600526> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA> ;
+    kg:jmdictEntry "1256270" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565516> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s600526-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f600526> a ontolex:Form ;
+    ontolex:writtenRep "건강 보험"@ko, "健康保險"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s600526-1> a ontolex:LexicalSense ;
+    skos:definition "病気や事故などで治療を受けたとき、治療のために使われた費用などを補償してくれる保険。"@ja ;
+    kg:japaneseEquivalent "健康保険"@ja ;
+    kg:englishEquivalent "health insurance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w21629> a ontolex:MultiwordExpression ;
+    rdfs:label "건강 진단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f21629> ;
+    kg:japaneseForm "健康診断"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji> ;
+    kg:japaneseReading "けんこうしんだん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21629> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BA%B7%E8%A8%BA%E6%96%AD> ;
+    kg:jmdictEntry "1256210" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01052692> ;
+    kg:japaneseLexeme wd:L1554819 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s21629-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f21629> a ontolex:Form ;
+    ontolex:writtenRep "건강 진단"@ko, "健康診斷"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s21629-1> a ontolex:LexicalSense ;
+    skos:definition "健康の維持、疾病の早期発見や予防などの目的で心身の状態を検査すること。"@ja ;
+    kg:japaneseEquivalent "健康診断"@ja ;
+    kg:englishEquivalent "medical examination; checkup"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w21626> a ontolex:Word ;
+    rdfs:label "건강식품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f21626> ;
+    kg:japaneseForm "健康食品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "けんこうしょくひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21626> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BA%B7%E9%A3%9F%E5%93%81> ;
+    kg:jmdictEntry "1630700" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01040793> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s21626-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f21626> a ontolex:Form ;
+    ontolex:writtenRep "건강식품"@ko, "健康食品"@ko-Hani ;
+    ontolex:phoneticRep "건ː강식품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s21626-1> a ontolex:LexicalSense ;
+    skos:definition "健康の維持はもちろん、さらに健康になるために摂取する食品。"@ja ;
+    kg:japaneseEquivalent "健康食品"@ja ;
+    kg:englishEquivalent "health food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w23926> a ontolex:Word ;
+    rdfs:label "건아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f23926> ;
+    kg:japaneseForm "健児"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji> ;
+    kg:japaneseReading "けんじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23926> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%85%90> ;
+    kg:jmdictEntry "1256310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s23926-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f23926> a ontolex:Form ;
+    ontolex:writtenRep "건아"@ko, "健兒"@ko-Hani ;
+    ontolex:phoneticRep "거ː나"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s23926-1> a ontolex:LexicalSense ;
+    skos:definition "りりしくて勇ましい若い男性。"@ja ;
+    kg:japaneseEquivalent "健児"@ja ;
+    kg:englishEquivalent "stalwart youth; vigorous boy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w25212> a ontolex:Word ;
+    rdfs:label "건전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f25212> ;
+    kg:japaneseForm "健全"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5168#kanji> ;
+    kg:japaneseReading "けんぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25212> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%85%A8> ;
+    kg:jmdictEntry "1256360" ;
+    kg:japaneseLexeme wd:L1508317 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s25212-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f25212> a ontolex:Form ;
+    ontolex:writtenRep "건전"@ko, "健全"@ko-Hani ;
+    ontolex:phoneticRep "건ː전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s25212-1> a ontolex:LexicalSense ;
+    skos:definition "考えや意識、雰囲気などが暗くなく正しいこと。"@ja ;
+    kg:japaneseEquivalent "健全"@ja ;
+    kg:englishEquivalent "soundness; healthiness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w25208> a ontolex:Word ;
+    rdfs:label "건재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f25208> ;
+    kg:japaneseForm "健在"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5728#kanji> ;
+    kg:japaneseReading "けんざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25208> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%9C%A8> ;
+    kg:jmdictEntry "1256300" ;
+    kg:japaneseLexeme wd:L1508318 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s25208-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f25208> a ontolex:Form ;
+    ontolex:writtenRep "건재"@ko, "健在"@ko-Hani ;
+    ontolex:phoneticRep "건ː재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s25208-1> a ontolex:LexicalSense ;
+    skos:definition "特に間違ったところや問題がなく、そのままでいること。"@ja ;
+    kg:japaneseEquivalent "健在"@ja ;
+    kg:englishEquivalent "being well; being in good health"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w25328> a ontolex:Word ;
+    rdfs:label "건투"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f25328> ;
+    kg:japaneseForm "健闘"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95D8#kanji> ;
+    kg:japaneseReading "けんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25328> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E9%97%98> ;
+    kg:jmdictEntry "1256380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s25328-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f25328> a ontolex:Form ;
+    ontolex:writtenRep "건투"@ko, "健鬪"@ko-Hani ;
+    ontolex:phoneticRep "건ː투"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s25328-1> a ontolex:LexicalSense ;
+    skos:definition "意志を曲げずに立派に戦うこと。"@ja ;
+    kg:japaneseEquivalent "健闘"@ja ;
+    kg:englishEquivalent "fighting spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w25205> a ontolex:Word ;
+    rdfs:label "건전성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f25205> ;
+    kg:japaneseForm "健全性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5168#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "けんぜんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25205> ;
+    ontolex:denotes wd:Q693083 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s25205-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f25205> a ontolex:Form ;
+    ontolex:writtenRep "건전성"@ko, "健全性"@ko-Hani ;
+    ontolex:phoneticRep "건ː전썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s25205-1> a ontolex:LexicalSense ;
+    skos:definition "正常で間違い所がなく丈夫な状態の性質。"@ja ;
+    kg:japaneseEquivalent "健全性"@ja ;
+    kg:englishEquivalent "integrity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w21786> a ontolex:Word ;
+    rdfs:label "건강체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f21786> ;
+    kg:japaneseForm "健康体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EB7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "けんこうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21786> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BA%B7%E4%BD%93> ;
+    kg:jmdictEntry "1256220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s21786-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f21786> a ontolex:Form ;
+    ontolex:writtenRep "건강체"@ko, "健康體"@ko-Hani ;
+    ontolex:phoneticRep "건ː강체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s21786-1> a ontolex:LexicalSense ;
+    skos:definition "精神的、肉体的に何も異常のない丈夫な身体。"@ja ;
+    kg:japaneseEquivalent "健康体"@ja ;
+    kg:englishEquivalent "healthy body or organism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5065#w23624> a ontolex:Word ;
+    rdfs:label "건망증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5065#f23624> ;
+    kg:japaneseForm "健忘症"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5065#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    kg:japaneseReading "けんぼうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23624> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%A5%E5%BF%98%E7%97%87> ;
+    kg:jmdictEntry "1256450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5065#s23624-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5065#f23624> a ontolex:Form ;
+    ontolex:writtenRep "건망증"@ko, "健忘症"@ko-Hani ;
+    ontolex:phoneticRep "건ː망쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5065#s23624-1> a ontolex:LexicalSense ;
+    skos:definition "経験したことを覚えられなかったりよく物忘れする症状。"@ja ;
+    kg:japaneseEquivalent "健忘症"@ja, "物忘れ"@ja ;
+    kg:englishEquivalent "forgetfulness; absent-mindedness"@en .

@@ -1,0 +1,49 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/55C5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/55C5#kanji> a kg:Kanji ;
+    rdfs:label "嗅"@ja ;
+    skos:exactMatch wd:Q55852013 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/55C5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/55C5#r1> a kg:SoundPair ;
+    kg:onyomi "キュウ"@ja-Kana ;
+    kg:hangul "후"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/55C5#w89076> a ontolex:Word ;
+    rdfs:label "후각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/55C5#f89076> ;
+    kg:japaneseForm "嗅覚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/55C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/899A#kanji> ;
+    kg:japaneseReading "きゅうかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89076> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%97%85%E8%A6%9A> ;
+    kg:jmdictEntry "1565490" ;
+    ontolex:denotes wd:Q1541064 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567327> ;
+    kg:japaneseLexeme wd:L1357948 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/55C5#s89076-1> .
+<https://realcdh.github.io/kanjigo-lod/k/55C5#f89076> a ontolex:Form ;
+    ontolex:writtenRep "후각"@ko, "嗅覺"@ko-Hani ;
+    ontolex:phoneticRep "후각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/55C5#s89076-1> a ontolex:LexicalSense ;
+    skos:definition "鼻でにおいを嗅ぐ感覚。"@ja ;
+    kg:japaneseEquivalent "嗅覚"@ja ;
+    kg:englishEquivalent "sense of smell"@en .

@@ -1,0 +1,240 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62DB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62DB#kanji> a kg:Kanji ;
+    rdfs:label "招"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901444 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151010000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/62DB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "초"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w72125> a ontolex:Word ;
+    rdfs:label "초대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f72125> ;
+    kg:japaneseForm "招待"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji> ;
+    kg:japaneseReading "しょうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72125> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E5%BE%85> ;
+    kg:jmdictEntry "1349610" ;
+    kg:japaneseLexeme wd:L1196167 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s72125-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f72125> a ontolex:Form ;
+    ontolex:writtenRep "초대"@ko, "招待"@ko-Hani ;
+    ontolex:phoneticRep "초대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s72125-1> a ontolex:LexicalSense ;
+    skos:definition "ある催し・会・行事などに来てくれるように客を招くこと。"@ja ;
+    kg:japaneseEquivalent "招待"@ja ;
+    kg:englishEquivalent "invitation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w80507> a ontolex:Word ;
+    rdfs:label "초대장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f80507> ;
+    kg:japaneseForm "招待状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "しょうたいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80507> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E5%BE%85%E7%8A%B6> ;
+    kg:jmdictEntry "1349630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s80507-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f80507> a ontolex:Form ;
+    ontolex:writtenRep "초대장"@ko, "招待狀"@ko-Hani ;
+    ontolex:phoneticRep "초대짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s80507-1> a ontolex:LexicalSense ;
+    skos:definition "ある催し・会・行事などにに招待する旨を書いて送る手紙。"@ja ;
+    kg:japaneseEquivalent "招待状"@ja ;
+    kg:englishEquivalent "invitation; invitation card"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w25467> a ontolex:Word ;
+    rdfs:label "초청"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f25467> ;
+    kg:japaneseForm "招請"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji> ;
+    kg:japaneseReading "しょうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25467> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E8%AB%8B> ;
+    kg:jmdictEntry "1594970" ;
+    kg:japaneseLexeme wd:L1024108 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s25467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f25467> a ontolex:Form ;
+    ontolex:writtenRep "초청"@ko, "招請"@ko-Hani ;
+    ontolex:phoneticRep "초청"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s25467-1> a ontolex:LexicalSense ;
+    skos:definition "ある人を客として呼ぶこと。"@ja ;
+    kg:japaneseEquivalent "招請"@ja, "招待"@ja ;
+    kg:englishEquivalent "invitation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w80483> a ontolex:Word ;
+    rdfs:label "초대권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f80483> ;
+    kg:japaneseForm "招待券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "しょうたいけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80483> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E5%BE%85%E5%88%B8> ;
+    kg:jmdictEntry "1349620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s80483-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f80483> a ontolex:Form ;
+    ontolex:writtenRep "초대권"@ko, "招待券"@ko-Hani ;
+    ontolex:phoneticRep "초대꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s80483-1> a ontolex:LexicalSense ;
+    skos:definition "主に公演や行事、会などに招待する旨を書いて送る券。"@ja ;
+    kg:japaneseEquivalent "招待券"@ja ;
+    kg:englishEquivalent "invitation card"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w25470> a ontolex:Word ;
+    rdfs:label "초청장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f25470> ;
+    kg:japaneseForm "招請状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "しょうせいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25470> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s25470-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f25470> a ontolex:Form ;
+    ontolex:writtenRep "초청장"@ko, "招請狀"@ko-Hani ;
+    ontolex:phoneticRep "초청짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s25470-1> a ontolex:LexicalSense ;
+    skos:definition "招請する旨を書いたもの。"@ja ;
+    kg:japaneseEquivalent "招請状"@ja, "招待状"@ja ;
+    kg:englishEquivalent "invitation; invitation letter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w80514> a ontolex:Word ;
+    rdfs:label "초래"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f80514> ;
+    kg:japaneseForm "招来"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji> ;
+    kg:japaneseReading "しょうらい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80514> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E6%9D%A5> ;
+    kg:jmdictEntry "1619210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s80514-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f80514> a ontolex:Form ;
+    ontolex:writtenRep "초래"@ko, "招來"@ko-Hani ;
+    ontolex:phoneticRep "초래"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s80514-1> a ontolex:LexicalSense ;
+    skos:definition "ある結果をもたらすこと。"@ja ;
+    kg:japaneseEquivalent "誘発"@ja ;
+    kg:englishEquivalent "incurrence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w81592> a ontolex:Word ;
+    rdfs:label "초빙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f81592> ;
+    kg:japaneseForm "招聘"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8058#kanji> ;
+    kg:japaneseReading "しょうへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81592> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E8%81%98> ;
+    kg:jmdictEntry "1349650" ;
+    kg:japaneseLexeme wd:L1024113 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s81592-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f81592> a ontolex:Form ;
+    ontolex:writtenRep "초빙"@ko, "招聘"@ko-Hani ;
+    ontolex:phoneticRep "초빙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s81592-1> a ontolex:LexicalSense ;
+    skos:definition "正式に礼を尽くして招き入れること。"@ja ;
+    kg:japaneseEquivalent "招聘"@ja ;
+    kg:englishEquivalent "invitation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w79837> a ontolex:Word ;
+    rdfs:label "초혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f79837> ;
+    kg:japaneseForm "招魂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B42#kanji> ;
+    kg:japaneseReading "しょうこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79837> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E9%AD%82> ;
+    kg:jmdictEntry "1742150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s79837-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f79837> a ontolex:Form ;
+    ontolex:writtenRep "초혼"@ko, "招魂"@ko-Hani ;
+    ontolex:phoneticRep "초혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s79837-1> a ontolex:LexicalSense ;
+    skos:definition "死者の霊魂を大きな声で招き寄せること。"@ja ;
+    kg:japaneseEquivalent "招魂"@ja ;
+    kg:englishEquivalent "invocation of the spirits of the dead"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w79657> a ontolex:Word ;
+    rdfs:label "초인종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f79657> ;
+    kg:japaneseForm "招人鐘"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9418#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79657> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s79657-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f79657> a ontolex:Form ;
+    ontolex:writtenRep "초인종"@ko, "招人鐘"@ko-Hani ;
+    ontolex:phoneticRep "초인종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s79657-1> a ontolex:LexicalSense ;
+    skos:definition "家の玄関や大門に取り付けられ、訪問した人が家の中にいる人を呼んだりするために鳴らすベル。"@ja ;
+    kg:japaneseEquivalent "チャイム"@ja, "呼び鈴"@ja, "ベル"@ja ;
+    kg:englishEquivalent "doorbell; bell"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#w80506> a ontolex:Word ;
+    rdfs:label "초대석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62DB#f80506> ;
+    kg:japaneseForm "招待席"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2D#kanji> ;
+    kg:japaneseReading "しょうたいせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80506> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%9B%E5%BE%85%E5%B8%AD> ;
+    kg:jmdictEntry "1742140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62DB#s80506-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#f80506> a ontolex:Form ;
+    ontolex:writtenRep "초대석"@ko, "招待席"@ko-Hani ;
+    ontolex:phoneticRep "초대석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62DB#s80506-1> a ontolex:LexicalSense ;
+    skos:definition "ある催し・会・行事などに招かれた人が座るように用意された席。"@ja ;
+    kg:japaneseEquivalent "招待席"@ja ;
+    kg:englishEquivalent "reserved seat"@en .

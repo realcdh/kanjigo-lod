@@ -1,0 +1,274 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53F8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53F8#kanji> a kg:Kanji ;
+    rdfs:label "司"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879764 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140850000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53F8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "사"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w15671> a ontolex:Word ;
+    rdfs:label "사회자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f15671> ;
+    kg:japaneseForm "司会者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "しかいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E4%BC%9A%E8%80%85> ;
+    kg:jmdictEntry "1306650" ;
+    kg:japaneseLexeme wd:L1262820 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s15671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f15671> a ontolex:Form ;
+    ontolex:writtenRep "사회자"@ko, "司會者"@ko-Hani ;
+    ontolex:phoneticRep "사회자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s15671-1> a ontolex:LexicalSense ;
+    skos:definition "会合・会議・礼式などの進行をつかさどる人。"@ja ;
+    kg:japaneseEquivalent "司会者"@ja ;
+    kg:englishEquivalent "host; master of ceremonies; chairperson; moderator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w91918> a ontolex:Word ;
+    rdfs:label "사회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f91918> ;
+    kg:japaneseForm "司会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "しかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91918> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E4%BC%9A> ;
+    kg:jmdictEntry "1306640" ;
+    kg:japaneseLexeme wd:L1273484 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s91918-1>, <https://realcdh.github.io/kanjigo-lod/k/53F8#s91918-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f91918> a ontolex:Form ;
+    ontolex:writtenRep "사회"@ko, "司會"@ko-Hani ;
+    ontolex:phoneticRep "사회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s91918-1> a ontolex:LexicalSense ;
+    skos:definition "会議・大会・儀式などの進行をつかさどること。"@ja ;
+    kg:japaneseEquivalent "司会"@ja ;
+    kg:englishEquivalent "host; presiding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s91918-2> a ontolex:LexicalSense ;
+    skos:definition "会議・大会・儀式などの進行をつかさどる人。"@ja ;
+    kg:japaneseEquivalent "司会"@ja, "司会者"@ja ;
+    kg:englishEquivalent "host; master of ceremonies; chairperson; moderator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w61271> a ontolex:Word ;
+    rdfs:label "사서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f61271> ;
+    kg:japaneseForm "司書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "ししょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61271> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E6%9B%B8> ;
+    kg:jmdictEntry "1306670" ;
+    kg:japaneseLexeme wd:L1826756 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s61271-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f61271> a ontolex:Form ;
+    ontolex:writtenRep "사서"@ko, "司書"@ko-Hani ;
+    ontolex:phoneticRep "사서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61271-1> a ontolex:LexicalSense ;
+    skos:definition "図書館で書籍管理の仕事をする人。"@ja ;
+    kg:japaneseEquivalent "司書"@ja ;
+    kg:englishEquivalent "librarian"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w61371> a ontolex:Word ;
+    rdfs:label "사법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f61371> ;
+    kg:japaneseForm "司法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "しほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61371> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E6%B3%95> ;
+    kg:jmdictEntry "1306680" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570907> ;
+    kg:japaneseLexeme wd:L1826757 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s61371-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f61371> a ontolex:Form ;
+    ontolex:writtenRep "사법"@ko, "司法"@ko-Hani ;
+    ontolex:phoneticRep "사법"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61371-1> a ontolex:LexicalSense ;
+    skos:definition "国家・国民に関する事を法に基づいて判断する国家の基本的な活動。"@ja ;
+    kg:japaneseEquivalent "司法"@ja ;
+    kg:englishEquivalent "justice; being judicial; being legal; law enforcement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w61784> a ontolex:Word ;
+    rdfs:label "사령탑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f61784> ;
+    kg:japaneseForm "司令塔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5854#kanji> ;
+    kg:japaneseReading "しれいとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61784> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E4%BB%A4%E5%A1%94> ;
+    kg:jmdictEntry "1936270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s61784-1>, <https://realcdh.github.io/kanjigo-lod/k/53F8#s61784-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f61784> a ontolex:Form ;
+    ontolex:writtenRep "사령탑"@ko, "司令塔"@ko-Hani ;
+    ontolex:phoneticRep "사령탑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61784-1> a ontolex:LexicalSense ;
+    skos:definition "軍艦や航空基地で、よく見て指揮できるように、施設を整えた塔状の高い場所。または、そこで指揮する人。"@ja ;
+    kg:japaneseEquivalent "司令塔"@ja ;
+    kg:englishEquivalent "conning tower"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61784-2> a ontolex:LexicalSense ;
+    skos:definition "作戦や命令を出す総責任者の座。"@ja ;
+    kg:japaneseEquivalent "司令塔"@ja ;
+    kg:englishEquivalent "leader; commander"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w601281> a ontolex:Word ;
+    rdfs:label "사령관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f601281> ;
+    kg:japaneseForm "司令官"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji> ;
+    kg:japaneseReading "しれいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601281> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E4%BB%A4%E5%AE%98> ;
+    kg:jmdictEntry "1306720" ;
+    ontolex:denotes wd:Q6620231 ;
+    kg:japaneseLexeme wd:L1826751 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s601281-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f601281> a ontolex:Form ;
+    ontolex:writtenRep "사령관"@ko, "司令官"@ko-Hani ;
+    ontolex:phoneticRep "사령관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s601281-1> a ontolex:LexicalSense ;
+    skos:definition "司令部を統率してコントロールする最高指揮官。"@ja ;
+    kg:japaneseEquivalent "司令官"@ja ;
+    kg:englishEquivalent "commander"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w601925> a ontolex:Word ;
+    rdfs:label "사령부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f601925> ;
+    kg:japaneseForm "司令部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "しれいぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601925> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E4%BB%A4%E9%83%A8> ;
+    kg:jmdictEntry "1306740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s601925-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f601925> a ontolex:Form ;
+    ontolex:writtenRep "사령부"@ko, "司令部"@ko-Hani ;
+    ontolex:phoneticRep "사령부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s601925-1> a ontolex:LexicalSense ;
+    skos:definition "師団級以上の部隊で所属部隊を指揮及び統率するための本部。"@ja ;
+    kg:japaneseEquivalent "司令部"@ja ;
+    kg:englishEquivalent "command headquarters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w61077> a ontolex:Word ;
+    rdfs:label "사법부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f61077> ;
+    kg:japaneseForm "司法府"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E9C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61077> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s61077-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f61077> a ontolex:Form ;
+    ontolex:writtenRep "사법부"@ko, "司法府"@ko-Hani ;
+    ontolex:phoneticRep "사법뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61077-1> a ontolex:LexicalSense ;
+    skos:definition "事件に法を適用して是非を調べる権限を持つ最高裁および最高裁が管理する全ての機関。"@ja ;
+    kg:japaneseEquivalent "司法部"@ja ;
+    kg:englishEquivalent "judicial branch; the judiciary; the judicature"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w61403> a ontolex:Word ;
+    rdfs:label "사법권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f61403> ;
+    kg:japaneseForm "司法権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "しほうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61403> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E6%B3%95%E6%A8%A9> ;
+    kg:jmdictEntry "1306690" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570912> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s61403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f61403> a ontolex:Form ;
+    ontolex:writtenRep "사법권"@ko, "司法權"@ko-Hani ;
+    ontolex:phoneticRep "사법꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61403-1> a ontolex:LexicalSense ;
+    skos:definition "法に基づいて事件を裁判し、法的措置を取れる国家の権限。"@ja ;
+    kg:japaneseEquivalent "司法権"@ja ;
+    kg:englishEquivalent "judicial power; jurisdiction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w61413> a ontolex:MultiwordExpression ;
+    rdfs:label "사법 기관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f61413> ;
+    kg:japaneseForm "司法機関"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji> ;
+    kg:japaneseReading "しほうきかん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61413> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B8%E6%B3%95%E6%A9%9F%E9%96%A2> ;
+    kg:jmdictEntry "2133930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s61413-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f61413> a ontolex:Form ;
+    ontolex:writtenRep "사법 기관"@ko, "司法機關"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61413-1> a ontolex:LexicalSense ;
+    skos:definition "法律に基づいて裁判事務を行い、法的措置を取る権限を行使する国家機関。"@ja ;
+    kg:japaneseEquivalent "司法機関"@ja ;
+    kg:englishEquivalent "justice agencies"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#w61372> a ontolex:MultiwordExpression ;
+    rdfs:label "사법 시험"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F8#f61372> ;
+    kg:japaneseForm "司法考試"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8003#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A66#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61372> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F8#s61372-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#f61372> a ontolex:Form ;
+    ontolex:writtenRep "사법 시험"@ko, "司法考試"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/53F8#s61372-1> a ontolex:LexicalSense ;
+    skos:definition "裁判官や検察官、弁護士などのような法曹になるために受ける国家試験。"@ja ;
+    kg:japaneseEquivalent "司法試験"@ja ;
+    kg:englishEquivalent "bar examination"@en .

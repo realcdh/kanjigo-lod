@@ -1,0 +1,114 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/59D3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/59D3#kanji> a kg:Kanji ;
+    rdfs:label "姓"@ja ;
+    skos:exactMatch wd:Q55408004 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/59D3#r1>, <https://realcdh.github.io/kanjigo-lod/k/59D3#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "성"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#r2> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "성"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#w63033> a ontolex:Word ;
+    rdfs:label "성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59D3#f63033> ;
+    kg:japaneseForm "姓"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59D3#kanji> ;
+    kg:japaneseReading "せい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63033> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A7%93> ;
+    kg:jmdictEntry "1375190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59D3#s63033-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#f63033> a ontolex:Form ;
+    ontolex:writtenRep "성"@ko, "姓"@ko-Hani ;
+    ontolex:phoneticRep "성ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#s63033-1> a ontolex:LexicalSense ;
+    skos:definition "同じ祖先を持つ人が祖先から受け継いで名前に共通に付ける部分。"@ja ;
+    kg:japaneseEquivalent "姓"@ja, "名字"@ja, "氏"@ja ;
+    kg:englishEquivalent "surname; family name"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#w49073> a ontolex:Word ;
+    rdfs:label "성함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59D3#f49073> ;
+    kg:japaneseForm "姓銜"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/929C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49073> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59D3#s49073-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#f49073> a ontolex:Form ;
+    ontolex:writtenRep "성함"@ko, "姓銜"@ko-Hani ;
+    ontolex:phoneticRep "성ː함"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#s49073-1> a ontolex:LexicalSense ;
+    skos:definition "人の名前を意味する尊敬語。"@ja ;
+    kg:japaneseEquivalent "お名前"@ja ;
+    kg:englishEquivalent "name"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#w63598> a ontolex:Word ;
+    rdfs:label "성명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59D3#f63598> ;
+    kg:japaneseForm "姓名"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    kg:japaneseReading "せいめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63598> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A7%93%E5%90%8D> ;
+    kg:jmdictEntry "1375210" ;
+    kg:japaneseLexeme wd:L1310585 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59D3#s63598-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#f63598> a ontolex:Form ;
+    ontolex:writtenRep "성명"@ko, "姓名"@ko-Hani ;
+    ontolex:phoneticRep "성ː명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#s63598-1> a ontolex:LexicalSense ;
+    skos:definition "名字と名前。"@ja ;
+    kg:japaneseEquivalent "姓名"@ja, "氏名"@ja ;
+    kg:englishEquivalent "full name"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#w64398> a ontolex:Word ;
+    rdfs:label "성씨"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59D3#f64398> ;
+    kg:japaneseForm "姓氏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C0F#kanji> ;
+    kg:japaneseReading "せいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64398> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A7%93%E6%B0%8F> ;
+    kg:jmdictEntry "1375200" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570388> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59D3#s64398-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#f64398> a ontolex:Form ;
+    ontolex:writtenRep "성씨"@ko, "姓氏"@ko-Hani ;
+    ontolex:phoneticRep "성ː씨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59D3#s64398-1> a ontolex:LexicalSense ;
+    skos:definition "人の名字を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "姓氏"@ja ;
+    kg:englishEquivalent "family name; last name"@en .

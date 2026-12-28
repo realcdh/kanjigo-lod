@@ -1,0 +1,423 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56FA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56FA#kanji> a kg:Kanji ;
+    rdfs:label "固"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q3594954 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140630000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/56FA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#r1> a kg:SoundPair ;
+    kg:onyomi "コ"@ja-Kana ;
+    kg:hangul "고"@ko ;
+    kg:wordCount 19 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27263> a ontolex:Word ;
+    rdfs:label "고집"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27263> ;
+    kg:japaneseForm "固執"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji> ;
+    kg:japaneseReading "こしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27263> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E5%9F%B7> ;
+    kg:jmdictEntry "1578520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27263-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27263> a ontolex:Form ;
+    ontolex:writtenRep "고집"@ko, "固執"@ko-Hani ;
+    ontolex:phoneticRep "고집"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27263-1> a ontolex:LexicalSense ;
+    skos:definition "自分の考えや主張を曲げずに無理に押し通そうとすること。"@ja ;
+    kg:japaneseEquivalent "意地"@ja, "強情"@ja ;
+    kg:englishEquivalent "persistence; stubbornness; obstinacy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27141> a ontolex:Word ;
+    rdfs:label "고정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27141> ;
+    kg:japaneseForm "固定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "こてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E5%AE%9A> ;
+    kg:jmdictEntry "1266650" ;
+    kg:japaneseLexeme wd:L1827100 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27141-1>, <https://realcdh.github.io/kanjigo-lod/k/56FA#s27141-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27141> a ontolex:Form ;
+    ontolex:writtenRep "고정"@ko, "固定"@ko-Hani ;
+    ontolex:phoneticRep "고정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27141-1> a ontolex:LexicalSense ;
+    skos:definition "一度決めた内容を変更しないこと。"@ja ;
+    kg:japaneseEquivalent "固定"@ja ;
+    kg:englishEquivalent "being fixed; being regular"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27141-2> a ontolex:LexicalSense ;
+    skos:definition "同じところから動かないこと。またはそうさせること。"@ja ;
+    kg:japaneseEquivalent "固定"@ja ;
+    kg:englishEquivalent "being fixed; being the same"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w18809> a ontolex:Word ;
+    rdfs:label "고유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f18809> ;
+    kg:japaneseForm "固有"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6709#kanji> ;
+    kg:japaneseReading "こゆう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18809> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E6%9C%89> ;
+    kg:jmdictEntry "1266730" ;
+    kg:japaneseLexeme wd:L1307316 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s18809-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f18809> a ontolex:Form ;
+    ontolex:writtenRep "고유"@ko, "固有"@ko-Hani ;
+    ontolex:phoneticRep "고유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s18809-1> a ontolex:LexicalSense ;
+    skos:definition "ある事物や集団などがもともと持っている特別なもの。"@ja ;
+    kg:japaneseEquivalent "固有"@ja ;
+    kg:englishEquivalent "uniqueness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27152> a ontolex:Word ;
+    rdfs:label "고정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27152> ;
+    kg:japaneseForm "固定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27152> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27152-1>, <https://realcdh.github.io/kanjigo-lod/k/56FA#s27152-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27152> a ontolex:Form ;
+    ontolex:writtenRep "고정적"@ko, "固定的"@ko-Hani ;
+    ontolex:phoneticRep "고정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27152-1> a ontolex:LexicalSense ;
+    skos:definition "決まった内容を変更しないこと。"@ja ;
+    kg:japaneseEquivalent "固定的"@ja ;
+    kg:englishEquivalent "being fixed; being regular"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27152-2> a ontolex:LexicalSense ;
+    skos:definition "同じところに張り付いていたり、打ち込まれているもの。"@ja ;
+    kg:japaneseEquivalent "固定的"@ja ;
+    kg:englishEquivalent "being fixed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27147> a ontolex:Word ;
+    rdfs:label "고정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27147> ;
+    kg:japaneseForm "固定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27147> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27147-1>, <https://realcdh.github.io/kanjigo-lod/k/56FA#s27147-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27147> a ontolex:Form ;
+    ontolex:writtenRep "고정적"@ko, "固定的"@ko-Hani ;
+    ontolex:phoneticRep "고정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27147-1> a ontolex:LexicalSense ;
+    skos:definition "決まった内容を変更しないさま。"@ja ;
+    kg:japaneseEquivalent "固定的"@ja ;
+    kg:englishEquivalent "fixed; regular"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27147-2> a ontolex:LexicalSense ;
+    skos:definition "同じところに張り付いていたり、打ち込まれているさま。"@ja ;
+    kg:japaneseEquivalent "固定的"@ja ;
+    kg:englishEquivalent "fixed; unmoving nailed to one spot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27142> a ontolex:MultiwordExpression ;
+    rdfs:label "고정 관념"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27142> ;
+    kg:japaneseForm "固定観念"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji> ;
+    kg:japaneseReading "こていかんねん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27142> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E5%AE%9A%E8%A6%B3%E5%BF%B5> ;
+    kg:jmdictEntry "1266660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27142-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27142> a ontolex:Form ;
+    ontolex:writtenRep "고정 관념"@ko, "固定觀念"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27142-1> a ontolex:LexicalSense ;
+    skos:definition "すでに固着していてなかなか変わらない考え。"@ja ;
+    kg:japaneseEquivalent "固定観念"@ja, "固着観念"@ja ;
+    kg:englishEquivalent "stereotype"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w18371> a ontolex:Word ;
+    rdfs:label "고체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f18371> ;
+    kg:japaneseForm "固体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "こたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18371> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E4%BD%93> ;
+    kg:jmdictEntry "1266640" ;
+    ontolex:denotes wd:Q11438 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566774> ;
+    kg:japaneseLexeme wd:L1565587 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s18371-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f18371> a ontolex:Form ;
+    ontolex:writtenRep "고체"@ko, "固體"@ko-Hani ;
+    ontolex:phoneticRep "고체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s18371-1> a ontolex:LexicalSense ;
+    skos:definition "一定の形と体積を持ち、触ったり見たりすることができる物質。"@ja ;
+    kg:japaneseEquivalent "固体"@ja ;
+    kg:englishEquivalent "solid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w17994> a ontolex:Word ;
+    rdfs:label "고수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f17994> ;
+    kg:japaneseForm "固守"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B88#kanji> ;
+    kg:japaneseReading "こしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17994> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E5%AE%88> ;
+    kg:jmdictEntry "1266620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s17994-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f17994> a ontolex:Form ;
+    ontolex:writtenRep "고수"@ko, "固守"@ko-Hani ;
+    ontolex:phoneticRep "고수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s17994-1> a ontolex:LexicalSense ;
+    skos:definition "持っている物や力、意見などを守り通すこと。"@ja ;
+    kg:japaneseEquivalent "固守"@ja ;
+    kg:englishEquivalent "adherence; defending; keeping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w16317> a ontolex:Word ;
+    rdfs:label "고형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f16317> ;
+    kg:japaneseForm "固形"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    kg:japaneseReading "こけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16317> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E5%BD%A2> ;
+    kg:jmdictEntry "1266590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s16317-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f16317> a ontolex:Form ;
+    ontolex:writtenRep "고형"@ko, "固形"@ko-Hani ;
+    ontolex:phoneticRep "고형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s16317-1> a ontolex:LexicalSense ;
+    skos:definition "ある物質が一定の形で固く固まっていること。"@ja ;
+    kg:japaneseEquivalent "固形"@ja ;
+    kg:englishEquivalent "solid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27278> a ontolex:Word ;
+    rdfs:label "고착"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27278> ;
+    kg:japaneseForm "固着"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji> ;
+    kg:japaneseReading "こちゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27278> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E7%9D%80> ;
+    kg:jmdictEntry "1618080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27278-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27278> a ontolex:Form ;
+    ontolex:writtenRep "고착"@ko, "固着"@ko-Hani ;
+    ontolex:phoneticRep "고착"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27278-1> a ontolex:LexicalSense ;
+    skos:definition "一定の状態に固まって変化しないこと。"@ja ;
+    kg:japaneseEquivalent "固着"@ja ;
+    kg:englishEquivalent "fixity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w22539> a ontolex:Word ;
+    rdfs:label "고사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f22539> ;
+    kg:japaneseForm "固辞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    kg:japaneseReading "こじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22539> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E8%BE%9E> ;
+    kg:jmdictEntry "1266610" ;
+    kg:japaneseLexeme wd:L1023997 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s22539-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f22539> a ontolex:Form ;
+    ontolex:writtenRep "고사"@ko, "固辭"@ko-Hani ;
+    ontolex:phoneticRep "고사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s22539-1> a ontolex:LexicalSense ;
+    skos:definition "人の勧誘や要請を固く断わること。"@ja ;
+    kg:japaneseEquivalent "固辞"@ja ;
+    kg:englishEquivalent "refusal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27156> a ontolex:Word ;
+    rdfs:label "고정화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27156> ;
+    kg:japaneseForm "固定化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "こていか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27156> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E5%AE%9A%E5%8C%96> ;
+    kg:jmdictEntry "2871824" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27156-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27156> a ontolex:Form ;
+    ontolex:writtenRep "고정화"@ko, "固定化"@ko-Hani ;
+    ontolex:phoneticRep "고정화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27156-1> a ontolex:LexicalSense ;
+    skos:definition "ある状況や状態が変わりなく、同じ様子が維持されること。また、そのようにすること。"@ja ;
+    kg:japaneseEquivalent "固定化"@ja ;
+    kg:englishEquivalent "fixation; fixating"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w18840> a ontolex:Word ;
+    rdfs:label "고유성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f18840> ;
+    kg:japaneseForm "固有性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6709#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "こゆうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18840> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s18840-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f18840> a ontolex:Form ;
+    ontolex:writtenRep "고유성"@ko, "固有性"@ko-Hani ;
+    ontolex:phoneticRep "고유썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s18840-1> a ontolex:LexicalSense ;
+    skos:definition "ある事物や人、文化などに備わっている特有の性質。"@ja ;
+    kg:japaneseEquivalent "固有性"@ja ;
+    kg:englishEquivalent "uniqueness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w18841> a ontolex:Word ;
+    rdfs:label "고유어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f18841> ;
+    kg:japaneseForm "固有語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6709#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "こゆうご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18841> ;
+    ontolex:denotes wd:Q1348578 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s18841-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f18841> a ontolex:Form ;
+    ontolex:writtenRep "고유어"@ko, "固有語"@ko-Hani ;
+    ontolex:phoneticRep "고유어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s18841-1> a ontolex:LexicalSense ;
+    skos:definition "外国から入ってきた言葉ではなく、ある民族が元々持っている言葉。"@ja ;
+    kg:japaneseEquivalent "固有語"@ja ;
+    kg:englishEquivalent "native word"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27287> a ontolex:Word ;
+    rdfs:label "고착화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27287> ;
+    kg:japaneseForm "固着化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "こちゃくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27287> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27287-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27287> a ontolex:Form ;
+    ontolex:writtenRep "고착화"@ko, "固着化"@ko-Hani ;
+    ontolex:phoneticRep "고차콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27287-1> a ontolex:LexicalSense ;
+    skos:definition "一定の状態に固まり変わらないようになること。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "固着化"@ja ;
+    kg:englishEquivalent "adhesion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27553> a ontolex:Word ;
+    rdfs:label "고집불통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27553> ;
+    kg:japaneseForm "固執不通"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27553> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27553-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27553> a ontolex:Form ;
+    ontolex:writtenRep "고집불통"@ko, "固執不通"@ko-Hani ;
+    ontolex:phoneticRep "고집뿔통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27553-1> a ontolex:LexicalSense ;
+    skos:definition "自分の考えや主張を曲げずに強情を張ること。また、その人。"@ja ;
+    kg:japaneseEquivalent "意地っ張り"@ja, "強情っぱり"@ja ;
+    kg:englishEquivalent "being headstrong; being willful"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w27145> a ontolex:Word ;
+    rdfs:label "고정불변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f27145> ;
+    kg:japaneseForm "固定不変"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5909#kanji> ;
+    kg:japaneseReading "こていふへん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27145> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s27145-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f27145> a ontolex:Form ;
+    ontolex:writtenRep "고정불변"@ko, "固定不變"@ko-Hani ;
+    ontolex:phoneticRep "고정불변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s27145-1> a ontolex:LexicalSense ;
+    skos:definition "一度決められたら変わらないこと。"@ja ;
+    kg:japaneseEquivalent "固定不変"@ja ;
+    kg:englishEquivalent "being set in stone"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#w18808> a ontolex:MultiwordExpression ;
+    rdfs:label "고유 명사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56FA#f18808> ;
+    kg:japaneseForm "固有名詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6709#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "こゆうめいし"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18808> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%BA%E6%9C%89%E5%90%8D%E8%A9%9E> ;
+    kg:jmdictEntry "1266750" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577228> ;
+    kg:japaneseLexeme wd:L687879 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56FA#s18808-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#f18808> a ontolex:Form ;
+    ontolex:writtenRep "고유 명사"@ko, "固有名詞"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/56FA#s18808-1> a ontolex:LexicalSense ;
+    skos:definition "特定の物・人・場所などの名前を表す名詞。"@ja ;
+    kg:japaneseEquivalent "固有名詞"@ja ;
+    kg:englishEquivalent "proper noun"@en .

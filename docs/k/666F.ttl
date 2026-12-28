@@ -1,0 +1,202 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/666F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/666F#kanji> a kg:Kanji ;
+    rdfs:label "景"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879436 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140560000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/666F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#r1> a kg:SoundPair ;
+    kg:onyomi "ケイ"@ja-Kana ;
+    kg:hangul "경"@ko ;
+    kg:wordCount 21 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w26024> a ontolex:Word ;
+    rdfs:label "경치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f26024> ;
+    kg:japaneseForm "景致"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81F4#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26024> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s26024-1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f26024> a ontolex:Form ;
+    ontolex:writtenRep "경치"@ko, "景致"@ko-Hani ;
+    ontolex:phoneticRep "경치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s26024-1> a ontolex:LexicalSense ;
+    skos:definition "自然や地域の美しい景色。"@ja ;
+    kg:japaneseEquivalent "景色"@ja, "風景"@ja, "景観"@ja, "眺め"@ja ;
+    kg:englishEquivalent "scenery; scene; view"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w25710> a ontolex:Word ;
+    rdfs:label "경기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f25710> ;
+    kg:japaneseForm "景気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "けいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25710> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%99%AF%E6%B0%97> ;
+    kg:jmdictEntry "1250830" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565346> ;
+    kg:japaneseLexeme wd:L1402322 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s25710-1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f25710> a ontolex:Form ;
+    ontolex:writtenRep "경기"@ko, "景氣"@ko-Hani ;
+    ontolex:phoneticRep "경기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s25710-1> a ontolex:LexicalSense ;
+    skos:definition "売買や取引などに現れる好況・不況のような、経済分野に関連して起こる状況。"@ja ;
+    kg:japaneseEquivalent "景気"@ja ;
+    kg:englishEquivalent "economy; business"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w30747> a ontolex:Word ;
+    rdfs:label "경승"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f30747> ;
+    kg:japaneseForm "景勝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52DD#kanji> ;
+    kg:japaneseReading "けいしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30747> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%99%AF%E5%8B%9D> ;
+    kg:jmdictEntry "1250850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s30747-1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f30747> a ontolex:Form ;
+    ontolex:writtenRep "경승"@ko, "景勝"@ko-Hani ;
+    ontolex:phoneticRep "경승"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s30747-1> a ontolex:LexicalSense ;
+    skos:definition "すばらしい景色。また、景色がすばらしいところ。"@ja ;
+    kg:japaneseEquivalent "景勝"@ja ;
+    kg:englishEquivalent "superb scenery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w26062> a ontolex:Word ;
+    rdfs:label "경품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f26062> ;
+    kg:japaneseForm "景品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "けいひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26062> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%99%AF%E5%93%81> ;
+    kg:jmdictEntry "1250880" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565336> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s26062-1>, <https://realcdh.github.io/kanjigo-lod/k/666F#s26062-2> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f26062> a ontolex:Form ;
+    ontolex:writtenRep "경품"@ko, "景品"@ko-Hani ;
+    ontolex:phoneticRep "경ː품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s26062-1> a ontolex:LexicalSense ;
+    skos:definition "商品に添えて客に無料で提供する品物。"@ja ;
+    kg:japaneseEquivalent "景品"@ja ;
+    kg:englishEquivalent "giveaway"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s26062-2> a ontolex:LexicalSense ;
+    skos:definition "催しなどで、くじを引いたりして参加者に贈る品物。"@ja ;
+    kg:japaneseEquivalent "景品"@ja ;
+    kg:englishEquivalent "free gift"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w26115> a ontolex:Word ;
+    rdfs:label "경황"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f26115> ;
+    kg:japaneseForm "景況"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CC1#kanji> ;
+    kg:japaneseReading "けいきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26115> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%99%AF%E6%B3%81> ;
+    kg:jmdictEntry "1250840" ;
+    kg:japaneseLexeme wd:L1402367 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s26115-1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f26115> a ontolex:Form ;
+    ontolex:writtenRep "경황"@ko, "景況"@ko-Hani ;
+    ontolex:phoneticRep "경황"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s26115-1> a ontolex:LexicalSense ;
+    skos:definition "精神的、時間的余裕や都合。"@ja ;
+    kg:japaneseEquivalent "余裕"@ja, "余地"@ja ;
+    kg:englishEquivalent "composure; time to think"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w32344> a ontolex:Word ;
+    rdfs:label "경관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f32344> ;
+    kg:japaneseForm "景観"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji> ;
+    kg:japaneseReading "けいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32344> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%99%AF%E8%A6%B3> ;
+    kg:jmdictEntry "1250820" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s32344-1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f32344> a ontolex:Form ;
+    ontolex:writtenRep "경관"@ko, "景觀"@ko-Hani ;
+    ontolex:phoneticRep "경관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s32344-1> a ontolex:LexicalSense ;
+    skos:definition "山、野原、川、海などの自然や周辺の全体的な姿。"@ja ;
+    kg:japaneseEquivalent "景観"@ja, "風景"@ja, "景色"@ja ;
+    kg:englishEquivalent "scenery; landscape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w26064> a ontolex:Word ;
+    rdfs:label "경품권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f26064> ;
+    kg:japaneseForm "景品券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "けいひんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26064> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s26064-1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f26064> a ontolex:Form ;
+    ontolex:writtenRep "경품권"@ko, "景品券"@ko-Hani ;
+    ontolex:phoneticRep "경ː품꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s26064-1> a ontolex:LexicalSense ;
+    skos:definition "当選すると、景品がもらえるように配布する票。"@ja ;
+    kg:japaneseEquivalent "景品券"@ja ;
+    kg:englishEquivalent "lucky draw; raffle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/666F#w68314> a ontolex:Word ;
+    rdfs:label "경복궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/666F#f68314> ;
+    kg:japaneseForm "景福宮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/666F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/798F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> ;
+    kg:japaneseReading "きょんぼっくん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68314> ;
+    ontolex:denotes wd:Q482485 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/666F#s68314-1> .
+<https://realcdh.github.io/kanjigo-lod/k/666F#f68314> a ontolex:Form ;
+    ontolex:writtenRep "경복궁"@ko, "景福宮"@ko-Hani ;
+    ontolex:phoneticRep "경ː복꿍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/666F#s68314-1> a ontolex:LexicalSense ;
+    skos:definition "ソウルにある朝鮮(チョソン)時代の宮殿。朝鮮(チョソン)時代の宮殿の中で最も早く建てられたもので朝鮮(チョソン)王朝の正宮である。"@ja ;
+    kg:japaneseEquivalent "景福宮"@ja ;
+    kg:englishEquivalent "Gyeongbokgung Palace"@en .

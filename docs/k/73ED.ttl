@@ -1,0 +1,151 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/73ED.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/73ED#kanji> a kg:Kanji ;
+    rdfs:label "班"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918666 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161530000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/73ED#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#r1> a kg:SoundPair ;
+    kg:onyomi "ハン"@ja-Kana ;
+    kg:hangul "반"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#w57301> a ontolex:Word ;
+    rdfs:label "반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/73ED#f57301> ;
+    kg:japaneseForm "班"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/73ED#kanji> ;
+    kg:japaneseReading "はん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57301> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%8F%AD> ;
+    kg:jmdictEntry "1481640" ;
+    kg:japaneseLexeme wd:L1149947 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-1>, <https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-2>, <https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-3>, <https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-4> .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#f57301> a ontolex:Form ;
+    ontolex:writtenRep "반"@ko, "班"@ko-Hani ;
+    ontolex:phoneticRep "반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-1> a ontolex:LexicalSense ;
+    skos:definition "一定の目的の組織にいる人の集団。"@ja ;
+    kg:japaneseEquivalent "班"@ja ;
+    kg:englishEquivalent "group; party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-2> a ontolex:LexicalSense ;
+    skos:definition "学校で、1学年を教室の単位で分けた集団。"@ja ;
+    kg:japaneseEquivalent "組"@ja ;
+    kg:englishEquivalent "class"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-3> a ontolex:LexicalSense ;
+    skos:definition "学級をかぞえる単位。"@ja ;
+    kg:japaneseEquivalent "組"@ja ;
+    kg:englishEquivalent "class"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57301-4> a ontolex:LexicalSense ;
+    skos:definition "「統」の下の最も小さい地方行政単位。"@ja ;
+    kg:japaneseEquivalent "班"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#w57186> a ontolex:Word ;
+    rdfs:label "반장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/73ED#f57186> ;
+    kg:japaneseForm "班長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/73ED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "はんちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57186> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%8F%AD%E9%95%B7> ;
+    kg:jmdictEntry "1481650" ;
+    kg:japaneseLexeme wd:L1149945 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/73ED#s57186-1>, <https://realcdh.github.io/kanjigo-lod/k/73ED#s57186-2>, <https://realcdh.github.io/kanjigo-lod/k/73ED#s57186-3> .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#f57186> a ontolex:Form ;
+    ontolex:writtenRep "반장"@ko, "班長"@ko-Hani ;
+    ontolex:phoneticRep "반장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57186-1> a ontolex:LexicalSense ;
+    skos:definition "ある目的を持って組織した小規模の団体を代表する人。"@ja ;
+    kg:japaneseEquivalent "班長"@ja ;
+    kg:englishEquivalent "head; chief"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57186-2> a ontolex:LexicalSense ;
+    skos:definition "地方行政区域の単位の「班」を代表する人。"@ja ;
+    kg:japaneseEquivalent "班長"@ja ;
+    kg:englishEquivalent "head of ban"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57186-3> a ontolex:LexicalSense ;
+    skos:definition "学校で学級を代表する人。"@ja ;
+    kg:japaneseEquivalent "学級委員長"@ja ;
+    kg:englishEquivalent "class president"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#w57166> a ontolex:Word ;
+    rdfs:label "반열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/73ED#f57166> ;
+    kg:japaneseForm "班列"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/73ED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5217#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57166> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/73ED#s57166-1> .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#f57166> a ontolex:Form ;
+    ontolex:writtenRep "반열"@ko, "班列"@ko-Hani ;
+    ontolex:phoneticRep "바녈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57166-1> a ontolex:LexicalSense ;
+    skos:definition "人や組織が認める高い地位や等級。"@ja ;
+    kg:japaneseEquivalent "レベル"@ja ;
+    kg:englishEquivalent "rank; status"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#w57134> a ontolex:Word ;
+    rdfs:label "반상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/73ED#f57134> ;
+    kg:japaneseForm "班常"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/73ED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E38#kanji> ;
+    kg:japaneseReading "ばんさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57134> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/73ED#s57134-1> .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#f57134> a ontolex:Form ;
+    ontolex:writtenRep "반상"@ko, "班常"@ko-Hani ;
+    ontolex:phoneticRep "반상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57134-1> a ontolex:LexicalSense ;
+    skos:definition "昔、身分の高い支配層の人と身分の低い普通の人。"@ja ;
+    kg:japaneseEquivalent "班常"@ja ;
+    kg:englishEquivalent "bansang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#w57136> a ontolex:Word ;
+    rdfs:label "반상회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/73ED#f57136> ;
+    kg:japaneseForm "班常会"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/73ED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57136> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/73ED#s57136-1> .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#f57136> a ontolex:Form ;
+    ontolex:writtenRep "반상회"@ko, "班常會"@ko-Hani ;
+    ontolex:phoneticRep "반상회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/73ED#s57136-1> a ontolex:LexicalSense ;
+    skos:definition "隣人同士である事案を共有して話し合う会。"@ja ;
+    kg:japaneseEquivalent "町内会"@ja ;
+    kg:englishEquivalent "neighborhood meeting"@en .

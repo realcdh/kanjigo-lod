@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/78E8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/78E8#kanji> a kg:Kanji ;
+    rdfs:label "磨"@ja ;
+    skos:exactMatch wd:Q55766010 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/78E8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/78E8#r1> a kg:SoundPair ;
+    kg:onyomi "マ"@ja-Kana ;
+    kg:hangul "마"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/78E8#w51781> a ontolex:Word ;
+    rdfs:label "마멸"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/78E8#f51781> ;
+    kg:japaneseForm "磨滅"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/78E8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6EC5#kanji> ;
+    kg:japaneseReading "まめつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51781> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A3%A8%E6%BB%85> ;
+    kg:jmdictEntry "1604190" ;
+    kg:japaneseLexeme wd:L1419256 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/78E8#s51781-1> .
+<https://realcdh.github.io/kanjigo-lod/k/78E8#f51781> a ontolex:Form ;
+    ontolex:writtenRep "마멸"@ko, "磨滅"@ko-Hani ;
+    ontolex:phoneticRep "마멸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/78E8#s51781-1> a ontolex:LexicalSense ;
+    skos:definition "摩擦により少しずつ擦れてなくなること。"@ja ;
+    kg:japaneseEquivalent "磨滅"@ja, "摩滅"@ja ;
+    kg:englishEquivalent "being worn out"@en .
+<https://realcdh.github.io/kanjigo-lod/k/78E8#w51786> a ontolex:Word ;
+    rdfs:label "마모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/78E8#f51786> ;
+    kg:japaneseForm "磨耗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/78E8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8017#kanji> ;
+    kg:japaneseReading "まもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51786> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A3%A8%E8%80%97> ;
+    kg:jmdictEntry "1604200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/78E8#s51786-1> .
+<https://realcdh.github.io/kanjigo-lod/k/78E8#f51786> a ontolex:Form ;
+    ontolex:writtenRep "마모"@ko, "磨耗"@ko-Hani ;
+    ontolex:phoneticRep "마모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/78E8#s51786-1> a ontolex:LexicalSense ;
+    skos:definition "摩擦が生じた部分がすりへったりすれてなくなったりすること。"@ja ;
+    kg:japaneseEquivalent "摩耗"@ja, "磨耗"@ja ;
+    kg:englishEquivalent "wear and tear; abrasion"@en .

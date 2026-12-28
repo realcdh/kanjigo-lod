@@ -1,0 +1,73 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80DA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80DA#kanji> a kg:Kanji ;
+    rdfs:label "胚"@ja ;
+    skos:exactMatch wd:Q109758431 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/80DA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#r1> a kg:SoundPair ;
+    kg:onyomi "ハイ"@ja-Kana ;
+    kg:hangul "배"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#w58723> a ontolex:Word ;
+    rdfs:label "배태"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80DA#f58723> ;
+    kg:japaneseForm "胚胎"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80DA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80CE#kanji> ;
+    kg:japaneseReading "はいたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58723> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%9A%E8%83%8E> ;
+    kg:jmdictEntry "1570830" ;
+    kg:japaneseLexeme wd:L1226824 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80DA#s58723-1>, <https://realcdh.github.io/kanjigo-lod/k/80DA#s58723-2> .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#f58723> a ontolex:Form ;
+    ontolex:writtenRep "배태"@ko, "胚胎"@ko-Hani ;
+    ontolex:phoneticRep "배태"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#s58723-1> a ontolex:LexicalSense ;
+    skos:definition "人や動物がはらむこと。"@ja ;
+    kg:japaneseEquivalent "胚胎"@ja ;
+    kg:englishEquivalent "pregnancy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#s58723-2> a ontolex:LexicalSense ;
+    skos:definition "ある現象や状況が起こる原因を含み持つこと。"@ja ;
+    kg:japaneseEquivalent "胚胎"@ja ;
+    kg:englishEquivalent "origin; germination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#w59168> a ontolex:Word ;
+    rdfs:label "배아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80DA#f59168> ;
+    kg:japaneseForm "胚芽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80DA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82BD#kanji> ;
+    kg:japaneseReading "はいが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59168> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%9A%E8%8A%BD> ;
+    kg:jmdictEntry "1570800" ;
+    kg:japaneseLexeme wd:L1832109 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80DA#s59168-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#f59168> a ontolex:Form ;
+    ontolex:writtenRep "배아"@ko, "胚芽"@ko-Hani ;
+    ontolex:phoneticRep "배아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80DA#s59168-1> a ontolex:LexicalSense ;
+    skos:definition "植物の種の中にあり、芽となる部分。"@ja ;
+    kg:japaneseEquivalent "胚芽"@ja ;
+    kg:englishEquivalent "gemmule; gemma"@en .

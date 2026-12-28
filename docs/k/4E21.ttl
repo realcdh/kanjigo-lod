@@ -1,0 +1,645 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E21.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E21#kanji> a kg:Kanji ;
+    rdfs:label "両"@ja ;
+    kg:koreanForm "兩"@ko-Hani, "輛"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q12174390 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131940000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4E21#r1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#r1> a kg:SoundPair ;
+    kg:onyomi "リョウ"@ja-Kana ;
+    kg:hangul "량"@ko ;
+    kg:wordCount 25 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "양"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#r2> a kg:SoundPair ;
+    kg:onyomi "リョウ"@ja-Kana ;
+    kg:hangul "냥"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w14319> a ontolex:Word ;
+    rdfs:label "양국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f14319> ;
+    kg:japaneseForm "両国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "りょうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14319> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E5%9B%BD> ;
+    kg:jmdictEntry "1553590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s14319-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f14319> a ontolex:Form ;
+    ontolex:writtenRep "양국"@ko, "兩國"@ko-Hani ;
+    ontolex:phoneticRep "양ː국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s14319-1> a ontolex:LexicalSense ;
+    skos:definition "両方の、二つの国。"@ja ;
+    kg:japaneseEquivalent "両国"@ja ;
+    kg:englishEquivalent "both countries; two countries"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w40247> a ontolex:Word ;
+    rdfs:label "냥"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f40247> ;
+    kg:japaneseForm "両"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji> ;
+    kg:japaneseReading "りょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40247> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1> ;
+    kg:jmdictEntry "2080720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s40247-1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s40247-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f40247> a ontolex:Form ;
+    ontolex:writtenRep "냥"@ko, "兩"@ko-Hani ;
+    ontolex:phoneticRep "냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s40247-1> a ontolex:LexicalSense ;
+    skos:definition "昔、金を数える単位。"@ja ;
+    kg:japaneseEquivalent "両"@ja ;
+    kg:englishEquivalent "nyang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s40247-2> a ontolex:LexicalSense ;
+    skos:definition "貴金属や韓方薬剤の重さを測る単位。"@ja ;
+    kg:englishEquivalent "nyang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w52768> a ontolex:Word ;
+    rdfs:label "량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f52768> ;
+    kg:japaneseForm "両"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji> ;
+    kg:japaneseReading "りょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=52768> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%8C> ;
+    kg:jmdictEntry "2714770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s52768-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f52768> a ontolex:Form ;
+    ontolex:writtenRep "량"@ko, "輛"@ko-Hani ;
+    ontolex:phoneticRep "량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s52768-1> a ontolex:LexicalSense ;
+    skos:definition "電車や汽車の車両を数える語。"@ja ;
+    kg:japaneseEquivalent "両"@ja ;
+    kg:englishEquivalent "train; car"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w72241> a ontolex:Word ;
+    rdfs:label "양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f72241> ;
+    kg:japaneseForm "両"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji> ;
+    kg:japaneseReading "りょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72241> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1> ;
+    kg:jmdictEntry "2080720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s72241-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f72241> a ontolex:Form ;
+    ontolex:writtenRep "양"@ko, "兩"@ko-Hani ;
+    ontolex:phoneticRep "양ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s72241-1> a ontolex:LexicalSense ;
+    skos:definition "二つ。また、両方とも。"@ja ;
+    kg:japaneseEquivalent "両"@ja ;
+    kg:englishEquivalent "both"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w67247> a ontolex:Word ;
+    rdfs:label "양편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f67247> ;
+    kg:japaneseForm "両便"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "りょうべん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67247> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E4%BE%BF> ;
+    kg:jmdictEntry "1554000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s67247-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f67247> a ontolex:Form ;
+    ontolex:writtenRep "양편"@ko, "兩便"@ko-Hani ;
+    ontolex:phoneticRep "양ː편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67247-1> a ontolex:LexicalSense ;
+    skos:definition "向かい合っている二つの側。"@ja ;
+    kg:japaneseEquivalent "両側"@ja, "両方"@ja ;
+    kg:englishEquivalent "both sides; both parties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w67238> a ontolex:Word ;
+    rdfs:label "양측"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f67238> ;
+    kg:japaneseForm "両側"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5074#kanji> ;
+    kg:japaneseReading "りょうがわ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67238> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E5%81%B4> ;
+    kg:jmdictEntry "1585140" ;
+    kg:japaneseLexeme wd:L1549045 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s67238-1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s67238-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f67238> a ontolex:Form ;
+    ontolex:writtenRep "양측"@ko, "兩側"@ko-Hani ;
+    ontolex:phoneticRep "양ː측"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67238-1> a ontolex:LexicalSense ;
+    skos:definition "両方の側。"@ja ;
+    kg:japaneseEquivalent "両側"@ja ;
+    kg:englishEquivalent "both sides; both parties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67238-2> a ontolex:LexicalSense ;
+    skos:definition "両方の側面。"@ja ;
+    kg:japaneseEquivalent "両側"@ja ;
+    kg:englishEquivalent "side"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w17463> a ontolex:Word ;
+    rdfs:label "양분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f17463> ;
+    kg:japaneseForm "両分"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji> ;
+    kg:japaneseReading "りょうぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17463> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E5%88%86> ;
+    kg:jmdictEntry "1553980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s17463-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f17463> a ontolex:Form ;
+    ontolex:writtenRep "양분"@ko, "兩分"@ko-Hani ;
+    ontolex:phoneticRep "양ː분"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s17463-1> a ontolex:LexicalSense ;
+    skos:definition "二つに分けること。"@ja ;
+    kg:japaneseEquivalent "両分"@ja, "二分"@ja ;
+    kg:englishEquivalent "bisection; dividing into two"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90544> a ontolex:Word ;
+    rdfs:label "양대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90544> ;
+    kg:japaneseForm "両大"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji> ;
+    kg:japaneseReading "りょうだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90544> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90544-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90544> a ontolex:Form ;
+    ontolex:writtenRep "양대"@ko, "兩大"@ko-Hani ;
+    ontolex:phoneticRep "양ː대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90544-1> a ontolex:LexicalSense ;
+    skos:definition "2本柱にするほど大きい二つ。"@ja ;
+    kg:japaneseEquivalent "二大"@ja, "両大"@ja ;
+    kg:englishEquivalent "two great; two major"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w93466> a ontolex:Word ;
+    rdfs:label "양가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f93466> ;
+    kg:japaneseForm "両家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "りょうけ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93466> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E5%AE%B6> ;
+    kg:jmdictEntry "1553420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s93466-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f93466> a ontolex:Form ;
+    ontolex:writtenRep "양가"@ko, "兩家"@ko-Hani ;
+    ontolex:phoneticRep "양ː가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s93466-1> a ontolex:LexicalSense ;
+    skos:definition "両方の家・家庭。"@ja ;
+    kg:japaneseEquivalent "両家"@ja ;
+    kg:englishEquivalent "both houses; both families of the husband and wife"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90580> a ontolex:Word ;
+    rdfs:label "양성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90580> ;
+    kg:japaneseForm "両性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "りょうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90580> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E6%80%A7> ;
+    kg:jmdictEntry "1553720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-2>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-3>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-4> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90580> a ontolex:Form ;
+    ontolex:writtenRep "양성"@ko, "兩性"@ko-Hani ;
+    ontolex:phoneticRep "양ː성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-1> a ontolex:LexicalSense ;
+    skos:definition "男性と女性。"@ja ;
+    kg:japaneseEquivalent "両性"@ja ;
+    kg:englishEquivalent "both sexes; two sexes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-2> a ontolex:LexicalSense ;
+    skos:definition "二つの異なる性質。"@ja ;
+    kg:japaneseEquivalent "両性"@ja ;
+    kg:englishEquivalent "two sides; two opposite natures"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-3> a ontolex:LexicalSense ;
+    skos:definition "雌の性質と雄の性質。"@ja ;
+    kg:japaneseEquivalent "両性"@ja ;
+    kg:englishEquivalent "characteristics of both sexes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90580-4> a ontolex:LexicalSense ;
+    skos:definition "物質が酸とも塩基とも反応する性質。"@ja ;
+    kg:japaneseEquivalent "両性"@ja ;
+    kg:englishEquivalent "amphiprotic property"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w17460> a ontolex:Word ;
+    rdfs:label "양방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f17460> ;
+    kg:japaneseForm "両方"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    kg:japaneseReading "りょうほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17460> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E6%96%B9> ;
+    kg:jmdictEntry "1554010" ;
+    kg:japaneseLexeme wd:L1149870 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s17460-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f17460> a ontolex:Form ;
+    ontolex:writtenRep "양방"@ko, "兩方"@ko-Hani ;
+    ontolex:phoneticRep "양ː방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s17460-1> a ontolex:LexicalSense ;
+    skos:definition "対立している二つの方。"@ja ;
+    kg:japaneseEquivalent "両方"@ja, "両側"@ja ;
+    kg:englishEquivalent "both parties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w17452> a ontolex:Word ;
+    rdfs:label "양일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f17452> ;
+    kg:japaneseForm "両日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "りょうじつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17452> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E6%97%A5> ;
+    kg:jmdictEntry "1553950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s17452-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f17452> a ontolex:Form ;
+    ontolex:writtenRep "양일"@ko, "兩日"@ko-Hani ;
+    ontolex:phoneticRep "양ː일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s17452-1> a ontolex:LexicalSense ;
+    skos:definition "両方の日。"@ja ;
+    kg:japaneseEquivalent "両日"@ja ;
+    kg:englishEquivalent "two days; a couple of days"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w67168> a ontolex:Word ;
+    rdfs:label "양극"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f67168> ;
+    kg:japaneseForm "両極"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6975#kanji> ;
+    kg:japaneseReading "りょうきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67168> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E6%A5%B5> ;
+    kg:jmdictEntry "1553520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s67168-1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s67168-2>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s67168-3> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f67168> a ontolex:Form ;
+    ontolex:writtenRep "양극"@ko, "兩極"@ko-Hani ;
+    ontolex:phoneticRep "양ː극"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67168-1> a ontolex:LexicalSense ;
+    skos:definition "陽極と陰極。"@ja ;
+    kg:japaneseEquivalent "両極"@ja ;
+    kg:englishEquivalent "the positive and negative poles"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67168-2> a ontolex:LexicalSense ;
+    skos:definition "北極と南極。"@ja ;
+    kg:japaneseEquivalent "両極"@ja ;
+    kg:englishEquivalent "the two poles; the north and south poles"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67168-3> a ontolex:LexicalSense ;
+    skos:definition "二つの考えや行動などが非常にかけ離れていたり正反対だったりすること。"@ja ;
+    kg:japaneseEquivalent "両極"@ja, "両極端"@ja ;
+    kg:englishEquivalent "extremes; both extremities"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90566> a ontolex:Word ;
+    rdfs:label "양반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90566> ;
+    kg:japaneseForm "両班"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/73ED#kanji> ;
+    kg:japaneseReading "やんばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90566> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E7%8F%AD> ;
+    kg:jmdictEntry "2274110", "2274120" ;
+    ontolex:denotes wd:Q696994 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575803> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-2>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-3>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-4>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-5> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90566> a ontolex:Form ;
+    ontolex:writtenRep "양반"@ko, "兩班"@ko-Hani ;
+    ontolex:phoneticRep "양ː반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-1> a ontolex:LexicalSense ;
+    skos:definition "昔、支配層を構成した身分。"@ja ;
+    kg:japaneseEquivalent "両班"@ja ;
+    kg:englishEquivalent "yangban"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-2> a ontolex:LexicalSense ;
+    skos:definition "上品で、礼儀正しい人。"@ja ;
+    kg:japaneseEquivalent "紳士"@ja, "ジェントルマン"@ja ;
+    kg:englishEquivalent "gentleman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-3> a ontolex:LexicalSense ;
+    skos:definition "第三者に対して自分の夫を指していう語。"@ja ;
+    kg:japaneseEquivalent "夫"@ja, "旦那"@ja, "主人"@ja ;
+    kg:englishEquivalent "husband"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-4> a ontolex:LexicalSense ;
+    skos:definition "男性を敬って言うか、卑しめていう語。"@ja ;
+    kg:englishEquivalent "sir; mister; dude"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90566-5> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）事情や都合がいいこと。"@ja ;
+    kg:japaneseEquivalent "好都合"@ja ;
+    kg:englishEquivalent "breeze; nothing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90556> a ontolex:Word ;
+    rdfs:label "양립"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90556> ;
+    kg:japaneseForm "両立"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> ;
+    kg:japaneseReading "りょうりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90556> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E7%AB%8B> ;
+    kg:jmdictEntry "1554110" ;
+    kg:japaneseLexeme wd:L711262 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90556-1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90556-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90556> a ontolex:Form ;
+    ontolex:writtenRep "양립"@ko, "兩立"@ko-Hani ;
+    ontolex:phoneticRep "양ː닙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90556-1> a ontolex:LexicalSense ;
+    skos:definition "二つの物事が同時に支障なく成り立つこと。"@ja ;
+    kg:japaneseEquivalent "両立"@ja, "並立"@ja ;
+    kg:englishEquivalent "coexistence; compatibility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90556-2> a ontolex:LexicalSense ;
+    skos:definition "双方が譲らずに対立すること。"@ja ;
+    kg:japaneseEquivalent "対立"@ja ;
+    kg:englishEquivalent "confrontation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w67222> a ontolex:Word ;
+    rdfs:label "양자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f67222> ;
+    kg:japaneseForm "両者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "りょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67222> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E8%80%85> ;
+    kg:jmdictEntry "1553650" ;
+    kg:japaneseLexeme wd:L1522263 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s67222-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f67222> a ontolex:Form ;
+    ontolex:writtenRep "양자"@ko, "兩者"@ko-Hani ;
+    ontolex:phoneticRep "양ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67222-1> a ontolex:LexicalSense ;
+    skos:definition "互いに関連している二人の人や二つのもの。"@ja ;
+    kg:japaneseEquivalent "両者"@ja ;
+    kg:englishEquivalent "both sides; both parties; being bilateral"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w26842> a ontolex:Word ;
+    rdfs:label "양친"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f26842> ;
+    kg:japaneseForm "両親"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89AA#kanji> ;
+    kg:japaneseReading "りょうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26842> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E8%A6%AA> ;
+    kg:jmdictEntry "1602710" ;
+    kg:japaneseLexeme wd:L348238 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s26842-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f26842> a ontolex:Form ;
+    ontolex:writtenRep "양친"@ko, "兩親"@ko-Hani ;
+    ontolex:phoneticRep "양ː친"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s26842-1> a ontolex:LexicalSense ;
+    skos:definition "父親と母親。"@ja ;
+    kg:japaneseEquivalent "両親"@ja, "二親"@ja ;
+    kg:englishEquivalent "one's parents"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90559> a ontolex:Word ;
+    rdfs:label "양면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90559> ;
+    kg:japaneseForm "両面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "りょうめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90559> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E9%9D%A2> ;
+    kg:jmdictEntry "1554030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90559-1>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90559-2>, <https://realcdh.github.io/kanjigo-lod/k/4E21#s90559-3> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90559> a ontolex:Form ;
+    ontolex:writtenRep "양면"@ko, "兩面"@ko-Hani ;
+    ontolex:phoneticRep "양ː면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90559-1> a ontolex:LexicalSense ;
+    skos:definition "物の二つの面。表と裏。"@ja ;
+    kg:japaneseEquivalent "両面"@ja ;
+    kg:englishEquivalent "both sides"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90559-2> a ontolex:LexicalSense ;
+    skos:definition "表立った点と隠れた点。"@ja ;
+    kg:japaneseEquivalent "両面"@ja ;
+    kg:englishEquivalent "both sides"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90559-3> a ontolex:LexicalSense ;
+    skos:definition "二つの方向や分野。"@ja ;
+    kg:japaneseEquivalent "両面"@ja ;
+    kg:englishEquivalent "both sides"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90638> a ontolex:Word ;
+    rdfs:label "양악"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90638> ;
+    kg:japaneseForm "両顎"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90638> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90638-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90638> a ontolex:Form ;
+    ontolex:writtenRep "양악"@ko, "兩顎"@ko-Hani ;
+    ontolex:phoneticRep "양ː악"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90638-1> a ontolex:LexicalSense ;
+    skos:definition "上顎と下顎。"@ja ;
+    kg:englishEquivalent "both jaws"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90579> a ontolex:Word ;
+    rdfs:label "양서류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90579> ;
+    kg:japaneseForm "両棲類"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/68F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/985E#kanji> ;
+    kg:japaneseReading "りょうせいるい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90579> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E6%A3%B2%E9%A1%9E> ;
+    kg:jmdictEntry "1644940" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569862> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90579-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90579> a ontolex:Form ;
+    ontolex:writtenRep "양서류"@ko, "兩棲類"@ko-Hani ;
+    ontolex:phoneticRep "양ː서류"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90579-1> a ontolex:LexicalSense ;
+    skos:definition "カエルやヒキガエルのように魚類と爬虫類との間に位置する、地上や水中に生息する動物をひっくるめて言う語。"@ja ;
+    kg:japaneseEquivalent "両生類"@ja ;
+    kg:englishEquivalent "amphibian"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w67170> a ontolex:Word ;
+    rdfs:label "양극화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f67170> ;
+    kg:japaneseForm "両極化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6975#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "りょうきょくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67170> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s67170-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f67170> a ontolex:Form ;
+    ontolex:writtenRep "양극화"@ko, "兩極化"@ko-Hani ;
+    ontolex:phoneticRep "양ː그콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67170-1> a ontolex:LexicalSense ;
+    skos:definition "二つの考えや行動などが、次第に両極端な方向に偏り、離れていくこと。"@ja ;
+    kg:japaneseEquivalent "両極化"@ja, "二極化"@ja ;
+    kg:englishEquivalent "polarization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w17439> a ontolex:Word ;
+    rdfs:label "양극단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f17439> ;
+    kg:japaneseForm "両極端"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6975#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AEF#kanji> ;
+    kg:japaneseReading "りょうきょくたん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17439> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%A1%E6%A5%B5%E7%AB%AF> ;
+    kg:jmdictEntry "1553530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s17439-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f17439> a ontolex:Form ;
+    ontolex:writtenRep "양극단"@ko, "兩極端"@ko-Hani ;
+    ontolex:phoneticRep "양ː극딴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s17439-1> a ontolex:LexicalSense ;
+    skos:definition "二つの考えや行動などが、非常にかけ離れていたり完全に反対になること。"@ja ;
+    kg:japaneseEquivalent "両極端"@ja ;
+    kg:englishEquivalent "both extremes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w90561> a ontolex:Word ;
+    rdfs:label "양면성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f90561> ;
+    kg:japaneseForm "両面性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "りょうめんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90561> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s90561-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f90561> a ontolex:Form ;
+    ontolex:writtenRep "양면성"@ko, "兩面性"@ko-Hani ;
+    ontolex:phoneticRep "양ː면썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s90561-1> a ontolex:LexicalSense ;
+    skos:definition "一つの物事が併せ持っている、対立し合う二つの性質。"@ja ;
+    kg:japaneseEquivalent "両面性"@ja ;
+    kg:englishEquivalent "being double-faced; being two-sided"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w93467> a ontolex:Word ;
+    rdfs:label "양성평등"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f93467> ;
+    kg:japaneseForm "両性平等"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E73#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B49#kanji> ;
+    kg:japaneseReading "りょうせいびょうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93467> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s93467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f93467> a ontolex:Form ;
+    ontolex:writtenRep "양성평등"@ko, "兩性平等"@ko-Hani ;
+    ontolex:phoneticRep "양ː성평등"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s93467-1> a ontolex:LexicalSense ;
+    skos:definition "両方の性別において、権利・義務・資格などに差別や偏りがなく、みな等しいこと。"@ja ;
+    kg:japaneseEquivalent "両性平等"@ja ;
+    kg:englishEquivalent "gender equality; sexual equality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w17456> a ontolex:Word ;
+    rdfs:label "양자택일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f17456> ;
+    kg:japaneseForm "両者択一"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17456> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s17456-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f17456> a ontolex:Form ;
+    ontolex:writtenRep "양자택일"@ko, "兩者擇一"@ko-Hani ;
+    ontolex:phoneticRep "양ː자택일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s17456-1> a ontolex:LexicalSense ;
+    skos:definition "二つのうち、どちらか一つを選ぶこと。"@ja ;
+    kg:japaneseEquivalent "二者択一"@ja, "二者選一"@ja ;
+    kg:englishEquivalent "choice between one and the other"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#w67224> a ontolex:Word ;
+    rdfs:label "양장피"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E21#f67224> ;
+    kg:japaneseForm "両張皮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F35#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76AE#kanji> ;
+    kg:japaneseReading "やんじゃんぴ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67224> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E21#s67224-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#f67224> a ontolex:Form ;
+    ontolex:writtenRep "양장피"@ko, "兩張皮"@ko-Hani ;
+    ontolex:phoneticRep "양장피"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E21#s67224-1> a ontolex:LexicalSense ;
+    skos:definition "でんぷんで作った薄いシートを水に浸して戻してから味付けをしたものと、千切りにして茹でた肉・海産物と野菜などを大きい皿に盛り合わせて、辛子ソースをかけて食べる中華料理。"@ja ;
+    kg:japaneseEquivalent "洋張皮"@ja, "両張皮"@ja ;
+    kg:englishEquivalent "seafood and vegetables with mustard sauce"@en .

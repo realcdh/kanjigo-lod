@@ -1,0 +1,31 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+kg:WordShape a sh:NodeShape ; sh:targetSubjectsOf kg:matchType ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:languageIn ( "ko" ) ] ,
+        [ sh:path kg:japaneseForm ; sh:minCount 1 ; sh:maxCount 1 ; sh:languageIn ( "ja" ) ; sh:pattern "^[々㐀-鿿𠀀-𯿿]+$" ] ,
+        [ sh:path kg:matchType ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( kg:SameWord kg:ShiftedMeaning kg:NotInJMdict kg:NoEquivalent ) ] ,
+        [ sh:path kg:character ; sh:minCount 1 ; sh:class kg:Kanji ] ,
+        [ sh:path kg:reorderedForm ; sh:maxCount 1 ; sh:languageIn ( "ja" ) ] ,
+        [ sh:path kg:jmdictEntry ; sh:pattern "^[0-9]{7}$" ] ,
+        [ sh:path ontolex:canonicalForm ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ontolex:Form ] ,
+        [ sh:path ontolex:sense ; sh:minCount 1 ; sh:class ontolex:LexicalSense ] ,
+        [ sh:path dct:source ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ,
+        [ sh:path kg:readableFromGrade ; sh:maxCount 1 ; sh:minInclusive 1 ; sh:maxInclusive 6 ] .
+kg:KanjiShape a sh:NodeShape ; sh:targetClass kg:Kanji ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:maxLength 1 ] ,
+        [ sh:path kg:grade ; sh:maxCount 1 ; sh:minInclusive 1 ; sh:maxInclusive 6 ] ,
+        [ sh:path kg:soundPair ; sh:class kg:SoundPair ] .
+kg:SoundPairShape a sh:NodeShape ; sh:targetClass kg:SoundPair ;
+    sh:property [ sh:path kg:onyomi ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[ァ-ヶー]+$" ] ,
+        [ sh:path kg:hangul ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[가-힣]$" ] ,
+        [ sh:path kg:initialForm ; sh:pattern "^[가-힣]$" ] ,
+        [ sh:path kg:linkingForm ; sh:pattern "^[가-힣]$" ] ,
+        [ sh:path kg:final ; sh:minCount 1 ; sh:in ( "なし" "ㄱ" "ㄴ" "ㄹ" "ㅁ" "ㅂ" "ㅇ" ) ] ,
+        [ sh:path kg:wordCount ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ,
+        [ sh:path kg:tail ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kg:TailType ] .

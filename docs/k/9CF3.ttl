@@ -1,0 +1,72 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9CF3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#kanji> a kg:Kanji ;
+    rdfs:label "鳳"@ja ;
+    skos:exactMatch wd:Q109770331 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9CF3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#r1> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "봉"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#w59943> a ontolex:Word ;
+    rdfs:label "봉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9CF3#f59943> ;
+    kg:japaneseForm "鳳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9CF3#kanji> ;
+    kg:japaneseReading "ほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59943> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%B3%B3> ;
+    kg:jmdictEntry "1518370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9CF3#s59943-1>, <https://realcdh.github.io/kanjigo-lod/k/9CF3#s59943-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#f59943> a ontolex:Form ;
+    ontolex:writtenRep "봉"@ko, "鳳"@ko-Hani ;
+    ontolex:phoneticRep "봉ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#s59943-1> a ontolex:LexicalSense ;
+    skos:definition "複数の動物の模様をし、福をもたらし、縁起が良いことを象徴する、想像上の鳥。"@ja ;
+    kg:japaneseEquivalent "鳳"@ja, "鳳凰"@ja ;
+    kg:englishEquivalent "phoenix"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#s59943-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）純朴で愚かなため、利用されやすい人。"@ja ;
+    kg:japaneseEquivalent "鴨"@ja ;
+    kg:englishEquivalent "dupe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#w59760> a ontolex:Word ;
+    rdfs:label "봉황"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9CF3#f59760> ;
+    kg:japaneseForm "鳳凰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9CF3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51F0#kanji> ;
+    kg:japaneseReading "ほうおう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59760> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%B3%B3%E5%87%B0> ;
+    kg:jmdictEntry "1518400" ;
+    ontolex:denotes wd:Q527525 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9CF3#s59760-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#f59760> a ontolex:Form ;
+    ontolex:writtenRep "봉황"@ko, "鳳凰"@ko-Hani ;
+    ontolex:phoneticRep "봉ː황"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9CF3#s59760-1> a ontolex:LexicalSense ;
+    skos:definition "さまざまな動物の模様をし、福と吉を象徴する想像の中の鳥。"@ja ;
+    kg:japaneseEquivalent "鳳凰"@ja ;
+    kg:englishEquivalent "phoenix"@en .

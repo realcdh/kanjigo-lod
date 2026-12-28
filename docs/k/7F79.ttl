@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7F79.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7F79#kanji> a kg:Kanji ;
+    rdfs:label "罹"@ja ;
+    skos:exactMatch wd:Q109757808 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7F79#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7F79#r1> a kg:SoundPair ;
+    kg:onyomi "リ"@ja-Kana ;
+    kg:hangul "리"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" ;
+    kg:initialForm "이"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7F79#w72603> a ontolex:Word ;
+    rdfs:label "이재민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7F79#f72603> ;
+    kg:japaneseForm "罹災民"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7F79#kanji>, <https://realcdh.github.io/kanjigo-lod/k/707D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "りさいみん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72603> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BD%B9%E7%81%BD%E6%B0%91> ;
+    kg:jmdictEntry "1567020" ;
+    kg:japaneseLexeme wd:L1529800 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7F79#s72603-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7F79#f72603> a ontolex:Form ;
+    ontolex:writtenRep "이재민"@ko, "罹災民"@ko-Hani ;
+    ontolex:phoneticRep "이재민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7F79#s72603-1> a ontolex:LexicalSense ;
+    skos:definition "洪水、地震、火災などの災害にみまわれ、被害を被った人。"@ja ;
+    kg:japaneseEquivalent "被災者"@ja ;
+    kg:englishEquivalent "victim of disaster"@en .

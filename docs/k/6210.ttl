@@ -1,0 +1,1100 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6210.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6210#kanji> a kg:Kanji ;
+    rdfs:label "成"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q3594971 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141090000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6210#r1>, <https://realcdh.github.io/kanjigo-lod/k/6210#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "성"@ko ;
+    kg:wordCount 90 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/6210#r2> a kg:SoundPair ;
+    kg:onyomi "ジョウ"@ja-Kana ;
+    kg:hangul "성"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w65100> a ontolex:Word ;
+    rdfs:label "성공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f65100> ;
+    kg:japaneseForm "成功"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529F#kanji> ;
+    kg:japaneseReading "せいこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65100> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%8A%9F> ;
+    kg:jmdictEntry "1375690" ;
+    kg:japaneseLexeme wd:L1555365 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s65100-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f65100> a ontolex:Form ;
+    ontolex:writtenRep "성공"@ko, "成功"@ko-Hani ;
+    ontolex:phoneticRep "성공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s65100-1> a ontolex:LexicalSense ;
+    skos:definition "願望して目的にしていたことを成し遂げること。"@ja ;
+    kg:japaneseEquivalent "成功"@ja, "成就"@ja ;
+    kg:englishEquivalent "success"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64457> a ontolex:Word ;
+    rdfs:label "성적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64457> ;
+    kg:japaneseForm "成績"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E3E#kanji> ;
+    kg:japaneseReading "せいせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64457> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E7%B8%BE> ;
+    kg:jmdictEntry "1375760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64457-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64457-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64457> a ontolex:Form ;
+    ontolex:writtenRep "성적"@ko, "成績"@ko-Hani ;
+    ontolex:phoneticRep "성적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64457-1> a ontolex:LexicalSense ;
+    skos:definition "仕事や試合などの結果としてあげた実績。"@ja ;
+    kg:japaneseEquivalent "成績"@ja, "実績"@ja ;
+    kg:englishEquivalent "record; results"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64457-2> a ontolex:LexicalSense ;
+    skos:definition "学業を試験などで評価した結果。"@ja ;
+    kg:japaneseEquivalent "成績"@ja ;
+    kg:englishEquivalent "grade; record"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64445> a ontolex:Word ;
+    rdfs:label "성인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64445> ;
+    kg:japaneseForm "成人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "せいじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64445> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E4%BA%BA> ;
+    kg:jmdictEntry "1375740" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577236> ;
+    kg:japaneseLexeme wd:L1371783 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64445-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64445> a ontolex:Form ;
+    ontolex:writtenRep "성인"@ko, "成人"@ko-Hani ;
+    ontolex:phoneticRep "성인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64445-1> a ontolex:LexicalSense ;
+    skos:definition "大人になった人。"@ja ;
+    kg:japaneseEquivalent "成人"@ja ;
+    kg:englishEquivalent "adult; grown-up"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63495> a ontolex:Word ;
+    rdfs:label "성년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63495> ;
+    kg:japaneseForm "成年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "せいねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63495> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%B9%B4> ;
+    kg:jmdictEntry "1375830" ;
+    ontolex:denotes wd:Q18000 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575340> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63495-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63495> a ontolex:Form ;
+    ontolex:writtenRep "성년"@ko, "成年"@ko-Hani ;
+    ontolex:phoneticRep "성년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63495-1> a ontolex:LexicalSense ;
+    skos:definition "法的・慣習的に、大人になったと認められる年齢。"@ja ;
+    kg:japaneseEquivalent "成年"@ja ;
+    kg:englishEquivalent "adult age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63072> a ontolex:Word ;
+    rdfs:label "성과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63072> ;
+    kg:japaneseForm "成果"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji> ;
+    kg:japaneseReading "せいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63072> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E6%9E%9C> ;
+    kg:jmdictEntry "1375650" ;
+    kg:japaneseLexeme wd:L1224704 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63072-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63072> a ontolex:Form ;
+    ontolex:writtenRep "성과"@ko, "成果"@ko-Hani ;
+    ontolex:phoneticRep "성꽈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63072-1> a ontolex:LexicalSense ;
+    skos:definition "物事を成し遂げて得られた結果。"@ja ;
+    kg:japaneseEquivalent "成果"@ja ;
+    kg:englishEquivalent "result; outcome; product"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64382> a ontolex:Word ;
+    rdfs:label "성숙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64382> ;
+    kg:japaneseForm "成熟"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/719F#kanji> ;
+    kg:japaneseReading "せいじゅく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64382> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E7%86%9F> ;
+    kg:jmdictEntry "1375730" ;
+    kg:japaneseLexeme wd:L1815019 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64382-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64382-2>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64382-3>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64382-4> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64382> a ontolex:Form ;
+    ontolex:writtenRep "성숙"@ko, "成熟"@ko-Hani ;
+    ontolex:phoneticRep "성숙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64382-1> a ontolex:LexicalSense ;
+    skos:definition "穀物や果物、動物などの生物が十分に大きくなること。"@ja ;
+    kg:japaneseEquivalent "成熟"@ja ;
+    kg:englishEquivalent "maturity; ripeness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64382-2> a ontolex:LexicalSense ;
+    skos:definition "身体や心が十分に成長して大人らしくなること。"@ja ;
+    kg:japaneseEquivalent "成熟"@ja ;
+    kg:englishEquivalent "maturity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64382-3> a ontolex:LexicalSense ;
+    skos:definition "経験を積んで慣れること。"@ja ;
+    kg:japaneseEquivalent "成熟"@ja, "熟練"@ja ;
+    kg:englishEquivalent "maturity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64382-4> a ontolex:LexicalSense ;
+    skos:definition "ある社会現象が発展できるような条件や状態が十分に整っていること。"@ja ;
+    kg:japaneseEquivalent "成熟"@ja ;
+    kg:englishEquivalent "maturity; growth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63591> a ontolex:Word ;
+    rdfs:label "성립"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63591> ;
+    kg:japaneseForm "成立"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> ;
+    kg:japaneseReading "せいりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63591> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E7%AB%8B> ;
+    kg:jmdictEntry "1375880" ;
+    kg:japaneseLexeme wd:L1519929 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63591-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63591> a ontolex:Form ;
+    ontolex:writtenRep "성립"@ko, "成立"@ko-Hani ;
+    ontolex:phoneticRep "성닙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63591-1> a ontolex:LexicalSense ;
+    skos:definition "物事や関係などがまともにできあがること。"@ja ;
+    kg:japaneseEquivalent "成立"@ja, "成り立ち"@ja ;
+    kg:englishEquivalent "validation; establishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w49068> a ontolex:Word ;
+    rdfs:label "성장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f49068> ;
+    kg:japaneseForm "成長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "せいちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49068> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E9%95%B7> ;
+    kg:jmdictEntry "1375790" ;
+    ontolex:denotes wd:Q1342838 ;
+    kg:japaneseLexeme wd:L1522304 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s49068-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s49068-2>, <https://realcdh.github.io/kanjigo-lod/k/6210#s49068-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f49068> a ontolex:Form ;
+    ontolex:writtenRep "성장"@ko, "成長"@ko-Hani ;
+    ontolex:phoneticRep "성장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s49068-1> a ontolex:LexicalSense ;
+    skos:definition "人や動物などが育って大きくなること。"@ja ;
+    kg:japaneseEquivalent "成長"@ja ;
+    kg:englishEquivalent "growth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s49068-2> a ontolex:LexicalSense ;
+    skos:definition "人が努力や経験を積み重ねて発展していくこと。"@ja ;
+    kg:japaneseEquivalent "成長"@ja, "発展"@ja ;
+    kg:englishEquivalent "growth; development"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s49068-3> a ontolex:LexicalSense ;
+    skos:definition "物事の規模や勢力が大きくなること。"@ja ;
+    kg:japaneseEquivalent "成長"@ja, "発展"@ja ;
+    kg:englishEquivalent "development"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w49060> a ontolex:Word ;
+    rdfs:label "성공적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f49060> ;
+    kg:japaneseForm "成功的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいこうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49060> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s49060-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f49060> a ontolex:Form ;
+    ontolex:writtenRep "성공적"@ko, "成功的"@ko-Hani ;
+    ontolex:phoneticRep "성공적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s49060-1> a ontolex:LexicalSense ;
+    skos:definition "願ったり目的にしていたことを成し遂げたといえるほどのこと。"@ja ;
+    kg:japaneseEquivalent "成功的"@ja ;
+    kg:englishEquivalent "being successful"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w49061> a ontolex:Word ;
+    rdfs:label "성공적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f49061> ;
+    kg:japaneseForm "成功的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいこうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49061> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s49061-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f49061> a ontolex:Form ;
+    ontolex:writtenRep "성공적"@ko, "成功的"@ko-Hani ;
+    ontolex:phoneticRep "성공적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s49061-1> a ontolex:LexicalSense ;
+    skos:definition "願ったり目的にしていたことを成し遂げたといえるほど。"@ja ;
+    kg:japaneseEquivalent "成功的"@ja, "成功裏"@ja, "成功裡"@ja ;
+    kg:englishEquivalent "successful"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64458> a ontolex:Word ;
+    rdfs:label "성적표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64458> ;
+    kg:japaneseForm "成績表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "せいせきひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64458> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E7%B8%BE%E8%A1%A8> ;
+    kg:jmdictEntry "1375770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64458-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64458> a ontolex:Form ;
+    ontolex:writtenRep "성적표"@ko, "成績表"@ko-Hani ;
+    ontolex:phoneticRep "성적표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64458-1> a ontolex:LexicalSense ;
+    skos:definition "生徒・学生が勉強した内容を試験などで評価した結果を記入した表。"@ja ;
+    kg:japaneseEquivalent "成績表"@ja ;
+    kg:englishEquivalent "report card"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w83431> a ontolex:MultiwordExpression ;
+    rdfs:label "성형 수술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f83431> ;
+    kg:japaneseForm "成形手術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "せいけいしゅじゅつ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83431> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%BD%A2%E6%89%8B%E8%A1%93> ;
+    kg:jmdictEntry "1764710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s83431-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f83431> a ontolex:Form ;
+    ontolex:writtenRep "성형 수술"@ko, "成形手術"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s83431-1> a ontolex:LexicalSense ;
+    skos:definition "顔や身体の外観を矯正して作り直す手術。"@ja ;
+    kg:japaneseEquivalent "整形手術"@ja, "美容整形"@ja, "形成手術"@ja ;
+    kg:englishEquivalent "plastic surgery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63680> a ontolex:Word ;
+    rdfs:label "성사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63680> ;
+    kg:japaneseForm "成事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "せいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63680> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63680-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63680> a ontolex:Form ;
+    ontolex:writtenRep "성사"@ko, "成事"@ko-Hani ;
+    ontolex:phoneticRep "성사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63680-1> a ontolex:LexicalSense ;
+    skos:definition "意図した通り成し遂げられること。また、事を成就すること。"@ja ;
+    kg:japaneseEquivalent "成立"@ja, "成功"@ja, "成事"@ja ;
+    kg:englishEquivalent "accomplishment; achievement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63660> a ontolex:Word ;
+    rdfs:label "성불"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63660> ;
+    kg:japaneseForm "成仏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ECF#kanji> ;
+    kg:japaneseReading "じょうぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63660> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E4%BB%8F> ;
+    kg:jmdictEntry "1375850" ;
+    kg:japaneseLexeme wd:L1224154 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63660-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s63660-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63660> a ontolex:Form ;
+    ontolex:writtenRep "성불"@ko, "成佛"@ko-Hani ;
+    ontolex:phoneticRep "성불"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63660-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で、無上の悟りを開いて仏陀になること。"@ja ;
+    kg:japaneseEquivalent "成仏"@ja ;
+    kg:englishEquivalent "attaining Buddhahood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63660-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）仏教で、人が死ぬこと。"@ja ;
+    kg:japaneseEquivalent "成仏"@ja ;
+    kg:englishEquivalent "death"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63659> a ontolex:Word ;
+    rdfs:label "성분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63659> ;
+    kg:japaneseForm "成分"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji> ;
+    kg:japaneseReading "せいぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63659> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%88%86> ;
+    kg:jmdictEntry "1375860" ;
+    kg:japaneseLexeme wd:L1523915 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63659-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s63659-2>, <https://realcdh.github.io/kanjigo-lod/k/6210#s63659-3>, <https://realcdh.github.io/kanjigo-lod/k/6210#s63659-4> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63659> a ontolex:Form ;
+    ontolex:writtenRep "성분"@ko, "成分"@ko-Hani ;
+    ontolex:phoneticRep "성분"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63659-1> a ontolex:LexicalSense ;
+    skos:definition "統一した一つの組織体を構成する一部分。"@ja ;
+    kg:japaneseEquivalent "成分"@ja ;
+    kg:englishEquivalent "constituent; component"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63659-2> a ontolex:LexicalSense ;
+    skos:definition "個人の思想的な背景や社会的な階層。"@ja ;
+    kg:japaneseEquivalent "身分"@ja ;
+    kg:englishEquivalent "background"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63659-3> a ontolex:LexicalSense ;
+    skos:definition "一つの文を構成する要素。"@ja ;
+    kg:japaneseEquivalent "成分"@ja ;
+    kg:englishEquivalent "constituent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63659-4> a ontolex:LexicalSense ;
+    skos:definition "化合物や混合物を構成するそれぞれの元素や物質。"@ja ;
+    kg:japaneseEquivalent "成分"@ja ;
+    kg:englishEquivalent "ingredient"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64438> a ontolex:Word ;
+    rdfs:label "성원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64438> ;
+    kg:japaneseForm "成員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "せいいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64438> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%93%A1> ;
+    kg:jmdictEntry "1595960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64438-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64438-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64438> a ontolex:Form ;
+    ontolex:writtenRep "성원"@ko, "成員"@ko-Hani ;
+    ontolex:phoneticRep "성원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64438-1> a ontolex:LexicalSense ;
+    skos:definition "組織・団体を構成する人。"@ja ;
+    kg:japaneseEquivalent "成員"@ja, "一員"@ja, "メンバー"@ja ;
+    kg:englishEquivalent "member"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64438-2> a ontolex:LexicalSense ;
+    skos:definition "会議をするときに必要な人数。"@ja ;
+    kg:japaneseEquivalent "成員"@ja, "メンバー"@ja ;
+    kg:englishEquivalent "quorum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63990> a ontolex:Word ;
+    rdfs:label "성혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63990> ;
+    kg:japaneseForm "成婚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji> ;
+    kg:japaneseReading "せいこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63990> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%A9%9A> ;
+    kg:jmdictEntry "1375710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63990-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63990> a ontolex:Form ;
+    ontolex:writtenRep "성혼"@ko, "成婚"@ko-Hani ;
+    ontolex:phoneticRep "성혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63990-1> a ontolex:LexicalSense ;
+    skos:definition "結婚が成立すること。また、結婚すること。"@ja ;
+    kg:japaneseEquivalent "成婚"@ja ;
+    kg:englishEquivalent "wedding; marriage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w85193> a ontolex:Word ;
+    rdfs:label "성취"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f85193> ;
+    kg:japaneseForm "成就"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji> ;
+    kg:japaneseReading "じょうじゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85193> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%B0%B1> ;
+    kg:jmdictEntry "1375720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s85193-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f85193> a ontolex:Form ;
+    ontolex:writtenRep "성취"@ko, "成就"@ko-Hani ;
+    ontolex:phoneticRep "성취"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s85193-1> a ontolex:LexicalSense ;
+    skos:definition "目的を成し遂げること。"@ja ;
+    kg:japaneseEquivalent "成就"@ja ;
+    kg:englishEquivalent "achievement; accomplishment; fulfillment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w83432> a ontolex:Word ;
+    rdfs:label "성형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f83432> ;
+    kg:japaneseForm "成形"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    kg:japaneseReading "せいけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83432> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%BD%A2> ;
+    kg:jmdictEntry "1375680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s83432-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s83432-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f83432> a ontolex:Form ;
+    ontolex:writtenRep "성형"@ko, "成形"@ko-Hani ;
+    ontolex:phoneticRep "성형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s83432-1> a ontolex:LexicalSense ;
+    skos:definition "一定の形を作ること。"@ja ;
+    kg:japaneseEquivalent "成形"@ja, "成型"@ja, "形成"@ja ;
+    kg:englishEquivalent "shaping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s83432-2> a ontolex:LexicalSense ;
+    skos:definition "顔や身体の一部を手術して外見を矯正して作り直すこと。"@ja ;
+    kg:japaneseEquivalent "整形"@ja, "美容整形"@ja, "形成"@ja ;
+    kg:englishEquivalent "plastic surgery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w85294> a ontolex:Word ;
+    rdfs:label "성패"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f85294> ;
+    kg:japaneseForm "成敗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6557#kanji> ;
+    kg:japaneseReading "せいはい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85294> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E6%95%97> ;
+    kg:jmdictEntry "1764260" ;
+    kg:japaneseLexeme wd:L1224706 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s85294-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f85294> a ontolex:Form ;
+    ontolex:writtenRep "성패"@ko, "成敗"@ko-Hani ;
+    ontolex:phoneticRep "성패"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s85294-1> a ontolex:LexicalSense ;
+    skos:definition "成功と失敗。"@ja ;
+    kg:japaneseEquivalent "成敗"@ja, "成否"@ja ;
+    kg:englishEquivalent "success or failure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63993> a ontolex:Word ;
+    rdfs:label "성화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63993> ;
+    kg:japaneseForm "成火"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63993> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63993-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s63993-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63993> a ontolex:Form ;
+    ontolex:writtenRep "성화"@ko, "成火"@ko-Hani ;
+    ontolex:phoneticRep "성화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63993-1> a ontolex:LexicalSense ;
+    skos:definition "事が思い通りに運ばず、気を揉むこと。また、そのような状態。"@ja ;
+    kg:japaneseEquivalent "苛立ち"@ja ;
+    kg:englishEquivalent "impatience; irritation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63993-2> a ontolex:LexicalSense ;
+    skos:definition "ひどく面倒くさい思いをさせる行為。"@ja ;
+    kg:englishEquivalent "pestering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w85192> a ontolex:Word ;
+    rdfs:label "성충"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f85192> ;
+    kg:japaneseForm "成虫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/866B#kanji> ;
+    kg:japaneseReading "せいちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85192> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E8%99%AB> ;
+    kg:jmdictEntry "1645350" ;
+    kg:japaneseLexeme wd:L1828807 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s85192-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f85192> a ontolex:Form ;
+    ontolex:writtenRep "성충"@ko, "成蟲"@ko-Hani ;
+    ontolex:phoneticRep "성충"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s85192-1> a ontolex:LexicalSense ;
+    skos:definition "成長して最後の段階になった昆虫。"@ja ;
+    kg:japaneseEquivalent "成虫"@ja ;
+    kg:englishEquivalent "imago; adult insect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64449> a ontolex:Word ;
+    rdfs:label "성인식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64449> ;
+    kg:japaneseForm "成人式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "せいじんしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64449> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E4%BA%BA%E5%BC%8F> ;
+    kg:jmdictEntry "1764080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64449-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64449> a ontolex:Form ;
+    ontolex:writtenRep "성인식"@ko, "成人式"@ko-Hani ;
+    ontolex:phoneticRep "성인식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64449-1> a ontolex:LexicalSense ;
+    skos:definition "成人になったことを記念する儀式。"@ja ;
+    kg:japaneseEquivalent "成人式"@ja ;
+    kg:englishEquivalent "coming-of-age ritual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64448> a ontolex:Word ;
+    rdfs:label "성인병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64448> ;
+    kg:japaneseForm "成人病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "せいじんびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64448> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E4%BA%BA%E7%97%85> ;
+    kg:jmdictEntry "1764100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64448-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64448> a ontolex:Form ;
+    ontolex:writtenRep "성인병"@ko, "成人病"@ko-Hani ;
+    ontolex:phoneticRep "성인뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64448-1> a ontolex:LexicalSense ;
+    skos:definition "高血圧、糖尿病などのように、主に中年以降の人々によく見られる様々な疾病。"@ja ;
+    kg:japaneseEquivalent "成人病"@ja, "生活習慣病"@ja ;
+    kg:englishEquivalent "adult disease; lifestyle disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63070> a ontolex:Word ;
+    rdfs:label "성공률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63070> ;
+    kg:japaneseForm "成功率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "せいこうりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63070> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%8A%9F%E7%8E%87> ;
+    kg:jmdictEntry "1939960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63070-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63070> a ontolex:Form ;
+    ontolex:writtenRep "성공률"@ko, "成功率"@ko-Hani ;
+    ontolex:phoneticRep "성공뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63070-1> a ontolex:LexicalSense ;
+    skos:definition "物事を成し遂げられる確率。"@ja ;
+    kg:japaneseEquivalent "成功率"@ja, "成就率"@ja ;
+    kg:englishEquivalent "success rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w90300> a ontolex:Word ;
+    rdfs:label "성공리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f90300> ;
+    kg:japaneseForm "成功裏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88CF#kanji> ;
+    kg:japaneseReading "せいこうり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90300> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%8A%9F%E8%A3%A1> ;
+    kg:jmdictEntry "1887550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s90300-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f90300> a ontolex:Form ;
+    ontolex:writtenRep "성공리"@ko, "成功裡"@ko-Hani ;
+    ontolex:phoneticRep "성공니"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s90300-1> a ontolex:LexicalSense ;
+    skos:definition "物事が成功した状態にある中。"@ja ;
+    kg:japaneseEquivalent "成功裏"@ja, "成功裡"@ja ;
+    kg:englishEquivalent "success"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w85195> a ontolex:Word ;
+    rdfs:label "성취도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f85195> ;
+    kg:japaneseForm "成就度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "じょうじゅど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85195> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s85195-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f85195> a ontolex:Form ;
+    ontolex:writtenRep "성취도"@ko, "成就度"@ko-Hani ;
+    ontolex:phoneticRep "성취도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s85195-1> a ontolex:LexicalSense ;
+    skos:definition "目的を成し遂げたことの度合い。"@ja ;
+    kg:japaneseEquivalent "成就度"@ja ;
+    kg:englishEquivalent "achievement level"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w85194> a ontolex:Word ;
+    rdfs:label "성취감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f85194> ;
+    kg:japaneseForm "成就感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "じょうじゅかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85194> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s85194-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f85194> a ontolex:Form ;
+    ontolex:writtenRep "성취감"@ko, "成就感"@ko-Hani ;
+    ontolex:phoneticRep "성취감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s85194-1> a ontolex:LexicalSense ;
+    skos:definition "目的を成し遂げたという満足感。"@ja ;
+    kg:japaneseEquivalent "成就感"@ja ;
+    kg:englishEquivalent "sense of accomplishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w85237> a ontolex:Word ;
+    rdfs:label "성층권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f85237> ;
+    kg:japaneseForm "成層圏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji>, <https://realcdh.github.io/kanjigo-lod/k/570F#kanji> ;
+    kg:japaneseReading "せいそうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85237> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%B1%A4%E5%9C%8F> ;
+    kg:jmdictEntry "1375780" ;
+    ontolex:denotes wd:Q108376 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570424> ;
+    kg:japaneseLexeme wd:L1523898 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s85237-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f85237> a ontolex:Form ;
+    ontolex:writtenRep "성층권"@ko, "成層圈"@ko-Hani ;
+    ontolex:phoneticRep "성층꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s85237-1> a ontolex:LexicalSense ;
+    skos:definition "対流圏と中間圏との間にある大気層。"@ja ;
+    kg:japaneseEquivalent "成層圏"@ja ;
+    kg:englishEquivalent "stratosphere"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63497> a ontolex:Word ;
+    rdfs:label "성년식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63497> ;
+    kg:japaneseForm "成年式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "せいねんしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63497> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E5%B9%B4%E5%BC%8F> ;
+    kg:jmdictEntry "1764160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63497-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63497> a ontolex:Form ;
+    ontolex:writtenRep "성년식"@ko, "成年式"@ko-Hani ;
+    ontolex:phoneticRep "성년식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63497-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会において一定の年齢に達した人が一人前の大人になったことを記念する儀式。"@ja ;
+    kg:japaneseEquivalent "成年式"@ja, "成人式"@ja ;
+    kg:englishEquivalent "coming-of-age ritual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63496> a ontolex:Word ;
+    rdfs:label "성년기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63496> ;
+    kg:japaneseForm "成年期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "せいねんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63496> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63496-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63496> a ontolex:Form ;
+    ontolex:writtenRep "성년기"@ko, "成年期"@ko-Hani ;
+    ontolex:phoneticRep "성년기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63496-1> a ontolex:LexicalSense ;
+    skos:definition "成長が終わり大人になった時期。"@ja ;
+    kg:japaneseEquivalent "成年期"@ja ;
+    kg:englishEquivalent "adulthood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63638> a ontolex:Word ;
+    rdfs:label "성문법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63638> ;
+    kg:japaneseForm "成文法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "せいぶんほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63638> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E6%96%87%E6%B3%95> ;
+    kg:jmdictEntry "1764140" ;
+    ontolex:denotes wd:Q141248195 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63638-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63638> a ontolex:Form ;
+    ontolex:writtenRep "성문법"@ko, "成文法"@ko-Hani ;
+    ontolex:phoneticRep "성문뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63638-1> a ontolex:LexicalSense ;
+    skos:definition "文字で書いて表現した、一定の形式を持っている法。"@ja ;
+    kg:japaneseEquivalent "成文法"@ja, "成文律"@ja ;
+    kg:englishEquivalent "statute; written law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w63075> a ontolex:Word ;
+    rdfs:label "성과급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f63075> ;
+    kg:japaneseForm "成果給"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji> ;
+    kg:japaneseReading "せいかきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63075> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E6%9E%9C%E7%B5%A6> ;
+    kg:jmdictEntry "2842443" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s63075-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f63075> a ontolex:Form ;
+    ontolex:writtenRep "성과급"@ko, "成果給"@ko-Hani ;
+    ontolex:phoneticRep "성꽈급"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s63075-1> a ontolex:LexicalSense ;
+    skos:definition "期間内に上げた成果に対して支払う賃金。"@ja ;
+    kg:japaneseEquivalent "成果給"@ja, "インセンティブ"@ja ;
+    kg:englishEquivalent "bonus; performance-related pay; merit pay"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64385> a ontolex:Word ;
+    rdfs:label "성숙도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64385> ;
+    kg:japaneseForm "成熟度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/719F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "せいじゅくど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64385> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E7%86%9F%E5%BA%A6> ;
+    kg:jmdictEntry "2135180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64385-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64385> a ontolex:Form ;
+    ontolex:writtenRep "성숙도"@ko, "成熟度"@ko-Hani ;
+    ontolex:phoneticRep "성숙또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64385-1> a ontolex:LexicalSense ;
+    skos:definition "成熟した度合い。"@ja ;
+    kg:japaneseEquivalent "成熟度"@ja ;
+    kg:englishEquivalent "maturity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64384> a ontolex:Word ;
+    rdfs:label "성숙기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64384> ;
+    kg:japaneseForm "成熟期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/719F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "せいじゅくき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64384> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E7%86%9F%E6%9C%9F> ;
+    kg:jmdictEntry "1764320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64384-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64384-2>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64384-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64384> a ontolex:Form ;
+    ontolex:writtenRep "성숙기"@ko, "成熟期"@ko-Hani ;
+    ontolex:phoneticRep "성숙끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64384-1> a ontolex:LexicalSense ;
+    skos:definition "成熟していく期間。"@ja ;
+    kg:japaneseEquivalent "成熟期"@ja ;
+    kg:englishEquivalent "period of maturity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64384-2> a ontolex:LexicalSense ;
+    skos:definition "成熟した時期。"@ja ;
+    kg:japaneseEquivalent "成熟期"@ja ;
+    kg:englishEquivalent "time of maturity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64384-3> a ontolex:LexicalSense ;
+    skos:definition "人の心や身体が育ち盛りの時期。"@ja ;
+    kg:japaneseEquivalent "成熟期"@ja ;
+    kg:englishEquivalent "puberty; maturity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w93444> a ontolex:Word ;
+    rdfs:label "성적순"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f93444> ;
+    kg:japaneseForm "成績順"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9806#kanji> ;
+    kg:japaneseReading "せいせきじゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93444> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s93444-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f93444> a ontolex:Form ;
+    ontolex:writtenRep "성적순"@ko, "成績順"@ko-Hani ;
+    ontolex:phoneticRep "성적쑨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s93444-1> a ontolex:LexicalSense ;
+    skos:definition "成績のよしあしでつける順序。"@ja ;
+    kg:japaneseEquivalent "成績順"@ja ;
+    kg:englishEquivalent "academic rank"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64454> a ontolex:Word ;
+    rdfs:label "성장세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64454> ;
+    kg:japaneseForm "成長勢"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64454> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64454-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64454> a ontolex:Form ;
+    ontolex:writtenRep "성장세"@ko, "成長勢"@ko-Hani ;
+    ontolex:phoneticRep "성장세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64454-1> a ontolex:LexicalSense ;
+    skos:definition "物事や状態が次第に成長していく様子。"@ja ;
+    kg:japaneseEquivalent "成長ぶり"@ja, "成長局面"@ja ;
+    kg:englishEquivalent "growing trend"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64452> a ontolex:Word ;
+    rdfs:label "성장기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64452> ;
+    kg:japaneseForm "成長期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "せいちょうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64452> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E9%95%B7%E6%9C%9F> ;
+    kg:jmdictEntry "1939990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64452-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64452-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64452> a ontolex:Form ;
+    ontolex:writtenRep "성장기"@ko, "成長期"@ko-Hani ;
+    ontolex:phoneticRep "성장기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64452-1> a ontolex:LexicalSense ;
+    skos:definition "生物が完全に成長するのにかかる時間。"@ja ;
+    kg:japaneseEquivalent "成長期"@ja ;
+    kg:englishEquivalent "time for full growth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64452-2> a ontolex:LexicalSense ;
+    skos:definition "成長する時期。"@ja ;
+    kg:japaneseEquivalent "成長期"@ja ;
+    kg:englishEquivalent "growth period"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64453> a ontolex:Word ;
+    rdfs:label "성장률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64453> ;
+    kg:japaneseForm "成長率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "せいちょうりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64453> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E9%95%B7%E7%8E%87> ;
+    kg:jmdictEntry "1375810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64453-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64453> a ontolex:Form ;
+    ontolex:writtenRep "성장률"@ko, "成長率"@ko-Hani ;
+    ontolex:phoneticRep "성장뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64453-1> a ontolex:LexicalSense ;
+    skos:definition "ある国・地域の経済成長の度合いを、前年度と比べて表した比率。"@ja ;
+    kg:japaneseEquivalent "成長率"@ja, "経済成長率"@ja ;
+    kg:englishEquivalent "growth rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64455> a ontolex:Word ;
+    rdfs:label "성장통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64455> ;
+    kg:japaneseForm "成長痛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75DB#kanji> ;
+    kg:japaneseReading "せいちょうつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64455> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E9%95%B7%E7%97%9B> ;
+    kg:jmdictEntry "2835440" ;
+    ontolex:denotes wd:Q129297 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64455-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s64455-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64455> a ontolex:Form ;
+    ontolex:writtenRep "성장통"@ko, "成長痛"@ko-Hani ;
+    ontolex:phoneticRep "성장통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64455-1> a ontolex:LexicalSense ;
+    skos:definition "子供や青少年の急成長に伴って生じる痛み。"@ja ;
+    kg:japaneseEquivalent "成長痛"@ja ;
+    kg:englishEquivalent "growing pains"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64455-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある事やその状態が大きくなるにつれて生じる苦痛。"@ja ;
+    kg:japaneseEquivalent "成長痛"@ja ;
+    kg:englishEquivalent "growing pains"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w64450> a ontolex:MultiwordExpression ;
+    rdfs:label "성인 영화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f64450> ;
+    kg:japaneseForm "成人映画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "せいじんえいが"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64450> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E4%BA%BA%E6%98%A0%E7%94%BB> ;
+    kg:jmdictEntry "1764090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s64450-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f64450> a ontolex:Form ;
+    ontolex:writtenRep "성인 영화"@ko, "成人映畫"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s64450-1> a ontolex:LexicalSense ;
+    skos:definition "主に性的な露出や暴力を素材にする、成人に限って観覧が許容される映画。"@ja ;
+    kg:japaneseEquivalent "成人映画"@ja ;
+    kg:englishEquivalent "adult movie"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w85203> a ontolex:Word ;
+    rdfs:label "성취동기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f85203> ;
+    kg:japaneseForm "成就動機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C31#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "じょうじゅどうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85203> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s85203-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f85203> a ontolex:Form ;
+    ontolex:writtenRep "성취동기"@ko, "成就動機"@ko-Hani ;
+    ontolex:phoneticRep "성취동기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s85203-1> a ontolex:LexicalSense ;
+    skos:definition "目的を成し遂げようとする積極的な気持ち。"@ja ;
+    kg:japaneseEquivalent "成就動機"@ja ;
+    kg:englishEquivalent "motive of accomplishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w83433> a ontolex:Word ;
+    rdfs:label "성형외과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f83433> ;
+    kg:japaneseForm "成形外科"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> ;
+    kg:reorderedForm "形成外科"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83433> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s83433-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f83433> a ontolex:Form ;
+    ontolex:writtenRep "성형외과"@ko, "成形外科"@ko-Hani ;
+    ontolex:phoneticRep "성형외꽈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s83433-1> a ontolex:LexicalSense ;
+    skos:definition "主に手術によって顔や身体の傷跡を修正して機能障害を治療したり、容貌を改善する医学分野。また、その分野の病医院。"@ja ;
+    kg:japaneseEquivalent "美容外科"@ja, "形成外科"@ja ;
+    kg:englishEquivalent "plastic surgery; department of plastic surgery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w600445> a ontolex:Word ;
+    rdfs:label "성공담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f600445> ;
+    kg:japaneseForm "成功談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "せいこうだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600445> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s600445-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f600445> a ontolex:Form ;
+    ontolex:writtenRep "성공담"@ko, "成功談"@ko-Hani ;
+    ontolex:phoneticRep "성공담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s600445-1> a ontolex:LexicalSense ;
+    skos:definition "願ったり目的したことを成し遂げた過程や方法に関する話。"@ja ;
+    kg:japaneseEquivalent "成功談"@ja ;
+    kg:englishEquivalent "success story"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w69717> a ontolex:Word ;
+    rdfs:label "성균관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f69717> ;
+    kg:japaneseForm "成均館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5747#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "そんぎゅんぐぁん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69717> ;
+    ontolex:denotes wd:Q487180 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s69717-1>, <https://realcdh.github.io/kanjigo-lod/k/6210#s69717-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f69717> a ontolex:Form ;
+    ontolex:writtenRep "성균관"@ko, "成均館"@ko-Hani ;
+    ontolex:phoneticRep "성균관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s69717-1> a ontolex:LexicalSense ;
+    skos:definition "高麗(コリョ)時代、儒学を教えていた最高教育機関。"@ja ;
+    kg:japaneseEquivalent "成均館"@ja ;
+    kg:englishEquivalent "Seonggyun-gwan Academy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s69717-2> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代、儒学を教えていた最高教育機関。学問の研究と教育を通じて支配理念を広げ、必要な人材を育成した。"@ja ;
+    kg:japaneseEquivalent "成均館"@ja ;
+    kg:englishEquivalent "Seonggyun-gwan Academy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6210#w600446> a ontolex:Word ;
+    rdfs:label "성과물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6210#f600446> ;
+    kg:japaneseForm "成果物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "せいかぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600446> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%90%E6%9E%9C%E7%89%A9> ;
+    kg:jmdictEntry "2261780" ;
+    kg:japaneseLexeme wd:L1828804 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6210#s600446-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6210#f600446> a ontolex:Form ;
+    ontolex:writtenRep "성과물"@ko, "成果物"@ko-Hani ;
+    ontolex:phoneticRep "성꽈물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6210#s600446-1> a ontolex:LexicalSense ;
+    skos:definition "あることを成し遂げて得た内容や結果物。"@ja ;
+    kg:japaneseEquivalent "成果物"@ja ;
+    kg:englishEquivalent "deliverables"@en .

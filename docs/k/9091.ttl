@@ -1,0 +1,70 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9091.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9091#kanji> a kg:Kanji ;
+    rdfs:label "邑"@ja ;
+    skos:exactMatch wd:Q109764389 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9091#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9091#r1> a kg:SoundPair ;
+    kg:onyomi "ユウ"@ja-Kana ;
+    kg:hangul "읍"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/9091#w71804> a ontolex:Word ;
+    rdfs:label "읍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9091#f71804> ;
+    kg:japaneseForm "邑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9091#kanji> ;
+    kg:japaneseReading "おおざと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71804> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%82%91> ;
+    kg:jmdictEntry "2181520" ;
+    kg:japaneseLexeme wd:L1037540 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9091#s71804-1>, <https://realcdh.github.io/kanjigo-lod/k/9091#s71804-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9091#f71804> a ontolex:Form ;
+    ontolex:writtenRep "읍"@ko, "邑"@ko-Hani ;
+    ontolex:phoneticRep "읍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9091#s71804-1> a ontolex:LexicalSense ;
+    skos:definition "市や郡に属している地方の行政区域。"@ja ;
+    kg:japaneseEquivalent "邑"@ja ;
+    kg:englishEquivalent "eup"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9091#s71804-2> a ontolex:LexicalSense ;
+    skos:definition "邑の管轄区域内。"@ja ;
+    kg:japaneseEquivalent "邑"@ja ;
+    kg:englishEquivalent "area within a eup"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9091#w71822> a ontolex:Word ;
+    rdfs:label "읍내"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9091#f71822> ;
+    kg:japaneseForm "邑内"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9091#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji> ;
+    kg:japaneseReading "うぶない"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71822> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9091#s71822-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9091#f71822> a ontolex:Form ;
+    ontolex:writtenRep "읍내"@ko, "邑內"@ko-Hani ;
+    ontolex:phoneticRep "음내"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9091#s71822-1> a ontolex:LexicalSense ;
+    skos:definition "邑の管轄区域内。"@ja ;
+    kg:japaneseEquivalent "邑内"@ja ;
+    kg:englishEquivalent "area within a eup"@en .

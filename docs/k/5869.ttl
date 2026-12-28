@@ -1,0 +1,146 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5869.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5869#kanji> a kg:Kanji ;
+    rdfs:label "塩"@ja ;
+    kg:koreanForm "鹽"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879224 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140110000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5869#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5869#r1> a kg:SoundPair ;
+    kg:onyomi "エン"@ja-Kana ;
+    kg:hangul "염"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/5869#w21789> a ontolex:Word ;
+    rdfs:label "염분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5869#f21789> ;
+    kg:japaneseForm "塩分"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5869#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji> ;
+    kg:japaneseReading "えんぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21789> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A1%A9%E5%88%86> ;
+    kg:jmdictEntry "1178870" ;
+    kg:japaneseLexeme wd:L1328576 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5869#s21789-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5869#f21789> a ontolex:Form ;
+    ontolex:writtenRep "염분"@ko, "鹽分"@ko-Hani ;
+    ontolex:phoneticRep "염분"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5869#s21789-1> a ontolex:LexicalSense ;
+    skos:definition "物の中に含まれている食塩の量。"@ja ;
+    kg:japaneseEquivalent "塩分"@ja, "塩気"@ja ;
+    kg:englishEquivalent "salinity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5869#w21825> a ontolex:Word ;
+    rdfs:label "염전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5869#f21825> ;
+    kg:japaneseForm "塩田"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5869#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7530#kanji> ;
+    kg:japaneseReading "えんでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21825> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A1%A9%E7%94%B0> ;
+    kg:jmdictEntry "1178790" ;
+    ontolex:denotes wd:Q244326 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561929> ;
+    kg:japaneseLexeme wd:L1328302 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5869#s21825-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5869#f21825> a ontolex:Form ;
+    ontolex:writtenRep "염전"@ko, "鹽田"@ko-Hani ;
+    ontolex:phoneticRep "염전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5869#s21825-1> a ontolex:LexicalSense ;
+    skos:definition "海水を一定の区画に溜め、日光で海水を増発させて塩を得る所。"@ja ;
+    kg:japaneseEquivalent "塩田"@ja, "塩浜"@ja ;
+    kg:englishEquivalent "saltpan; salt farm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5869#w21816> a ontolex:Word ;
+    rdfs:label "염소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5869#f21816> ;
+    kg:japaneseForm "塩素"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5869#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> ;
+    kg:japaneseReading "えんそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21816> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A1%A9%E7%B4%A0> ;
+    kg:jmdictEntry "1178750" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562008> ;
+    kg:japaneseLexeme wd:L747664 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5869#s21816-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5869#f21816> a ontolex:Form ;
+    ontolex:writtenRep "염소"@ko, "鹽素"@ko-Hani ;
+    ontolex:phoneticRep "염소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5869#s21816-1> a ontolex:LexicalSense ;
+    skos:definition "刺激臭があり、簡単に液体に変わるため漂白剤・酸化剤・消毒剤などに使われる黄色の気体。"@ja ;
+    kg:japaneseEquivalent "塩素"@ja ;
+    kg:englishEquivalent "chlorine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5869#w67647> a ontolex:Word ;
+    rdfs:label "염장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5869#f67647> ;
+    kg:japaneseForm "塩蔵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5869#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8535#kanji> ;
+    kg:japaneseReading "えんぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67647> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A1%A9%E8%94%B5> ;
+    kg:jmdictEntry "1790560" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562027> ;
+    kg:japaneseLexeme wd:L1328175 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5869#s67647-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5869#f67647> a ontolex:Form ;
+    ontolex:writtenRep "염장"@ko, "鹽藏"@ko-Hani ;
+    ontolex:phoneticRep "염장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5869#s67647-1> a ontolex:LexicalSense ;
+    skos:definition "塩に漬けて長く保存すること。"@ja ;
+    kg:japaneseEquivalent "塩蔵"@ja, "塩漬け"@ja ;
+    kg:englishEquivalent "salting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5869#w91979> a ontolex:Word ;
+    rdfs:label "염기성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5869#f91979> ;
+    kg:japaneseForm "塩基性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5869#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "えんきせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91979> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A1%A9%E5%9F%BA%E6%80%A7> ;
+    kg:jmdictEntry "1790500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5869#s91979-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5869#f91979> a ontolex:Form ;
+    ontolex:writtenRep "염기성"@ko, "鹽基性"@ko-Hani ;
+    ontolex:phoneticRep "염기썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5869#s91979-1> a ontolex:LexicalSense ;
+    skos:definition "酸の働きを中和し、酸と反応して塩と水のみを生成する性質。"@ja ;
+    kg:japaneseEquivalent "塩基性"@ja ;
+    kg:englishEquivalent "basicity; alkalinity"@en .

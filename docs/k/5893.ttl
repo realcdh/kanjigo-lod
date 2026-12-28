@@ -1,0 +1,145 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5893.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5893#kanji> a kg:Kanji ;
+    rdfs:label "墓"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901664 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151760000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5893#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5893#r1> a kg:SoundPair ;
+    kg:onyomi "ボ"@ja-Kana ;
+    kg:hangul "묘"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5893#w54790> a ontolex:Word ;
+    rdfs:label "묘지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5893#f54790> ;
+    kg:japaneseForm "墓地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5893#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "ぼち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54790> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%93%E5%9C%B0> ;
+    kg:jmdictEntry "1584040" ;
+    ontolex:denotes wd:Q39614 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560906> ;
+    kg:japaneseLexeme wd:L1520250 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5893#s54790-1>, <https://realcdh.github.io/kanjigo-lod/k/5893#s54790-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5893#f54790> a ontolex:Form ;
+    ontolex:writtenRep "묘지"@ko, "墓地"@ko-Hani ;
+    ontolex:phoneticRep "묘ː지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5893#s54790-1> a ontolex:LexicalSense ;
+    skos:definition "死体や遺骨を地中に埋葬するところ。"@ja ;
+    kg:japaneseEquivalent "墓地"@ja ;
+    kg:englishEquivalent "grave; tomb"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5893#s54790-2> a ontolex:LexicalSense ;
+    skos:definition "墓場のある土地。"@ja ;
+    kg:japaneseEquivalent "墓地"@ja ;
+    kg:englishEquivalent "graveyard; cemetery; burial ground"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5893#w54778> a ontolex:Word ;
+    rdfs:label "묘역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5893#f54778> ;
+    kg:japaneseForm "墓域"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5893#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57DF#kanji> ;
+    kg:japaneseReading "ぼいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54778> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%93%E5%9F%9F> ;
+    kg:jmdictEntry "2785250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5893#s54778-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5893#f54778> a ontolex:Form ;
+    ontolex:writtenRep "묘역"@ko, "墓域"@ko-Hani ;
+    ontolex:phoneticRep "묘ː역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5893#s54778-1> a ontolex:LexicalSense ;
+    skos:definition "墓所として区切られた区域。"@ja ;
+    kg:japaneseEquivalent "墓域"@ja ;
+    kg:englishEquivalent "graveyard; cemetery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5893#w54763> a ontolex:Word ;
+    rdfs:label "묘소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5893#f54763> ;
+    kg:japaneseForm "墓所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5893#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "ぼしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54763> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%93%E6%89%80> ;
+    kg:jmdictEntry "1649390" ;
+    kg:japaneseLexeme wd:L1508399 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5893#s54763-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5893#f54763> a ontolex:Form ;
+    ontolex:writtenRep "묘소"@ko, "墓所"@ko-Hani ;
+    ontolex:phoneticRep "묘ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5893#s54763-1> a ontolex:LexicalSense ;
+    skos:definition "墓のある所。"@ja ;
+    kg:japaneseEquivalent "墓所"@ja ;
+    kg:englishEquivalent "grave; tomb"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5893#w54753> a ontolex:Word ;
+    rdfs:label "묘비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5893#f54753> ;
+    kg:japaneseForm "墓碑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5893#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7891#kanji> ;
+    kg:japaneseReading "ぼひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54753> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%93%E7%A2%91> ;
+    kg:jmdictEntry "1514880" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560822> ;
+    kg:japaneseLexeme wd:L1508400 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5893#s54753-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5893#f54753> a ontolex:Form ;
+    ontolex:writtenRep "묘비"@ko, "墓碑"@ko-Hani ;
+    ontolex:phoneticRep "묘ː비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5893#s54753-1> a ontolex:LexicalSense ;
+    skos:definition "死者の名前・出生日・没年月日・行跡・身分などを刻んで、墓の前に立てる碑石。"@ja ;
+    kg:japaneseEquivalent "墓碑"@ja ;
+    kg:englishEquivalent "tombstone"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5893#w54755> a ontolex:Word ;
+    rdfs:label "묘비명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5893#f54755> ;
+    kg:japaneseForm "墓碑銘"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5893#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7891#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9298#kanji> ;
+    kg:japaneseReading "ぼひめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54755> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%93%E7%A2%91%E9%8A%98> ;
+    kg:jmdictEntry "1514890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5893#s54755-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5893#f54755> a ontolex:Form ;
+    ontolex:writtenRep "묘비명"@ko, "墓碑銘"@ko-Hani ;
+    ontolex:phoneticRep "묘ː비명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5893#s54755-1> a ontolex:LexicalSense ;
+    skos:definition "墓碑に死者の氏名や経歴などを刻んだ文章。"@ja ;
+    kg:japaneseEquivalent "墓碑銘"@ja, "墓銘"@ja ;
+    kg:englishEquivalent "epitaph"@en .

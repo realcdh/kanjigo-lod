@@ -1,0 +1,136 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90E1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90E1#kanji> a kg:Kanji ;
+    rdfs:label "郡"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879417 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140530000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/90E1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#r1> a kg:SoundPair ;
+    kg:onyomi "グン"@ja-Kana ;
+    kg:hangul "군"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#w36857> a ontolex:Word ;
+    rdfs:label "군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90E1#f36857> ;
+    kg:japaneseForm "郡"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90E1#kanji> ;
+    kg:japaneseReading "ぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%A1> ;
+    kg:jmdictEntry "1249230" ;
+    kg:japaneseLexeme wd:L1394897 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90E1#s36857-1>, <https://realcdh.github.io/kanjigo-lod/k/90E1#s36857-2> .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#f36857> a ontolex:Form ;
+    ontolex:writtenRep "군"@ko, "郡"@ko-Hani ;
+    ontolex:phoneticRep "군ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#s36857-1> a ontolex:LexicalSense ;
+    skos:definition "韓国で、道の下で、邑・面よりは上の地方行政区域。"@ja ;
+    kg:japaneseEquivalent "郡"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#s36857-2> a ontolex:LexicalSense ;
+    skos:definition "郡の行政業務に取り組む機関。"@ja ;
+    kg:japaneseEquivalent "郡"@ja ;
+    kg:englishEquivalent "gun office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#w35552> a ontolex:Word ;
+    rdfs:label "군내"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90E1#f35552> ;
+    kg:japaneseForm "郡内"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji> ;
+    kg:japaneseReading "ぐんない"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35552> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90E1#s35552-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#f35552> a ontolex:Form ;
+    ontolex:writtenRep "군내"@ko, "郡內"@ko-Hani ;
+    ontolex:phoneticRep "군ː내"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#s35552-1> a ontolex:LexicalSense ;
+    skos:definition "行政区域の郡の区域内。"@ja ;
+    kg:japaneseEquivalent "郡内"@ja ;
+    kg:englishEquivalent "inside a district"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#w32610> a ontolex:Word ;
+    rdfs:label "군수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90E1#f32610> ;
+    kg:japaneseForm "郡守"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B88#kanji> ;
+    kg:japaneseReading "ぐんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32610> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90E1#s32610-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#f32610> a ontolex:Form ;
+    ontolex:writtenRep "군수"@ko, "郡守"@ko-Hani ;
+    ontolex:phoneticRep "군ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#s32610-1> a ontolex:LexicalSense ;
+    skos:definition "郡単位地域の行政を担当する、最も高い職位の人。また、その職位。"@ja ;
+    kg:japaneseEquivalent "郡守"@ja ;
+    kg:englishEquivalent "county governor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#w37372> a ontolex:Word ;
+    rdfs:label "군청"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90E1#f37372> ;
+    kg:japaneseForm "郡庁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E81#kanji> ;
+    kg:japaneseReading "ぐんちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37372> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90E1#s37372-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#f37372> a ontolex:Form ;
+    ontolex:writtenRep "군청"@ko, "郡廳"@ko-Hani ;
+    ontolex:phoneticRep "군ː청"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#s37372-1> a ontolex:LexicalSense ;
+    skos:definition "郡の行政を担当する機関。または、その機関がある建物。"@ja ;
+    kg:japaneseEquivalent "郡庁"@ja ;
+    kg:englishEquivalent "county office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#w35583> a ontolex:Word ;
+    rdfs:label "군민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90E1#f35583> ;
+    kg:japaneseForm "郡民"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "ぐんみん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35583> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%A1%E6%B0%91> ;
+    kg:jmdictEntry "2845517" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90E1#s35583-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#f35583> a ontolex:Form ;
+    ontolex:writtenRep "군민"@ko, "郡民"@ko-Hani ;
+    ontolex:phoneticRep "군ː민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90E1#s35583-1> a ontolex:LexicalSense ;
+    skos:definition "行政区域の郡に居住している人。"@ja ;
+    kg:japaneseEquivalent "郡民"@ja ;
+    kg:englishEquivalent "county resident"@en .

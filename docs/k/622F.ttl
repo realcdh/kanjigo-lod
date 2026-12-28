@@ -1,0 +1,79 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/622F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/622F#kanji> a kg:Kanji ;
+    rdfs:label "戯"@ja ;
+    kg:koreanForm "戲"@ko-Hani ;
+    skos:exactMatch wd:Q55414435 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/622F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/622F#r1> a kg:SoundPair ;
+    kg:onyomi "ギ"@ja-Kana ;
+    kg:hangul "희"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/622F#w88207> a ontolex:Word ;
+    rdfs:label "희롱"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/622F#f88207> ;
+    kg:japaneseForm "戯弄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/622F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F04#kanji> ;
+    kg:japaneseReading "ぎろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88207> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%AF%E5%BC%84> ;
+    kg:jmdictEntry "2708630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/622F#s88207-1>, <https://realcdh.github.io/kanjigo-lod/k/622F#s88207-2> .
+<https://realcdh.github.io/kanjigo-lod/k/622F#f88207> a ontolex:Form ;
+    ontolex:writtenRep "희롱"@ko, "戲弄"@ko-Hani ;
+    ontolex:phoneticRep "히롱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/622F#s88207-1> a ontolex:LexicalSense ;
+    skos:definition "特別な理由もなく、からかうこと。"@ja ;
+    kg:japaneseEquivalent "戯弄"@ja ;
+    kg:englishEquivalent "ridicule; taunt"@en .
+<https://realcdh.github.io/kanjigo-lod/k/622F#s88207-2> a ontolex:LexicalSense ;
+    skos:definition "人を勝手にもてあそぶこと。"@ja ;
+    kg:japaneseEquivalent "戯弄"@ja ;
+    kg:englishEquivalent "flirting; dallying; deceiving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/622F#w88467> a ontolex:Word ;
+    rdfs:label "희곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/622F#f88467> ;
+    kg:japaneseForm "戯曲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/622F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F2#kanji> ;
+    kg:japaneseReading "ぎきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88467> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%AF%E6%9B%B2> ;
+    kg:jmdictEntry "1225010" ;
+    ontolex:denotes wd:Q25379 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562448> ;
+    kg:japaneseLexeme wd:L1343141 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/622F#s88467-1>, <https://realcdh.github.io/kanjigo-lod/k/622F#s88467-2> .
+<https://realcdh.github.io/kanjigo-lod/k/622F#f88467> a ontolex:Form ;
+    ontolex:writtenRep "희곡"@ko, "戲曲"@ko-Hani ;
+    ontolex:phoneticRep "히곡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/622F#s88467-1> a ontolex:LexicalSense ;
+    skos:definition "演劇の台本。"@ja ;
+    kg:japaneseEquivalent "戯曲"@ja ;
+    kg:englishEquivalent "play"@en .
+<https://realcdh.github.io/kanjigo-lod/k/622F#s88467-2> a ontolex:LexicalSense ;
+    skos:definition "登場人物の行動や対話を通じてテーマを表現する芸術作品。"@ja ;
+    kg:japaneseEquivalent "戯曲"@ja ;
+    kg:englishEquivalent "play; theater; drama"@en .

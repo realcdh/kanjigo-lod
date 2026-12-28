@@ -1,0 +1,98 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62B1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62B1#kanji> a kg:Kanji ;
+    rdfs:label "抱"@ja ;
+    skos:exactMatch wd:Q55414513 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/62B1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#r1> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "포"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#w84700> a ontolex:Word ;
+    rdfs:label "포주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62B1#f84700> ;
+    kg:japaneseForm "抱主"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "かかえぬし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84700> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%B1%E4%B8%BB> ;
+    kg:jmdictEntry "2592220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62B1#s84700-1>, <https://realcdh.github.io/kanjigo-lod/k/62B1#s84700-2> .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#f84700> a ontolex:Form ;
+    ontolex:writtenRep "포주"@ko, "抱主"@ko-Hani ;
+    ontolex:phoneticRep "포ː주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#s84700-1> a ontolex:LexicalSense ;
+    skos:definition "芸者や遊女の行動をしばって働かせ、それで暮らしている男。"@ja ;
+    kg:japaneseEquivalent "紐"@ja ;
+    kg:englishEquivalent "pimp; ponce; sweetback"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#s84700-2> a ontolex:LexicalSense ;
+    skos:definition "芸者や遊女を抱えている家の主人。"@ja ;
+    kg:japaneseEquivalent "置屋の主人"@ja ;
+    kg:englishEquivalent "keeper of a brothel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#w84585> a ontolex:Word ;
+    rdfs:label "포옹"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62B1#f84585> ;
+    kg:japaneseForm "抱擁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/64C1#kanji> ;
+    kg:japaneseReading "ほうよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84585> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%B1%E6%93%81> ;
+    kg:jmdictEntry "1603405" ;
+    kg:japaneseLexeme wd:L1037281 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62B1#s84585-1>, <https://realcdh.github.io/kanjigo-lod/k/62B1#s84585-2> .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#f84585> a ontolex:Form ;
+    ontolex:writtenRep "포옹"@ko, "抱擁"@ko-Hani ;
+    ontolex:phoneticRep "포ː옹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#s84585-1> a ontolex:LexicalSense ;
+    skos:definition "抱きかかえたり抱き合ったりすること。"@ja ;
+    kg:japaneseEquivalent "ハグ"@ja, "抱擁"@ja ;
+    kg:englishEquivalent "hug; holding; embracing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#s84585-2> a ontolex:LexicalSense ;
+    skos:definition "広い心で、相手を理解して受け入れること。"@ja ;
+    kg:japaneseEquivalent "受容"@ja, "受け入れ"@ja ;
+    kg:englishEquivalent "acceptance; understanding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#w83367> a ontolex:Word ;
+    rdfs:label "포부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62B1#f83367> ;
+    kg:japaneseForm "抱負"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA0#kanji> ;
+    kg:japaneseReading "ほうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83367> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%B1%E8%B2%A0> ;
+    kg:jmdictEntry "1516420" ;
+    kg:japaneseLexeme wd:L1226992 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62B1#s83367-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#f83367> a ontolex:Form ;
+    ontolex:writtenRep "포부"@ko, "抱負"@ko-Hani ;
+    ontolex:phoneticRep "포ː부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62B1#s83367-1> a ontolex:LexicalSense ;
+    skos:definition "心の中に抱き持っている将来の計画や希望。"@ja ;
+    kg:japaneseEquivalent "抱負"@ja ;
+    kg:englishEquivalent "aspiration; hope"@en .

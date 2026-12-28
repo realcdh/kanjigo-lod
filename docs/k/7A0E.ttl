@@ -1,0 +1,287 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A0E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji> a kg:Kanji ;
+    rdfs:label "税"@ja ;
+    kg:koreanForm "稅"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901471 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151170000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7A0E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#r1> a kg:SoundPair ;
+    kg:onyomi "ゼイ"@ja-Kana ;
+    kg:hangul "세"@ko ;
+    kg:wordCount 44 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w64101> a ontolex:Word ;
+    rdfs:label "세금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f64101> ;
+    kg:japaneseForm "税金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ぜいきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64101> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E9%87%91> ;
+    kg:jmdictEntry "1382100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s64101-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f64101> a ontolex:Form ;
+    ontolex:writtenRep "세금"@ko, "稅金"@ko-Hani ;
+    ontolex:phoneticRep "세ː금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s64101-1> a ontolex:LexicalSense ;
+    skos:definition "国家や地方公共団体が、経費にあてるために国民や住民から強制的に徴収する金銭。"@ja ;
+    kg:japaneseEquivalent "税金"@ja ;
+    kg:englishEquivalent "tax"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w74717> a ontolex:Word ;
+    rdfs:label "세제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f74717> ;
+    kg:japaneseForm "税制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "ぜいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74717> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E5%88%B6> ;
+    kg:jmdictEntry "1382130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s74717-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f74717> a ontolex:Form ;
+    ontolex:writtenRep "세제"@ko, "稅制"@ko-Hani ;
+    ontolex:phoneticRep "세ː제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s74717-1> a ontolex:LexicalSense ;
+    skos:definition "税金に関する制度。"@ja ;
+    kg:japaneseEquivalent "税制"@ja ;
+    kg:englishEquivalent "tax system"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w63574> a ontolex:Word ;
+    rdfs:label "세전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f63574> ;
+    kg:japaneseForm "税前"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63574> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s63574-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f63574> a ontolex:Form ;
+    ontolex:writtenRep "세전"@ko, "稅前"@ko-Hani ;
+    ontolex:phoneticRep "세ː전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s63574-1> a ontolex:LexicalSense ;
+    skos:definition "収入から税金を差し引かれる前。"@ja ;
+    kg:japaneseEquivalent "税引き前"@ja ;
+    kg:englishEquivalent "being pretax"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w63548> a ontolex:Word ;
+    rdfs:label "세수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f63548> ;
+    kg:japaneseForm "税収"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji> ;
+    kg:japaneseReading "ぜいしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63548> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E5%8F%8E> ;
+    kg:jmdictEntry "1382120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s63548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f63548> a ontolex:Form ;
+    ontolex:writtenRep "세수"@ko, "稅收"@ko-Hani ;
+    ontolex:phoneticRep "세ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s63548-1> a ontolex:LexicalSense ;
+    skos:definition "政府が国民に税金を賦課することで得る収入。"@ja ;
+    kg:japaneseEquivalent "税収"@ja ;
+    kg:englishEquivalent "tax revenue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w93636> a ontolex:Word ;
+    rdfs:label "세후"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f93636> ;
+    kg:japaneseForm "税後"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93636> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s93636-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f93636> a ontolex:Form ;
+    ontolex:writtenRep "세후"@ko, "稅後"@ko-Hani ;
+    ontolex:phoneticRep "세ː후"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s93636-1> a ontolex:LexicalSense ;
+    skos:definition "税金を差し引いたこと。"@ja ;
+    kg:japaneseEquivalent "税引き"@ja ;
+    kg:englishEquivalent "being after-tax"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w600451> a ontolex:Word ;
+    rdfs:label "세법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f600451> ;
+    kg:japaneseForm "税法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "ぜいほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600451> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E6%B3%95> ;
+    kg:jmdictEntry "1382170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s600451-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f600451> a ontolex:Form ;
+    ontolex:writtenRep "세법"@ko, "稅法"@ko-Hani ;
+    ontolex:phoneticRep "세:뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s600451-1> a ontolex:LexicalSense ;
+    skos:definition "税金を課したり徴収したりすることに関する法律。"@ja ;
+    kg:japaneseEquivalent "税法"@ja, "租税法"@ja ;
+    kg:englishEquivalent "tax law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w63566> a ontolex:Word ;
+    rdfs:label "세율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f63566> ;
+    kg:japaneseForm "税率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "ぜいりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63566> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E7%8E%87> ;
+    kg:jmdictEntry "1382210" ;
+    ontolex:denotes wd:Q1128317 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s63566-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f63566> a ontolex:Form ;
+    ontolex:writtenRep "세율"@ko, "稅率"@ko-Hani ;
+    ontolex:phoneticRep "세ː율"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s63566-1> a ontolex:LexicalSense ;
+    skos:definition "法律の定める基準に基づき、税金を計算して適用させる比率。"@ja ;
+    kg:japaneseEquivalent "税率"@ja, "課税率"@ja ;
+    kg:englishEquivalent "tax rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w64094> a ontolex:Word ;
+    rdfs:label "세관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f64094> ;
+    kg:japaneseForm "税関"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji> ;
+    kg:japaneseReading "ぜいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64094> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E9%96%A2> ;
+    kg:jmdictEntry "1382090" ;
+    ontolex:denotes wd:Q182290 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574590> ;
+    kg:japaneseLexeme wd:L1831476 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s64094-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f64094> a ontolex:Form ;
+    ontolex:writtenRep "세관"@ko, "稅關"@ko-Hani ;
+    ontolex:phoneticRep "세ː관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s64094-1> a ontolex:LexicalSense ;
+    skos:definition "空港や港などで、国境を越えて輸送される貨物や携帯品などの検査と取り締まりを担当し、税金を賦課する国家機関。"@ja ;
+    kg:japaneseEquivalent "税関"@ja ;
+    kg:englishEquivalent "customs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w63565> a ontolex:Word ;
+    rdfs:label "세액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f63565> ;
+    kg:japaneseForm "税額"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji> ;
+    kg:japaneseReading "ぜいがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63565> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E9%A1%8D> ;
+    kg:jmdictEntry "1382080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s63565-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f63565> a ontolex:Form ;
+    ontolex:writtenRep "세액"@ko, "稅額"@ko-Hani ;
+    ontolex:phoneticRep "세ː액"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s63565-1> a ontolex:LexicalSense ;
+    skos:definition "税金の額。"@ja ;
+    kg:japaneseEquivalent "税額"@ja ;
+    kg:englishEquivalent "tax amount; tax liability"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w70177> a ontolex:Word ;
+    rdfs:label "세무사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f70177> ;
+    kg:japaneseForm "税務士"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70177> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s70177-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f70177> a ontolex:Form ;
+    ontolex:writtenRep "세무사"@ko, "稅務士"@ko-Hani ;
+    ontolex:phoneticRep "세ː무사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s70177-1> a ontolex:LexicalSense ;
+    skos:definition "一定の資格を有して他人の税務関連業務および税務相談などを職業とする人。"@ja ;
+    kg:japaneseEquivalent "税理士"@ja ;
+    kg:englishEquivalent "tax accountant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w70178> a ontolex:Word ;
+    rdfs:label "세무서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f70178> ;
+    kg:japaneseForm "税務署"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F72#kanji> ;
+    kg:japaneseReading "ぜいむしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70178> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E5%8B%99%E7%BD%B2> ;
+    kg:jmdictEntry "1382190" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01213919> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s70178-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f70178> a ontolex:Form ;
+    ontolex:writtenRep "세무서"@ko, "稅務署"@ko-Hani ;
+    ontolex:phoneticRep "세ː무서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s70178-1> a ontolex:LexicalSense ;
+    skos:definition "国内の人や物に税金を賦課する業務を行う、国税庁の出先機関。"@ja ;
+    kg:japaneseEquivalent "税務署"@ja ;
+    kg:englishEquivalent "tax office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#w600450> a ontolex:Word ;
+    rdfs:label "세무"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0E#f600450> ;
+    kg:japaneseForm "税務"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji> ;
+    kg:japaneseReading "ぜいむ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600450> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8E%E5%8B%99> ;
+    kg:jmdictEntry "1382180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0E#s600450-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#f600450> a ontolex:Form ;
+    ontolex:writtenRep "세무"@ko, "稅務"@ko-Hani ;
+    ontolex:phoneticRep "세ː무"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0E#s600450-1> a ontolex:LexicalSense ;
+    skos:definition "税金の徴収等の事務。"@ja ;
+    kg:japaneseEquivalent "税務"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .

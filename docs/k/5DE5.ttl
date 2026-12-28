@@ -1,0 +1,904 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5DE5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> a kg:Kanji ;
+    rdfs:label "工"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552880 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120450000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5DE5#r1>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 97 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#r2> a kg:SoundPair ;
+    kg:onyomi "ク"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w62411> a ontolex:Word ;
+    rdfs:label "공장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f62411> ;
+    kg:japaneseForm "工場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "こうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62411> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%A0%B4> ;
+    kg:jmdictEntry "1578700" ;
+    ontolex:denotes wd:Q83405 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566918> ;
+    kg:japaneseLexeme wd:L1591954 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s62411-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f62411> a ontolex:Form ;
+    ontolex:writtenRep "공장"@ko, "工場"@ko-Hani ;
+    ontolex:phoneticRep "공장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s62411-1> a ontolex:LexicalSense ;
+    skos:definition "原料や材料を加工してものを作り出す場所。"@ja ;
+    kg:japaneseEquivalent "工場"@ja, "プラント"@ja, "製作所"@ja ;
+    kg:englishEquivalent "factory; plant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w36672> a ontolex:Word ;
+    rdfs:label "공부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f36672> ;
+    kg:japaneseForm "工夫"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    kg:japaneseReading "くふう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36672> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%A4%AB> ;
+    kg:jmdictEntry "1278220" ;
+    kg:japaneseLexeme wd:L1379095 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s36672-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f36672> a ontolex:Form ;
+    ontolex:writtenRep "공부"@ko, "工夫"@ko-Hani ;
+    ontolex:phoneticRep "공부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s36672-1> a ontolex:LexicalSense ;
+    skos:definition "学問や技術を習って知識を得ること。"@ja ;
+    kg:japaneseEquivalent "勉強"@ja, "勉学"@ja, "学習"@ja ;
+    kg:englishEquivalent "study"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23401> a ontolex:Word ;
+    rdfs:label "공사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23401> ;
+    kg:japaneseForm "工事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "こうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23401> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E4%BA%8B> ;
+    kg:jmdictEntry "1278130" ;
+    kg:japaneseLexeme wd:L1592049 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23401-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23401> a ontolex:Form ;
+    ontolex:writtenRep "공사"@ko, "工事"@ko-Hani ;
+    ontolex:phoneticRep "공사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23401-1> a ontolex:LexicalSense ;
+    skos:definition "施設や建築物などを、新しく造ったり造り直すこと。"@ja ;
+    kg:japaneseEquivalent "工事"@ja ;
+    kg:englishEquivalent "construction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19460> a ontolex:Word ;
+    rdfs:label "공업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19460> ;
+    kg:japaneseForm "工業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "こうぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19460> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD> ;
+    kg:jmdictEntry "1278040" ;
+    ontolex:denotes wd:Q8148 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566171> ;
+    kg:japaneseLexeme wd:L1557689 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19460-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19460> a ontolex:Form ;
+    ontolex:writtenRep "공업"@ko, "工業"@ko-Hani ;
+    ontolex:phoneticRep "공업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19460-1> a ontolex:LexicalSense ;
+    skos:definition "人の手や機械で自然の原料を加工して商品や材料を作る産業。"@ja ;
+    kg:japaneseEquivalent "工業"@ja ;
+    kg:englishEquivalent "manufacturing industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19242> a ontolex:Word ;
+    rdfs:label "공사비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19242> ;
+    kg:japaneseForm "工事費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "こうじひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19242> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E4%BA%8B%E8%B2%BB> ;
+    kg:jmdictEntry "1674870" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19242-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19242> a ontolex:Form ;
+    ontolex:writtenRep "공사비"@ko, "工事費"@ko-Hani ;
+    ontolex:phoneticRep "공사비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19242-1> a ontolex:LexicalSense ;
+    skos:definition "工事にかかる費用。"@ja ;
+    kg:japaneseEquivalent "工事費"@ja ;
+    kg:englishEquivalent "construction cost"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w601854> a ontolex:Word ;
+    rdfs:label "공대생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f601854> ;
+    kg:japaneseForm "工大生"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601854> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s601854-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f601854> a ontolex:Form ;
+    ontolex:writtenRep "공대생"@ko, "工大生"@ko-Hani ;
+    ontolex:phoneticRep "공대생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s601854-1> a ontolex:LexicalSense ;
+    skos:definition "工学を専攻する大学生。"@ja ;
+    kg:japaneseEquivalent "工学部の学生"@ja ;
+    kg:englishEquivalent "engineering student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23382> a ontolex:Word ;
+    rdfs:label "공부방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23382> ;
+    kg:japaneseForm "工夫房"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23382> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23382-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23382> a ontolex:Form ;
+    ontolex:writtenRep "공부방"@ko, "工夫房"@ko-Hani ;
+    ontolex:phoneticRep "공부빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23382-1> a ontolex:LexicalSense ;
+    skos:definition "勉強や学習をするための部屋。"@ja ;
+    kg:japaneseEquivalent "勉強部屋"@ja ;
+    kg:englishEquivalent "study"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85053> a ontolex:Word ;
+    rdfs:label "공예품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85053> ;
+    kg:japaneseForm "工芸品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "こうげいひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85053> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E8%8A%B8%E5%93%81> ;
+    kg:jmdictEntry "1674850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85053-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85053> a ontolex:Form ;
+    ontolex:writtenRep "공예품"@ko, "工藝品"@ko-Hani ;
+    ontolex:phoneticRep "공예품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85053-1> a ontolex:LexicalSense ;
+    skos:definition "実用的で美しく作った物。"@ja ;
+    kg:japaneseEquivalent "工芸品"@ja ;
+    kg:englishEquivalent "craftwork"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19462> a ontolex:MultiwordExpression ;
+    rdfs:label "공업 고등학교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19462> ;
+    kg:japaneseForm "工業高等学校"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AD8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B49#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6821#kanji> ;
+    kg:japaneseReading "こうぎょうこうとうがっこう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19462> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1> ;
+    kg:jmdictEntry "2616880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19462-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19462> a ontolex:Form ;
+    ontolex:writtenRep "공업 고등학교"@ko, "工業高等學校"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19462-1> a ontolex:LexicalSense ;
+    skos:definition "工業に関する専門知識を教える高等学校。"@ja ;
+    kg:japaneseEquivalent "工業高等学校"@ja, "工業高校"@ja ;
+    kg:englishEquivalent "technical high school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23815> a ontolex:Word ;
+    rdfs:label "공작"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23815> ;
+    kg:japaneseForm "工作"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji> ;
+    kg:japaneseReading "こうさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23815> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E4%BD%9C> ;
+    kg:jmdictEntry "1278100" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566670> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23815-1>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23815-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23815> a ontolex:Form ;
+    ontolex:writtenRep "공작"@ko, "工作"@ko-Hani ;
+    ontolex:phoneticRep "공작"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23815-1> a ontolex:LexicalSense ;
+    skos:definition "何かを作る活動をすること。"@ja ;
+    kg:japaneseEquivalent "工作"@ja ;
+    kg:englishEquivalent "crafts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23815-2> a ontolex:LexicalSense ;
+    skos:definition "ある意図を持って企んだり、活動すること。"@ja ;
+    kg:japaneseEquivalent "工作"@ja ;
+    kg:englishEquivalent "maneuver"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23349> a ontolex:Word ;
+    rdfs:label "공병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23349> ;
+    kg:japaneseForm "工兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "こうへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23349> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%85%B5> ;
+    kg:jmdictEntry "1278240" ;
+    ontolex:denotes wd:Q134384333 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566219> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23349-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23349> a ontolex:Form ;
+    ontolex:writtenRep "공병"@ko, "工兵"@ko-Hani ;
+    ontolex:phoneticRep "공병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23349-1> a ontolex:LexicalSense ;
+    skos:definition "兵隊で土木・建設・測量・爆破などの任務を担当する部隊。また、その部隊の兵士。"@ja ;
+    kg:japaneseEquivalent "工兵"@ja ;
+    kg:englishEquivalent "military engineer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w22609> a ontolex:Word ;
+    rdfs:label "공구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f22609> ;
+    kg:japaneseForm "工具"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5177#kanji> ;
+    kg:japaneseReading "こうぐ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22609> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%85%B7> ;
+    kg:jmdictEntry "1278070" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566169> ;
+    kg:japaneseLexeme wd:L1559566 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s22609-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f22609> a ontolex:Form ;
+    ontolex:writtenRep "공구"@ko, "工具"@ko-Hani ;
+    ontolex:phoneticRep "공구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s22609-1> a ontolex:LexicalSense ;
+    skos:definition "鋸・金槌・錐など、何かを作ったり直したりする時に使う機具や道具。"@ja ;
+    kg:japaneseEquivalent "工具"@ja ;
+    kg:englishEquivalent "tool"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85027> a ontolex:Word ;
+    rdfs:label "공원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85027> ;
+    kg:japaneseForm "工員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "こういん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85027> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%93%A1> ;
+    kg:jmdictEntry "1277980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85027-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85027> a ontolex:Form ;
+    ontolex:writtenRep "공원"@ko, "工員"@ko-Hani ;
+    ontolex:phoneticRep "공원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85027-1> a ontolex:LexicalSense ;
+    skos:definition "工場で働く人。"@ja ;
+    kg:japaneseEquivalent "工員"@ja, "工場労働者"@ja, "職工"@ja ;
+    kg:englishEquivalent "factory worker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w88291> a ontolex:Word ;
+    rdfs:label "공단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f88291> ;
+    kg:japaneseForm "工団"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88291> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s88291-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f88291> a ontolex:Form ;
+    ontolex:writtenRep "공단"@ko, "工團"@ko-Hani ;
+    ontolex:phoneticRep "공단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s88291-1> a ontolex:LexicalSense ;
+    skos:definition "「工業団地」の略。"@ja ;
+    kg:englishEquivalent "industrial complex"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w83290> a ontolex:Word ;
+    rdfs:label "공학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f83290> ;
+    kg:japaneseForm "工学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "こうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83290> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%AD%A6> ;
+    kg:jmdictEntry "1278010" ;
+    ontolex:denotes wd:Q11023 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566144> ;
+    kg:japaneseLexeme wd:L1010887 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s83290-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f83290> a ontolex:Form ;
+    ontolex:writtenRep "공학"@ko, "工學"@ko-Hani ;
+    ontolex:phoneticRep "공학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s83290-1> a ontolex:LexicalSense ;
+    skos:definition "電子、電気、機械、航空、土木、コンピューターなど工業の理論と技術などを体系的に研究する学問。"@ja ;
+    kg:japaneseEquivalent "工学"@ja, "エンジニアリング"@ja ;
+    kg:englishEquivalent "engineering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23300> a ontolex:Word ;
+    rdfs:label "공방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23300> ;
+    kg:japaneseForm "工房"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    kg:japaneseReading "こうぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23300> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%88%BF> ;
+    kg:jmdictEntry "1278260" ;
+    ontolex:denotes wd:Q656720 ;
+    kg:japaneseLexeme wd:L1553835 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23300-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23300> a ontolex:Form ;
+    ontolex:writtenRep "공방"@ko, "工房"@ko-Hani ;
+    ontolex:phoneticRep "공방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23300-1> a ontolex:LexicalSense ;
+    skos:definition "工芸品を作る作業を行う所。"@ja ;
+    kg:japaneseEquivalent "工房"@ja, "アトリエ"@ja ;
+    kg:englishEquivalent "workshop"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23884> a ontolex:Word ;
+    rdfs:label "공정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23884> ;
+    kg:japaneseForm "工程"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0B#kanji> ;
+    kg:japaneseReading "こうてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23884> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E7%A8%8B> ;
+    kg:jmdictEntry "1278200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23884-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23884> a ontolex:Form ;
+    ontolex:writtenRep "공정"@ko, "工程"@ko-Hani ;
+    ontolex:phoneticRep "공정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23884-1> a ontolex:LexicalSense ;
+    skos:definition "技術を要する作業を進めていく順序や過程。また、その進み具合。"@ja ;
+    kg:japaneseEquivalent "工程"@ja ;
+    kg:englishEquivalent "process"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85051> a ontolex:Word ;
+    rdfs:label "공예"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85051> ;
+    kg:japaneseForm "工芸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji> ;
+    kg:japaneseReading "こうげい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85051> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E8%8A%B8> ;
+    kg:jmdictEntry "1278090" ;
+    ontolex:denotes wd:Q2207288 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85051-1>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85051-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85051> a ontolex:Form ;
+    ontolex:writtenRep "공예"@ko, "工藝"@ko-Hani ;
+    ontolex:phoneticRep "공예"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85051-1> a ontolex:LexicalSense ;
+    skos:definition "物を作る技や才。"@ja ;
+    kg:japaneseEquivalent "工芸"@ja ;
+    kg:englishEquivalent "craftsmanship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85051-2> a ontolex:LexicalSense ;
+    skos:definition "日常生活に必要な物を実用的にきれいに作ること。"@ja ;
+    kg:japaneseEquivalent "工芸"@ja ;
+    kg:englishEquivalent "craftwork; craft"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19535> a ontolex:Word ;
+    rdfs:label "공고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19535> ;
+    kg:japaneseForm "工高"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AD8#kanji> ;
+    kg:japaneseReading "こうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19535> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19535-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19535> a ontolex:Form ;
+    ontolex:writtenRep "공고"@ko, "工高"@ko-Hani ;
+    ontolex:phoneticRep "공고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19535-1> a ontolex:LexicalSense ;
+    skos:definition "「工業高等学校」の略。"@ja ;
+    kg:japaneseEquivalent "工高"@ja, "工業高校"@ja ;
+    kg:englishEquivalent "vocational high school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19243> a ontolex:Word ;
+    rdfs:label "공사장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19243> ;
+    kg:japaneseForm "工事場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "こうじば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19243> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E4%BA%8B%E5%A0%B4> ;
+    kg:jmdictEntry "2872009" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19243-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19243> a ontolex:Form ;
+    ontolex:writtenRep "공사장"@ko, "工事場"@ko-Hani ;
+    ontolex:phoneticRep "공사장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19243-1> a ontolex:LexicalSense ;
+    skos:definition "工事をしている場所。"@ja ;
+    kg:japaneseEquivalent "工事現場"@ja, "工事場"@ja ;
+    kg:englishEquivalent "construction site"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w88308> a ontolex:Word ;
+    rdfs:label "공작품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f88308> ;
+    kg:japaneseForm "工作品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "こうさくひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88308> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E4%BD%9C%E5%93%81> ;
+    kg:jmdictEntry "1674830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s88308-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f88308> a ontolex:Form ;
+    ontolex:writtenRep "공작품"@ko, "工作品"@ko-Hani ;
+    ontolex:phoneticRep "공작품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s88308-1> a ontolex:LexicalSense ;
+    skos:definition "器具や機械を使って加工し組み立てて作ったもの。"@ja ;
+    kg:japaneseEquivalent "工作品"@ja ;
+    kg:englishEquivalent "craft"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23845> a ontolex:Word ;
+    rdfs:label "공작원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23845> ;
+    kg:japaneseForm "工作員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "こうさくいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23845> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E4%BD%9C%E5%93%A1> ;
+    kg:jmdictEntry "1631260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23845-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23845> a ontolex:Form ;
+    ontolex:writtenRep "공작원"@ko, "工作員"@ko-Hani ;
+    ontolex:phoneticRep "공자권"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23845-1> a ontolex:LexicalSense ;
+    skos:definition "自分側を有利にする意図で、隠密に何かを企んだり裏の活動をする人。"@ja ;
+    kg:japaneseEquivalent "工作員"@ja, "スパイ"@ja ;
+    kg:englishEquivalent "operative; spy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23842> a ontolex:Word ;
+    rdfs:label "공작물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23842> ;
+    kg:japaneseForm "工作物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "こうさくぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23842> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E4%BD%9C%E7%89%A9> ;
+    kg:jmdictEntry "1278120" ;
+    kg:japaneseLexeme wd:L1828014 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23842-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23842> a ontolex:Form ;
+    ontolex:writtenRep "공작물"@ko, "工作物"@ko-Hani ;
+    ontolex:phoneticRep "공장물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23842-1> a ontolex:LexicalSense ;
+    skos:definition "機具や機械を使って加工したり組み立てたりして作り上げたもの。"@ja ;
+    kg:japaneseEquivalent "工作物"@ja ;
+    kg:englishEquivalent "craft"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23859> a ontolex:Word ;
+    rdfs:label "공장주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23859> ;
+    kg:japaneseForm "工場主"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "こうじょうしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23859> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%A0%B4%E4%B8%BB> ;
+    kg:jmdictEntry "2014330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23859-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23859> a ontolex:Form ;
+    ontolex:writtenRep "공장주"@ko, "工場主"@ko-Hani ;
+    ontolex:phoneticRep "공장주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23859-1> a ontolex:LexicalSense ;
+    skos:definition "工場を所有して経営する人。"@ja ;
+    kg:japaneseEquivalent "工場主"@ja ;
+    kg:englishEquivalent "factory owner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23857> a ontolex:Word ;
+    rdfs:label "공장장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23857> ;
+    kg:japaneseForm "工場長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "こうじょうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%A0%B4%E9%95%B7> ;
+    kg:jmdictEntry "1935040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23857> a ontolex:Form ;
+    ontolex:writtenRep "공장장"@ko, "工場長"@ko-Hani ;
+    ontolex:phoneticRep "공장장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23857-1> a ontolex:LexicalSense ;
+    skos:definition "工場の仕事や労働者を監督する最高責任者。"@ja ;
+    kg:japaneseEquivalent "工場長"@ja ;
+    kg:englishEquivalent "factory manager"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w25615> a ontolex:Word ;
+    rdfs:label "공학자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f25615> ;
+    kg:japaneseForm "工学者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "こうがくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25615> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E5%AD%A6%E8%80%85> ;
+    kg:jmdictEntry "1278030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s25615-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f25615> a ontolex:Form ;
+    ontolex:writtenRep "공학자"@ko, "工學者"@ko-Hani ;
+    ontolex:phoneticRep "공학짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s25615-1> a ontolex:LexicalSense ;
+    skos:definition "工学を専門的に研究する人。"@ja ;
+    kg:japaneseEquivalent "工学者"@ja ;
+    kg:englishEquivalent "engineer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85067> a ontolex:Word ;
+    rdfs:label "공업화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85067> ;
+    kg:japaneseForm "工業化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "こうぎょうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85067> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E5%8C%96> ;
+    kg:jmdictEntry "1674920" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566180> ;
+    kg:japaneseLexeme wd:L1828017 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85067-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85067> a ontolex:Form ;
+    ontolex:writtenRep "공업화"@ko, "工業化"@ko-Hani ;
+    ontolex:phoneticRep "공어퐈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85067-1> a ontolex:LexicalSense ;
+    skos:definition "産業構成の中心が農業や鉱業などから物をつくる工業に移動すること。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "工業化"@ja, "産業化"@ja ;
+    kg:englishEquivalent "industrialization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19463> a ontolex:Word ;
+    rdfs:label "공업국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19463> ;
+    kg:japaneseForm "工業国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "こうぎょうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19463> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E5%9B%BD> ;
+    kg:jmdictEntry "1674970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19463-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19463> a ontolex:Form ;
+    ontolex:writtenRep "공업국"@ko, "工業國"@ko-Hani ;
+    ontolex:phoneticRep "공업꾹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19463-1> a ontolex:LexicalSense ;
+    skos:definition "工業が進展して、産業の中心をなす国。"@ja ;
+    kg:japaneseEquivalent "工業国"@ja ;
+    kg:englishEquivalent "industrial nation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85063> a ontolex:Word ;
+    rdfs:label "공업용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85063> ;
+    kg:japaneseForm "工業用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "こうぎょうよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85063> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E7%94%A8> ;
+    kg:jmdictEntry "1674940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85063-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85063> a ontolex:Form ;
+    ontolex:writtenRep "공업용"@ko, "工業用"@ko-Hani ;
+    ontolex:phoneticRep "공엄뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85063-1> a ontolex:LexicalSense ;
+    skos:definition "工場で物をつくる時に使われるもの。また、その材料。"@ja ;
+    kg:japaneseEquivalent "工業用"@ja ;
+    kg:englishEquivalent "industrial use"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19461> a ontolex:Word ;
+    rdfs:label "공업계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19461> ;
+    kg:japaneseForm "工業界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "こうぎょうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19461> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E7%95%8C> ;
+    kg:jmdictEntry "1674990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19461-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19461> a ontolex:Form ;
+    ontolex:writtenRep "공업계"@ko, "工業界"@ko-Hani ;
+    ontolex:phoneticRep "공업꼐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19461-1> a ontolex:LexicalSense ;
+    skos:definition "工業関連の仕事をする人たちの活動分野。"@ja ;
+    kg:japaneseEquivalent "工業界"@ja ;
+    kg:englishEquivalent "being industrial"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19261> a ontolex:Word ;
+    rdfs:label "공산품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19261> ;
+    kg:japaneseForm "工産品"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19261> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19261-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19261> a ontolex:Form ;
+    ontolex:writtenRep "공산품"@ko, "工産品"@ko-Hani ;
+    ontolex:phoneticRep "공산품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19261-1> a ontolex:LexicalSense ;
+    skos:definition "工場で、人の手や機械で原料を加工して製造した物品。"@ja ;
+    kg:japaneseEquivalent "工業製品"@ja ;
+    kg:englishEquivalent "industrial product"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19255> a ontolex:Word ;
+    rdfs:label "공산물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19255> ;
+    kg:japaneseForm "工産物"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19255> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19255-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19255> a ontolex:Form ;
+    ontolex:writtenRep "공산물"@ko, "工産物"@ko-Hani ;
+    ontolex:phoneticRep "공산물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19255-1> a ontolex:LexicalSense ;
+    skos:definition "工場で、人の手や機械で原料を加工して製造した物品。"@ja ;
+    kg:japaneseEquivalent "工業製品"@ja ;
+    kg:englishEquivalent "manufactured goods"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85052> a ontolex:Word ;
+    rdfs:label "공예가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85052> ;
+    kg:japaneseForm "工芸家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "こうげいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85052> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E8%8A%B8%E5%AE%B6> ;
+    kg:jmdictEntry "2845963" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566156> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85052-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85052> a ontolex:Form ;
+    ontolex:writtenRep "공예가"@ko, "工藝家"@ko-Hani ;
+    ontolex:phoneticRep "공예가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85052-1> a ontolex:LexicalSense ;
+    skos:definition "実用的で美しい物を専門に作る人。"@ja ;
+    kg:japaneseEquivalent "工芸家"@ja ;
+    kg:englishEquivalent "craftsman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23862> a ontolex:MultiwordExpression ;
+    rdfs:label "공장 폐수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23862> ;
+    kg:japaneseForm "工場廃水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "こうじょうはいすい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23862> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23862-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23862> a ontolex:Form ;
+    ontolex:writtenRep "공장 폐수"@ko, "工場廢水"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23862-1> a ontolex:LexicalSense ;
+    skos:definition "工場で産業活動が終わってから排出する汚染水。"@ja ;
+    kg:japaneseEquivalent "工場廃水"@ja ;
+    kg:englishEquivalent "industrial wastewater; industrial sewage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19464> a ontolex:MultiwordExpression ;
+    rdfs:label "공업 단지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19464> ;
+    kg:japaneseForm "工業団地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "こうぎょうだんち"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19464> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0> ;
+    kg:jmdictEntry "1674960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19464-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19464> a ontolex:Form ;
+    ontolex:writtenRep "공업 단지"@ko, "工業團地"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19464-1> a ontolex:LexicalSense ;
+    skos:definition "主に国家や地方自治体の主導によって前もって特定地域を工業用地として整備し、多くの工場が立地できるようにした区域。"@ja ;
+    kg:japaneseEquivalent "工業団地"@ja ;
+    kg:englishEquivalent "industrial complex"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85065> a ontolex:MultiwordExpression ;
+    rdfs:label "공업 지대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85065> ;
+    kg:japaneseForm "工業地帯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2F#kanji> ;
+    kg:japaneseReading "こうぎょうちたい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85065> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%B8%AF> ;
+    kg:jmdictEntry "1674950" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566203> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85065-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85065> a ontolex:Form ;
+    ontolex:writtenRep "공업 지대"@ko, "工業地帶"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85065-1> a ontolex:LexicalSense ;
+    skos:definition "工業が集中的に発達している地域。"@ja ;
+    kg:japaneseEquivalent "工業地帯"@ja, "工業地域"@ja ;
+    kg:englishEquivalent "industrial area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w88304> a ontolex:MultiwordExpression ;
+    rdfs:label "공업 폐수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f88304> ;
+    kg:japaneseForm "工業廃水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "こうぎょうはいすい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88304> ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566178> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s88304-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f88304> a ontolex:Form ;
+    ontolex:writtenRep "공업 폐수"@ko, "工業廢水"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s88304-1> a ontolex:LexicalSense ;
+    skos:definition "工場で産業活動が終わってから排出する汚染水。"@ja ;
+    kg:japaneseEquivalent "工業廃水"@ja ;
+    kg:englishEquivalent "industrial effluent; industrial wastewater"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w85064> a ontolex:Word ;
+    rdfs:label "공업용수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f85064> ;
+    kg:japaneseForm "工業用水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "こうぎょうようすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85064> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E7%94%A8%E6%B0%B4> ;
+    kg:jmdictEntry "1992570" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566208> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s85064-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f85064> a ontolex:Form ;
+    ontolex:writtenRep "공업용수"@ko, "工業用水"@ko-Hani ;
+    ontolex:phoneticRep "공엄뇽수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s85064-1> a ontolex:LexicalSense ;
+    skos:definition "工場で物をつくる過程で使われる水。"@ja ;
+    kg:japaneseEquivalent "工業用水"@ja ;
+    kg:englishEquivalent "industrial water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w19465> a ontolex:MultiwordExpression ;
+    rdfs:label "공업 도시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f19465> ;
+    kg:japaneseForm "工業都市"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji> ;
+    kg:japaneseReading "こうぎょうとし"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19465> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%A5%E6%A5%AD%E9%83%BD%E5%B8%82> ;
+    kg:jmdictEntry "1935010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s19465-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f19465> a ontolex:Form ;
+    ontolex:writtenRep "공업 도시"@ko, "工業都市"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s19465-1> a ontolex:LexicalSense ;
+    skos:definition "工業が発達して工業が産業の中心を成している都市。"@ja ;
+    kg:japaneseEquivalent "工業都市"@ja ;
+    kg:englishEquivalent "industrial city"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#w23855> a ontolex:MultiwordExpression ;
+    rdfs:label "공장도 가격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DE5#f23855> ;
+    kg:japaneseForm "工場渡価格"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji> ;
+    kg:japaneseReading "こうじょうわたしかかく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23855> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DE5#s23855-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#f23855> a ontolex:Form ;
+    ontolex:writtenRep "공장도 가격"@ko, "工場渡價格"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5DE5#s23855-1> a ontolex:LexicalSense ;
+    skos:definition "工場で物品を生産する場合、その生産にかかった費用のみで形成される価格。"@ja ;
+    kg:japaneseEquivalent "工場渡し価格"@ja ;
+    kg:englishEquivalent "factory price"@en .

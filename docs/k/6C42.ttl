@@ -1,0 +1,404 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6C42.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6C42#kanji> a kg:Kanji ;
+    rdfs:label "求"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879259 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140400000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6C42#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#r1> a kg:SoundPair ;
+    kg:onyomi "キュウ"@ja-Kana ;
+    kg:hangul "구"@ko ;
+    kg:wordCount 23 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w37862> a ontolex:Word ;
+    rdfs:label "구걸"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f37862> ;
+    kg:japaneseForm "求乞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E5E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37862> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s37862-1>, <https://realcdh.github.io/kanjigo-lod/k/6C42#s37862-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f37862> a ontolex:Form ;
+    ontolex:writtenRep "구걸"@ko, "求乞"@ko-Hani ;
+    ontolex:phoneticRep "구걸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s37862-1> a ontolex:LexicalSense ;
+    skos:definition "人にお金や食べ物、物などをただで乞うこと。"@ja ;
+    kg:japaneseEquivalent "物貰い"@ja, "物乞い"@ja ;
+    kg:englishEquivalent "begging"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s37862-2> a ontolex:LexicalSense ;
+    skos:definition "人にあることや行動をしてくれるよう袖にすがること。"@ja ;
+    kg:japaneseEquivalent "懇願"@ja ;
+    kg:englishEquivalent "plea"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w35759> a ontolex:Word ;
+    rdfs:label "구인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f35759> ;
+    kg:japaneseForm "求人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "きゅうじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35759> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E4%BA%BA> ;
+    kg:jmdictEntry "1229500" ;
+    kg:japaneseLexeme wd:L1830097 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s35759-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f35759> a ontolex:Form ;
+    ontolex:writtenRep "구인"@ko, "求人"@ko-Hani ;
+    ontolex:phoneticRep "구인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s35759-1> a ontolex:LexicalSense ;
+    skos:definition "働き手を求めること。"@ja ;
+    kg:japaneseEquivalent "求人"@ja ;
+    kg:englishEquivalent "recruiting; head hunting; help-wanted"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36761> a ontolex:Word ;
+    rdfs:label "구형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36761> ;
+    kg:japaneseForm "求刑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5211#kanji> ;
+    kg:japaneseReading "きゅうけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36761> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E5%88%91> ;
+    kg:jmdictEntry "1229390" ;
+    kg:japaneseLexeme wd:L1357986 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36761-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36761> a ontolex:Form ;
+    ontolex:writtenRep "구형"@ko, "求刑"@ko-Hani ;
+    ontolex:phoneticRep "구형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36761-1> a ontolex:LexicalSense ;
+    skos:definition "刑事裁判において、法律に基づいて被告人が受ける刑罰の種類と量を検事が判事に求めること。"@ja ;
+    kg:japaneseEquivalent "求刑"@ja ;
+    kg:englishEquivalent "prosecutor's proposal of punishment for the accused"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36770> a ontolex:Word ;
+    rdfs:label "구혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36770> ;
+    kg:japaneseForm "求婚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji> ;
+    kg:japaneseReading "きゅうこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36770> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E5%A9%9A> ;
+    kg:jmdictEntry "1229400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36770-1>, <https://realcdh.github.io/kanjigo-lod/k/6C42#s36770-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36770> a ontolex:Form ;
+    ontolex:writtenRep "구혼"@ko, "求婚"@ko-Hani ;
+    ontolex:phoneticRep "구혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36770-1> a ontolex:LexicalSense ;
+    skos:definition "結婚する相手を探し求めること。"@ja ;
+    kg:japaneseEquivalent "求婚"@ja ;
+    kg:englishEquivalent "looking for a spouse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36770-2> a ontolex:LexicalSense ;
+    skos:definition "相手に結婚を申し込むこと。"@ja ;
+    kg:japaneseEquivalent "求婚"@ja, "プロポーズ"@ja ;
+    kg:englishEquivalent "proposal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36390> a ontolex:Word ;
+    rdfs:label "구심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36390> ;
+    kg:japaneseForm "求心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "きゅうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36390> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E5%BF%83> ;
+    kg:jmdictEntry "1783440" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36390-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36390> a ontolex:Form ;
+    ontolex:writtenRep "구심"@ko, "求心"@ko-Hani ;
+    ontolex:phoneticRep "구심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36390-1> a ontolex:LexicalSense ;
+    skos:definition "中心に近づこうとしたり集まろうとすること。"@ja ;
+    kg:japaneseEquivalent "求心"@ja ;
+    kg:englishEquivalent "being centripetal; being central"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w90320> a ontolex:Word ;
+    rdfs:label "구애"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f90320> ;
+    kg:japaneseForm "求愛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611B#kanji> ;
+    kg:japaneseReading "きゅうあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90320> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E6%84%9B> ;
+    kg:jmdictEntry "1229360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s90320-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f90320> a ontolex:Form ;
+    ontolex:writtenRep "구애"@ko, "求愛"@ko-Hani ;
+    ontolex:phoneticRep "구애"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s90320-1> a ontolex:LexicalSense ;
+    skos:definition "異性に愛情を求めること。"@ja ;
+    kg:japaneseEquivalent "求愛"@ja, "求婚"@ja ;
+    kg:englishEquivalent "wooing; courtship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36707> a ontolex:Word ;
+    rdfs:label "구직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36707> ;
+    kg:japaneseForm "求職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "きゅうしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36707> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E8%81%B7> ;
+    kg:jmdictEntry "1229450" ;
+    kg:japaneseLexeme wd:L1602881 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36707-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36707> a ontolex:Form ;
+    ontolex:writtenRep "구직"@ko, "求職"@ko-Hani ;
+    ontolex:phoneticRep "구직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36707-1> a ontolex:LexicalSense ;
+    skos:definition "職を求めること。"@ja ;
+    kg:japaneseEquivalent "求職"@ja, "就職活動"@ja ;
+    kg:englishEquivalent "looking for a job; job seeking; job hunting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36971> a ontolex:Word ;
+    rdfs:label "구도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36971> ;
+    kg:japaneseForm "求道"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji> ;
+    kg:japaneseReading "きゅうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36971> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E9%81%93> ;
+    kg:jmdictEntry "1229560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36971> a ontolex:Form ;
+    ontolex:writtenRep "구도"@ko, "求道"@ko-Hani ;
+    ontolex:phoneticRep "구도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36971-1> a ontolex:LexicalSense ;
+    skos:definition "真理や宗教的な悟りを求めること。"@ja ;
+    kg:japaneseEquivalent "求道"@ja ;
+    kg:englishEquivalent "truth-seeking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w35766> a ontolex:Word ;
+    rdfs:label "구인란"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f35766> ;
+    kg:japaneseForm "求人欄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B04#kanji> ;
+    kg:japaneseReading "きゅうじんらん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35766> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E4%BA%BA%E6%AC%84> ;
+    kg:jmdictEntry "2589670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s35766-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f35766> a ontolex:Form ;
+    ontolex:writtenRep "구인란"@ko, "求人欄"@ko-Hani ;
+    ontolex:phoneticRep "구인난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s35766-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や雑誌などで求人広告を載せる部分。"@ja ;
+    kg:japaneseEquivalent "求人欄"@ja ;
+    kg:englishEquivalent "help-wanted column"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w35762> a ontolex:Word ;
+    rdfs:label "구인난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f35762> ;
+    kg:japaneseForm "求人難"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    kg:japaneseReading "きゅうじんなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35762> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E4%BA%BA%E9%9B%A3> ;
+    kg:jmdictEntry "1783430" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s35762-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f35762> a ontolex:Form ;
+    ontolex:writtenRep "구인난"@ko, "求人難"@ko-Hani ;
+    ontolex:phoneticRep "구인난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s35762-1> a ontolex:LexicalSense ;
+    skos:definition "働き手を求めにくいこと。また、その状態。"@ja ;
+    kg:japaneseEquivalent "求人難"@ja ;
+    kg:englishEquivalent "labor shortage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36771> a ontolex:Word ;
+    rdfs:label "구혼자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36771> ;
+    kg:japaneseForm "求婚者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "きゅうこんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36771> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E5%A9%9A%E8%80%85> ;
+    kg:jmdictEntry "1229420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36771-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36771> a ontolex:Form ;
+    ontolex:writtenRep "구혼자"@ko, "求婚者"@ko-Hani ;
+    ontolex:phoneticRep "구혼자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36771-1> a ontolex:LexicalSense ;
+    skos:definition "結婚しようと申し込んだ人。"@ja ;
+    kg:japaneseEquivalent "求婚者"@ja ;
+    kg:englishEquivalent "suitor; wooer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36391> a ontolex:Word ;
+    rdfs:label "구심력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36391> ;
+    kg:japaneseForm "求心力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "きゅうしんりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36391> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E5%BF%83%E5%8A%9B> ;
+    kg:jmdictEntry "1229490" ;
+    kg:japaneseLexeme wd:L1231390 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36391-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36391> a ontolex:Form ;
+    ontolex:writtenRep "구심력"@ko, "求心力"@ko-Hani ;
+    ontolex:phoneticRep "구심녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36391-1> a ontolex:LexicalSense ;
+    skos:definition "円の周囲に沿ってまわる物体を円の中心に引きつける力。"@ja ;
+    kg:japaneseEquivalent "求心力"@ja, "向心力"@ja ;
+    kg:englishEquivalent "centripetal force"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36392> a ontolex:Word ;
+    rdfs:label "구심성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36392> ;
+    kg:japaneseForm "求心性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "きゅうしんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36392> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E5%BF%83%E6%80%A7> ;
+    kg:jmdictEntry "2861625" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36392-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36392> a ontolex:Form ;
+    ontolex:writtenRep "구심성"@ko, "求心性"@ko-Hani ;
+    ontolex:phoneticRep "구심썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36392-1> a ontolex:LexicalSense ;
+    skos:definition "中心に近づこうとしたり集まろうとする性質。"@ja ;
+    kg:japaneseEquivalent "求心性"@ja ;
+    kg:englishEquivalent "centripetalism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36395> a ontolex:Word ;
+    rdfs:label "구심점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36395> ;
+    kg:japaneseForm "求心点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "きゅうしんてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36395> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36395-1>, <https://realcdh.github.io/kanjigo-lod/k/6C42#s36395-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36395> a ontolex:Form ;
+    ontolex:writtenRep "구심점"@ko, "求心點"@ko-Hani ;
+    ontolex:phoneticRep "구심쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36395-1> a ontolex:LexicalSense ;
+    skos:definition "円の周囲に沿ってまわる物体の中心となる点。"@ja ;
+    kg:japaneseEquivalent "求心点"@ja ;
+    kg:englishEquivalent "pivot; center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36395-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 重要で中心的な役割を担う存在。"@ja ;
+    kg:japaneseEquivalent "求心点"@ja ;
+    kg:englishEquivalent "being pivotal; being central"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w93369> a ontolex:Word ;
+    rdfs:label "구직자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f93369> ;
+    kg:japaneseForm "求職者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "きゅうしょくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93369> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E8%81%B7%E8%80%85> ;
+    kg:jmdictEntry "1229480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s93369-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f93369> a ontolex:Form ;
+    ontolex:writtenRep "구직자"@ko, "求職者"@ko-Hani ;
+    ontolex:phoneticRep "구직짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s93369-1> a ontolex:LexicalSense ;
+    skos:definition "職を求める人。"@ja ;
+    kg:japaneseEquivalent "求職者"@ja ;
+    kg:englishEquivalent "job seeker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w93368> a ontolex:Word ;
+    rdfs:label "구직난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f93368> ;
+    kg:japaneseForm "求職難"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93368> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s93368-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f93368> a ontolex:Form ;
+    ontolex:writtenRep "구직난"@ko, "求職難"@ko-Hani ;
+    ontolex:phoneticRep "구징난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s93368-1> a ontolex:LexicalSense ;
+    skos:definition "職を求めにくいこと。また、そのさま。"@ja ;
+    kg:japaneseEquivalent "就職難"@ja ;
+    kg:englishEquivalent "job shortage; job scarcity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#w36973> a ontolex:Word ;
+    rdfs:label "구도자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C42#f36973> ;
+    kg:japaneseForm "求道者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "きゅうどうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36973> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%82%E9%81%93%E8%80%85> ;
+    kg:jmdictEntry "1229570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C42#s36973-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#f36973> a ontolex:Form ;
+    ontolex:writtenRep "구도자"@ko, "求道者"@ko-Hani ;
+    ontolex:phoneticRep "구도자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C42#s36973-1> a ontolex:LexicalSense ;
+    skos:definition "真理や宗教的な悟りを求める人。"@ja ;
+    kg:japaneseEquivalent "求道者"@ja ;
+    kg:englishEquivalent "truth-seeker"@en .

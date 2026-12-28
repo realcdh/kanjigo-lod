@@ -1,0 +1,815 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7ACB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> a kg:Kanji ;
+    rdfs:label "立"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q54552550 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110770000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7ACB#r1>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#r1> a kg:SoundPair ;
+    kg:onyomi "リツ"@ja-Kana ;
+    kg:hangul "립"@ko ;
+    kg:wordCount 95 ;
+    kg:tail kg:TailT ;
+    kg:final "ㅂ" ;
+    kg:initialForm "입"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#r2> a kg:SoundPair ;
+    kg:onyomi "リュウ"@ja-Kana ;
+    kg:hangul "립"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w24625> a ontolex:Word ;
+    rdfs:label "입장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f24625> ;
+    kg:japaneseForm "立場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "たちば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24625> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%A0%B4> ;
+    kg:jmdictEntry "1551710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s24625-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f24625> a ontolex:Form ;
+    ontolex:writtenRep "입장"@ko, "立場"@ko-Hani ;
+    ontolex:phoneticRep "입짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s24625-1> a ontolex:LexicalSense ;
+    skos:definition "現在置かれている境遇や状況。また、その境遇に対する態度。"@ja ;
+    kg:japaneseEquivalent "立場"@ja, "身分"@ja ;
+    kg:englishEquivalent "position; situation; standpoint; ground; stance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w85290> a ontolex:Word ;
+    rdfs:label "입석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f85290> ;
+    kg:japaneseForm "立席"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2D#kanji> ;
+    kg:japaneseReading "たちせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85290> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%B8%AD> ;
+    kg:jmdictEntry "1838220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s85290-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f85290> a ontolex:Form ;
+    ontolex:writtenRep "입석"@ko, "立席"@ko-Hani ;
+    ontolex:phoneticRep "입썩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s85290-1> a ontolex:LexicalSense ;
+    skos:definition "劇場や列車などで指定座席がないので、立ちっぱなしの席。"@ja ;
+    kg:japaneseEquivalent "立ち席"@ja ;
+    kg:englishEquivalent "standing room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73298> a ontolex:Word ;
+    rdfs:label "입건"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73298> ;
+    kg:japaneseForm "立件"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EF6#kanji> ;
+    kg:japaneseReading "りっけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73298> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E4%BB%B6> ;
+    kg:jmdictEntry "2104490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73298-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73298> a ontolex:Form ;
+    ontolex:writtenRep "입건"@ko, "立件"@ko-Hani ;
+    ontolex:phoneticRep "입껀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73298-1> a ontolex:LexicalSense ;
+    skos:definition "犯罪容疑者の罪が認められ、事件が成立すること。"@ja ;
+    kg:japaneseEquivalent "立件"@ja ;
+    kg:englishEquivalent "booking on a charge; indictment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73606> a ontolex:Word ;
+    rdfs:label "입회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73606> ;
+    kg:japaneseForm "立会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "たちあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73606> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E4%BC%9A> ;
+    kg:jmdictEntry "1837710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73606-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73606> a ontolex:Form ;
+    ontolex:writtenRep "입회"@ko, "立會"@ko-Hani ;
+    ontolex:phoneticRep "이푀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73606-1> a ontolex:LexicalSense ;
+    skos:definition "物事の成り行きをその現場に参加して一緒に見守ること。"@ja ;
+    kg:japaneseEquivalent "立会"@ja ;
+    kg:englishEquivalent "presence; attendance; witnessing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73592> a ontolex:Word ;
+    rdfs:label "입체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73592> ;
+    kg:japaneseForm "立体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "りったい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73592> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E4%BD%93> ;
+    kg:jmdictEntry "1551740" ;
+    ontolex:denotes wd:Q937946 ;
+    kg:japaneseLexeme wd:L1505875 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73592-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73592> a ontolex:Form ;
+    ontolex:writtenRep "입체"@ko, "立體"@ko-Hani ;
+    ontolex:phoneticRep "입체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73592-1> a ontolex:LexicalSense ;
+    skos:definition "三次元の空間でいくつかの平面や曲面に囲まれ、体積をもつ物体。"@ja ;
+    kg:japaneseEquivalent "立体"@ja ;
+    kg:englishEquivalent "solid body; three-dimensional structure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w93486> a ontolex:Word ;
+    rdfs:label "입지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f93486> ;
+    kg:japaneseForm "立地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "りっち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93486> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%9C%B0> ;
+    kg:jmdictEntry "1837740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s93486-1>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#s93486-2>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#s93486-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f93486> a ontolex:Form ;
+    ontolex:writtenRep "입지"@ko, "立地"@ko-Hani ;
+    ontolex:phoneticRep "입찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s93486-1> a ontolex:LexicalSense ;
+    skos:definition "植物が育つ一定の場所の環境。"@ja ;
+    kg:japaneseEquivalent "立地"@ja ;
+    kg:englishEquivalent "growing environment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s93486-2> a ontolex:LexicalSense ;
+    skos:definition "個人や団体などが一つの分野で占めている基盤や地位。"@ja ;
+    kg:japaneseEquivalent "立地"@ja, "立場"@ja ;
+    kg:englishEquivalent "position; standing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s93486-3> a ontolex:LexicalSense ;
+    skos:definition "人間が経済活動を営むために選び決める場所。"@ja ;
+    kg:japaneseEquivalent "立地"@ja ;
+    kg:englishEquivalent "location"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73425> a ontolex:Word ;
+    rdfs:label "입식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73425> ;
+    kg:japaneseForm "立式"@ja ;
+    kg:matchType kg:NoEquivalent ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "りっしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73425> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%BC%8F> ;
+    kg:jmdictEntry "2871884" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73425-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73425> a ontolex:Form ;
+    ontolex:writtenRep "입식"@ko, "立式"@ko-Hani ;
+    ontolex:phoneticRep "입씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73425-1> a ontolex:LexicalSense ;
+    skos:definition "立ったままで行う方式。また、そうするように作った仕組み。"@ja ;
+    kg:englishEquivalent "being stand-up"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w91533> a ontolex:Word ;
+    rdfs:label "입법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f91533> ;
+    kg:japaneseForm "立法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "りっぽう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91533> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%B3%95> ;
+    kg:jmdictEntry "1551840" ;
+    ontolex:denotes wd:Q49371 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569544> ;
+    kg:japaneseLexeme wd:L1505863 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s91533-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f91533> a ontolex:Form ;
+    ontolex:writtenRep "입법"@ko, "立法"@ko-Hani ;
+    ontolex:phoneticRep "입뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s91533-1> a ontolex:LexicalSense ;
+    skos:definition "主に国会で法律を作って、定めること。"@ja ;
+    kg:japaneseEquivalent "立法"@ja ;
+    kg:englishEquivalent "legislature; lawmaking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73464> a ontolex:Word ;
+    rdfs:label "입증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73464> ;
+    kg:japaneseForm "立証"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji> ;
+    kg:japaneseReading "りっしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73464> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E8%A8%BC> ;
+    kg:jmdictEntry "1551690" ;
+    kg:japaneseLexeme wd:L1505874 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73464-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73464> a ontolex:Form ;
+    ontolex:writtenRep "입증"@ko, "立證"@ko-Hani ;
+    ontolex:phoneticRep "입쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73464-1> a ontolex:LexicalSense ;
+    skos:definition "証拠をあげてある事実を証明すること。"@ja ;
+    kg:japaneseEquivalent "立証"@ja, "裏付け"@ja, "実証"@ja ;
+    kg:englishEquivalent "giving proof; demonstration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73433> a ontolex:Word ;
+    rdfs:label "입신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73433> ;
+    kg:japaneseForm "立身"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji> ;
+    kg:japaneseReading "りっしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73433> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E8%BA%AB> ;
+    kg:jmdictEntry "1618650" ;
+    kg:japaneseLexeme wd:L1326848 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73433-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73433> a ontolex:Form ;
+    ontolex:writtenRep "입신"@ko, "立身"@ko-Hani ;
+    ontolex:phoneticRep "입씬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73433-1> a ontolex:LexicalSense ;
+    skos:definition "社会的に成功し、自分の地位をしっかり固めること。"@ja ;
+    kg:japaneseEquivalent "立身"@ja ;
+    kg:englishEquivalent "establishing oneself; rising in the world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73609> a ontolex:Word ;
+    rdfs:label "입회인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73609> ;
+    kg:japaneseForm "立会人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "たちあいにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73609> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E4%BC%9A%E4%BA%BA> ;
+    kg:jmdictEntry "1837720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73609-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73609> a ontolex:Form ;
+    ontolex:writtenRep "입회인"@ko, "立會人"@ko-Hani ;
+    ontolex:phoneticRep "이푀인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73609-1> a ontolex:LexicalSense ;
+    skos:definition "後で証人になってもらえるよう、物事の成り行きをその現場に参加して一緒に見守る人。"@ja ;
+    kg:japaneseEquivalent "立会人"@ja ;
+    kg:englishEquivalent "observer; witness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w600911> a ontolex:Word ;
+    rdfs:label "입체감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f600911> ;
+    kg:japaneseForm "立体感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "りったいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600911> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E4%BD%93%E6%84%9F> ;
+    kg:jmdictEntry "1551760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s600911-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f600911> a ontolex:Form ;
+    ontolex:writtenRep "입체감"@ko, "立體感"@ko-Hani ;
+    ontolex:phoneticRep "立體感"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s600911-1> a ontolex:LexicalSense ;
+    skos:definition "位置と広さ、長さ、厚さを持った物から受ける感じ。または、三次元の空間的体積を持つ物体を見ているような感じ。"@ja ;
+    kg:japaneseEquivalent "立体感"@ja ;
+    kg:englishEquivalent "stereoscopic effect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73594> a ontolex:Word ;
+    rdfs:label "입체적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73594> ;
+    kg:japaneseForm "立体的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りったいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73594> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E4%BD%93%E7%9A%84> ;
+    kg:jmdictEntry "1837810" ;
+    kg:japaneseLexeme wd:L1258415 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73594-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73594> a ontolex:Form ;
+    ontolex:writtenRep "입체적"@ko, "立體的"@ko-Hani ;
+    ontolex:phoneticRep "입체적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73594-1> a ontolex:LexicalSense ;
+    skos:definition "三次元の空間で体積をもつ物体を見るような感じを与えること。"@ja ;
+    kg:japaneseEquivalent "立体的"@ja ;
+    kg:englishEquivalent "cubic; three-dimensional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73593> a ontolex:Word ;
+    rdfs:label "입체적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73593> ;
+    kg:japaneseForm "立体的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りったいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73593> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E4%BD%93%E7%9A%84> ;
+    kg:jmdictEntry "1837810" ;
+    kg:japaneseLexeme wd:L1258415 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73593-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73593> a ontolex:Form ;
+    ontolex:writtenRep "입체적"@ko, "立體的"@ko-Hani ;
+    ontolex:phoneticRep "입체적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73593-1> a ontolex:LexicalSense ;
+    skos:definition "三次元の空間で体積をもつ物体を見るような感じを与えるさま。"@ja ;
+    kg:japaneseEquivalent "立体的"@ja ;
+    kg:englishEquivalent "cubic; three-dimensional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73611> a ontolex:Word ;
+    rdfs:label "입후보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73611> ;
+    kg:japaneseForm "立候補"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5019#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88DC#kanji> ;
+    kg:japaneseReading "りっこうほ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73611> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%80%99%E8%A3%9C> ;
+    kg:jmdictEntry "1551650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73611-1>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73611-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73611> a ontolex:Form ;
+    ontolex:writtenRep "입후보"@ko, "立候補"@ko-Hani ;
+    ontolex:phoneticRep "이푸보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73611-1> a ontolex:LexicalSense ;
+    skos:definition "選挙で候補者として名乗り出ること。また、候補者を立てること。"@ja ;
+    kg:japaneseEquivalent "立候補"@ja ;
+    kg:englishEquivalent "running for; offering someone as a candidate for"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73611-2> a ontolex:LexicalSense ;
+    skos:definition "選挙で候補者として名乗り出た人。"@ja ;
+    kg:japaneseEquivalent "立候補"@ja ;
+    kg:englishEquivalent "candidate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w600976> a ontolex:Word ;
+    rdfs:label "입장문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f600976> ;
+    kg:japaneseForm "立場文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "たちばぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600976> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s600976-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f600976> a ontolex:Form ;
+    ontolex:writtenRep "입장문"@ko, "立場文"@ko-Hani ;
+    ontolex:phoneticRep "입짱문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s600976-1> a ontolex:LexicalSense ;
+    skos:definition "現在置かれている状況や境遇について明らかにした文。"@ja ;
+    kg:japaneseEquivalent "立場文"@ja, "意見文"@ja ;
+    kg:englishEquivalent "statement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73467> a ontolex:Word ;
+    rdfs:label "입지전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73467> ;
+    kg:japaneseForm "立志伝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji> ;
+    kg:japaneseReading "りっしでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73467> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%BF%97%E4%BC%9D> ;
+    kg:jmdictEntry "1837930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73467> a ontolex:Form ;
+    ontolex:writtenRep "입지전"@ko, "立志傳"@ko-Hani ;
+    ontolex:phoneticRep "입찌전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73467-1> a ontolex:LexicalSense ;
+    skos:definition "厳しい状況を乗り越えて目標に向かって努力し続け志を遂げた人の伝記。"@ja ;
+    kg:japaneseEquivalent "立志伝"@ja ;
+    kg:englishEquivalent "success story; biography of a self-made person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w91539> a ontolex:Word ;
+    rdfs:label "입법화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f91539> ;
+    kg:japaneseForm "立法化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "りっぽうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91539> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s91539-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f91539> a ontolex:Form ;
+    ontolex:writtenRep "입법화"@ko, "立法化"@ko-Hani ;
+    ontolex:phoneticRep "입뻐퐈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s91539-1> a ontolex:LexicalSense ;
+    skos:definition "規則などが法律になること。また、法律になるようにすること。"@ja ;
+    kg:japaneseEquivalent "立法化"@ja ;
+    kg:englishEquivalent "legislation; enacting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w91537> a ontolex:Word ;
+    rdfs:label "입법부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f91537> ;
+    kg:japaneseForm "立法府"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E9C#kanji> ;
+    kg:japaneseReading "りっぽうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91537> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%B3%95%E5%BA%9C> ;
+    kg:jmdictEntry "1551860" ;
+    ontolex:denotes wd:Q11204 ;
+    kg:japaneseLexeme wd:L1831555 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s91537-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f91537> a ontolex:Form ;
+    ontolex:writtenRep "입법부"@ko, "立法府"@ko-Hani ;
+    ontolex:phoneticRep "입뻡뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s91537-1> a ontolex:LexicalSense ;
+    skos:definition "原則として国会を指す語で、法律を制定する国家機関。"@ja ;
+    kg:japaneseEquivalent "立法府"@ja ;
+    kg:englishEquivalent "legislative body"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w91538> a ontolex:Word ;
+    rdfs:label "입법안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f91538> ;
+    kg:japaneseForm "立法案"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:japaneseReading "りっぽうあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91538> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s91538-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f91538> a ontolex:Form ;
+    ontolex:writtenRep "입법안"@ko, "立法案"@ko-Hani ;
+    ontolex:phoneticRep "입뻐반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s91538-1> a ontolex:LexicalSense ;
+    skos:definition "立法のために、最初に打ち出す案件。"@ja ;
+    kg:japaneseEquivalent "立法案"@ja ;
+    kg:englishEquivalent "bill"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w91535> a ontolex:Word ;
+    rdfs:label "입법권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f91535> ;
+    kg:japaneseForm "立法権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "りっぽうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91535> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%B3%95%E6%A8%A9> ;
+    kg:jmdictEntry "1838000" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569546> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s91535-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f91535> a ontolex:Form ;
+    ontolex:writtenRep "입법권"@ko, "立法權"@ko-Hani ;
+    ontolex:phoneticRep "입뻡꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s91535-1> a ontolex:LexicalSense ;
+    skos:definition "国会の法律制定権のように、国民が選んだ議会で法律の制定が行われる権利。"@ja ;
+    kg:japaneseEquivalent "立法権"@ja ;
+    kg:englishEquivalent "legislative power; lawmaking power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73297> a ontolex:Word ;
+    rdfs:label "입간판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73297> ;
+    kg:japaneseForm "立看板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "たてかんばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73297> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E3%81%A6%E7%9C%8B%E6%9D%BF> ;
+    kg:jmdictEntry "1838150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73297-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73297> a ontolex:Form ;
+    ontolex:writtenRep "입간판"@ko, "立看板"@ko-Hani ;
+    ontolex:phoneticRep "입깐판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73297-1> a ontolex:LexicalSense ;
+    skos:definition "壁に立てかけたり、路上に立てておく看板。"@ja ;
+    kg:japaneseEquivalent "立て看板"@ja, "立て看"@ja ;
+    kg:englishEquivalent "standing signboard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73595> a ontolex:MultiwordExpression ;
+    rdfs:label "입체 도형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73595> ;
+    kg:japaneseForm "立体図形"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    kg:japaneseReading "りったいずけい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73595> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73595-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73595> a ontolex:Form ;
+    ontolex:writtenRep "입체 도형"@ko, "立體圖形"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73595-1> a ontolex:LexicalSense ;
+    skos:definition "角柱や角錐、球などのように、三次元の空間的広がりをもつ図形。"@ja ;
+    kg:japaneseEquivalent "立体図形"@ja, "空間図形"@ja ;
+    kg:englishEquivalent "solid figure; three-dimensional figure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73612> a ontolex:Word ;
+    rdfs:label "입후보자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73612> ;
+    kg:japaneseForm "立候補者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5019#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "りっこうほしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%80%99%E8%A3%9C%E8%80%85> ;
+    kg:jmdictEntry "1948410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73612-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73612> a ontolex:Form ;
+    ontolex:writtenRep "입후보자"@ko, "立候補者"@ko-Hani ;
+    ontolex:phoneticRep "이푸보자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73612-1> a ontolex:LexicalSense ;
+    skos:definition "選挙で候補者となった人。"@ja ;
+    kg:japaneseEquivalent "立候補者"@ja ;
+    kg:englishEquivalent "candidate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73604> a ontolex:Word ;
+    rdfs:label "입헌주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73604> ;
+    kg:japaneseForm "立憲主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "りっけんしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73604> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%86%B2%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1838390" ;
+    ontolex:denotes wd:Q1194747 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01195692> ;
+    kg:japaneseLexeme wd:L1831549 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73604-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73604> a ontolex:Form ;
+    ontolex:writtenRep "입헌주의"@ko, "立憲主義"@ko-Hani ;
+    ontolex:phoneticRep "이펀주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73604-1> a ontolex:LexicalSense ;
+    skos:definition "国民の合意によって作られた憲法に則って国を運営する政治思想。"@ja ;
+    kg:japaneseEquivalent "立憲主義"@ja ;
+    kg:englishEquivalent "constitutionalism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w90662> a ontolex:MultiwordExpression ;
+    rdfs:label "입헌 정치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f90662> ;
+    kg:japaneseForm "立憲政治"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji> ;
+    kg:japaneseReading "りっけんせいじ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90662> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%86%B2%E6%94%BF%E6%B2%BB> ;
+    kg:jmdictEntry "1838420" ;
+    kg:japaneseLexeme wd:L1258419 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s90662-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f90662> a ontolex:Form ;
+    ontolex:writtenRep "입헌 정치"@ko, "立憲政治"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s90662-1> a ontolex:LexicalSense ;
+    skos:definition "憲法に基づいて行われる政治。"@ja ;
+    kg:japaneseEquivalent "立憲政治"@ja ;
+    kg:englishEquivalent "constitutional politics; constitutional government"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73596> a ontolex:Word ;
+    rdfs:label "입춘대길"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73596> ;
+    kg:japaneseForm "立春大吉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6625#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5409#kanji> ;
+    kg:japaneseReading "りっしゅんだいきち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73596> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73596-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73596> a ontolex:Form ;
+    ontolex:writtenRep "입춘대길"@ko, "立春大吉"@ko-Hani ;
+    ontolex:phoneticRep "입춘대길"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73596-1> a ontolex:LexicalSense ;
+    skos:definition "春が始まる立春を迎え良い運を願い、壁や門などに貼る文句。"@ja ;
+    kg:japaneseEquivalent "立春大吉"@ja ;
+    kg:englishEquivalent "ipchundaegil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w91536> a ontolex:MultiwordExpression ;
+    rdfs:label "입법 기관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f91536> ;
+    kg:japaneseForm "立法機関"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji> ;
+    kg:japaneseReading "りっぽうきかん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91536> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%B3%95%E6%A9%9F%E9%96%A2> ;
+    kg:jmdictEntry "1838010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s91536-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f91536> a ontolex:Form ;
+    ontolex:writtenRep "입법 기관"@ko, "立法機關"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s91536-1> a ontolex:LexicalSense ;
+    skos:definition "原則的に国会を指す語で、法律を制定する国家機関。"@ja ;
+    kg:japaneseEquivalent "立法機関"@ja ;
+    kg:englishEquivalent "legislative organ; the legislature"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73436> a ontolex:Word ;
+    rdfs:label "입신출세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73436> ;
+    kg:japaneseForm "立身出世"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji> ;
+    kg:japaneseReading "りっしんしゅっせ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73436> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E8%BA%AB%E5%87%BA%E4%B8%96> ;
+    kg:jmdictEntry "1837780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73436-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73436> a ontolex:Form ;
+    ontolex:writtenRep "입신출세"@ko, "立身出世"@ko-Hani ;
+    ontolex:phoneticRep "입씬출쎄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73436-1> a ontolex:LexicalSense ;
+    skos:definition "高い地位につき、名を世間に広く知らせること。"@ja ;
+    kg:japaneseEquivalent "立身出世"@ja ;
+    kg:englishEquivalent "establishment of oneself and success in career"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73434> a ontolex:Word ;
+    rdfs:label "입신양명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73434> ;
+    kg:japaneseForm "立身揚名"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63DA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    kg:japaneseReading "りっしんようめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73434> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73434-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73434> a ontolex:Form ;
+    ontolex:writtenRep "입신양명"@ko, "立身揚名"@ko-Hani ;
+    ontolex:phoneticRep "입씬냥명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73434-1> a ontolex:LexicalSense ;
+    skos:definition "社会的に成功し、名を世間に広く知らせること。"@ja ;
+    kg:japaneseEquivalent "立身揚名"@ja ;
+    kg:englishEquivalent "rising in the world and gaining fame"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w69037> a ontolex:Word ;
+    rdfs:label "입동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f69037> ;
+    kg:japaneseForm "立冬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51AC#kanji> ;
+    kg:japaneseReading "りっとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69037> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%86%AC> ;
+    kg:jmdictEntry "1551780" ;
+    ontolex:denotes wd:Q1191018 ;
+    kg:japaneseLexeme wd:L1505860 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s69037-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f69037> a ontolex:Form ;
+    ontolex:writtenRep "입동"@ko, "立冬"@ko-Hani ;
+    ontolex:phoneticRep "입똥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s69037-1> a ontolex:LexicalSense ;
+    skos:definition "1年の中で、冬が始まるという日で、二十四節気の一。11月8日ごろ。"@ja ;
+    kg:japaneseEquivalent "立冬"@ja ;
+    kg:englishEquivalent "ipdong"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w69040> a ontolex:Word ;
+    rdfs:label "입하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f69040> ;
+    kg:japaneseForm "立夏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/590F#kanji> ;
+    kg:japaneseReading "りっか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69040> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E5%A4%8F> ;
+    kg:jmdictEntry "1551610" ;
+    ontolex:denotes wd:Q1191007 ;
+    kg:japaneseLexeme wd:L1505867 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s69040-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f69040> a ontolex:Form ;
+    ontolex:writtenRep "입하"@ko, "立夏"@ko-Hani ;
+    ontolex:phoneticRep "이파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s69040-1> a ontolex:LexicalSense ;
+    skos:definition "1年の中で、夏が始まるという日で、二十四節気の一。5月5日ごろ。"@ja ;
+    kg:japaneseEquivalent "立夏"@ja ;
+    kg:englishEquivalent "ipha"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w69039> a ontolex:Word ;
+    rdfs:label "입춘"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f69039> ;
+    kg:japaneseForm "立春"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6625#kanji> ;
+    kg:japaneseReading "りっしゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69039> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%98%A5> ;
+    kg:jmdictEntry "1551680" ;
+    ontolex:denotes wd:Q1364685 ;
+    kg:japaneseLexeme wd:L1505866 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s69039-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f69039> a ontolex:Form ;
+    ontolex:writtenRep "입춘"@ko, "立春"@ko-Hani ;
+    ontolex:phoneticRep "입춘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s69039-1> a ontolex:LexicalSense ;
+    skos:definition "1年の中で、春が始まるという日で、二十四節気の一。2月4日ごろ。"@ja ;
+    kg:japaneseEquivalent "立春"@ja ;
+    kg:englishEquivalent "ipchun"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w73441> a ontolex:Word ;
+    rdfs:label "입안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f73441> ;
+    kg:japaneseForm "立案"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:japaneseReading "りつあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73441> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E6%A1%88> ;
+    kg:jmdictEntry "1551590" ;
+    kg:japaneseLexeme wd:L1505868 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s73441-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f73441> a ontolex:Form ;
+    ontolex:writtenRep "입안"@ko, "立案"@ko-Hani ;
+    ontolex:phoneticRep "이반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s73441-1> a ontolex:LexicalSense ;
+    skos:definition "法や制度、政策などの案を立てること。また、その案件。"@ja ;
+    kg:japaneseEquivalent "立案"@ja ;
+    kg:englishEquivalent "plan; making a plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#w69038> a ontolex:Word ;
+    rdfs:label "입추"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ACB#f69038> ;
+    kg:japaneseForm "立秋"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79CB#kanji> ;
+    kg:japaneseReading "りっしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69038> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E7%A7%8B> ;
+    kg:jmdictEntry "1551670" ;
+    ontolex:denotes wd:Q1147421 ;
+    kg:japaneseLexeme wd:L1505865 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ACB#s69038-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#f69038> a ontolex:Form ;
+    ontolex:writtenRep "입추"@ko, "立秋"@ko-Hani ;
+    ontolex:phoneticRep "입추"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ACB#s69038-1> a ontolex:LexicalSense ;
+    skos:definition "1年の中で、秋が始まるという日で、二十四節気の一。8月8日ごろ。"@ja ;
+    kg:japaneseEquivalent "立秋"@ja ;
+    kg:englishEquivalent "ipchu"@en .

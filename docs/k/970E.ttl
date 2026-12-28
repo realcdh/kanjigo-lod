@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/970E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/970E#kanji> a kg:Kanji ;
+    rdfs:label "霎"@ja ;
+    skos:exactMatch wd:Q109766148 .
+<https://realcdh.github.io/kanjigo-lod/k/970E#w61352> a ontolex:Word ;
+    rdfs:label "삽시간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/970E#f61352> ;
+    kg:japaneseForm "霎時間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/970E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61352> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/970E#s61352-1> .
+<https://realcdh.github.io/kanjigo-lod/k/970E#f61352> a ontolex:Form ;
+    ontolex:writtenRep "삽시간"@ko, "霎時間"@ko-Hani ;
+    ontolex:phoneticRep "삽씨간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/970E#s61352-1> a ontolex:LexicalSense ;
+    skos:definition "またたく間。ほんのわずかな時間。"@ja ;
+    kg:japaneseEquivalent "瞬時"@ja, "瞬間"@ja ;
+    kg:englishEquivalent "instant; moment; a flash of time; being in the wink of an eye"@en .

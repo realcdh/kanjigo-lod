@@ -1,0 +1,483 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9EC4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji> a kg:Kanji ;
+    rdfs:label "黄"@ja ;
+    kg:koreanForm "黃"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552893 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120530000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9EC4#r1>, <https://realcdh.github.io/kanjigo-lod/k/9EC4#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#r1> a kg:SoundPair ;
+    kg:onyomi "オウ"@ja-Kana ;
+    kg:hangul "황"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#r2> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "황"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87396> a ontolex:Word ;
+    rdfs:label "황금색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87396> ;
+    kg:japaneseForm "黄金色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "こがねいろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87396> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E9%87%91%E8%89%B2> ;
+    kg:jmdictEntry "1181900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87396-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87396> a ontolex:Form ;
+    ontolex:writtenRep "황금색"@ko, "黃金色"@ko-Hani ;
+    ontolex:phoneticRep "황금색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87396-1> a ontolex:LexicalSense ;
+    skos:definition "金のような輝きのある黄色"@ja ;
+    kg:japaneseEquivalent "黄金色"@ja, "金色"@ja ;
+    kg:englishEquivalent "gold color; being golden"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w601786> a ontolex:Word ;
+    rdfs:label "황금연휴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f601786> ;
+    kg:japaneseForm "黄金連休"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9023#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F11#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601786> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s601786-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f601786> a ontolex:Form ;
+    ontolex:writtenRep "황금연휴"@ko, "黃金連休"@ko-Hani ;
+    ontolex:phoneticRep "황금년휴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s601786-1> a ontolex:LexicalSense ;
+    skos:definition "「祝日や休日が連続した長い連休」を比喩的に言う語。"@ja ;
+    kg:japaneseEquivalent "ゴールデンウイーク"@ja, "大型連休"@ja ;
+    kg:englishEquivalent "golden week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87386> a ontolex:Word ;
+    rdfs:label "황"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87386> ;
+    kg:japaneseForm "黄"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji> ;
+    kg:japaneseReading "き"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87386> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84> ;
+    kg:jmdictEntry "1181760" ;
+    kg:japaneseLexeme wd:L689641 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87386-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87386> a ontolex:Form ;
+    ontolex:writtenRep "황"@ko, "黃"@ko-Hani ;
+    ontolex:phoneticRep "황"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87386-1> a ontolex:LexicalSense ;
+    skos:definition "暗い黄色。"@ja ;
+    kg:japaneseEquivalent "黄色"@ja ;
+    kg:englishEquivalent "amber; brownish yellow; being yellowish"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87794> a ontolex:Word ;
+    rdfs:label "황토"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87794> ;
+    kg:japaneseForm "黄土"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/571F#kanji> ;
+    kg:japaneseReading "おうど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87794> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E5%9C%9F> ;
+    kg:jmdictEntry "1182180" ;
+    ontolex:denotes wd:Q22723 ;
+    kg:japaneseLexeme wd:L1834148 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87794-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87794> a ontolex:Form ;
+    ontolex:writtenRep "황토"@ko, "黃土"@ko-Hani ;
+    ontolex:phoneticRep "황토"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87794-1> a ontolex:LexicalSense ;
+    skos:definition "黄色くて黒みがかかった土。"@ja ;
+    kg:japaneseEquivalent "黄土"@ja ;
+    kg:englishEquivalent "red clay; red clay soil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87803> a ontolex:Word ;
+    rdfs:label "황혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87803> ;
+    kg:japaneseForm "黄昏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660F#kanji> ;
+    kg:japaneseReading "たそがれ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87803> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E6%98%8F> ;
+    kg:jmdictEntry "1576750" ;
+    kg:japaneseLexeme wd:L1220680 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87803-1>, <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87803-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87803> a ontolex:Form ;
+    ontolex:writtenRep "황혼"@ko, "黃昏"@ko-Hani ;
+    ontolex:phoneticRep "황혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87803-1> a ontolex:LexicalSense ;
+    skos:definition "日が暮れて、少しずつ暗くなっていく時。また、その頃の光。"@ja ;
+    kg:japaneseEquivalent "黄昏"@ja, "夕暮れ"@ja, "夕方"@ja ;
+    kg:englishEquivalent "twilight; dusk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87803-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)人の生涯や国の運命などが最大の盛りを越えて、だんだんと弱まり、勢いが衰えるころの状態。"@ja ;
+    kg:japaneseEquivalent "黄昏"@ja, "夕暮れ"@ja, "夕方"@ja ;
+    kg:englishEquivalent "twilight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87404> a ontolex:Word ;
+    rdfs:label "황도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87404> ;
+    kg:japaneseForm "黄桃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6843#kanji> ;
+    kg:japaneseReading "おうとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87404> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E6%A1%83> ;
+    kg:jmdictEntry "1182200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87404-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87404> a ontolex:Form ;
+    ontolex:writtenRep "황도"@ko, "黃桃"@ko-Hani ;
+    ontolex:phoneticRep "황도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87404-1> a ontolex:LexicalSense ;
+    skos:definition "果肉が黄色い桃。"@ja ;
+    kg:japaneseEquivalent "黄桃"@ja ;
+    kg:englishEquivalent "yellow peach"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87400> a ontolex:Word ;
+    rdfs:label "황달"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87400> ;
+    kg:japaneseForm "黄疸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75B8#kanji> ;
+    kg:japaneseReading "おうだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87400> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E7%96%B8> ;
+    kg:jmdictEntry "1182420" ;
+    ontolex:denotes wd:Q133244 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568783> ;
+    kg:japaneseLexeme wd:L1329433 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87400-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87400> a ontolex:Form ;
+    ontolex:writtenRep "황달"@ko, "黃疸"@ko-Hani ;
+    ontolex:phoneticRep "황달"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87400-1> a ontolex:LexicalSense ;
+    skos:definition "全身の皮膚や目などが黄色くなる病気。"@ja ;
+    kg:japaneseEquivalent "黄疸"@ja ;
+    kg:englishEquivalent "jaundice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87413> a ontolex:Word ;
+    rdfs:label "황색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87413> ;
+    kg:japaneseForm "黄色"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "こうしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87413> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E8%89%B2> ;
+    kg:jmdictEntry "1576760" ;
+    kg:japaneseLexeme wd:L685465 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87413-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87413> a ontolex:Form ;
+    ontolex:writtenRep "황색"@ko, "黃色"@ko-Hani ;
+    ontolex:phoneticRep "황색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87413-1> a ontolex:LexicalSense ;
+    skos:definition "暗い黄色。"@ja ;
+    kg:japaneseEquivalent "黄土色"@ja ;
+    kg:englishEquivalent "being yellowish; straw color"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87411> a ontolex:Word ;
+    rdfs:label "황산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87411> ;
+    kg:japaneseForm "黄酸"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9178#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87411> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87411-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87411> a ontolex:Form ;
+    ontolex:writtenRep "황산"@ko, "黃酸"@ko-Hani ;
+    ontolex:phoneticRep "황산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87411-1> a ontolex:LexicalSense ;
+    skos:definition "無色無臭の粘りけがあり、ほとんどの金属を溶かす強い酸性の液体。"@ja ;
+    kg:japaneseEquivalent "硫酸"@ja ;
+    kg:englishEquivalent "sulfuric acid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87390> a ontolex:Word ;
+    rdfs:label "황금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87390> ;
+    kg:japaneseForm "黄金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "おうごん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87390> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E9%87%91> ;
+    kg:jmdictEntry "1181860" ;
+    kg:japaneseLexeme wd:L1258446 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87390-1>, <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87390-2>, <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87390-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87390> a ontolex:Form ;
+    ontolex:writtenRep "황금"@ko, "黃金"@ko-Hani ;
+    ontolex:phoneticRep "황금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87390-1> a ontolex:LexicalSense ;
+    skos:definition "黄色の金。"@ja ;
+    kg:japaneseEquivalent "黄金"@ja ;
+    kg:englishEquivalent "gold"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87390-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)金や財物。"@ja ;
+    kg:japaneseEquivalent "黄金"@ja ;
+    kg:englishEquivalent "gold"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87390-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)貴重で価値のあるもの。"@ja ;
+    kg:japaneseEquivalent "黄金"@ja ;
+    kg:englishEquivalent "gold"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87742> a ontolex:Word ;
+    rdfs:label "황인종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87742> ;
+    kg:japaneseForm "黄人種"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87742> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87742-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87742> a ontolex:Form ;
+    ontolex:writtenRep "황인종"@ko, "黃人種"@ko-Hani ;
+    ontolex:phoneticRep "황인종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87742-1> a ontolex:LexicalSense ;
+    skos:definition "皮膚の色が黄色の人種。"@ja ;
+    kg:japaneseEquivalent "黄色人種"@ja ;
+    kg:englishEquivalent "Mongoloid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87795> a ontolex:Word ;
+    rdfs:label "황토색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87795> ;
+    kg:japaneseForm "黄土色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "おうどいろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87795> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E5%9C%9F%E8%89%B2> ;
+    kg:jmdictEntry "1950340" ;
+    kg:japaneseLexeme wd:L1834149 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87795-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87795> a ontolex:Form ;
+    ontolex:writtenRep "황토색"@ko, "黃土色"@ko-Hani ;
+    ontolex:phoneticRep "황토색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87795-1> a ontolex:LexicalSense ;
+    skos:definition "黄土色のように黄色を帯びた褐色。"@ja ;
+    kg:japaneseEquivalent "黄土色"@ja ;
+    kg:englishEquivalent "red clay; red brown"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87804> a ontolex:Word ;
+    rdfs:label "황혼기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87804> ;
+    kg:japaneseForm "黄昏期"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87804> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87804-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87804> a ontolex:Form ;
+    ontolex:writtenRep "황혼기"@ko, "黃昏期"@ko-Hani ;
+    ontolex:phoneticRep "황혼기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87804-1> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)人の生涯や国の運命などが最大の盛りを越えて、だんだんと弱まり、勢いが衰えた頃。"@ja ;
+    kg:japaneseEquivalent "黄昏"@ja, "黄昏時"@ja ;
+    kg:englishEquivalent "twilight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87391> a ontolex:Word ;
+    rdfs:label "황금기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87391> ;
+    kg:japaneseForm "黄金期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "おうごんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87391> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E9%87%91%E6%9C%9F> ;
+    kg:jmdictEntry "2713010" ;
+    kg:japaneseLexeme wd:L1529926 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87391-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87391> a ontolex:Form ;
+    ontolex:writtenRep "황금기"@ko, "黃金期"@ko-Hani ;
+    ontolex:phoneticRep "황금기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87391-1> a ontolex:LexicalSense ;
+    skos:definition "最も輝いていた一番良い時期。"@ja ;
+    kg:japaneseEquivalent "黄金期"@ja ;
+    kg:englishEquivalent "golden days; prime; heyday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87394> a ontolex:Word ;
+    rdfs:label "황금비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87394> ;
+    kg:japaneseForm "黄金比"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BD4#kanji> ;
+    kg:japaneseReading "おうごんひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87394> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E9%87%91%E6%AF%94> ;
+    kg:jmdictEntry "2535360" ;
+    ontolex:denotes wd:Q41690 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87394-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87394> a ontolex:Form ;
+    ontolex:writtenRep "황금비"@ko, "黃金比"@ko-Hani ;
+    ontolex:phoneticRep "황금비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87394-1> a ontolex:LexicalSense ;
+    skos:definition "線分を一点で分けるとき、長い部分と短い部分との比が、全体と長い部分との比に等しいような比率。"@ja ;
+    kg:japaneseEquivalent "黄金比"@ja ;
+    kg:englishEquivalent "golden ratio"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87393> a ontolex:MultiwordExpression ;
+    rdfs:label "황금 분할"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87393> ;
+    kg:japaneseForm "黄金分割"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5272#kanji> ;
+    kg:japaneseReading "おうごんぶんかつ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87393> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E9%87%91%E5%88%86%E5%89%B2> ;
+    kg:jmdictEntry "1719390" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568792> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87393-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87393> a ontolex:Form ;
+    ontolex:writtenRep "황금 분할"@ko, "黃金分割"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87393-1> a ontolex:LexicalSense ;
+    skos:definition "1つの線分を2つに分けるとき、全体とその大きな部分の比が、大きい部分と小さい部分の比に等しいようにすること。"@ja ;
+    kg:japaneseEquivalent "黄金分割"@ja ;
+    kg:englishEquivalent "golden section"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w87397> a ontolex:Word ;
+    rdfs:label "황금시대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f87397> ;
+    kg:japaneseForm "黄金時代"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji> ;
+    kg:japaneseReading "おうごんじだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87397> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E9%87%91%E6%99%82%E4%BB%A3> ;
+    kg:jmdictEntry "1181880" ;
+    ontolex:denotes wd:Q238526 ;
+    kg:japaneseLexeme wd:L1258445 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87397-1>, <https://realcdh.github.io/kanjigo-lod/k/9EC4#s87397-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f87397> a ontolex:Form ;
+    ontolex:writtenRep "황금시대"@ko, "黃金時代"@ko-Hani ;
+    ontolex:phoneticRep "황금시대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87397-1> a ontolex:LexicalSense ;
+    skos:definition "社会が最も発達して幸福と平和が満ちている時代。"@ja ;
+    kg:japaneseEquivalent "黄金時代"@ja ;
+    kg:englishEquivalent "golden age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s87397-2> a ontolex:LexicalSense ;
+    skos:definition "一生の中で、最も良い時期。"@ja ;
+    kg:japaneseEquivalent "黄金時代"@ja ;
+    kg:englishEquivalent "golden age; prime"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w91746> a ontolex:Word ;
+    rdfs:label "황금만능주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f91746> ;
+    kg:japaneseForm "黄金万能主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E07#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "おうごんばんのうしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91746> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s91746-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f91746> a ontolex:Form ;
+    ontolex:writtenRep "황금만능주의"@ko, "黃金萬能主義"@ko-Hani ;
+    ontolex:phoneticRep "황금만능주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s91746-1> a ontolex:LexicalSense ;
+    skos:definition "金が最も重要で、金さえあれば何もかも思うままになると信じる考え方や態度。"@ja ;
+    kg:japaneseEquivalent "黄金万能主義"@ja ;
+    kg:englishEquivalent "mammonism; materialism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w69796> a ontolex:Word ;
+    rdfs:label "황해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f69796> ;
+    kg:japaneseForm "黄海"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji> ;
+    kg:japaneseReading "こうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69796> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%84%E6%B5%B7> ;
+    kg:jmdictEntry "1181830" ;
+    ontolex:denotes wd:Q37960 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s69796-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f69796> a ontolex:Form ;
+    ontolex:writtenRep "황해"@ko, "黃海"@ko-Hani ;
+    ontolex:phoneticRep "황해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s69796-1> a ontolex:LexicalSense ;
+    skos:definition "韓国の西側にある海。韓半島と中国に囲まれており、中国内陸から流れてくる黄土のために海水が黄濁している。満ち潮と引き潮の水位の差が激しく、干潟が発達している。"@ja ;
+    kg:japaneseEquivalent "黄海"@ja ;
+    kg:englishEquivalent "Hwanghae"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#w92061> a ontolex:Word ;
+    rdfs:label "황해도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EC4#f92061> ;
+    kg:japaneseForm "黄海道"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji> ;
+    kg:japaneseReading "ふぁんへど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92061> ;
+    ontolex:denotes wd:Q698214 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EC4#s92061-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#f92061> a ontolex:Form ;
+    ontolex:writtenRep "황해도"@ko, "黃海道"@ko-Hani ;
+    ontolex:phoneticRep "황해도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EC4#s92061-1> a ontolex:LexicalSense ;
+    skos:definition "韓半島の中西部にある道。米やリンゴ、イシモチが多くとれ、温泉が有名な地域。現在、北韓によって黄海南道(ファンへナムド)と黄海北道(ファンへブクド)に分かれている。"@ja ;
+    kg:japaneseEquivalent "黄海道"@ja ;
+    kg:englishEquivalent "Hwanghae-do Province"@en .

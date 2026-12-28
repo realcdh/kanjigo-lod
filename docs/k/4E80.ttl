@@ -1,0 +1,79 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E80.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E80#kanji> a kg:Kanji ;
+    rdfs:label "亀"@ja ;
+    kg:koreanForm "龜"@ko-Hani ;
+    skos:exactMatch wd:Q55851743 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4E80#r1>, <https://realcdh.github.io/kanjigo-lod/k/4E80#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "귀"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#r2> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "균"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#w35311> a ontolex:Word ;
+    rdfs:label "균열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E80#f35311> ;
+    kg:japaneseForm "亀裂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C2#kanji> ;
+    kg:japaneseReading "きれつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35311> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%80%E8%A3%82> ;
+    kg:jmdictEntry "1224320" ;
+    kg:japaneseLexeme wd:L1372225 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E80#s35311-1>, <https://realcdh.github.io/kanjigo-lod/k/4E80#s35311-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#f35311> a ontolex:Form ;
+    ontolex:writtenRep "균열"@ko, "龜裂"@ko-Hani ;
+    ontolex:phoneticRep "규녈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#s35311-1> a ontolex:LexicalSense ;
+    skos:definition "ひびが入って隙間が生じること。またその隙間。"@ja ;
+    kg:japaneseEquivalent "亀裂"@ja ;
+    kg:englishEquivalent "crack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#s35311-2> a ontolex:LexicalSense ;
+    skos:definition "仲が疎遠になったり、意見が分かれることを比喩的に言う語。"@ja ;
+    kg:japaneseEquivalent "亀裂"@ja ;
+    kg:englishEquivalent "fall out"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#w38144> a ontolex:Word ;
+    rdfs:label "귀감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E80#f38144> ;
+    kg:japaneseForm "亀鑑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9451#kanji> ;
+    kg:japaneseReading "きかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38144> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%80%E9%91%91> ;
+    kg:jmdictEntry "1224290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E80#s38144-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#f38144> a ontolex:Form ;
+    ontolex:writtenRep "귀감"@ko, "龜鑑"@ko-Hani ;
+    ontolex:phoneticRep "귀감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E80#s38144-1> a ontolex:LexicalSense ;
+    skos:definition "見習うに値する模範。お手本。"@ja ;
+    kg:japaneseEquivalent "亀鑑"@ja ;
+    kg:englishEquivalent "role model"@en .

@@ -1,0 +1,63 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/660C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/660C#kanji> a kg:Kanji ;
+    rdfs:label "昌"@ja ;
+    skos:exactMatch wd:Q3594980 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/660C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/660C#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "창"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/660C#w68319> a ontolex:Word ;
+    rdfs:label "창덕궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660C#f68319> ;
+    kg:japaneseForm "昌徳宮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> ;
+    kg:japaneseReading "ちゃんどっくん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68319> ;
+    ontolex:denotes wd:Q477157 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660C#s68319-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660C#f68319> a ontolex:Form ;
+    ontolex:writtenRep "창덕궁"@ko, "昌德宮"@ko-Hani ;
+    ontolex:phoneticRep "창덕꿍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660C#s68319-1> a ontolex:LexicalSense ;
+    skos:definition "ソウルにある朝鮮(チョソン)時代の王宮の一。朝鮮(チョソン)時代、国王が国政をとり、居住していたところである。"@ja ;
+    kg:japaneseEquivalent "昌徳宮"@ja ;
+    kg:englishEquivalent "Changdeokgung Palace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660C#w68320> a ontolex:Word ;
+    rdfs:label "창경궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660C#f68320> ;
+    kg:japaneseForm "昌慶宮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6176#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> ;
+    kg:japaneseReading "ちゃんぎょんぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68320> ;
+    ontolex:denotes wd:Q482852 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660C#s68320-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660C#f68320> a ontolex:Form ;
+    ontolex:writtenRep "창경궁"@ko, "昌慶宮"@ko-Hani ;
+    ontolex:phoneticRep "창경궁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660C#s68320-1> a ontolex:LexicalSense ;
+    skos:definition "ソウルにある朝鮮(チョソン)時代の王宮の一つ。日本植民地時代には昌慶苑に改名され動物園と植物園などが造られたが、1983年にその名が昌慶宮に戻った。"@ja ;
+    kg:japaneseEquivalent "昌慶宮"@ja ;
+    kg:englishEquivalent "Changgyeonggung Palace"@en .

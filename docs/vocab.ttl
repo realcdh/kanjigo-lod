@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://realcdh.github.io/kanjigo-lod/vocab> a owl:Ontology ;
+    dct:title "日韓漢字語LODの語彙"@ja ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> .
+
+kg:Kanji a owl:Class ; rdfs:subClassOf skos:Concept ; rdfs:label "漢字"@ja, "Kanji"@en ;
+    rdfs:comment "日本の字体で代表させた漢字1字。"@ja .
+kg:SoundPair a owl:Class ; rdfs:label "音の対"@ja, "Sound pair"@en ;
+    rdfs:comment "ある漢字の、日本の音読みと韓国の漢字音の組。"@ja .
+kg:MatchType a owl:Class ; rdfs:subClassOf skos:Concept ; rdfs:label "分類"@ja, "Match type"@en .
+kg:TailType a owl:Class ; rdfs:subClassOf skos:Concept ; rdfs:label "音読みの終わり方"@ja, "On-yomi ending"@en .
+
+kg:SameWord a kg:MatchType ; skos:prefLabel "同じ語"@ja, "Same word"@en ;
+    skos:definition "韓国語基礎辞典の日本語訳に、同じ漢字の語が入っている。送り仮名(品切/品切れ)、書きかえ(寄附/寄付)、字体だけがちがう語と、同じ読みで表記だけがちがう語を含む。"@ja .
+kg:ShiftedMeaning a kg:MatchType ; skos:prefLabel "訳語がちがう語"@ja, "Same kanji, different translation"@en ;
+    skos:definition "同じ漢字の語がJMdictにあるが、韓国語基礎辞典の日本語訳には別の語だけが挙がっている。"@ja .
+kg:NotInJMdict a kg:MatchType ; skos:prefLabel "JMdictにない漢字語"@ja, "Not found in JMdict"@en ;
+    skos:definition "同じ漢字の語が、韓国語基礎辞典の日本語訳にもJMdictの見出しにもない。送り仮名や書きかえのちがいも見たうえで決める。辞書に見出しがないという意味で、日本語で使われないとはかぎらない。漢字の順だけがちがう日本語があるときは、kg:reorderedFormに入れる。"@ja .
+kg:NoEquivalent a kg:MatchType ; skos:prefLabel "訳語なし"@ja, "No equivalent given"@en ;
+    skos:definition "韓国語基礎辞典に対訳語がなく、分類できない。"@ja .
+
+kg:TailK a kg:TailType ; skos:prefLabel "ク・キで終わる"@ja .
+kg:TailT a kg:TailType ; skos:prefLabel "ツ・チで終わる"@ja .
+kg:TailN a kg:TailType ; skos:prefLabel "ンで終わる"@ja .
+kg:TailLong a kg:TailType ; skos:prefLabel "ウ・イで終わる"@ja .
+kg:TailOpen a kg:TailType ; skos:prefLabel "そのほか"@ja .
+
+kg:japaneseForm a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:label "日本の字体での表記"@ja .
+kg:reorderedForm a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:label "漢字の順がちがう日本語"@ja ;
+    rdfs:comment "日本語訳のうち、同じ漢字を別の順に並べた語。約婚(약혼)なら婚約。"@ja .
+kg:jmdictEntry a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:label "JMdictの項目番号"@ja ;
+    rdfs:comment "ent_seqの値。表記が同じ項目がいくつかあるときは、読みも同じものに限る。"@ja .
+kg:japaneseReading a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:label "日本語の読み"@ja ;
+    rdfs:comment "ひらがな。読みがいくつかある語は、日本語訳にある読みのうちJMdictで先に挙がるものを1つ入れる。"@ja .
+kg:matchType a owl:ObjectProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:range kg:MatchType ; rdfs:label "分類"@ja .
+kg:character a owl:ObjectProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:range kg:Kanji ; rdfs:label "使われている漢字"@ja .
+kg:level a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:label "韓国語の学習レベル"@ja ;
+    rdfs:comment "韓国語基礎辞典の区分。初級・中級・上級。"@ja .
+kg:readableFromGrade a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:range xsd:integer ; rdfs:label "読める学年"@ja ;
+    rdfs:comment "すべての漢字が学年別漢字配当表に入る語について、最も上の学年。"@ja .
+kg:japaneseLexeme a owl:ObjectProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:label "同じ表記の日本語の語彙素(Wikidata)"@ja .
+kg:koreanLexeme a owl:ObjectProperty ; rdfs:domain ontolex:LexicalEntry ; rdfs:label "同じ表記の韓国語の語彙素(Wikidata)"@ja .
+kg:japaneseEquivalent a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalSense ; rdfs:label "日本語の訳"@ja .
+kg:englishEquivalent a owl:DatatypeProperty ; rdfs:domain ontolex:LexicalSense ; rdfs:label "英語の訳"@ja .
+kg:koreanForm a owl:DatatypeProperty ; rdfs:domain kg:Kanji ; rdfs:label "韓国の字体"@ja .
+kg:grade a owl:DatatypeProperty ; rdfs:domain kg:Kanji ; rdfs:range xsd:integer ; rdfs:label "配当学年"@ja .
+kg:curriculumItem a owl:ObjectProperty ; rdfs:domain kg:Kanji ; rdfs:label "学年別漢字配当表の項目(学習指導要領LOD)"@ja .
+kg:soundPair a owl:ObjectProperty ; rdfs:domain kg:Kanji ; rdfs:range kg:SoundPair ; rdfs:label "音の対"@ja .
+kg:onyomi a owl:DatatypeProperty ; rdfs:domain kg:SoundPair ; rdfs:label "音読み"@ja .
+kg:hangul a owl:DatatypeProperty ; rdfs:domain kg:SoundPair ; rdfs:label "韓国の漢字音"@ja ;
+    rdfs:comment "字がもつ本来の音。語の中で変わった形は kg:initialForm と kg:linkingForm に分ける。寄附/寄付のような書きかえで日本では別の字になった語(弘報/広報)の音は、その字の音に数えない。"@ja .
+kg:initialForm a owl:DatatypeProperty ; rdfs:domain kg:SoundPair ; rdfs:label "語頭の形"@ja ;
+    rdfs:comment "頭音法則で、はじめのㄹ・ㄴが変わったつづり。来(래)なら내일の내。比率(비율)の율のように、語の途中で同じ形になるつづりも含む。"@ja .
+kg:linkingForm a owl:DatatypeProperty ; rdfs:domain kg:SoundPair ; rdfs:label "사이시옷のついた形"@ja ;
+    rdfs:comment "語と語のつなぎにㅅが入ったつづり。回(회)なら횟수の횟。"@ja .
+kg:wordCount a owl:DatatypeProperty ; rdfs:domain kg:SoundPair ; rdfs:range xsd:integer ; rdfs:label "この対が現れる語の数"@ja .
+kg:tail a owl:ObjectProperty ; rdfs:domain kg:SoundPair ; rdfs:range kg:TailType ; rdfs:label "音読みの終わり方"@ja .
+kg:final a owl:DatatypeProperty ; rdfs:domain kg:SoundPair ; rdfs:label "韓国の漢字音のパッチム"@ja ;
+    rdfs:comment "ㄱ・ㄹなど。パッチムがなければ「なし」。"@ja .

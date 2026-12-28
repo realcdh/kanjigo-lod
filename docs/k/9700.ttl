@@ -1,0 +1,125 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9700.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9700#kanji> a kg:Kanji ;
+    rdfs:label "需"@ja ;
+    skos:exactMatch wd:Q55814937 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9700#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9700#r1> a kg:SoundPair ;
+    kg:onyomi "ジュ"@ja-Kana ;
+    kg:hangul "수"@ko ;
+    kg:wordCount 13 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9700#w15638> a ontolex:Word ;
+    rdfs:label "수요"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9700#f15638> ;
+    kg:japaneseForm "需要"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9700#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji> ;
+    kg:japaneseReading "じゅよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15638> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%80%E8%A6%81> ;
+    kg:jmdictEntry "1330450" ;
+    ontolex:denotes wd:Q4402708 ;
+    kg:japaneseLexeme wd:L1559568 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9700#s15638-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9700#f15638> a ontolex:Form ;
+    ontolex:writtenRep "수요"@ko, "需要"@ko-Hani ;
+    ontolex:phoneticRep "수요"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9700#s15638-1> a ontolex:LexicalSense ;
+    skos:definition "ある消費の対象となる商品に対する要求。"@ja ;
+    kg:japaneseEquivalent "需要"@ja ;
+    kg:englishEquivalent "demand"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9700#w93375> a ontolex:Word ;
+    rdfs:label "수용자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9700#f93375> ;
+    kg:japaneseForm "需用者"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9700#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93375> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9700#s93375-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9700#f93375> a ontolex:Form ;
+    ontolex:writtenRep "수용자"@ko, "需用者"@ko-Hani ;
+    ontolex:phoneticRep "수용자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9700#s93375-1> a ontolex:LexicalSense ;
+    skos:definition "人、物、情報などを選んで使用する人。"@ja ;
+    kg:japaneseEquivalent "受け手"@ja ;
+    kg:englishEquivalent "consumer; user"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9700#w64621> a ontolex:Word ;
+    rdfs:label "수요층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9700#f64621> ;
+    kg:japaneseForm "需要層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9700#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "じゅようそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64621> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9700#s64621-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9700#f64621> a ontolex:Form ;
+    ontolex:writtenRep "수요층"@ko, "需要層"@ko-Hani ;
+    ontolex:phoneticRep "수요층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9700#s64621-1> a ontolex:LexicalSense ;
+    skos:definition "ある商品やサービスを買おうとする人たち。"@ja ;
+    kg:japaneseEquivalent "需要層"@ja ;
+    kg:englishEquivalent "consumers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9700#w64620> a ontolex:Word ;
+    rdfs:label "수요자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9700#f64620> ;
+    kg:japaneseForm "需要者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9700#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "じゅようしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64620> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9C%80%E8%A6%81%E8%80%85> ;
+    kg:jmdictEntry "2537080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9700#s64620-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9700#f64620> a ontolex:Form ;
+    ontolex:writtenRep "수요자"@ko, "需要者"@ko-Hani ;
+    ontolex:phoneticRep "수요자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9700#s64620-1> a ontolex:LexicalSense ;
+    skos:definition "ある商品やサービスを買おうとする人。"@ja ;
+    kg:japaneseEquivalent "需要者"@ja ;
+    kg:englishEquivalent "consumer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9700#w64619> a ontolex:Word ;
+    rdfs:label "수요량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9700#f64619> ;
+    kg:japaneseForm "需要量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9700#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "じゅようりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64619> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9700#s64619-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9700#f64619> a ontolex:Form ;
+    ontolex:writtenRep "수요량"@ko, "需要量"@ko-Hani ;
+    ontolex:phoneticRep "수요량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9700#s64619-1> a ontolex:LexicalSense ;
+    skos:definition "需要の大きさを表す量。"@ja ;
+    kg:japaneseEquivalent "需要量"@ja ;
+    kg:englishEquivalent "quantity demanded"@en .

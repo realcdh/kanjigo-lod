@@ -1,0 +1,64 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EC0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#kanji> a kg:Kanji ;
+    rdfs:label "什"@ja ;
+    skos:exactMatch wd:Q109737094 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4EC0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#r1> a kg:SoundPair ;
+    kg:onyomi "ジュウ"@ja-Kana ;
+    kg:hangul "집"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#w78384> a ontolex:Word ;
+    rdfs:label "집기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EC0#f78384> ;
+    kg:japaneseForm "什器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "じゅうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78384> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%80%E5%99%A8> ;
+    kg:jmdictEntry "1333880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EC0#s78384-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#f78384> a ontolex:Form ;
+    ontolex:writtenRep "집기"@ko, "什器"@ko-Hani ;
+    ontolex:phoneticRep "집끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#s78384-1> a ontolex:LexicalSense ;
+    skos:definition "家の中や事務所などで使用する数々の器具。"@ja ;
+    kg:japaneseEquivalent "什器"@ja, "什物"@ja, "什具"@ja ;
+    kg:englishEquivalent "furniture; equipment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#w65916> a ontolex:Word ;
+    rdfs:label "십장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EC0#f65916> ;
+    kg:japaneseForm "什長"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65916> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EC0#s65916-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#f65916> a ontolex:Form ;
+    ontolex:writtenRep "십장"@ko, "什長"@ko-Hani ;
+    ontolex:phoneticRep "십짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EC0#s65916-1> a ontolex:LexicalSense ;
+    skos:definition "工事現場で働く人を監督、指示する人。"@ja ;
+    kg:japaneseEquivalent "棒頭"@ja ;
+    kg:englishEquivalent "foreman; chief workman"@en .

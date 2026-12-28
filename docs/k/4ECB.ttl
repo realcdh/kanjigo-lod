@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4ECB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#kanji> a kg:Kanji ;
+    rdfs:label "介"@ja ;
+    skos:exactMatch wd:Q55406028 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4ECB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "개"@ko ;
+    kg:wordCount 22 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#w18523> a ontolex:Word ;
+    rdfs:label "개입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECB#f18523> ;
+    kg:japaneseForm "介入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "かいにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18523> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8B%E5%85%A5> ;
+    kg:jmdictEntry "1198110" ;
+    ontolex:denotes wd:Q1168287 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECB#s18523-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#f18523> a ontolex:Form ;
+    ontolex:writtenRep "개입"@ko, "介入"@ko-Hani ;
+    ontolex:phoneticRep "개ː입"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#s18523-1> a ontolex:LexicalSense ;
+    skos:definition "直接的な関係のないことに入り込むこと。"@ja ;
+    kg:japaneseEquivalent "介入"@ja ;
+    kg:englishEquivalent "interference; meddling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#w18549> a ontolex:Word ;
+    rdfs:label "개재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECB#f18549> ;
+    kg:japaneseForm "介在"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5728#kanji> ;
+    kg:japaneseReading "かいざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18549> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8B%E5%9C%A8> ;
+    kg:jmdictEntry "1198080" ;
+    kg:japaneseLexeme wd:L1082834 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECB#s18549-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#f18549> a ontolex:Form ;
+    ontolex:writtenRep "개재"@ko, "介在"@ko-Hani ;
+    ontolex:phoneticRep "개ː재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECB#s18549-1> a ontolex:LexicalSense ;
+    skos:definition "ものの間にはさまって存在すること。"@ja ;
+    kg:japaneseEquivalent "介在"@ja ;
+    kg:englishEquivalent "intervention; interposition"@en .

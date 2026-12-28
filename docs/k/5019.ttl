@@ -1,0 +1,103 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5019.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5019#kanji> a kg:Kanji ;
+    rdfs:label "候"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879537 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140670000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5019#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5019#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "후"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5019#w88102> a ontolex:Word ;
+    rdfs:label "후보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5019#f88102> ;
+    kg:japaneseForm "候補"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5019#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88DC#kanji> ;
+    kg:japaneseReading "こうほ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88102> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%99%E8%A3%9C> ;
+    kg:jmdictEntry "1272730" ;
+    kg:japaneseLexeme wd:L1529851 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5019#s88102-1>, <https://realcdh.github.io/kanjigo-lod/k/5019#s88102-2>, <https://realcdh.github.io/kanjigo-lod/k/5019#s88102-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5019#f88102> a ontolex:Form ;
+    ontolex:writtenRep "후보"@ko, "候補"@ko-Hani ;
+    ontolex:phoneticRep "후보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5019#s88102-1> a ontolex:LexicalSense ;
+    skos:definition "選挙で、ある職位や身分を得るために一定の資格を持って出馬すること。また、その人。"@ja ;
+    kg:japaneseEquivalent "候補"@ja ;
+    kg:englishEquivalent "candidate; candidacy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5019#s88102-2> a ontolex:LexicalSense ;
+    skos:definition "授賞式や運動競技などで、ある地位に昇る資格や可能性があること。"@ja ;
+    kg:japaneseEquivalent "候補"@ja ;
+    kg:englishEquivalent "nomination; candidacy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5019#s88102-3> a ontolex:LexicalSense ;
+    skos:definition "枠が空いているとき、その枠を補うことのできる資格を持つこと。また、その人。"@ja ;
+    kg:japaneseEquivalent "候補"@ja ;
+    kg:englishEquivalent "substitute; reserve"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5019#w88082> a ontolex:Word ;
+    rdfs:label "후보지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5019#f88082> ;
+    kg:japaneseForm "候補地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5019#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "こうほち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88082> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%99%E8%A3%9C%E5%9C%B0> ;
+    kg:jmdictEntry "1272760" ;
+    kg:japaneseLexeme wd:L1529854 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5019#s88082-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5019#f88082> a ontolex:Form ;
+    ontolex:writtenRep "후보지"@ko, "候補地"@ko-Hani ;
+    ontolex:phoneticRep "후보지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5019#s88082-1> a ontolex:LexicalSense ;
+    skos:definition "今後、ある目的に使われる可能性のある場所。"@ja ;
+    kg:japaneseEquivalent "候補地"@ja ;
+    kg:englishEquivalent "candidate; proposed site"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5019#w88081> a ontolex:Word ;
+    rdfs:label "후보자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5019#f88081> ;
+    kg:japaneseForm "候補者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5019#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "こうほしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88081> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%99%E8%A3%9C%E8%80%85> ;
+    kg:jmdictEntry "1272740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5019#s88081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5019#f88081> a ontolex:Form ;
+    ontolex:writtenRep "후보자"@ko, "候補者"@ko-Hani ;
+    ontolex:phoneticRep "후보자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5019#s88081-1> a ontolex:LexicalSense ;
+    skos:definition "選挙で、ある職位や身分を得るために一定の資格を持って出馬する人。"@ja ;
+    kg:japaneseEquivalent "候補者"@ja ;
+    kg:englishEquivalent "candidate"@en .

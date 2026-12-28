@@ -1,0 +1,580 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7FA9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> a kg:Kanji ;
+    rdfs:label "義"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901260 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150350000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7FA9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#r1> a kg:SoundPair ;
+    kg:onyomi "ギ"@ja-Kana ;
+    kg:hangul "의"@ko ;
+    kg:wordCount 147 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w24066> a ontolex:Word ;
+    rdfs:label "의무"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f24066> ;
+    kg:japaneseForm "義務"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji> ;
+    kg:japaneseReading "ぎむ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24066> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%8B%99> ;
+    kg:jmdictEntry "1225900" ;
+    ontolex:denotes wd:Q878070 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562450> ;
+    kg:japaneseLexeme wd:L1315901 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s24066-1>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s24066-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f24066> a ontolex:Form ;
+    ontolex:writtenRep "의무"@ko, "義務"@ko-Hani ;
+    ontolex:phoneticRep "의ː무"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s24066-1> a ontolex:LexicalSense ;
+    skos:definition "当然しなければならないこと。"@ja ;
+    kg:japaneseEquivalent "義務"@ja ;
+    kg:englishEquivalent "duty; responsibility; obligation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s24066-2> a ontolex:LexicalSense ;
+    skos:definition "法律で定められた強制性のある、必ずしなければならないこと。"@ja ;
+    kg:japaneseEquivalent "義務"@ja ;
+    kg:englishEquivalent "duty; obligation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71678> a ontolex:Word ;
+    rdfs:label "의무적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71678> ;
+    kg:japaneseForm "義務的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ぎむてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71678> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%8B%99%E7%9A%84> ;
+    kg:jmdictEntry "1756050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71678-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71678> a ontolex:Form ;
+    ontolex:writtenRep "의무적"@ko, "義務的"@ko-Hani ;
+    ontolex:phoneticRep "의ː무적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71678-1> a ontolex:LexicalSense ;
+    skos:definition "当然しなければならないこと。"@ja ;
+    kg:japaneseEquivalent "義務的"@ja ;
+    kg:englishEquivalent "being mandatory; being obligatory; being compulsory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71677> a ontolex:Word ;
+    rdfs:label "의무적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71677> ;
+    kg:japaneseForm "義務的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ぎむてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71677> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%8B%99%E7%9A%84> ;
+    kg:jmdictEntry "1756050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71677-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71677> a ontolex:Form ;
+    ontolex:writtenRep "의무적"@ko, "義務的"@ko-Hani ;
+    ontolex:phoneticRep "의ː무적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71677-1> a ontolex:LexicalSense ;
+    skos:definition "当然しなければならないさま。"@ja ;
+    kg:japaneseEquivalent "義務的"@ja ;
+    kg:englishEquivalent "mandatory; obligatory; compulsory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71642> a ontolex:Word ;
+    rdfs:label "의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71642> ;
+    kg:japaneseForm "義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "ぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71642> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9> ;
+    kg:jmdictEntry "1956040" ;
+    ontolex:denotes wd:Q8053433 ;
+    kg:koreanLexeme wd:L740754 ;
+    kg:japaneseLexeme wd:L1563308 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-1>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-2>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-3>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-4> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71642> a ontolex:Form ;
+    ontolex:writtenRep "의"@ko, "義"@ko-Hani ;
+    ontolex:phoneticRep "의ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-1> a ontolex:LexicalSense ;
+    skos:definition "人として守るべき正しい道。"@ja ;
+    kg:japaneseEquivalent "義"@ja ;
+    kg:englishEquivalent "justice; righteousness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-2> a ontolex:LexicalSense ;
+    skos:definition "主君と臣下の間で守るべき正しい道。"@ja ;
+    kg:japaneseEquivalent "義"@ja ;
+    kg:englishEquivalent "loyalty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-3> a ontolex:LexicalSense ;
+    skos:definition "血縁のない他人と結んだ血縁のような関係。"@ja ;
+    kg:japaneseEquivalent "義"@ja ;
+    kg:englishEquivalent "relationship; ties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71642-4> a ontolex:LexicalSense ;
+    skos:definition "言葉や文章の意味。"@ja ;
+    kg:japaneseEquivalent "義"@ja ;
+    kg:englishEquivalent "sense; meaning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71857> a ontolex:Word ;
+    rdfs:label "의인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71857> ;
+    kg:japaneseForm "義人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ぎじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E4%BA%BA> ;
+    kg:jmdictEntry "1625250" ;
+    kg:japaneseLexeme wd:L1346092 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71857> a ontolex:Form ;
+    ontolex:writtenRep "의인"@ko, "義人"@ko-Hani ;
+    ontolex:phoneticRep "의ː인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71857-1> a ontolex:LexicalSense ;
+    skos:definition "正義に殉ずる人。"@ja ;
+    kg:japaneseEquivalent "義人"@ja ;
+    kg:englishEquivalent "righteous person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71707> a ontolex:Word ;
+    rdfs:label "의병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71707> ;
+    kg:japaneseForm "義兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "ぎへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71707> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%85%B5> ;
+    kg:jmdictEntry "1755920" ;
+    ontolex:denotes wd:Q122761491 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71707-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71707> a ontolex:Form ;
+    ontolex:writtenRep "의병"@ko, "義兵"@ko-Hani ;
+    ontolex:phoneticRep "의ː병 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71707-1> a ontolex:LexicalSense ;
+    skos:definition "外敵を撃退するために、人民がみずから組織した軍隊。また、その軍隊の兵士。"@ja ;
+    kg:japaneseEquivalent "義兵"@ja ;
+    kg:englishEquivalent "loyal army; loyal soldier"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71875> a ontolex:Word ;
+    rdfs:label "의사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71875> ;
+    kg:japaneseForm "義士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "ぎし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71875> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%A3%AB> ;
+    kg:jmdictEntry "1755880" ;
+    kg:japaneseLexeme wd:L1345101 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71875-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71875> a ontolex:Form ;
+    ontolex:writtenRep "의사"@ko, "義士"@ko-Hani ;
+    ontolex:phoneticRep "의ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71875-1> a ontolex:LexicalSense ;
+    skos:definition "国家と民族のために自分を捨てて行動した人。"@ja ;
+    kg:japaneseEquivalent "義士"@ja, "義人"@ja ;
+    kg:englishEquivalent "martyr; patriotic martyr"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71870> a ontolex:Word ;
+    rdfs:label "의분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71870> ;
+    kg:japaneseForm "義憤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61A4#kanji> ;
+    kg:japaneseReading "ぎふん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71870> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E6%86%A4> ;
+    kg:jmdictEntry "1225870" ;
+    kg:japaneseLexeme wd:L1348952 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71870-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71870> a ontolex:Form ;
+    ontolex:writtenRep "의분"@ko, "義憤"@ko-Hani ;
+    ontolex:phoneticRep "의ː분"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71870-1> a ontolex:LexicalSense ;
+    skos:definition "正しくないことに対して感ずる憤り。"@ja ;
+    kg:japaneseEquivalent "義憤"@ja ;
+    kg:englishEquivalent "righteous indignation; righteous anger"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71630> a ontolex:Word ;
+    rdfs:label "의거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71630> ;
+    kg:japaneseForm "義挙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji> ;
+    kg:japaneseReading "ぎきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E6%8C%99> ;
+    kg:jmdictEntry "1756000" ;
+    kg:japaneseLexeme wd:L1343130 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71630-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71630> a ontolex:Form ;
+    ontolex:writtenRep "의거"@ko, "義擧"@ko-Hani ;
+    ontolex:phoneticRep "의ː거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71630-1> a ontolex:LexicalSense ;
+    skos:definition "正義のために起こす正しいこと。"@ja ;
+    kg:japaneseEquivalent "義挙"@ja ;
+    kg:englishEquivalent "heroic deed; patriotic deed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71419> a ontolex:Word ;
+    rdfs:label "의치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71419> ;
+    kg:japaneseForm "義歯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji> ;
+    kg:japaneseReading "ぎし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71419> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E6%AD%AF> ;
+    kg:jmdictEntry "1225810" ;
+    ontolex:denotes wd:Q143567 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562493> ;
+    kg:japaneseLexeme wd:L1327272 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71419-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71419> a ontolex:Form ;
+    ontolex:writtenRep "의치"@ko, "義齒"@ko-Hani ;
+    ontolex:phoneticRep "의ː치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71419-1> a ontolex:LexicalSense ;
+    skos:definition "歯が抜けたあとを補う人工の歯。"@ja ;
+    kg:japaneseEquivalent "義歯"@ja, "入れ歯"@ja ;
+    kg:englishEquivalent "artificial tooth; denture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71672> a ontolex:Word ;
+    rdfs:label "의리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71672> ;
+    kg:japaneseForm "義理"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji> ;
+    kg:japaneseReading "ぎり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71672> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E7%90%86> ;
+    kg:jmdictEntry "1225920" ;
+    ontolex:denotes wd:Q2661081 ;
+    kg:japaneseLexeme wd:L1371878 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71672-1>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71672-2>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71672-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71672> a ontolex:Form ;
+    ontolex:writtenRep "의리"@ko, "義理"@ko-Hani ;
+    ontolex:phoneticRep "의ː리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71672-1> a ontolex:LexicalSense ;
+    skos:definition "人として守るべき正しい道。"@ja ;
+    kg:japaneseEquivalent "義理"@ja ;
+    kg:englishEquivalent "justice; righteousness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71672-2> a ontolex:LexicalSense ;
+    skos:definition "人との関係で守るべき正しい道理。"@ja ;
+    kg:japaneseEquivalent "義理"@ja ;
+    kg:englishEquivalent "loyalty; fidelity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71672-3> a ontolex:LexicalSense ;
+    skos:definition "血族でない者と結ぶ血族と同じ関係。"@ja ;
+    kg:japaneseEquivalent "義理"@ja ;
+    kg:englishEquivalent "brotherhood; ties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71866> a ontolex:Word ;
+    rdfs:label "의절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71866> ;
+    kg:japaneseForm "義絶"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D76#kanji> ;
+    kg:japaneseReading "ぎぜつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71866> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E7%B5%B6> ;
+    kg:jmdictEntry "1756060" ;
+    kg:japaneseLexeme wd:L1346429 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71866-1>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71866-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71866> a ontolex:Form ;
+    ontolex:writtenRep "의절"@ko, "義絕"@ko-Hani ;
+    ontolex:phoneticRep "의ː절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71866-1> a ontolex:LexicalSense ;
+    skos:definition "関係を絶つこと。"@ja ;
+    kg:japaneseEquivalent "義絶"@ja ;
+    kg:englishEquivalent "cutting off relationship; break of relations"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71866-2> a ontolex:LexicalSense ;
+    skos:definition "友達や親戚との関係を絶つこと。"@ja ;
+    kg:japaneseEquivalent "義絶"@ja ;
+    kg:englishEquivalent "breach of friendship; disowning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71643> a ontolex:Word ;
+    rdfs:label "의경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71643> ;
+    kg:japaneseForm "義警"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B66#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71643> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71643-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71643> a ontolex:Form ;
+    ontolex:writtenRep "의경"@ko, "義警"@ko-Hani ;
+    ontolex:phoneticRep "의ː경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71643-1> a ontolex:LexicalSense ;
+    skos:definition "「義務警察」の略。"@ja ;
+    kg:japaneseEquivalent "義務警察"@ja ;
+    kg:englishEquivalent "auxiliary police"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71865> a ontolex:Word ;
+    rdfs:label "의적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71865> ;
+    kg:japaneseForm "義賊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CCA#kanji> ;
+    kg:japaneseReading "ぎぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71865> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E8%B3%8A> ;
+    kg:jmdictEntry "1756080" ;
+    ontolex:denotes wd:Q19788920 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71865-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71865> a ontolex:Form ;
+    ontolex:writtenRep "의적"@ko, "義賊"@ko-Hani ;
+    ontolex:phoneticRep "의ː적 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71865-1> a ontolex:LexicalSense ;
+    skos:definition "人民の財物を奪う官吏の財物を盗んで、貧しい者に分け与える義侠心のある盗賊。"@ja ;
+    kg:japaneseEquivalent "義賊"@ja ;
+    kg:englishEquivalent "chivalrous robber; Robin Hood figure; righteous outlaw"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71852> a ontolex:Word ;
+    rdfs:label "의족"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71852> ;
+    kg:japaneseForm "義足"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DB3#kanji> ;
+    kg:japaneseReading "ぎそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71852> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E8%B6%B3> ;
+    kg:jmdictEntry "1225840" ;
+    kg:japaneseLexeme wd:L1347269 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71852-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71852> a ontolex:Form ;
+    ontolex:writtenRep "의족"@ko, "義足"@ko-Hani ;
+    ontolex:phoneticRep "의ː족"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71852-1> a ontolex:LexicalSense ;
+    skos:definition "足を失った人が木やゴム、金属などで作ってつける足。"@ja ;
+    kg:japaneseEquivalent "義足"@ja ;
+    kg:englishEquivalent "artificial leg; false leg; prosthetic leg"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71434> a ontolex:Word ;
+    rdfs:label "의협심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71434> ;
+    kg:japaneseForm "義侠心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "ぎきょうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71434> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E4%BE%A0%E5%BF%83> ;
+    kg:jmdictEntry "1225770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71434-1>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71434-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71434> a ontolex:Form ;
+    ontolex:writtenRep "의협심"@ko, "義俠心"@ko-Hani ;
+    ontolex:phoneticRep "의ː협씸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71434-1> a ontolex:LexicalSense ;
+    skos:definition "他人を助けたり悔しさを解消してやったりするために、自分を犠牲にしようとする心。"@ja ;
+    kg:japaneseEquivalent "義侠心"@ja ;
+    kg:englishEquivalent "chivalrous spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71434-2> a ontolex:LexicalSense ;
+    skos:definition "体面や信頼、義理を重んずる心。"@ja ;
+    kg:japaneseEquivalent "義侠心"@ja ;
+    kg:englishEquivalent "chivalrous spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71556> a ontolex:Word ;
+    rdfs:label "의형제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71556> ;
+    kg:japaneseForm "義兄弟"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji> ;
+    kg:japaneseReading "ぎきょうだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71556> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%85%84%E5%BC%9F> ;
+    kg:jmdictEntry "1755910" ;
+    ontolex:denotes wd:Q886783 ;
+    kg:japaneseLexeme wd:L1549315 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71556-1>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71556-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71556> a ontolex:Form ;
+    ontolex:writtenRep "의형제"@ko, "義兄弟"@ko-Hani ;
+    ontolex:phoneticRep "의ː형제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71556-1> a ontolex:LexicalSense ;
+    skos:definition "他人どうしではあるが、仮に兄弟の縁を結んだ者。"@ja ;
+    kg:japaneseEquivalent "義兄弟"@ja, "兄弟分"@ja ;
+    kg:englishEquivalent "blood brothers; sworn brothers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71556-2> a ontolex:LexicalSense ;
+    skos:definition "父か母が違う兄弟。"@ja ;
+    kg:japaneseEquivalent "義兄弟"@ja ;
+    kg:englishEquivalent "half-brothers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71853> a ontolex:Word ;
+    rdfs:label "의용군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71853> ;
+    kg:japaneseForm "義勇軍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52C7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    kg:japaneseReading "ぎゆうぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%8B%87%E8%BB%8D> ;
+    kg:jmdictEntry "1755970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71853-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71853> a ontolex:Form ;
+    ontolex:writtenRep "의용군"@ko, "義勇軍"@ko-Hani ;
+    ontolex:phoneticRep "의ː용군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71853-1> a ontolex:LexicalSense ;
+    skos:definition "国家や社会が急に危険な状況に置かれた時、国家や社会を救うために民間人で組織された軍隊。また、その軍隊の軍人。"@ja ;
+    kg:japaneseEquivalent "義勇軍"@ja, "義勇兵"@ja ;
+    kg:englishEquivalent "volunteer army; volunteer soldier"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71679> a ontolex:Word ;
+    rdfs:label "의무화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71679> ;
+    kg:japaneseForm "義務化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "ぎむか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71679> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%8B%99%E5%8C%96> ;
+    kg:jmdictEntry "2839047" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71679-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71679> a ontolex:Form ;
+    ontolex:writtenRep "의무화"@ko, "義務化"@ko-Hani ;
+    ontolex:phoneticRep "의ː무화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71679-1> a ontolex:LexicalSense ;
+    skos:definition "必ずしなければならないことにすること。"@ja ;
+    kg:japaneseEquivalent "義務化"@ja ;
+    kg:englishEquivalent "making something mandatory; making something obligatory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71674> a ontolex:Word ;
+    rdfs:label "의무감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71674> ;
+    kg:japaneseForm "義務感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "ぎむかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71674> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%8B%99%E6%84%9F> ;
+    kg:jmdictEntry "1932920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71674> a ontolex:Form ;
+    ontolex:writtenRep "의무감"@ko, "義務感"@ko-Hani ;
+    ontolex:phoneticRep "의ː무감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71674-1> a ontolex:LexicalSense ;
+    skos:definition "与えられたことを必ずしなければならないと思う気持ち。"@ja ;
+    kg:japaneseEquivalent "義務感"@ja ;
+    kg:englishEquivalent "sense of duty; sense of obligation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71914> a ontolex:Word ;
+    rdfs:label "의연금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71914> ;
+    kg:japaneseForm "義捐金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6350#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ぎえんきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71914> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E6%8D%90%E9%87%91> ;
+    kg:jmdictEntry "1225730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71914-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71914> a ontolex:Form ;
+    ontolex:writtenRep "의연금"@ko, "義捐金"@ko-Hani ;
+    ontolex:phoneticRep "의ː연금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71914-1> a ontolex:LexicalSense ;
+    skos:definition "社会の役に立ったり苦しい立場に置かれた人を助けたりするために出す金銭。"@ja ;
+    kg:japaneseEquivalent "義捐金"@ja, "義援金"@ja, "義金"@ja ;
+    kg:englishEquivalent "contribution; donation; alms"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71673> a ontolex:MultiwordExpression ;
+    rdfs:label "의무 교육"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71673> ;
+    kg:japaneseForm "義務教育"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji> ;
+    kg:japaneseReading "ぎむきょういく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71673> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%BE%A9%E5%8B%99%E6%95%99%E8%82%B2> ;
+    kg:jmdictEntry "1225910" ;
+    ontolex:denotes wd:Q511009 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562451> ;
+    kg:japaneseLexeme wd:L1353378 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71673-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71673> a ontolex:Form ;
+    ontolex:writtenRep "의무 교육"@ko, "義務敎育"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71673-1> a ontolex:LexicalSense ;
+    skos:definition "国家が定めた法律に基づいて、一定の年齢に達すると義務的に受けなければならない普通教育。"@ja ;
+    kg:japaneseEquivalent "義務教育"@ja ;
+    kg:englishEquivalent "compulsory education"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#w71675> a ontolex:MultiwordExpression ;
+    rdfs:label "의무 경찰"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7FA9#f71675> ;
+    kg:japaneseForm "義務警察"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDF#kanji> ;
+    kg:japaneseReading "ぎむけいさつ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71675> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7FA9#s71675-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#f71675> a ontolex:Form ;
+    ontolex:writtenRep "의무 경찰"@ko, "義務警察"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7FA9#s71675-1> a ontolex:LexicalSense ;
+    skos:definition "兵役の義務を果たすために、軍隊に入る代わりに警察の業務を手伝うこと。また、そのことをする人。"@ja ;
+    kg:japaneseEquivalent "義務警察"@ja ;
+    kg:englishEquivalent "auxiliary police"@en .

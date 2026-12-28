@@ -1,0 +1,938 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D50.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D50#kanji> a kg:Kanji ;
+    rdfs:label "結"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879483 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140590000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7D50#r1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#r1> a kg:SoundPair ;
+    kg:onyomi "ケツ"@ja-Kana ;
+    kg:hangul "결"@ko ;
+    kg:wordCount 60 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#r2> a kg:SoundPair ;
+    kg:onyomi "ケチ"@ja-Kana ;
+    kg:hangul "결"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w31665> a ontolex:Word ;
+    rdfs:label "결혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f31665> ;
+    kg:japaneseForm "結婚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji> ;
+    kg:japaneseReading "けっこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31665> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%A9%9A> ;
+    kg:jmdictEntry "1254790" ;
+    kg:koreanLexeme wd:L729573 ;
+    kg:japaneseLexeme wd:L1122320 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s31665-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f31665> a ontolex:Form ;
+    ontolex:writtenRep "결혼"@ko, "結婚"@ko-Hani ;
+    ontolex:phoneticRep "결혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s31665-1> a ontolex:LexicalSense ;
+    skos:definition "男と女が法的に夫婦になること。"@ja ;
+    kg:japaneseEquivalent "結婚"@ja ;
+    kg:englishEquivalent "marriage; wedding; union; matrimony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w60093> a ontolex:Word ;
+    rdfs:label "결과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f60093> ;
+    kg:japaneseForm "結果"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji> ;
+    kg:japaneseReading "けっか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60093> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%9E%9C> ;
+    kg:jmdictEntry "1254690" ;
+    ontolex:denotes wd:Q2995644 ;
+    kg:japaneseLexeme wd:L1408765 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s60093-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f60093> a ontolex:Form ;
+    ontolex:writtenRep "결과"@ko, "結果"@ko-Hani ;
+    ontolex:phoneticRep "결과"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s60093-1> a ontolex:LexicalSense ;
+    skos:definition "あることや過程が終わった後の状態や現象。"@ja ;
+    kg:japaneseEquivalent "結果"@ja ;
+    kg:englishEquivalent "result; outcome"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w31666> a ontolex:Word ;
+    rdfs:label "결혼식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f31666> ;
+    kg:japaneseForm "結婚式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "けっこんしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31666> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%A9%9A%E5%BC%8F> ;
+    kg:jmdictEntry "1254810" ;
+    ontolex:denotes wd:Q49836 ;
+    kg:japaneseLexeme wd:L1831810 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s31666-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f31666> a ontolex:Form ;
+    ontolex:writtenRep "결혼식"@ko, "結婚式"@ko-Hani ;
+    ontolex:phoneticRep "결혼식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s31666-1> a ontolex:LexicalSense ;
+    skos:definition "成人男女が法的に夫婦になったことを知らせる儀式。"@ja ;
+    kg:japaneseEquivalent "結婚式"@ja ;
+    kg:englishEquivalent "wedding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30406> a ontolex:Word ;
+    rdfs:label "결혼사진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30406> ;
+    kg:japaneseForm "結婚写真"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/771F#kanji> ;
+    kg:japaneseReading "けっこんしゃしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30406> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30406-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30406> a ontolex:Form ;
+    ontolex:writtenRep "결혼사진"@ko, "結婚寫眞"@ko-Hani ;
+    ontolex:phoneticRep "결혼사진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30406-1> a ontolex:LexicalSense ;
+    skos:definition "結婚したことを記念して撮る写真。"@ja ;
+    kg:japaneseEquivalent "結婚写真"@ja ;
+    kg:englishEquivalent "wedding picture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30404> a ontolex:Word ;
+    rdfs:label "결혼반지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30404> ;
+    kg:japaneseForm "結婚半指"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/534A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6307#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30404> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30404-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30404> a ontolex:Form ;
+    ontolex:writtenRep "결혼반지"@ko, "結婚半指"@ko-Hani ;
+    ontolex:phoneticRep "결혼반지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30404-1> a ontolex:LexicalSense ;
+    skos:definition "結婚したという意味で新郎新婦が交わす指輪。"@ja ;
+    kg:japaneseEquivalent "結婚指輪"@ja ;
+    kg:englishEquivalent "wedding ring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30382> a ontolex:Word ;
+    rdfs:label "결합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30382> ;
+    kg:japaneseForm "結合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "けつごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30382> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%90%88> ;
+    kg:jmdictEntry "1254770" ;
+    kg:japaneseLexeme wd:L1408856 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30382-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30382> a ontolex:Form ;
+    ontolex:writtenRep "결합"@ko, "結合"@ko-Hani ;
+    ontolex:phoneticRep "결합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30382-1> a ontolex:LexicalSense ;
+    skos:definition "二つ以上のものや二人以上の人が結び合わさって一つになること。"@ja ;
+    kg:japaneseEquivalent "結合"@ja ;
+    kg:englishEquivalent "combination; union; fusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w17264> a ontolex:Word ;
+    rdfs:label "결국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f17264> ;
+    kg:japaneseForm "結局"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    kg:japaneseReading "けっきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17264> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%B1%80> ;
+    kg:jmdictEntry "1254730" ;
+    kg:japaneseLexeme wd:L1227265 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s17264-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f17264> a ontolex:Form ;
+    ontolex:writtenRep "결국"@ko, "結局"@ko-Hani ;
+    ontolex:phoneticRep "결국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s17264-1> a ontolex:LexicalSense ;
+    skos:definition "ことや状況が最後に落ち着く段階。"@ja ;
+    kg:japaneseEquivalent "結局"@ja, "とうとう"@ja, "ついに"@ja ;
+    kg:englishEquivalent "conclusion; end; finale"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w17260> a ontolex:Word ;
+    rdfs:label "결국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f17260> ;
+    kg:japaneseForm "結局"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    kg:japaneseReading "けっきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17260> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%B1%80> ;
+    kg:jmdictEntry "1254730" ;
+    kg:japaneseLexeme wd:L1227265 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s17260-1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#s17260-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f17260> a ontolex:Form ;
+    ontolex:writtenRep "결국"@ko, "結局"@ko-Hani ;
+    ontolex:phoneticRep "결국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s17260-1> a ontolex:LexicalSense ;
+    skos:definition "ことの結果として。"@ja ;
+    kg:japaneseEquivalent "結局"@ja ;
+    kg:englishEquivalent "eventually; finally"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s17260-2> a ontolex:LexicalSense ;
+    skos:definition "全ての状況を考慮すると。"@ja ;
+    kg:japaneseEquivalent "結局"@ja ;
+    kg:englishEquivalent "in the end"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w15966> a ontolex:Word ;
+    rdfs:label "결론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f15966> ;
+    kg:japaneseForm "結論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "けつろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15966> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E8%AB%96> ;
+    kg:jmdictEntry "1255020" ;
+    kg:japaneseLexeme wd:L1831823 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s15966-1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#s15966-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f15966> a ontolex:Form ;
+    ontolex:writtenRep "결론"@ko, "結論"@ko-Hani ;
+    ontolex:phoneticRep "결론"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s15966-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や文章をまとめる部分。"@ja ;
+    kg:japaneseEquivalent "結論"@ja ;
+    kg:englishEquivalent "conclusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s15966-2> a ontolex:LexicalSense ;
+    skos:definition "ある問題についての最終的判断。"@ja ;
+    kg:japaneseEquivalent "結論"@ja ;
+    kg:englishEquivalent "decision; conclusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w15965> a ontolex:Word ;
+    rdfs:label "결과적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f15965> ;
+    kg:japaneseForm "結果的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けっかてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15965> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%9E%9C%E7%9A%84> ;
+    kg:jmdictEntry "2862798" ;
+    kg:japaneseLexeme wd:L1565919 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s15965-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f15965> a ontolex:Form ;
+    ontolex:writtenRep "결과적"@ko, "結果的"@ko-Hani ;
+    ontolex:phoneticRep "결과적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s15965-1> a ontolex:LexicalSense ;
+    skos:definition "ある原因によって起きた状態や現象を結果からみたこと。"@ja ;
+    kg:japaneseEquivalent "結果的"@ja ;
+    kg:englishEquivalent "being as a result; being as a consequence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w15964> a ontolex:Word ;
+    rdfs:label "결과적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f15964> ;
+    kg:japaneseForm "結果的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けっかてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15964> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%9E%9C%E7%9A%84> ;
+    kg:jmdictEntry "2862798" ;
+    kg:japaneseLexeme wd:L1565919 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s15964-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f15964> a ontolex:Form ;
+    ontolex:writtenRep "결과적"@ko, "結果的"@ko-Hani ;
+    ontolex:phoneticRep "결과적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s15964-1> a ontolex:LexicalSense ;
+    skos:definition "ある原因によって起きた状態や現象を結果からみたさま。"@ja ;
+    kg:japaneseEquivalent "結果的"@ja ;
+    kg:englishEquivalent "consequential"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30283> a ontolex:Word ;
+    rdfs:label "결론적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30283> ;
+    kg:japaneseForm "結論的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けつろんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30283> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30283-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30283> a ontolex:Form ;
+    ontolex:writtenRep "결론적"@ko, "結論的"@ko-Hani ;
+    ontolex:phoneticRep "결론적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30283-1> a ontolex:LexicalSense ;
+    skos:definition "結論になるさま。"@ja ;
+    kg:japaneseEquivalent "結論的"@ja ;
+    kg:englishEquivalent "conclusive; concluding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30407> a ontolex:Word ;
+    rdfs:label "결혼식장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30407> ;
+    kg:japaneseForm "結婚式場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "けっこんしきじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30407> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%A9%9A%E5%BC%8F%E5%A0%B4> ;
+    kg:jmdictEntry "2583350" ;
+    ontolex:denotes wd:Q7979077 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565491> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30407-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30407> a ontolex:Form ;
+    ontolex:writtenRep "결혼식장"@ko, "結婚式場"@ko-Hani ;
+    ontolex:phoneticRep "결혼식짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30407-1> a ontolex:LexicalSense ;
+    skos:definition "結婚式を行うことができるよう諸施設を揃えている場所。"@ja ;
+    kg:japaneseEquivalent "結婚式場"@ja ;
+    kg:englishEquivalent "wedding hall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30402> a ontolex:Word ;
+    rdfs:label "결혼기념일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30402> ;
+    kg:japaneseForm "結婚記念日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "けっこんきねんび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30402> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%A9%9A%E8%A8%98%E5%BF%B5%E6%97%A5> ;
+    kg:jmdictEntry "1727560" ;
+    ontolex:denotes wd:Q1136848 ;
+    kg:japaneseLexeme wd:L1558027 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30402-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30402> a ontolex:Form ;
+    ontolex:writtenRep "결혼기념일"@ko, "結婚紀念日"@ko-Hani ;
+    ontolex:phoneticRep "결혼기녀밀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30402-1> a ontolex:LexicalSense ;
+    skos:definition "結婚した日を記念して毎年祝う日。"@ja ;
+    kg:japaneseEquivalent "結婚記念日"@ja ;
+    kg:englishEquivalent "wedding anniversary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30258> a ontolex:Word ;
+    rdfs:label "결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30258> ;
+    kg:japaneseForm "結"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30258> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30258-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30258> a ontolex:Form ;
+    ontolex:writtenRep "결"@ko, "結"@ko-Hani ;
+    ontolex:phoneticRep "결"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30258-1> a ontolex:LexicalSense ;
+    skos:definition "文章や詩の内容を起承転結の四つの部分に分けたとき、結ぶ最後の部分。"@ja ;
+    kg:japaneseEquivalent "結び"@ja ;
+    kg:englishEquivalent "conclusion stage in composition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30266> a ontolex:Word ;
+    rdfs:label "결구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30266> ;
+    kg:japaneseForm "結句"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji> ;
+    kg:japaneseReading "けっく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30266> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%8F%A5> ;
+    kg:jmdictEntry "1727480" ;
+    kg:japaneseLexeme wd:L1408850 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30266-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30266> a ontolex:Form ;
+    ontolex:writtenRep "결구"@ko, "結句"@ko-Hani ;
+    ontolex:phoneticRep "결꾸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30266-1> a ontolex:LexicalSense ;
+    skos:definition "手紙や詩を結ぶ最後の部分。"@ja ;
+    kg:japaneseEquivalent "結句"@ja ;
+    kg:englishEquivalent "conclusion; epilogue; post scriptum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w31477> a ontolex:Word ;
+    rdfs:label "결실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f31477> ;
+    kg:japaneseForm "結実"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9F#kanji> ;
+    kg:japaneseReading "けつじつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31477> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%AE%9F> ;
+    kg:jmdictEntry "1617920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s31477-1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#s31477-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f31477> a ontolex:Form ;
+    ontolex:writtenRep "결실"@ko, "結實"@ko-Hani ;
+    ontolex:phoneticRep "결씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s31477-1> a ontolex:LexicalSense ;
+    skos:definition "穀物や果樹が実を結んだり、結んだ実が熟すること。また、その実。"@ja ;
+    kg:japaneseEquivalent "結実"@ja, "実り"@ja ;
+    kg:englishEquivalent "fruit; fruition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s31477-2> a ontolex:LexicalSense ;
+    skos:definition "やりがいを持って達成した事柄の結果。"@ja ;
+    kg:japaneseEquivalent "結実"@ja, "成果"@ja ;
+    kg:englishEquivalent "fruit; result"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w31463> a ontolex:Word ;
+    rdfs:label "결성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f31463> ;
+    kg:japaneseForm "結成"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji> ;
+    kg:japaneseReading "けっせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31463> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%88%90> ;
+    kg:jmdictEntry "1254900" ;
+    kg:japaneseLexeme wd:L1530855 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s31463-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f31463> a ontolex:Form ;
+    ontolex:writtenRep "결성"@ko, "結成"@ko-Hani ;
+    ontolex:phoneticRep "결썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s31463-1> a ontolex:LexicalSense ;
+    skos:definition "集まりや団体を組織すること。"@ja ;
+    kg:japaneseEquivalent "結成"@ja ;
+    kg:englishEquivalent "organization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32131> a ontolex:Word ;
+    rdfs:label "결정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32131> ;
+    kg:japaneseForm "結晶"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6676#kanji> ;
+    kg:japaneseReading "けっしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32131> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%99%B6> ;
+    kg:jmdictEntry "1254870" ;
+    ontolex:denotes wd:Q43533 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565650> ;
+    kg:japaneseLexeme wd:L1523920 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32131-1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#s32131-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32131> a ontolex:Form ;
+    ontolex:writtenRep "결정"@ko, "結晶"@ko-Hani ;
+    ontolex:phoneticRep "결쩡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32131-1> a ontolex:LexicalSense ;
+    skos:definition "化学で、原子・イオン・分子などが規則正しく配列して一定の形を作ったもの。また、その物質。"@ja ;
+    kg:japaneseEquivalent "結晶"@ja ;
+    kg:englishEquivalent "crystal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32131-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 長期間の努力の末に得た良い結果。"@ja ;
+    kg:japaneseEquivalent "結晶"@ja ;
+    kg:englishEquivalent "fruit; result"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30289> a ontolex:Word ;
+    rdfs:label "결말"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30289> ;
+    kg:japaneseForm "結末"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji> ;
+    kg:japaneseReading "けつまつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30289> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%9C%AB> ;
+    kg:jmdictEntry "1255010" ;
+    kg:japaneseLexeme wd:L1831816 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30289-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30289> a ontolex:Form ;
+    ontolex:writtenRep "결말"@ko, "結末"@ko-Hani ;
+    ontolex:phoneticRep "결말"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30289-1> a ontolex:LexicalSense ;
+    skos:definition "物事やストーリーの最後の結果。"@ja ;
+    kg:japaneseEquivalent "結末"@ja ;
+    kg:englishEquivalent "end; finish; close; conclusion; result; outcome; ending; denouement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w31466> a ontolex:Word ;
+    rdfs:label "결속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f31466> ;
+    kg:japaneseForm "結束"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/675F#kanji> ;
+    kg:japaneseReading "けっそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31466> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%9D%9F> ;
+    kg:jmdictEntry "1254930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s31466-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f31466> a ontolex:Form ;
+    ontolex:writtenRep "결속"@ko, "結束"@ko-Hani ;
+    ontolex:phoneticRep "결쏙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s31466-1> a ontolex:LexicalSense ;
+    skos:definition "志を同じくする人々が一つになること。"@ja ;
+    kg:japaneseEquivalent "結束"@ja ;
+    kg:englishEquivalent "solidarity; banding together"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30395> a ontolex:Word ;
+    rdfs:label "결핵"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30395> ;
+    kg:japaneseForm "結核"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6838#kanji> ;
+    kg:japaneseReading "けっかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30395> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%A0%B8> ;
+    kg:jmdictEntry "1254710" ;
+    ontolex:denotes wd:Q12204 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565484> ;
+    kg:japaneseLexeme wd:L1408819 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30395-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30395> a ontolex:Form ;
+    ontolex:writtenRep "결핵"@ko, "結核"@ko-Hani ;
+    ontolex:phoneticRep "결핵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30395-1> a ontolex:LexicalSense ;
+    skos:definition "菌が体内の組織に入り、小さくて固い塊を作ることで発病する伝染病。"@ja ;
+    kg:japaneseEquivalent "結核"@ja ;
+    kg:englishEquivalent "tuberculosis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w31442> a ontolex:Word ;
+    rdfs:label "결빙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f31442> ;
+    kg:japaneseForm "結氷"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C37#kanji> ;
+    kg:japaneseReading "けっぴょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31442> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%B0%B7> ;
+    kg:jmdictEntry "1727460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s31442-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f31442> a ontolex:Form ;
+    ontolex:writtenRep "결빙"@ko, "結氷"@ko-Hani ;
+    ontolex:phoneticRep "결빙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s31442-1> a ontolex:LexicalSense ;
+    skos:definition "水が凍って氷になること。"@ja ;
+    kg:japaneseEquivalent "結氷"@ja ;
+    kg:englishEquivalent "freezing; ice formation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32111> a ontolex:Word ;
+    rdfs:label "결연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32111> ;
+    kg:japaneseForm "結縁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E01#kanji> ;
+    kg:japaneseReading "けちえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32111> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E7%B8%81> ;
+    kg:jmdictEntry "1873490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32111-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32111> a ontolex:Form ;
+    ontolex:writtenRep "결연"@ko, "結緣"@ko-Hani ;
+    ontolex:phoneticRep "겨련"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32111-1> a ontolex:LexicalSense ;
+    skos:definition "人や機関が親しい関係を結ぶこと。また、その関係。"@ja ;
+    kg:japaneseEquivalent "結縁"@ja, "縁組み"@ja ;
+    kg:englishEquivalent "forming a relationship; relationship; ties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30291> a ontolex:Word ;
+    rdfs:label "결박"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30291> ;
+    kg:japaneseForm "結縛"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E1B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30291> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30291-1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#s30291-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30291> a ontolex:Form ;
+    ontolex:writtenRep "결박"@ko, "結縛"@ko-Hani ;
+    ontolex:phoneticRep "결박"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30291-1> a ontolex:LexicalSense ;
+    skos:definition "紐や縄などで動いたり離れたりできないように縛ること。"@ja ;
+    kg:japaneseEquivalent "縛り付けること"@ja ;
+    kg:englishEquivalent "binding; tying up"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30291-2> a ontolex:LexicalSense ;
+    skos:definition "自由に行動できないように拘束すること。"@ja ;
+    kg:japaneseEquivalent "束縛"@ja, "拘束"@ja ;
+    kg:englishEquivalent "binding; restraint"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32117> a ontolex:Word ;
+    rdfs:label "결의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32117> ;
+    kg:japaneseForm "結義"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32117> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32117-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32117> a ontolex:Form ;
+    ontolex:writtenRep "결의"@ko, "結義"@ko-Hani ;
+    ontolex:phoneticRep "겨릐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32117-1> a ontolex:LexicalSense ;
+    skos:definition "親族でない人と人が家族の契りを結ぶこと。"@ja ;
+    kg:englishEquivalent "taking an oath of brotherhood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30287> a ontolex:Word ;
+    rdfs:label "결막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30287> ;
+    kg:japaneseForm "結膜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/819C#kanji> ;
+    kg:japaneseReading "けつまく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30287> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E8%86%9C> ;
+    kg:jmdictEntry "1254990" ;
+    ontolex:denotes wd:Q273554 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565681> ;
+    kg:japaneseLexeme wd:L1831821 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30287-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30287> a ontolex:Form ;
+    ontolex:writtenRep "결막"@ko, "結膜"@ko-Hani ;
+    ontolex:phoneticRep "결막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30287-1> a ontolex:LexicalSense ;
+    skos:definition "眼球とまぶたを覆っている粘膜。"@ja ;
+    kg:japaneseEquivalent "結膜"@ja ;
+    kg:englishEquivalent "conjuctiva"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32145> a ontolex:Word ;
+    rdfs:label "결탁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32145> ;
+    kg:japaneseForm "結託"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A17#kanji> ;
+    kg:japaneseReading "けったく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32145> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E8%A8%97> ;
+    kg:jmdictEntry "1254940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32145-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32145> a ontolex:Form ;
+    ontolex:writtenRep "결탁"@ko, "結託"@ko-Hani ;
+    ontolex:phoneticRep "결탁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32145-1> a ontolex:LexicalSense ;
+    skos:definition "主に悪いことを企むためにぐるになって助け合うこと。"@ja ;
+    kg:japaneseEquivalent "結託"@ja ;
+    kg:englishEquivalent "collusion; conspiracy; complicity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32141> a ontolex:Word ;
+    rdfs:label "결집"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32141> ;
+    kg:japaneseForm "結集"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji> ;
+    kg:japaneseReading "けっしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E9%9B%86> ;
+    kg:jmdictEntry "1254860" ;
+    ontolex:denotes wd:Q752404 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32141-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32141> a ontolex:Form ;
+    ontolex:writtenRep "결집"@ko, "結集"@ko-Hani ;
+    ontolex:phoneticRep "결찝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32141-1> a ontolex:LexicalSense ;
+    skos:definition "ある仕事を成し遂げられる力を一ケ所に集中させること。"@ja ;
+    kg:japaneseEquivalent "結集"@ja ;
+    kg:englishEquivalent "concentration; regimentation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30388> a ontolex:Word ;
+    rdfs:label "결합체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30388> ;
+    kg:japaneseForm "結合体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "けつごうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30388> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30388-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30388> a ontolex:Form ;
+    ontolex:writtenRep "결합체"@ko, "結合體"@ko-Hani ;
+    ontolex:phoneticRep "결합체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30388-1> a ontolex:LexicalSense ;
+    skos:definition "二つ以上のものや二人以上の人が結び合わさって一つになった物体や団体。"@ja ;
+    kg:japaneseEquivalent "結合体"@ja ;
+    kg:englishEquivalent "composite body"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30386> a ontolex:Word ;
+    rdfs:label "결합력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30386> ;
+    kg:japaneseForm "結合力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "けつごうりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30386> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30386-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30386> a ontolex:Form ;
+    ontolex:writtenRep "결합력"@ko, "結合力"@ko-Hani ;
+    ontolex:phoneticRep "결함녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30386-1> a ontolex:LexicalSense ;
+    skos:definition "二つ以上のものや二人以上の人が結び合わさって一つになるのにかかる力や能力。"@ja ;
+    kg:japaneseEquivalent "結合力"@ja ;
+    kg:englishEquivalent "coherence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32136> a ontolex:Word ;
+    rdfs:label "결정체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32136> ;
+    kg:japaneseForm "結晶体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6676#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "けっしょうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32136> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32136-1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#s32136-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32136> a ontolex:Form ;
+    ontolex:writtenRep "결정체"@ko, "結晶體"@ko-Hani ;
+    ontolex:phoneticRep "결쩡체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32136-1> a ontolex:LexicalSense ;
+    skos:definition "化学で、原子・イオン・分子などが規則正しく配列して一定の形を作った物体。"@ja ;
+    kg:japaneseEquivalent "結晶体"@ja ;
+    kg:englishEquivalent "crystal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32136-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 長期間の努力の末に得た良い結果。"@ja ;
+    kg:japaneseEquivalent "結晶体"@ja ;
+    kg:englishEquivalent "fruit; result"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w600536> a ontolex:Word ;
+    rdfs:label "결속력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f600536> ;
+    kg:japaneseForm "結束力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/675F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "けっそくりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600536> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s600536-1>, <https://realcdh.github.io/kanjigo-lod/k/7D50#s600536-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f600536> a ontolex:Form ;
+    ontolex:writtenRep "결속력"@ko, "結束力"@ko-Hani ;
+    ontolex:phoneticRep "결쏭녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s600536-1> a ontolex:LexicalSense ;
+    skos:definition "一つにまとまるように結ぶ性質。"@ja ;
+    kg:japaneseEquivalent "結束力"@ja, "まとまり性"@ja ;
+    kg:englishEquivalent "solidarity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s600536-2> a ontolex:LexicalSense ;
+    skos:definition "志を同じくする人々が一つになる力。"@ja ;
+    kg:japaneseEquivalent "結束力"@ja ;
+    kg:englishEquivalent "solidarity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30265> a ontolex:Word ;
+    rdfs:label "결과론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30265> ;
+    kg:japaneseForm "結果論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "けっかろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30265> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E6%9E%9C%E8%AB%96> ;
+    kg:jmdictEntry "1254700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30265-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30265> a ontolex:Form ;
+    ontolex:writtenRep "결과론"@ko, "結果論"@ko-Hani ;
+    ontolex:phoneticRep "결과론"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30265-1> a ontolex:LexicalSense ;
+    skos:definition "原因や過程は考えず、結果だけをもって行う議論。"@ja ;
+    kg:japaneseEquivalent "結果論"@ja ;
+    kg:englishEquivalent "criticism based on the result"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30288> a ontolex:Word ;
+    rdfs:label "결막염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30288> ;
+    kg:japaneseForm "結膜炎"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/819C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/708E#kanji> ;
+    kg:japaneseReading "けつまくえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30288> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E8%86%9C%E7%82%8E> ;
+    kg:jmdictEntry "1255000" ;
+    ontolex:denotes wd:Q167844 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565682> ;
+    kg:japaneseLexeme wd:L1831822 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30288-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30288> a ontolex:Form ;
+    ontolex:writtenRep "결막염"@ko, "結膜炎"@ko-Hani ;
+    ontolex:phoneticRep "결망념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30288-1> a ontolex:LexicalSense ;
+    skos:definition "結膜に炎症ができて目が充血したり目やにが出てくる病気。"@ja ;
+    kg:japaneseEquivalent "結膜炎"@ja ;
+    kg:englishEquivalent "conjunctivitis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30284> a ontolex:Word ;
+    rdfs:label "결론적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30284> ;
+    kg:japaneseForm "結論的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けつろんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30284> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30284-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30284> a ontolex:Form ;
+    ontolex:writtenRep "결론적"@ko, "結論的"@ko-Hani ;
+    ontolex:phoneticRep "결론적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30284-1> a ontolex:LexicalSense ;
+    skos:definition "結論になること。"@ja ;
+    kg:japaneseEquivalent "結論的"@ja ;
+    kg:englishEquivalent "being conclusive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32124> a ontolex:Word ;
+    rdfs:label "결자해지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32124> ;
+    kg:japaneseForm "結者解之"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji> ;
+    kg:japaneseReading "きょるじゃへじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32124> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32124-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32124> a ontolex:Form ;
+    ontolex:writtenRep "결자해지"@ko, "結者解之"@ko-Hani ;
+    ontolex:phoneticRep "결짜해지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32124-1> a ontolex:LexicalSense ;
+    skos:definition "自分が起こした問題は自分で解決するという四字熟語。"@ja ;
+    kg:japaneseEquivalent "結者解之"@ja ;
+    kg:englishEquivalent "one's untying a knot one has tied"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w32144> a ontolex:Word ;
+    rdfs:label "결초보은"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f32144> ;
+    kg:japaneseForm "結草報恩"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8349#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6069#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32144> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s32144-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f32144> a ontolex:Form ;
+    ontolex:writtenRep "결초보은"@ko, "結草報恩"@ko-Hani ;
+    ontolex:phoneticRep "결초보은"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s32144-1> a ontolex:LexicalSense ;
+    skos:definition "死んだ後でも忘れずに恩返しをすること。"@ja ;
+    kg:japaneseEquivalent "結草"@ja, "草を結ぶこと"@ja ;
+    kg:englishEquivalent "carrying one's gratitude beyond the grave"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w600535> a ontolex:Word ;
+    rdfs:label "결부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f600535> ;
+    kg:japaneseForm "結付"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED8#kanji> ;
+    kg:japaneseReading "むすびつけ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600535> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s600535-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f600535> a ontolex:Form ;
+    ontolex:writtenRep "결부"@ko, "結付"@ko-Hani ;
+    ontolex:phoneticRep "결부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s600535-1> a ontolex:LexicalSense ;
+    skos:definition "ある物や現象を他の物事と関連させること。"@ja ;
+    kg:japaneseEquivalent "結び付け"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w600533> a ontolex:Word ;
+    rdfs:label "결과물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f600533> ;
+    kg:japaneseForm "結果物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/679C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "けっかぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600533> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s600533-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f600533> a ontolex:Form ;
+    ontolex:writtenRep "결과물"@ko, "結果物"@ko-Hani ;
+    ontolex:phoneticRep "결과물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s600533-1> a ontolex:LexicalSense ;
+    skos:definition "ある仕事などを終えて成し遂げた成果。"@ja ;
+    kg:japaneseEquivalent "結果物"@ja ;
+    kg:englishEquivalent "result"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#w30401> a ontolex:MultiwordExpression ;
+    rdfs:label "결혼 행진곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D50#f30401> ;
+    kg:japaneseForm "結婚行進曲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9032#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F2#kanji> ;
+    kg:japaneseReading "けっこんこうしんきょく"@ja-Hira ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30401> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B5%90%E5%A9%9A%E8%A1%8C%E9%80%B2%E6%9B%B2> ;
+    kg:jmdictEntry "1727550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D50#s30401-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#f30401> a ontolex:Form ;
+    ontolex:writtenRep "결혼 행진곡"@ko, "結婚行進曲"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7D50#s30401-1> a ontolex:LexicalSense ;
+    skos:definition "結婚式で新郎新婦の入場または退場の時に演奏される行進曲。"@ja ;
+    kg:japaneseEquivalent "結婚行進曲"@ja ;
+    kg:englishEquivalent "wedding march"@en .

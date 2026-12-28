@@ -1,0 +1,143 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/67D3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/67D3#kanji> a kg:Kanji ;
+    rdfs:label "染"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911973 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161070000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/67D3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "염"@ko ;
+    kg:wordCount 14 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#w67635> a ontolex:Word ;
+    rdfs:label "염색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/67D3#f67635> ;
+    kg:japaneseForm "染色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/67D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "せんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67635> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9F%93%E8%89%B2> ;
+    kg:jmdictEntry "1391210" ;
+    ontolex:denotes wd:Q1164991 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570775> ;
+    kg:japaneseLexeme wd:L1829184 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/67D3#s67635-1> .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#f67635> a ontolex:Form ;
+    ontolex:writtenRep "염색"@ko, "染色"@ko-Hani ;
+    ontolex:phoneticRep "염ː색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#s67635-1> a ontolex:LexicalSense ;
+    skos:definition "布・糸・髪の毛などを染めること。"@ja ;
+    kg:japaneseEquivalent "染色"@ja ;
+    kg:englishEquivalent "dyeing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#w67637> a ontolex:Word ;
+    rdfs:label "염색약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/67D3#f67637> ;
+    kg:japaneseForm "染色薬"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/67D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85AC#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67637> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/67D3#s67637-1> .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#f67637> a ontolex:Form ;
+    ontolex:writtenRep "염색약"@ko, "染色藥"@ko-Hani ;
+    ontolex:phoneticRep "염ː생냑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#s67637-1> a ontolex:LexicalSense ;
+    skos:definition "染色の時、効果を高めるために染料と共に使う薬品。"@ja ;
+    kg:japaneseEquivalent "染毛剤"@ja, "ヘアカラーリング剤"@ja, "カラー剤"@ja ;
+    kg:englishEquivalent "dye"@en .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#w67619> a ontolex:Word ;
+    rdfs:label "염료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/67D3#f67619> ;
+    kg:japaneseForm "染料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/67D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "せんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67619> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9F%93%E6%96%99> ;
+    kg:jmdictEntry "1391230" ;
+    ontolex:denotes wd:Q189720 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570741> ;
+    kg:japaneseLexeme wd:L1829784 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/67D3#s67619-1> .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#f67619> a ontolex:Form ;
+    ontolex:writtenRep "염료"@ko, "染料"@ko-Hani ;
+    ontolex:phoneticRep "염ː뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#s67619-1> a ontolex:LexicalSense ;
+    skos:definition "布などの染色に用いる有色の物質。"@ja ;
+    kg:japaneseEquivalent "染料"@ja ;
+    kg:englishEquivalent "dye"@en .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#w21801> a ontolex:Word ;
+    rdfs:label "염병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/67D3#f21801> ;
+    kg:japaneseForm "染病"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/67D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21801> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/67D3#s21801-1>, <https://realcdh.github.io/kanjigo-lod/k/67D3#s21801-2> .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#f21801> a ontolex:Form ;
+    ontolex:writtenRep "염병"@ko, "染病"@ko-Hani ;
+    ontolex:phoneticRep "염ː병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#s21801-1> a ontolex:LexicalSense ;
+    skos:definition "腸チフスを俗にいう語。"@ja ;
+    kg:englishEquivalent "typhoid; typhoid fever"@en .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#s21801-2> a ontolex:LexicalSense ;
+    skos:definition "運が悪い時や気分が悪い時に吐き出す言葉。"@ja ;
+    kg:japaneseEquivalent "畜生"@ja ;
+    kg:englishEquivalent "damn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#w67639> a ontolex:Word ;
+    rdfs:label "염색체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/67D3#f67639> ;
+    kg:japaneseForm "染色体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/67D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "せんしょくたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67639> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9F%93%E8%89%B2%E4%BD%93> ;
+    kg:jmdictEntry "1843780" ;
+    ontolex:denotes wd:Q37748 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570780> ;
+    kg:japaneseLexeme wd:L1829785 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/67D3#s67639-1> .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#f67639> a ontolex:Form ;
+    ontolex:writtenRep "염색체"@ko, "染色體"@ko-Hani ;
+    ontolex:phoneticRep "염ː색체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/67D3#s67639-1> a ontolex:LexicalSense ;
+    skos:definition "細胞の分裂の時に現れる、遺伝子で構成されている棒状の物質。"@ja ;
+    kg:japaneseEquivalent "染色体"@ja ;
+    kg:englishEquivalent "chromosome"@en .

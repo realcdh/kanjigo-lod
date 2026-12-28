@@ -1,0 +1,177 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A71.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> a kg:Kanji ;
+    rdfs:label "話"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q3595016 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121600000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A71#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#r1> a kg:SoundPair ;
+    kg:onyomi "ワ"@ja-Kana ;
+    kg:hangul "화"@ko ;
+    kg:wordCount 53 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#w87601> a ontolex:Word ;
+    rdfs:label "화제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A71#f87601> ;
+    kg:japaneseForm "話題"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984C#kanji> ;
+    kg:japaneseReading "わだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87601> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B1%E9%A1%8C> ;
+    kg:jmdictEntry "1562400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A71#s87601-1>, <https://realcdh.github.io/kanjigo-lod/k/8A71#s87601-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#f87601> a ontolex:Form ;
+    ontolex:writtenRep "화제"@ko, "話題"@ko-Hani ;
+    ontolex:phoneticRep "화제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s87601-1> a ontolex:LexicalSense ;
+    skos:definition "話しの題目。"@ja ;
+    kg:japaneseEquivalent "話題"@ja ;
+    kg:englishEquivalent "title; name"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s87601-2> a ontolex:LexicalSense ;
+    skos:definition "話しの種になる材料や素材。"@ja ;
+    kg:japaneseEquivalent "話題"@ja ;
+    kg:englishEquivalent "topic; subject; issue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#w88004> a ontolex:Word ;
+    rdfs:label "화법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A71#f88004> ;
+    kg:japaneseForm "話法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "わほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88004> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B1%E6%B3%95> ;
+    kg:jmdictEntry "1562410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A71#s88004-1>, <https://realcdh.github.io/kanjigo-lod/k/8A71#s88004-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#f88004> a ontolex:Form ;
+    ontolex:writtenRep "화법"@ko, "話法"@ko-Hani ;
+    ontolex:phoneticRep "화뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s88004-1> a ontolex:LexicalSense ;
+    skos:definition "話をする方法。"@ja ;
+    kg:japaneseEquivalent "話し方"@ja, "話法"@ja ;
+    kg:englishEquivalent "style of speech; rhetoric"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s88004-2> a ontolex:LexicalSense ;
+    skos:definition "文章や対話の中で他人の話を引用して表現する方法。"@ja ;
+    kg:japaneseEquivalent "話法"@ja ;
+    kg:englishEquivalent "speech; discourse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#w87589> a ontolex:Word ;
+    rdfs:label "화자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A71#f87589> ;
+    kg:japaneseForm "話者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "わしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87589> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B1%E8%80%85> ;
+    kg:jmdictEntry "1562380" ;
+    kg:japaneseLexeme wd:L1832823 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A71#s87589-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#f87589> a ontolex:Form ;
+    ontolex:writtenRep "화자"@ko, "話者"@ko-Hani ;
+    ontolex:phoneticRep "화자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s87589-1> a ontolex:LexicalSense ;
+    skos:definition "話をする人。"@ja ;
+    kg:japaneseEquivalent "話者"@ja, "話し手"@ja ;
+    kg:englishEquivalent "speaker; narrator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#w87547> a ontolex:Word ;
+    rdfs:label "화술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A71#f87547> ;
+    kg:japaneseForm "話術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "わじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87547> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B1%E8%A1%93> ;
+    kg:jmdictEntry "1562390" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574173> ;
+    kg:japaneseLexeme wd:L1555009 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A71#s87547-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#f87547> a ontolex:Form ;
+    ontolex:writtenRep "화술"@ko, "話術"@ko-Hani ;
+    ontolex:phoneticRep "화술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s87547-1> a ontolex:LexicalSense ;
+    skos:definition "上手に話しをする才能や技術。"@ja ;
+    kg:japaneseEquivalent "話術"@ja ;
+    kg:englishEquivalent "art of talk; gift of gab; eloquence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#w87979> a ontolex:Word ;
+    rdfs:label "화두"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A71#f87979> ;
+    kg:japaneseForm "話頭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji> ;
+    kg:japaneseReading "わとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87979> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B1%E9%A0%AD> ;
+    kg:jmdictEntry "1782960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A71#s87979-1>, <https://realcdh.github.io/kanjigo-lod/k/8A71#s87979-2>, <https://realcdh.github.io/kanjigo-lod/k/8A71#s87979-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#f87979> a ontolex:Form ;
+    ontolex:writtenRep "화두"@ko, "話頭"@ko-Hani ;
+    ontolex:phoneticRep "화두"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s87979-1> a ontolex:LexicalSense ;
+    skos:definition "話のいとぐち。"@ja ;
+    kg:japaneseEquivalent "話頭"@ja ;
+    kg:englishEquivalent "topic; subject; talking point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s87979-2> a ontolex:LexicalSense ;
+    skos:definition "関心をもって、重要に考えたり話したりすべき事柄。"@ja ;
+    kg:japaneseEquivalent "話題"@ja ;
+    kg:englishEquivalent "topic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s87979-3> a ontolex:LexicalSense ;
+    skos:definition "仏教で、修行する人が悟りを得るために手がかりにする言葉。"@ja ;
+    kg:englishEquivalent "keyword"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#w601831> a ontolex:Word ;
+    rdfs:label "화제작"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A71#f601831> ;
+    kg:japaneseForm "話題作"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji> ;
+    kg:japaneseReading "わだいさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601831> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%B1%E9%A1%8C%E4%BD%9C> ;
+    kg:jmdictEntry "2215180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A71#s601831-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#f601831> a ontolex:Form ;
+    ontolex:writtenRep "화제작"@ko, "話題作"@ko-Hani ;
+    ontolex:phoneticRep "화제작"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A71#s601831-1> a ontolex:LexicalSense ;
+    skos:definition "広く話の種となる作品。"@ja ;
+    kg:japaneseEquivalent "話題作"@ja ;
+    kg:englishEquivalent "popular work"@en .

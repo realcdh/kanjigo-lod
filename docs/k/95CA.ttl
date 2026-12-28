@@ -1,0 +1,72 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/95CA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/95CA#kanji> a kg:Kanji ;
+    rdfs:label "闊"@ja ;
+    skos:exactMatch wd:Q109765815 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/95CA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#r1> a kg:SoundPair ;
+    kg:onyomi "カツ"@ja-Kana ;
+    kg:hangul "활"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#w87096> a ontolex:Word ;
+    rdfs:label "활보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/95CA#f87096> ;
+    kg:japaneseForm "闊歩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/95CA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B69#kanji> ;
+    kg:japaneseReading "かっぽ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87096> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%97%8A%E6%AD%A9> ;
+    kg:jmdictEntry "1617710" ;
+    kg:japaneseLexeme wd:L1408446 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/95CA#s87096-1>, <https://realcdh.github.io/kanjigo-lod/k/95CA#s87096-2> .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#f87096> a ontolex:Form ;
+    ontolex:writtenRep "활보"@ko, "闊步"@ko-Hani ;
+    ontolex:phoneticRep "활보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#s87096-1> a ontolex:LexicalSense ;
+    skos:definition "大股で力強く堂々と歩くこと。また、その歩み。"@ja ;
+    kg:japaneseEquivalent "闊歩"@ja ;
+    kg:englishEquivalent "stride; prancing; strut"@en .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#s87096-2> a ontolex:LexicalSense ;
+    skos:definition "力強く堂々と行動したり、自分勝手に振舞うこと。また、その振舞い。"@ja ;
+    kg:japaneseEquivalent "闊歩"@ja ;
+    kg:englishEquivalent "moving around; roaming around; behaving freely"@en .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#w87370> a ontolex:Word ;
+    rdfs:label "활엽수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/95CA#f87370> ;
+    kg:japaneseForm "闊葉樹"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/95CA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8449#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A39#kanji> ;
+    kg:japaneseReading "かつようじゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87370> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%97%8A%E8%91%89%E6%A8%B9> ;
+    kg:jmdictEntry "1747320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/95CA#s87370-1> .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#f87370> a ontolex:Form ;
+    ontolex:writtenRep "활엽수"@ko, "闊葉樹"@ko-Hani ;
+    ontolex:phoneticRep "화렵쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/95CA#s87370-1> a ontolex:LexicalSense ;
+    skos:definition "柿木や桐、樫の木などのように葉が平たくて広い木。"@ja ;
+    kg:japaneseEquivalent "広葉樹"@ja, "闊葉樹"@ja ;
+    kg:englishEquivalent "broad-leaved tree"@en .

@@ -1,0 +1,74 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C5E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#kanji> a kg:Kanji ;
+    rdfs:label "属"@ja ;
+    kg:koreanForm "屬"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901579 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151310000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5C5E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#r1> a kg:SoundPair ;
+    kg:onyomi "ゾク"@ja-Kana ;
+    kg:hangul "속"@ko ;
+    kg:wordCount 29 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#w64197> a ontolex:Word ;
+    rdfs:label "속국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C5E#f64197> ;
+    kg:japaneseForm "属国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C5E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "ぞっこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64197> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B1%9E%E5%9B%BD> ;
+    kg:jmdictEntry "1652900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C5E#s64197-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#f64197> a ontolex:Form ;
+    ontolex:writtenRep "속국"@ko, "屬國"@ko-Hani ;
+    ontolex:phoneticRep "속꾹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#s64197-1> a ontolex:LexicalSense ;
+    skos:definition "他の国の支配を受ける国。"@ja ;
+    kg:japaneseEquivalent "属国"@ja, "従属国"@ja ;
+    kg:englishEquivalent "subordinate country; subject country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#w64320> a ontolex:Word ;
+    rdfs:label "속성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C5E#f64320> ;
+    kg:japaneseForm "属性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C5E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ぞくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64320> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B1%9E%E6%80%A7> ;
+    kg:jmdictEntry "1405720" ;
+    ontolex:denotes wd:Q758243 ;
+    kg:japaneseLexeme wd:L1827976 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C5E#s64320-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#f64320> a ontolex:Form ;
+    ontolex:writtenRep "속성"@ko, "屬性"@ko-Hani ;
+    ontolex:phoneticRep "속썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C5E#s64320-1> a ontolex:LexicalSense ;
+    skos:definition "事物に最初から内在されている特徴や性質。"@ja ;
+    kg:japaneseEquivalent "属性"@ja ;
+    kg:englishEquivalent "attributes; properties"@en .

@@ -1,0 +1,166 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8863.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8863#kanji> a kg:Kanji ;
+    rdfs:label "衣"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879216 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140040000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8863#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8863#r1> a kg:SoundPair ;
+    kg:onyomi "イ"@ja-Kana ;
+    kg:hangul "의"@ko ;
+    kg:wordCount 19 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8863#w24076> a ontolex:Word ;
+    rdfs:label "의복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8863#f24076> ;
+    kg:japaneseForm "衣服"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8863#kanji>, <https://realcdh.github.io/kanjigo-lod/k/670D#kanji> ;
+    kg:japaneseReading "いふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24076> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%A3%E6%9C%8D> ;
+    kg:jmdictEntry "1158810" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564006> ;
+    kg:japaneseLexeme wd:L1320321 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8863#s24076-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8863#f24076> a ontolex:Form ;
+    ontolex:writtenRep "의복"@ko, "衣服"@ko-Hani ;
+    ontolex:phoneticRep "의복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8863#s24076-1> a ontolex:LexicalSense ;
+    skos:definition "人の体を覆って、暑さや寒さなどから保護して、美しく見せるために着る物。"@ja ;
+    kg:japaneseEquivalent "衣服"@ja ;
+    kg:englishEquivalent "clothes; garment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8863#w71881> a ontolex:Word ;
+    rdfs:label "의상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8863#f71881> ;
+    kg:japaneseForm "衣装"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8863#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji> ;
+    kg:japaneseReading "いしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71881> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%A3%E8%A3%B3> ;
+    kg:jmdictEntry "1158760" ;
+    kg:japaneseLexeme wd:L1320317 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8863#s71881-1>, <https://realcdh.github.io/kanjigo-lod/k/8863#s71881-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8863#f71881> a ontolex:Form ;
+    ontolex:writtenRep "의상"@ko, "衣裳"@ko-Hani ;
+    ontolex:phoneticRep "의상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8863#s71881-1> a ontolex:LexicalSense ;
+    skos:definition "人が着る物。"@ja ;
+    kg:japaneseEquivalent "衣装"@ja, "衣裳"@ja ;
+    kg:englishEquivalent "clothes; garment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8863#s71881-2> a ontolex:LexicalSense ;
+    skos:definition "俳優や舞踊家が舞台の上で着る衣服。"@ja ;
+    kg:japaneseEquivalent "衣装"@ja, "衣裳"@ja ;
+    kg:englishEquivalent "costume"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8863#w24063> a ontolex:Word ;
+    rdfs:label "의류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8863#f24063> ;
+    kg:japaneseForm "衣類"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8863#kanji>, <https://realcdh.github.io/kanjigo-lod/k/985E#kanji> ;
+    kg:japaneseReading "いるい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24063> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%A3%E9%A1%9E> ;
+    kg:jmdictEntry "1613280" ;
+    kg:japaneseLexeme wd:L1327081 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8863#s24063-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8863#f24063> a ontolex:Form ;
+    ontolex:writtenRep "의류"@ko, "衣類"@ko-Hani ;
+    ontolex:phoneticRep "의류"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8863#s24063-1> a ontolex:LexicalSense ;
+    skos:definition "ティーシャツやシャツ、ズボンなど、すべての種類の服。"@ja ;
+    kg:japaneseEquivalent "衣類"@ja, "衣服"@ja ;
+    kg:englishEquivalent "clothes; clothing; garments"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8863#w71646> a ontolex:Word ;
+    rdfs:label "의관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8863#f71646> ;
+    kg:japaneseForm "衣冠"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8863#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji> ;
+    kg:japaneseReading "いかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71646> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%A3%E5%86%A0> ;
+    kg:jmdictEntry "1158730" ;
+    kg:japaneseLexeme wd:L1038692 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8863#s71646-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8863#f71646> a ontolex:Form ;
+    ontolex:writtenRep "의관"@ko, "衣冠"@ko-Hani ;
+    ontolex:phoneticRep "의관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8863#s71646-1> a ontolex:LexicalSense ;
+    skos:definition "男性のあらたまった装い。"@ja ;
+    kg:japaneseEquivalent "衣冠"@ja, "正装"@ja ;
+    kg:englishEquivalent "attire; full dress"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8863#w71882> a ontolex:Word ;
+    rdfs:label "의생활"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8863#f71882> ;
+    kg:japaneseForm "衣生活"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8863#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji> ;
+    kg:japaneseReading "いせいかつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71882> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8863#s71882-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8863#f71882> a ontolex:Form ;
+    ontolex:writtenRep "의생활"@ko, "衣生活"@ko-Hani ;
+    ontolex:phoneticRep "의생활"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8863#s71882-1> a ontolex:LexicalSense ;
+    skos:definition "人が着ることや着る服に関する生活。"@ja ;
+    kg:japaneseEquivalent "衣生活"@ja ;
+    kg:englishEquivalent "clothing habits"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8863#w71893> a ontolex:Word ;
+    rdfs:label "의식주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8863#f71893> ;
+    kg:japaneseForm "衣食住"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8863#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji> ;
+    kg:japaneseReading "いしょくじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71893> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%A3%E9%A3%9F%E4%BD%8F> ;
+    kg:jmdictEntry "1158780" ;
+    kg:japaneseLexeme wd:L1320387 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8863#s71893-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8863#f71893> a ontolex:Form ;
+    ontolex:writtenRep "의식주"@ko, "衣食住"@ko-Hani ;
+    ontolex:phoneticRep "의식쭈 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8863#s71893-1> a ontolex:LexicalSense ;
+    skos:definition "人間生活の基本要素である衣服と食物と住居。"@ja ;
+    kg:japaneseEquivalent "衣食住"@ja ;
+    kg:englishEquivalent "food, clothing, and shelter"@en .

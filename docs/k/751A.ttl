@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/751A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/751A#kanji> a kg:Kanji ;
+    rdfs:label "甚"@ja ;
+    skos:exactMatch wd:Q55765968 .
+<https://realcdh.github.io/kanjigo-lod/k/751A#w91887> a ontolex:Word ;
+    rdfs:label "심지어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/751A#f91887> ;
+    kg:japaneseForm "甚至於"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/751A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65BC#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91887> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/751A#s91887-1> .
+<https://realcdh.github.io/kanjigo-lod/k/751A#f91887> a ontolex:Form ;
+    ontolex:writtenRep "심지어"@ko, "甚至於"@ko-Hani ;
+    ontolex:phoneticRep "심ː지어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/751A#s91887-1> a ontolex:LexicalSense ;
+    skos:definition "酷くなったあげく。"@ja ;
+    kg:japaneseEquivalent "更に"@ja, "其の上に"@ja ;
+    kg:englishEquivalent "even"@en .

@@ -1,0 +1,322 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BCC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji> a kg:Kanji ;
+    rdfs:label "富"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54901633 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141680000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BCC#r1>, <https://realcdh.github.io/kanjigo-lod/k/5BCC#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#r1> a kg:SoundPair ;
+    kg:onyomi "フ"@ja-Kana ;
+    kg:hangul "부"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#r2> a kg:SoundPair ;
+    kg:onyomi "フウ"@ja-Kana ;
+    kg:hangul "부"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w59725> a ontolex:Word ;
+    rdfs:label "부자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f59725> ;
+    kg:japaneseForm "富者"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ふしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59725> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E8%80%85> ;
+    kg:jmdictEntry "1583650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59725-1>, <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59725-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f59725> a ontolex:Form ;
+    ontolex:writtenRep "부자"@ko, "富者"@ko-Hani ;
+    ontolex:phoneticRep "부ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59725-1> a ontolex:LexicalSense ;
+    skos:definition "財産を多く持っている人。"@ja ;
+    kg:japaneseEquivalent "金持ち"@ja, "物持ち"@ja, "富豪"@ja ;
+    kg:englishEquivalent "the rich; the wealthy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59725-2> a ontolex:LexicalSense ;
+    skos:definition "ある物を普通以上に多く持っている人。"@ja ;
+    kg:japaneseEquivalent "物持ち"@ja ;
+    kg:englishEquivalent "person with a lot of something"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w25694> a ontolex:Word ;
+    rdfs:label "부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f25694> ;
+    kg:japaneseForm "富"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji> ;
+    kg:japaneseReading "とみ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25694> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C> ;
+    kg:jmdictEntry "1496730" ;
+    ontolex:denotes wd:Q200535 ;
+    kg:japaneseLexeme wd:L1476381 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s25694-1>, <https://realcdh.github.io/kanjigo-lod/k/5BCC#s25694-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f25694> a ontolex:Form ;
+    ontolex:writtenRep "부"@ko, "富"@ko-Hani ;
+    ontolex:phoneticRep "부ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s25694-1> a ontolex:LexicalSense ;
+    skos:definition "多くの財産。"@ja ;
+    kg:japaneseEquivalent "富"@ja, "財産"@ja ;
+    kg:englishEquivalent "wealth; fortune"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s25694-2> a ontolex:LexicalSense ;
+    skos:definition "国や社会が持っている資本・生産物・資源など、財産の全体。"@ja ;
+    kg:japaneseEquivalent "財貨"@ja ;
+    kg:englishEquivalent "wealth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w60111> a ontolex:Word ;
+    rdfs:label "부국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f60111> ;
+    kg:japaneseForm "富国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "ふこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60111> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E5%9B%BD> ;
+    kg:jmdictEntry "1826340" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s60111-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f60111> a ontolex:Form ;
+    ontolex:writtenRep "부국"@ko, "富國"@ko-Hani ;
+    ontolex:phoneticRep "부ː국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s60111-1> a ontolex:LexicalSense ;
+    skos:definition "国を豊かにすること。また、その国。"@ja ;
+    kg:japaneseEquivalent "富国"@ja ;
+    kg:englishEquivalent "rich country; enriching a country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w59399> a ontolex:Word ;
+    rdfs:label "부강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f59399> ;
+    kg:japaneseForm "富強"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F37#kanji> ;
+    kg:japaneseReading "ふきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59399> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E5%BC%B7> ;
+    kg:jmdictEntry "1496770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59399-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f59399> a ontolex:Form ;
+    ontolex:writtenRep "부강"@ko, "富強"@ko-Hani ;
+    ontolex:phoneticRep "부ː강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59399-1> a ontolex:LexicalSense ;
+    skos:definition "国の財政が豊かで、軍事力が強いこと。"@ja ;
+    kg:japaneseEquivalent "富強"@ja ;
+    kg:englishEquivalent "being wealthy and powerful; being prosperous"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w59286> a ontolex:Word ;
+    rdfs:label "부촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f59286> ;
+    kg:japaneseForm "富村"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59286> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59286-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f59286> a ontolex:Form ;
+    ontolex:writtenRep "부촌"@ko, "富村"@ko-Hani ;
+    ontolex:phoneticRep "부촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59286-1> a ontolex:LexicalSense ;
+    skos:definition "金持ちの多い村。"@ja ;
+    kg:englishEquivalent "high class neighborhood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w59698> a ontolex:Word ;
+    rdfs:label "부유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f59698> ;
+    kg:japaneseForm "富裕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88D5#kanji> ;
+    kg:japaneseReading "ふゆう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59698> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E8%A3%95> ;
+    kg:jmdictEntry "1496820" ;
+    kg:japaneseLexeme wd:L1476383 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59698-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f59698> a ontolex:Form ;
+    ontolex:writtenRep "부유"@ko, "富裕"@ko-Hani ;
+    ontolex:phoneticRep "부ː유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59698-1> a ontolex:LexicalSense ;
+    skos:definition "豊かな生活ができるほど財産が多いこと。"@ja ;
+    kg:japaneseEquivalent "富裕"@ja ;
+    kg:englishEquivalent "being wealthy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w59979> a ontolex:Word ;
+    rdfs:label "부호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f59979> ;
+    kg:japaneseForm "富豪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8C6A#kanji> ;
+    kg:japaneseReading "ふごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59979> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E8%B1%AA> ;
+    kg:jmdictEntry "1496780" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563593> ;
+    kg:japaneseLexeme wd:L1476384 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59979-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f59979> a ontolex:Form ;
+    ontolex:writtenRep "부호"@ko, "富豪"@ko-Hani ;
+    ontolex:phoneticRep "부ː호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59979-1> a ontolex:LexicalSense ;
+    skos:definition "財産が多くて、権力のある人。"@ja ;
+    kg:japaneseEquivalent "富豪"@ja ;
+    kg:englishEquivalent "rich person; millionaire"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w60114> a ontolex:Word ;
+    rdfs:label "부귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f60114> ;
+    kg:japaneseForm "富貴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB4#kanji> ;
+    kg:japaneseReading "ふうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60114> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E8%B2%B4> ;
+    kg:jmdictEntry "1496760" ;
+    kg:japaneseLexeme wd:L1476382 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s60114-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f60114> a ontolex:Form ;
+    ontolex:writtenRep "부귀"@ko, "富貴"@ko-Hani ;
+    ontolex:phoneticRep "부ː귀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s60114-1> a ontolex:LexicalSense ;
+    skos:definition "財産が多くて、地位が高いこと。"@ja ;
+    kg:japaneseEquivalent "富貴"@ja ;
+    kg:englishEquivalent "wealth and nobility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w60131> a ontolex:Word ;
+    rdfs:label "부농"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f60131> ;
+    kg:japaneseForm "富農"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji> ;
+    kg:japaneseReading "ふのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60131> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E8%BE%B2> ;
+    kg:jmdictEntry "1624880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s60131-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f60131> a ontolex:Form ;
+    ontolex:writtenRep "부농"@ko, "富農"@ko-Hani ;
+    ontolex:phoneticRep "부ː농"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s60131-1> a ontolex:LexicalSense ;
+    skos:definition "耕作地をたくさん保有しながら大規模な農業を営み、収入が多くて生活に不自由のない農家や農民。"@ja ;
+    kg:japaneseEquivalent "富農"@ja ;
+    kg:englishEquivalent "rich farmer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w59710> a ontolex:Word ;
+    rdfs:label "부익부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f59710> ;
+    kg:japaneseForm "富益富"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59710> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59710-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f59710> a ontolex:Form ;
+    ontolex:writtenRep "부익부"@ko, "富益富"@ko-Hani ;
+    ontolex:phoneticRep "부ː익뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59710-1> a ontolex:LexicalSense ;
+    skos:definition "富める者はますます豊かになること。"@ja ;
+    kg:englishEquivalent "the rich get richer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w59700> a ontolex:Word ;
+    rdfs:label "부유층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f59700> ;
+    kg:japaneseForm "富裕層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "ふゆうそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59700> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E8%A3%95%E5%B1%A4> ;
+    kg:jmdictEntry "2408610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s59700-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f59700> a ontolex:Form ;
+    ontolex:writtenRep "부유층"@ko, "富裕層"@ko-Hani ;
+    ontolex:phoneticRep "부ː유층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s59700-1> a ontolex:LexicalSense ;
+    skos:definition "財産が多くて、生活が豊かな人々の階層。"@ja ;
+    kg:japaneseEquivalent "富裕層"@ja ;
+    kg:englishEquivalent "the wealthy class; the rich"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w60112> a ontolex:Word ;
+    rdfs:label "부국강병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f60112> ;
+    kg:japaneseForm "富国強兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F37#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "ふこくきょうへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60112> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E5%9B%BD%E5%BC%B7%E5%85%B5> ;
+    kg:jmdictEntry "1826350" ;
+    ontolex:denotes wd:Q707219 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s60112-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f60112> a ontolex:Form ;
+    ontolex:writtenRep "부국강병"@ko, "富國強兵"@ko-Hani ;
+    ontolex:phoneticRep "부ː국깡병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s60112-1> a ontolex:LexicalSense ;
+    skos:definition "国を豊かにし、軍隊を強くすること。"@ja ;
+    kg:japaneseEquivalent "富国強兵"@ja ;
+    kg:englishEquivalent "enhancing a country's prosperity and defense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#w60115> a ontolex:Word ;
+    rdfs:label "부귀영화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BCC#f60115> ;
+    kg:japaneseForm "富貴栄華"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BCC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6804#kanji>, <https://realcdh.github.io/kanjigo-lod/k/83EF#kanji> ;
+    kg:japaneseReading "ふうきえいが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60115> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%8C%E8%B2%B4%E6%A0%84%E8%8F%AF> ;
+    kg:jmdictEntry "2052660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BCC#s60115-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#f60115> a ontolex:Form ;
+    ontolex:writtenRep "부귀영화"@ko, "富貴榮華"@ko-Hani ;
+    ontolex:phoneticRep "부ː귀영화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BCC#s60115-1> a ontolex:LexicalSense ;
+    skos:definition "財産が多くて地位が高く、名誉があって、それを思う存分享受すること。"@ja ;
+    kg:japaneseEquivalent "富貴栄華"@ja, "栄耀栄華"@ja ;
+    kg:englishEquivalent "wealth and honor"@en .

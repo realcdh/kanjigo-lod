@@ -1,0 +1,106 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98EF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98EF#kanji> a kg:Kanji ;
+    rdfs:label "飯"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884283 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141580000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/98EF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#r1> a kg:SoundPair ;
+    kg:onyomi "ハン"@ja-Kana ;
+    kg:hangul "반"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#w57641> a ontolex:Word ;
+    rdfs:label "반찬"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98EF#f57641> ;
+    kg:japaneseForm "飯饌"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/994C#kanji> ;
+    kg:japaneseReading "ぱんちゃん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57641> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%AF%E9%A5%8C> ;
+    kg:jmdictEntry "2839072" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98EF#s57641-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#f57641> a ontolex:Form ;
+    ontolex:writtenRep "반찬"@ko, "飯饌"@ko-Hani ;
+    ontolex:phoneticRep "반찬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#s57641-1> a ontolex:LexicalSense ;
+    skos:definition "食事のとき、ご飯に添えて食べる副菜。"@ja ;
+    kg:japaneseEquivalent "御数"@ja, "御菜"@ja, "お菜"@ja ;
+    kg:englishEquivalent "side dish"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#w56760> a ontolex:Word ;
+    rdfs:label "반기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98EF#f56760> ;
+    kg:japaneseForm "飯器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "はんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56760> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98EF#s56760-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#f56760> a ontolex:Form ;
+    ontolex:writtenRep "반기"@ko, "飯器"@ko-Hani ;
+    ontolex:phoneticRep "반기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#s56760-1> a ontolex:LexicalSense ;
+    skos:definition "飯を盛るのに用いる器。"@ja ;
+    kg:japaneseEquivalent "飯器"@ja ;
+    kg:englishEquivalent "rice bowl"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#w57670> a ontolex:Word ;
+    rdfs:label "반주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98EF#f57670> ;
+    kg:japaneseForm "飯酒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji> ;
+    kg:japaneseReading "はんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57670> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98EF#s57670-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#f57670> a ontolex:Form ;
+    ontolex:writtenRep "반주"@ko, "飯酒"@ko-Hani ;
+    ontolex:phoneticRep "반주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#s57670-1> a ontolex:LexicalSense ;
+    skos:definition "食事と共に1～2杯ぐらい飲む酒。"@ja ;
+    kg:japaneseEquivalent "飯酒"@ja ;
+    kg:englishEquivalent "liquor with a meal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#w57135> a ontolex:Word ;
+    rdfs:label "반상기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98EF#f57135> ;
+    kg:japaneseForm "飯床器"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57135> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98EF#s57135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#f57135> a ontolex:Form ;
+    ontolex:writtenRep "반상기"@ko, "飯床器"@ko-Hani ;
+    ontolex:phoneticRep "반상기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98EF#s57135-1> a ontolex:LexicalSense ;
+    skos:definition "茶碗・平鉢・皿など、格式を守って食膳をととのえるのに必要な食器セット。"@ja ;
+    kg:japaneseEquivalent "パンサンギ"@ja ;
+    kg:englishEquivalent "bansanggi"@en .

@@ -1,0 +1,393 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E1B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji> a kg:Kanji ;
+    rdfs:label "減"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901312 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150540000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6E1B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#r1> a kg:SoundPair ;
+    kg:onyomi "ゲン"@ja-Kana ;
+    kg:hangul "감"@ko ;
+    kg:wordCount 25 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w15984> a ontolex:Word ;
+    rdfs:label "감소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f15984> ;
+    kg:japaneseForm "減少"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C11#kanji> ;
+    kg:japaneseReading "げんしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15984> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E5%B0%91> ;
+    kg:jmdictEntry "1263210" ;
+    kg:japaneseLexeme wd:L1532100 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s15984-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f15984> a ontolex:Form ;
+    ontolex:writtenRep "감소"@ko, "減少"@ko-Hani ;
+    ontolex:phoneticRep "감ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s15984-1> a ontolex:LexicalSense ;
+    skos:definition "量や数が減ること。また、量や数を減らすこと。"@ja ;
+    kg:japaneseEquivalent "減少"@ja ;
+    kg:englishEquivalent "reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w15229> a ontolex:Word ;
+    rdfs:label "감점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f15229> ;
+    kg:japaneseForm "減点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "げんてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15229> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E7%82%B9> ;
+    kg:jmdictEntry "1263290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s15229-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f15229> a ontolex:Form ;
+    ontolex:writtenRep "감점"@ko, "減點"@ko-Hani ;
+    ontolex:phoneticRep "감ː쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s15229-1> a ontolex:LexicalSense ;
+    skos:definition "誤りやミスをしたことに対する罰として点数を減らすこと。"@ja ;
+    kg:japaneseEquivalent "減点"@ja ;
+    kg:englishEquivalent "point deduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w31719> a ontolex:Word ;
+    rdfs:label "감소율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f31719> ;
+    kg:japaneseForm "減少率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "げんしょうりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31719> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s31719-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f31719> a ontolex:Form ;
+    ontolex:writtenRep "감소율"@ko, "減少率"@ko-Hani ;
+    ontolex:phoneticRep "감ː소율"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s31719-1> a ontolex:LexicalSense ;
+    skos:definition "減る比率。"@ja ;
+    kg:japaneseEquivalent "減少率"@ja ;
+    kg:englishEquivalent "reduction ratio"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w14205> a ontolex:Word ;
+    rdfs:label "감봉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f14205> ;
+    kg:japaneseForm "減俸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FF8#kanji> ;
+    kg:japaneseReading "げんぽう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14205> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E4%BF%B8> ;
+    kg:jmdictEntry "1263320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s14205-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f14205> a ontolex:Form ;
+    ontolex:writtenRep "감봉"@ko, "減俸"@ko-Hani ;
+    ontolex:phoneticRep "감ː봉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s14205-1> a ontolex:LexicalSense ;
+    skos:definition "給料を減らすこと。"@ja ;
+    kg:japaneseEquivalent "減俸"@ja, "減給"@ja ;
+    kg:englishEquivalent "pay cut"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w18983> a ontolex:Word ;
+    rdfs:label "감면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f18983> ;
+    kg:japaneseForm "減免"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/514D#kanji> ;
+    kg:japaneseReading "げんめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18983> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E5%85%8D> ;
+    kg:jmdictEntry "1263340" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s18983-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f18983> a ontolex:Form ;
+    ontolex:writtenRep "감면"@ko, "減免"@ko-Hani ;
+    ontolex:phoneticRep "감ː면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s18983-1> a ontolex:LexicalSense ;
+    skos:definition "払わなければならないお金や刑罰などを減らしたり免除すること。"@ja ;
+    kg:japaneseEquivalent "減免"@ja ;
+    kg:englishEquivalent "reduction; exemption"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w20208> a ontolex:Word ;
+    rdfs:label "감형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f20208> ;
+    kg:japaneseForm "減刑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5211#kanji> ;
+    kg:japaneseReading "げんけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20208> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E5%88%91> ;
+    kg:jmdictEntry "1263170" ;
+    kg:japaneseLexeme wd:L1830268 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s20208-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f20208> a ontolex:Form ;
+    ontolex:writtenRep "감형"@ko, "減刑"@ko-Hani ;
+    ontolex:phoneticRep "감ː형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s20208-1> a ontolex:LexicalSense ;
+    skos:definition "法律で、犯罪人の刑罰を減らしてやること。"@ja ;
+    kg:japaneseEquivalent "減刑"@ja ;
+    kg:englishEquivalent "commutation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w15155> a ontolex:Word ;
+    rdfs:label "감원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f15155> ;
+    kg:japaneseForm "減員"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "げんいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15155> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E5%93%A1> ;
+    kg:jmdictEntry "1630920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s15155-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f15155> a ontolex:Form ;
+    ontolex:writtenRep "감원"@ko, "減員"@ko-Hani ;
+    ontolex:phoneticRep "가ː뭔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s15155-1> a ontolex:LexicalSense ;
+    skos:definition "人の数を減らすこと。また、その人数。"@ja ;
+    kg:japaneseEquivalent "人員削減"@ja ;
+    kg:englishEquivalent "layoff; downsizing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w14234> a ontolex:Word ;
+    rdfs:label "감산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f14234> ;
+    kg:japaneseForm "減産"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    kg:japaneseReading "げんさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14234> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E7%94%A3> ;
+    kg:jmdictEntry "1263180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s14234-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f14234> a ontolex:Form ;
+    ontolex:writtenRep "감산"@ko, "減産"@ko-Hani ;
+    ontolex:phoneticRep "감ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s14234-1> a ontolex:LexicalSense ;
+    skos:definition "生産する量を減らすこと。"@ja ;
+    kg:japaneseEquivalent "減産"@ja ;
+    kg:englishEquivalent "production cut; reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w31698> a ontolex:Word ;
+    rdfs:label "감세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f31698> ;
+    kg:japaneseForm "減税"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji> ;
+    kg:japaneseReading "げんぜい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31698> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E7%A8%8E> ;
+    kg:jmdictEntry "1263260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s31698-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f31698> a ontolex:Form ;
+    ontolex:writtenRep "감세"@ko, "減稅"@ko-Hani ;
+    ontolex:phoneticRep "감ː세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s31698-1> a ontolex:LexicalSense ;
+    skos:definition "税金の額を減らすこと。"@ja ;
+    kg:japaneseEquivalent "減税"@ja ;
+    kg:englishEquivalent "tax reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w14237> a ontolex:Word ;
+    rdfs:label "감산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f14237> ;
+    kg:japaneseForm "減算"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji> ;
+    kg:japaneseReading "げんざん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14237> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E7%AE%97> ;
+    kg:jmdictEntry "1682990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s14237-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f14237> a ontolex:Form ;
+    ontolex:writtenRep "감산"@ko, "減算"@ko-Hani ;
+    ontolex:phoneticRep "감ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s14237-1> a ontolex:LexicalSense ;
+    skos:definition "引いて計算すること。"@ja ;
+    kg:japaneseEquivalent "減算"@ja, "引き算"@ja ;
+    kg:englishEquivalent "subtraction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w22530> a ontolex:Word ;
+    rdfs:label "감축"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f22530> ;
+    kg:japaneseForm "減縮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E2E#kanji> ;
+    kg:japaneseReading "げんしゅく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22530> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s22530-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f22530> a ontolex:Form ;
+    ontolex:writtenRep "감축"@ko, "減縮"@ko-Hani ;
+    ontolex:phoneticRep "감ː축"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s22530-1> a ontolex:LexicalSense ;
+    skos:definition "何かの数や量を減らすこと。"@ja ;
+    kg:japaneseEquivalent "減縮"@ja ;
+    kg:englishEquivalent "reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w15198> a ontolex:Word ;
+    rdfs:label "감자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f15198> ;
+    kg:japaneseForm "減資"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CC7#kanji> ;
+    kg:japaneseReading "げんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15198> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E8%B3%87> ;
+    kg:jmdictEntry "1263190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s15198-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f15198> a ontolex:Form ;
+    ontolex:writtenRep "감자"@ko, "減資"@ko-Hani ;
+    ontolex:phoneticRep "감ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s15198-1> a ontolex:LexicalSense ;
+    skos:definition "会社が資産の損失を埋めたり、実際より多く計算された資本を正すために資本金を減らすこと。"@ja ;
+    kg:japaneseEquivalent "減資"@ja ;
+    kg:englishEquivalent "capital reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w20194> a ontolex:Word ;
+    rdfs:label "감퇴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f20194> ;
+    kg:japaneseForm "減退"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9000#kanji> ;
+    kg:japaneseReading "げんたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20194> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E9%80%80> ;
+    kg:jmdictEntry "1263280" ;
+    kg:japaneseLexeme wd:L1558846 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s20194-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f20194> a ontolex:Form ;
+    ontolex:writtenRep "감퇴"@ko, "減退"@ko-Hani ;
+    ontolex:phoneticRep "감ː퇴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s20194-1> a ontolex:LexicalSense ;
+    skos:definition "能力や機能などが減ったり弱まったりすること。"@ja ;
+    kg:japaneseEquivalent "減退"@ja ;
+    kg:englishEquivalent "decline"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w31736> a ontolex:Word ;
+    rdfs:label "감속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f31736> ;
+    kg:japaneseForm "減速"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901F#kanji> ;
+    kg:japaneseReading "げんそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31736> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E9%80%9F> ;
+    kg:jmdictEntry "1263270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s31736-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f31736> a ontolex:Form ;
+    ontolex:writtenRep "감속"@ko, "減速"@ko-Hani ;
+    ontolex:phoneticRep "감ː속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s31736-1> a ontolex:LexicalSense ;
+    skos:definition "速度を落とすこと。また、その落とした速度。"@ja ;
+    kg:japaneseEquivalent "減速"@ja ;
+    kg:englishEquivalent "deceleration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w18971> a ontolex:Word ;
+    rdfs:label "감량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f18971> ;
+    kg:japaneseForm "減量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "げんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18971> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E9%87%8F> ;
+    kg:jmdictEntry "1263350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s18971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f18971> a ontolex:Form ;
+    ontolex:writtenRep "감량"@ko, "減量"@ko-Hani ;
+    ontolex:phoneticRep "감ː냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s18971-1> a ontolex:LexicalSense ;
+    skos:definition "量や重さを減らすこと。"@ja ;
+    kg:japaneseEquivalent "減量"@ja ;
+    kg:englishEquivalent "weight reduction; weight loss"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w31822> a ontolex:Word ;
+    rdfs:label "감액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f31822> ;
+    kg:japaneseForm "減額"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji> ;
+    kg:japaneseReading "げんがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31822> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%9B%E9%A1%8D> ;
+    kg:jmdictEntry "1263160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s31822-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f31822> a ontolex:Form ;
+    ontolex:writtenRep "감액"@ko, "減額"@ko-Hani ;
+    ontolex:phoneticRep "가ː맥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s31822-1> a ontolex:LexicalSense ;
+    skos:definition "金額や物の量を減らすこと。また、その金額や物の量。"@ja ;
+    kg:japaneseEquivalent "減額"@ja ;
+    kg:englishEquivalent "reduction; curtailment; cutback of money"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#w600063> a ontolex:Word ;
+    rdfs:label "감소세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E1B#f600063> ;
+    kg:japaneseForm "減少勢"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600063> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E1B#s600063-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#f600063> a ontolex:Form ;
+    ontolex:writtenRep "감소세"@ko, "減少勢"@ko-Hani ;
+    ontolex:phoneticRep "감ː소세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E1B#s600063-1> a ontolex:LexicalSense ;
+    skos:definition "次第に減っていく流れや傾向。"@ja ;
+    kg:japaneseEquivalent "減少傾向"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .

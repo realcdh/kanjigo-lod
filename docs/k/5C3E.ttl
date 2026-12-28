@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C3E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji> a kg:Kanji ;
+    rdfs:label "尾"@ja ;
+    skos:exactMatch wd:Q55413999 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5C3E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#r1> a kg:SoundPair ;
+    kg:onyomi "ビ"@ja-Kana ;
+    kg:hangul "미"@ko ;
+    kg:wordCount 20 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#w56252> a ontolex:Word ;
+    rdfs:label "미등"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C3E#f56252> ;
+    kg:japaneseForm "尾灯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706F#kanji> ;
+    kg:japaneseReading "びとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56252> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%BE%E7%81%AF> ;
+    kg:jmdictEntry "1602410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C3E#s56252-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#f56252> a ontolex:Form ;
+    ontolex:writtenRep "미등"@ko, "尾燈"@ko-Hani ;
+    ontolex:phoneticRep "미등"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#s56252-1> a ontolex:LexicalSense ;
+    skos:definition "自動車や列車などの後部についた灯火。"@ja ;
+    kg:japaneseEquivalent "尾灯"@ja ;
+    kg:englishEquivalent "tail light; rear light"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#w56694> a ontolex:Word ;
+    rdfs:label "미행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C3E#f56694> ;
+    kg:japaneseForm "尾行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "びこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56694> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%BE%E8%A1%8C> ;
+    kg:jmdictEntry "1485790" ;
+    kg:japaneseLexeme wd:L1416573 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C3E#s56694-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#f56694> a ontolex:Form ;
+    ontolex:writtenRep "미행"@ko, "尾行"@ko-Hani ;
+    ontolex:phoneticRep "미행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C3E#s56694-1> a ontolex:LexicalSense ;
+    skos:definition "監視したり証拠を確保したりするため、人の後を気づかれないようにつけて行くこと。"@ja ;
+    kg:japaneseEquivalent "尾行"@ja ;
+    kg:englishEquivalent "trailing; shadowing"@en .

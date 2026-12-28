@@ -1,0 +1,39 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9CF6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9CF6#kanji> a kg:Kanji ;
+    rdfs:label "鳶"@ja ;
+    skos:exactMatch wd:Q109770334 .
+<https://realcdh.github.io/kanjigo-lod/k/9CF6#w23539> a ontolex:Word ;
+    rdfs:label "연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9CF6#f23539> ;
+    kg:japaneseForm "鳶"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9CF6#kanji> ;
+    kg:japaneseReading "とび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23539> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%B3%B6> ;
+    kg:jmdictEntry "1008670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9CF6#s23539-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9CF6#f23539> a ontolex:Form ;
+    ontolex:writtenRep "연"@ko, "鳶"@ko-Hani ;
+    ontolex:phoneticRep "연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9CF6#s23539-1> a ontolex:LexicalSense ;
+    skos:definition "細く割った竹で作った骨組みに薄い紙を張って糸を結びつけ、空高く飛ばして遊ぶ玩具。"@ja ;
+    kg:japaneseEquivalent "凧"@ja, "紙凧"@ja, "いか"@ja, "いかのぼり"@ja ;
+    kg:englishEquivalent "kite"@en .

@@ -1,0 +1,74 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B54.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B54#kanji> a kg:Kanji ;
+    rdfs:label "孔"@ja ;
+    skos:exactMatch wd:Q55408459 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B54#r1>, <https://realcdh.github.io/kanjigo-lod/k/5B54#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#r2> a kg:SoundPair ;
+    kg:onyomi "ク"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#w23824> a ontolex:Word ;
+    rdfs:label "공작"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B54#f23824> ;
+    kg:japaneseForm "孔雀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C0#kanji> ;
+    kg:japaneseReading "くじゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23824> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%94%E9%9B%80> ;
+    kg:jmdictEntry "1277820" ;
+    kg:japaneseLexeme wd:L1376661 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B54#s23824-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#f23824> a ontolex:Form ;
+    ontolex:writtenRep "공작"@ko, "孔雀"@ko-Hani ;
+    ontolex:phoneticRep "공ː작"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#s23824-1> a ontolex:LexicalSense ;
+    skos:definition "尾羽を扇のように開くと非常に華やかで美しい模様のある、熱帯地方に住む大きい鳥。"@ja ;
+    kg:japaneseEquivalent "孔雀"@ja ;
+    kg:englishEquivalent "peacock"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#w67958> a ontolex:Word ;
+    rdfs:label "공자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B54#f67958> ;
+    kg:japaneseForm "孔子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "こうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67958> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%94%E5%AD%90> ;
+    kg:jmdictEntry "1277810" ;
+    ontolex:denotes wd:Q4604 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B54#s67958-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#f67958> a ontolex:Form ;
+    ontolex:writtenRep "공자"@ko, "孔子"@ko-Hani ;
+    ontolex:phoneticRep "공ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B54#s67958-1> a ontolex:LexicalSense ;
+    skos:definition "儒教を初めて作った中国の思想家・学者(紀元前551～紀元前479)。魯の人で倫理と道徳を重視した。"@ja ;
+    kg:japaneseEquivalent "孔子"@ja ;
+    kg:englishEquivalent "Confucius"@en .

@@ -1,0 +1,172 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B9D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#kanji> a kg:Kanji ;
+    rdfs:label "宝"@ja ;
+    kg:koreanForm "寶"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918686 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161670000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B9D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#r1> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "보"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#w58396> a ontolex:Word ;
+    rdfs:label "보물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9D#f58396> ;
+    kg:japaneseForm "宝物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "ほうもつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58396> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9D%E7%89%A9> ;
+    kg:jmdictEntry "1584080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9D#s58396-1>, <https://realcdh.github.io/kanjigo-lod/k/5B9D#s58396-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#f58396> a ontolex:Form ;
+    ontolex:writtenRep "보물"@ko, "寶物"@ko-Hani ;
+    ontolex:phoneticRep "보ː물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s58396-1> a ontolex:LexicalSense ;
+    skos:definition "高い価値のある、高貴で大切なもの。"@ja ;
+    kg:japaneseEquivalent "宝物"@ja, "宝"@ja, "財宝"@ja ;
+    kg:englishEquivalent "treasure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s58396-2> a ontolex:LexicalSense ;
+    skos:definition "国で指定して法律で保護する有形文化遺産。特別に価値が高く、類例のないものは国宝として指定できる。"@ja ;
+    kg:japaneseEquivalent "宝物"@ja ;
+    kg:englishEquivalent "treasure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#w59248> a ontolex:Word ;
+    rdfs:label "보석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9D#f59248> ;
+    kg:japaneseForm "宝石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "ほうせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59248> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9D%E7%9F%B3> ;
+    kg:jmdictEntry "1516220" ;
+    ontolex:denotes wd:Q83437 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563481> ;
+    kg:japaneseLexeme wd:L1324270 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9D#s59248-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#f59248> a ontolex:Form ;
+    ontolex:writtenRep "보석"@ko, "寶石"@ko-Hani ;
+    ontolex:phoneticRep "보ː석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s59248-1> a ontolex:LexicalSense ;
+    skos:definition "硬くて色がきれいで輝くため、首飾りや指輪などの装身具を作るのに用いられる貴重で高価な石。"@ja ;
+    kg:japaneseEquivalent "宝石"@ja ;
+    kg:englishEquivalent "jewel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#w59658> a ontolex:Word ;
+    rdfs:label "보좌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9D#f59658> ;
+    kg:japaneseForm "宝座"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59658> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9D#s59658-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#f59658> a ontolex:Form ;
+    ontolex:writtenRep "보좌"@ko, "寶座"@ko-Hani ;
+    ontolex:phoneticRep "보ː좌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s59658-1> a ontolex:LexicalSense ;
+    skos:definition "国王が座る席。また、その地位。"@ja ;
+    kg:japaneseEquivalent "玉座"@ja ;
+    kg:englishEquivalent "throne"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#w59412> a ontolex:Word ;
+    rdfs:label "보고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9D#f59412> ;
+    kg:japaneseForm "宝庫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EAB#kanji> ;
+    kg:japaneseReading "ほうこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59412> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9D%E5%BA%AB> ;
+    kg:jmdictEntry "1516190" ;
+    kg:japaneseLexeme wd:L1546233 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9D#s59412-1>, <https://realcdh.github.io/kanjigo-lod/k/5B9D#s59412-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#f59412> a ontolex:Form ;
+    ontolex:writtenRep "보고"@ko, "寶庫"@ko-Hani ;
+    ontolex:phoneticRep "보ː고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s59412-1> a ontolex:LexicalSense ;
+    skos:definition "資源や財物が豊富に出るところ。"@ja ;
+    kg:japaneseEquivalent "宝庫"@ja ;
+    kg:englishEquivalent "repository; treasure house"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s59412-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）高貴で重要な物がたくさん出たり大切に隠されているところ。"@ja ;
+    kg:japaneseEquivalent "宝庫"@ja ;
+    kg:englishEquivalent "treasure-trove"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#w60044> a ontolex:Word ;
+    rdfs:label "보화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9D#f60044> ;
+    kg:japaneseForm "宝貨"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA8#kanji> ;
+    kg:japaneseReading "ほうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60044> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9D#s60044-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#f60044> a ontolex:Form ;
+    ontolex:writtenRep "보화"@ko, "寶貨"@ko-Hani ;
+    ontolex:phoneticRep "보ː화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s60044-1> a ontolex:LexicalSense ;
+    skos:definition "珍重する高価な物品。"@ja ;
+    kg:japaneseEquivalent "宝貨"@ja, "宝物"@ja ;
+    kg:englishEquivalent "treasure; valuables"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#w59259> a ontolex:Word ;
+    rdfs:label "보석상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9D#f59259> ;
+    kg:japaneseForm "宝石商"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji> ;
+    kg:japaneseReading "ほうせきしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59259> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9D%E7%9F%B3%E5%95%86> ;
+    kg:jmdictEntry "1946840" ;
+    kg:japaneseLexeme wd:L1827715 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9D#s59259-1>, <https://realcdh.github.io/kanjigo-lod/k/5B9D#s59259-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#f59259> a ontolex:Form ;
+    ontolex:writtenRep "보석상"@ko, "寶石商"@ko-Hani ;
+    ontolex:phoneticRep "보ː석쌍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s59259-1> a ontolex:LexicalSense ;
+    skos:definition "宝石を売り買いする商売。また、その事を業とする人。"@ja ;
+    kg:japaneseEquivalent "宝石商"@ja ;
+    kg:englishEquivalent "jeweler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9D#s59259-2> a ontolex:LexicalSense ;
+    skos:definition "宝石や宝石で作った装身具を売り買いする店。"@ja ;
+    kg:japaneseEquivalent "宝石店"@ja ;
+    kg:englishEquivalent "jeweler's"@en .

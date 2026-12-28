@@ -1,0 +1,140 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6162.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6162#kanji> a kg:Kanji ;
+    rdfs:label "慢"@ja ;
+    skos:exactMatch wd:Q55414373 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6162#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6162#r1> a kg:SoundPair ;
+    kg:onyomi "マン"@ja-Kana ;
+    kg:hangul "만"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6162#w52885> a ontolex:Word ;
+    rdfs:label "만성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6162#f52885> ;
+    kg:japaneseForm "慢性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6162#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "まんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=52885> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A2%E6%80%A7> ;
+    kg:jmdictEntry "1526640" ;
+    kg:japaneseLexeme wd:L1419480 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6162#s52885-1>, <https://realcdh.github.io/kanjigo-lod/k/6162#s52885-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6162#f52885> a ontolex:Form ;
+    ontolex:writtenRep "만성"@ko, "慢性"@ko-Hani ;
+    ontolex:phoneticRep "만성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52885-1> a ontolex:LexicalSense ;
+    skos:definition "ある性質や現状が長く続いたり、繰り返され、なかなか改善されない状態。"@ja ;
+    kg:japaneseEquivalent "慢性"@ja ;
+    kg:englishEquivalent "being chronic; being deep-seated"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52885-2> a ontolex:LexicalSense ;
+    skos:definition "病状が急でもなく、ひどくもないが、なかなか治らない性質。"@ja ;
+    kg:japaneseEquivalent "慢性"@ja ;
+    kg:englishEquivalent "being chronic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6162#w52888> a ontolex:Word ;
+    rdfs:label "만성병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6162#f52888> ;
+    kg:japaneseForm "慢性病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6162#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "まんせいびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=52888> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A2%E6%80%A7%E7%97%85> ;
+    kg:jmdictEntry "1947200" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567458> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6162#s52888-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6162#f52888> a ontolex:Form ;
+    ontolex:writtenRep "만성병"@ko, "慢性病"@ko-Hani ;
+    ontolex:phoneticRep "만성뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52888-1> a ontolex:LexicalSense ;
+    skos:definition "病状はひどくないが、長引いてなかなか治らない病気。"@ja ;
+    kg:japaneseEquivalent "慢性病"@ja, "慢性疾患"@ja ;
+    kg:englishEquivalent "chronic disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6162#w52892> a ontolex:Word ;
+    rdfs:label "만성적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6162#f52892> ;
+    kg:japaneseForm "慢性的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6162#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "まんせいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=52892> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A2%E6%80%A7%E7%9A%84> ;
+    kg:jmdictEntry "1526650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6162#s52892-1>, <https://realcdh.github.io/kanjigo-lod/k/6162#s52892-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6162#f52892> a ontolex:Form ;
+    ontolex:writtenRep "만성적"@ko, "慢性的"@ko-Hani ;
+    ontolex:phoneticRep "만성적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52892-1> a ontolex:LexicalSense ;
+    skos:definition "ある性質や現状が長く続いたり、繰り返され、なかなか変わらないこと。"@ja ;
+    kg:japaneseEquivalent "慢性的"@ja ;
+    kg:englishEquivalent "being chronic; being deep-seated"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52892-2> a ontolex:LexicalSense ;
+    skos:definition "病状はひどくないが、ゆっくり進行し、なかなか治らないこと。"@ja ;
+    kg:japaneseEquivalent "慢性的"@ja ;
+    kg:englishEquivalent "being chronic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6162#w52890> a ontolex:Word ;
+    rdfs:label "만성적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6162#f52890> ;
+    kg:japaneseForm "慢性的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6162#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "まんせいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=52890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A2%E6%80%A7%E7%9A%84> ;
+    kg:jmdictEntry "1526650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6162#s52890-1>, <https://realcdh.github.io/kanjigo-lod/k/6162#s52890-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6162#f52890> a ontolex:Form ;
+    ontolex:writtenRep "만성적"@ko, "慢性的"@ko-Hani ;
+    ontolex:phoneticRep "만성적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52890-1> a ontolex:LexicalSense ;
+    skos:definition "ある性質や現状が長く続いたり、繰り返され、なかなか変わらないさま。"@ja ;
+    kg:japaneseEquivalent "慢性的"@ja ;
+    kg:englishEquivalent "chronic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52890-2> a ontolex:LexicalSense ;
+    skos:definition "病状はひどくないが、ゆっくり進行し、なかなか治らないこと。"@ja ;
+    kg:japaneseEquivalent "慢性的"@ja ;
+    kg:englishEquivalent "chronic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6162#w52893> a ontolex:MultiwordExpression ;
+    rdfs:label "만성 피로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6162#f52893> ;
+    kg:japaneseForm "慢性疲労"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6162#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji> ;
+    kg:japaneseReading "まんせいひろう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=52893> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6162#s52893-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6162#f52893> a ontolex:Form ;
+    ontolex:writtenRep "만성 피로"@ko, "慢性疲勞"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6162#s52893-1> a ontolex:LexicalSense ;
+    skos:definition "疲れが取れず長期間溜まっていて常に疲労感を感じる状態にあること。"@ja ;
+    kg:japaneseEquivalent "慢性疲労"@ja ;
+    kg:englishEquivalent "chronic fatigue"@en .

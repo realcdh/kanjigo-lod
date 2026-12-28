@@ -1,0 +1,153 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6355.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6355#kanji> a kg:Kanji ;
+    rdfs:label "捕"@ja ;
+    skos:exactMatch wd:Q55414615 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6355#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6355#r1> a kg:SoundPair ;
+    kg:onyomi "ホ"@ja-Kana ;
+    kg:hangul "포"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6355#w83375> a ontolex:Word ;
+    rdfs:label "포수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6355#f83375> ;
+    kg:japaneseForm "捕手"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6355#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    kg:japaneseReading "ほしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83375> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%95%E6%89%8B> ;
+    kg:jmdictEntry "1514200" ;
+    ontolex:denotes wd:Q1050571 ;
+    kg:japaneseLexeme wd:L1828956 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6355#s83375-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6355#f83375> a ontolex:Form ;
+    ontolex:writtenRep "포수"@ko, "捕手"@ko-Hani ;
+    ontolex:phoneticRep "포ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s83375-1> a ontolex:LexicalSense ;
+    skos:definition "野球で、本塁を守りながら投手の投球を受ける選手。"@ja ;
+    kg:japaneseEquivalent "捕手"@ja, "キャッチャー"@ja ;
+    kg:englishEquivalent "catcher"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#w84706> a ontolex:Word ;
+    rdfs:label "포착"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6355#f84706> ;
+    kg:japaneseForm "捕捉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6355#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6349#kanji> ;
+    kg:japaneseReading "ほそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84706> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%95%E6%8D%89> ;
+    kg:jmdictEntry "1514220" ;
+    kg:japaneseLexeme wd:L1506542 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6355#s84706-1>, <https://realcdh.github.io/kanjigo-lod/k/6355#s84706-2>, <https://realcdh.github.io/kanjigo-lod/k/6355#s84706-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6355#f84706> a ontolex:Form ;
+    ontolex:writtenRep "포착"@ko, "捕捉"@ko-Hani ;
+    ontolex:phoneticRep "포ː착"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s84706-1> a ontolex:LexicalSense ;
+    skos:definition "ある物をしっかりつかむこと。"@ja ;
+    kg:japaneseEquivalent "捕捉"@ja ;
+    kg:englishEquivalent "catching; capture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s84706-2> a ontolex:LexicalSense ;
+    skos:definition "最も肝心なところを理解したり、物事をする上で必要なコツをつかむこと。"@ja ;
+    kg:japaneseEquivalent "把捉"@ja ;
+    kg:englishEquivalent "sensing; picking up"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s84706-3> a ontolex:LexicalSense ;
+    skos:definition "機会をつかんだり、物事の状況などをとらえること。"@ja ;
+    kg:japaneseEquivalent "捕捉"@ja, "把捉"@ja ;
+    kg:englishEquivalent "catching; grasping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#w84835> a ontolex:Word ;
+    rdfs:label "포획"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6355#f84835> ;
+    kg:japaneseForm "捕獲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6355#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7372#kanji> ;
+    kg:japaneseReading "ほかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84835> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%95%E7%8D%B2> ;
+    kg:jmdictEntry "1514160" ;
+    kg:japaneseLexeme wd:L1506544 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6355#s84835-1>, <https://realcdh.github.io/kanjigo-lod/k/6355#s84835-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6355#f84835> a ontolex:Form ;
+    ontolex:writtenRep "포획"@ko, "捕獲"@ko-Hani ;
+    ontolex:phoneticRep "포ː획"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s84835-1> a ontolex:LexicalSense ;
+    skos:definition "敵の軍隊や兵士を捕まえること。"@ja ;
+    kg:japaneseEquivalent "捕獲"@ja ;
+    kg:englishEquivalent "capture; seizure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s84835-2> a ontolex:LexicalSense ;
+    skos:definition "獣や魚を捕らえること。"@ja ;
+    kg:japaneseEquivalent "捕獲"@ja ;
+    kg:englishEquivalent "catching; poaching"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#w83377> a ontolex:Word ;
+    rdfs:label "포승"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6355#f83377> ;
+    kg:japaneseForm "捕縄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6355#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E04#kanji> ;
+    kg:japaneseReading "ほじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83377> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%95%E7%B8%84> ;
+    kg:jmdictEntry "1514230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6355#s83377-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6355#f83377> a ontolex:Form ;
+    ontolex:writtenRep "포승"@ko, "捕繩"@ko-Hani ;
+    ontolex:phoneticRep "포ː승"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s83377-1> a ontolex:LexicalSense ;
+    skos:definition "罪人を捕らえて縛る縄。"@ja ;
+    kg:japaneseEquivalent "取り縄"@ja, "捕り縄"@ja, "捕縄"@ja ;
+    kg:englishEquivalent "rope"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#w83354> a ontolex:Word ;
+    rdfs:label "포로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6355#f83354> ;
+    kg:japaneseForm "捕虜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6355#kanji>, <https://realcdh.github.io/kanjigo-lod/k/865C#kanji> ;
+    kg:japaneseReading "ほりょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83354> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8D%95%E8%99%9C> ;
+    kg:jmdictEntry "1514260" ;
+    ontolex:denotes wd:Q179637 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563452> ;
+    kg:japaneseLexeme wd:L1227306 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6355#s83354-1>, <https://realcdh.github.io/kanjigo-lod/k/6355#s83354-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6355#f83354> a ontolex:Form ;
+    ontolex:writtenRep "포로"@ko, "捕虜"@ko-Hani ;
+    ontolex:phoneticRep "포ː로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s83354-1> a ontolex:LexicalSense ;
+    skos:definition "生け捕りにした敵。"@ja ;
+    kg:japaneseEquivalent "捕虜"@ja ;
+    kg:englishEquivalent "captive; prisoner of war"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6355#s83354-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)ある人や物事に心を奪われたり、熱中して逃げ出せない状態。"@ja ;
+    kg:japaneseEquivalent "虜"@ja ;
+    kg:englishEquivalent "captive; slave"@en .

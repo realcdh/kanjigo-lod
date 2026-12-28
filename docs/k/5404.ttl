@@ -1,0 +1,532 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5404.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5404#kanji> a kg:Kanji ;
+    rdfs:label "各"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879237 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140240000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5404#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#r1> a kg:SoundPair ;
+    kg:onyomi "カク"@ja-Kana ;
+    kg:hangul "각"@ko ;
+    kg:wordCount 16 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w29229> a ontolex:Word ;
+    rdfs:label "각각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f29229> ;
+    kg:japaneseForm "各々"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji> ;
+    kg:japaneseReading "おのおの"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29229> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E5%90%84> ;
+    kg:jmdictEntry "2826190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s29229-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f29229> a ontolex:Form ;
+    ontolex:writtenRep "각각"@ko, "各各"@ko-Hani ;
+    ontolex:phoneticRep "각깍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s29229-1> a ontolex:LexicalSense ;
+    skos:definition "多くのものを一つずつ離した一つ一つのもの。"@ja ;
+    kg:japaneseEquivalent "それぞれ"@ja, "おのおの"@ja ;
+    kg:englishEquivalent "each; every single"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w29233> a ontolex:Word ;
+    rdfs:label "각각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f29233> ;
+    kg:japaneseForm "各々"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji> ;
+    kg:japaneseReading "おのおの"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29233> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E5%90%84> ;
+    kg:jmdictEntry "2826190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s29233-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f29233> a ontolex:Form ;
+    ontolex:writtenRep "각각"@ko, "各各"@ko-Hani ;
+    ontolex:phoneticRep "각깍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s29233-1> a ontolex:LexicalSense ;
+    skos:definition "一つ一つ、別々に。"@ja ;
+    kg:japaneseEquivalent "それぞれ"@ja ;
+    kg:englishEquivalent "each; every"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w19473> a ontolex:Word ;
+    rdfs:label "각국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f19473> ;
+    kg:japaneseForm "各国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "かっこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19473> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E5%9B%BD> ;
+    kg:jmdictEntry "1204980" ;
+    kg:japaneseLexeme wd:L1122379 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s19473-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f19473> a ontolex:Form ;
+    ontolex:writtenRep "각국"@ko, "各國"@ko-Hani ;
+    ontolex:phoneticRep "각꾹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s19473-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの国。"@ja ;
+    kg:japaneseEquivalent "各国"@ja ;
+    kg:englishEquivalent "each country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w15154> a ontolex:Word ;
+    rdfs:label "각층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f15154> ;
+    kg:japaneseForm "各層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "かくそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15154> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E5%B1%A4> ;
+    kg:jmdictEntry "1205090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s15154-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f15154> a ontolex:Form ;
+    ontolex:writtenRep "각층"@ko, "各層"@ko-Hani ;
+    ontolex:phoneticRep "각층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s15154-1> a ontolex:LexicalSense ;
+    skos:definition "様々な階層。また、それぞれの階層。"@ja ;
+    kg:japaneseEquivalent "各層"@ja ;
+    kg:englishEquivalent "all levels; all walks of life"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w59933> a ontolex:Word ;
+    rdfs:label "각종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f59933> ;
+    kg:japaneseForm "各種"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    kg:japaneseReading "かくしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59933> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E7%A8%AE> ;
+    kg:jmdictEntry "1205040" ;
+    kg:japaneseLexeme wd:L1136142 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s59933-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f59933> a ontolex:Form ;
+    ontolex:writtenRep "각종"@ko, "各種"@ko-Hani ;
+    ontolex:phoneticRep "각쫑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s59933-1> a ontolex:LexicalSense ;
+    skos:definition "様々な種類。"@ja ;
+    kg:japaneseEquivalent "各種"@ja, "諸種"@ja, "種種"@ja ;
+    kg:englishEquivalent "varieties; all kinds; all sorts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w16208> a ontolex:Word ;
+    rdfs:label "각자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f16208> ;
+    kg:japaneseForm "各自"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81EA#kanji> ;
+    kg:japaneseReading "かくじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16208> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E8%87%AA> ;
+    kg:jmdictEntry "1205010" ;
+    kg:japaneseLexeme wd:L1124772 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s16208-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f16208> a ontolex:Form ;
+    ontolex:writtenRep "각자"@ko, "各自"@ko-Hani ;
+    ontolex:phoneticRep "각짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s16208-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの人。また、それぞれ自分自身。"@ja ;
+    kg:japaneseEquivalent "各自"@ja ;
+    kg:englishEquivalent "each; individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w16207> a ontolex:Word ;
+    rdfs:label "각자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f16207> ;
+    kg:japaneseForm "各自"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81EA#kanji> ;
+    kg:japaneseReading "かくじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16207> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E8%87%AA> ;
+    kg:jmdictEntry "1205010" ;
+    kg:japaneseLexeme wd:L1124772 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s16207-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f16207> a ontolex:Form ;
+    ontolex:writtenRep "각자"@ko, "各自"@ko-Hani ;
+    ontolex:phoneticRep "각짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s16207-1> a ontolex:LexicalSense ;
+    skos:definition "別々に。"@ja ;
+    kg:japaneseEquivalent "各自で"@ja ;
+    kg:englishEquivalent "each; separately"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w29728> a ontolex:Word ;
+    rdfs:label "각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f29728> ;
+    kg:japaneseForm "各"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji> ;
+    kg:japaneseReading "かく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29728> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84> ;
+    kg:jmdictEntry "1204860" ;
+    kg:japaneseLexeme wd:L1097507 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s29728-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f29728> a ontolex:Form ;
+    ontolex:writtenRep "각"@ko, "各"@ko-Hani ;
+    ontolex:phoneticRep "각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s29728-1> a ontolex:LexicalSense ;
+    skos:definition "多くのものを一つ一つ離したそれぞれの、おのおのの。"@ja ;
+    kg:japaneseEquivalent "各"@ja ;
+    kg:englishEquivalent "each; every"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14279> a ontolex:Word ;
+    rdfs:label "각개"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14279> ;
+    kg:japaneseForm "各個"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/500B#kanji> ;
+    kg:japaneseReading "かっこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14279> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E5%80%8B> ;
+    kg:jmdictEntry "1204950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14279-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14279> a ontolex:Form ;
+    ontolex:writtenRep "각개"@ko, "各個"@ko-Hani ;
+    ontolex:phoneticRep "각깨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14279-1> a ontolex:LexicalSense ;
+    skos:definition "多くのものを別々に離した一つ一つ。"@ja ;
+    kg:japaneseEquivalent "各個"@ja, "それぞれ"@ja ;
+    kg:englishEquivalent "each; every"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w16211> a ontolex:Word ;
+    rdfs:label "각기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f16211> ;
+    kg:japaneseForm "各其"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5176#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16211> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s16211-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f16211> a ontolex:Form ;
+    ontolex:writtenRep "각기"@ko, "各其"@ko-Hani ;
+    ontolex:phoneticRep "각끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s16211-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの人。また、それぞれの物。"@ja ;
+    kg:japaneseEquivalent "おのおの"@ja, "それぞれ"@ja ;
+    kg:englishEquivalent "individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w16210> a ontolex:Word ;
+    rdfs:label "각기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f16210> ;
+    kg:japaneseForm "各其"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5176#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16210> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s16210-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f16210> a ontolex:Form ;
+    ontolex:writtenRep "각기"@ko, "各其"@ko-Hani ;
+    ontolex:phoneticRep "각끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s16210-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれが別々に。"@ja ;
+    kg:japaneseEquivalent "おのおの"@ja, "それぞれ"@ja ;
+    kg:englishEquivalent "individually; separately"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w15132> a ontolex:Word ;
+    rdfs:label "각처"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f15132> ;
+    kg:japaneseForm "各処"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51E6#kanji> ;
+    kg:japaneseReading "かくしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15132> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E5%87%A6> ;
+    kg:jmdictEntry "1205050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s15132-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f15132> a ontolex:Form ;
+    ontolex:writtenRep "각처"@ko, "各處"@ko-Hani ;
+    ontolex:phoneticRep "각처"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s15132-1> a ontolex:LexicalSense ;
+    skos:definition "いろいろなところ。"@ja ;
+    kg:japaneseEquivalent "各所"@ja ;
+    kg:englishEquivalent "each and every place; all places"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w15107> a ontolex:Word ;
+    rdfs:label "각지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f15107> ;
+    kg:japaneseForm "各地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "かくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15107> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E5%9C%B0> ;
+    kg:jmdictEntry "1205100" ;
+    kg:japaneseLexeme wd:L1144127 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s15107-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f15107> a ontolex:Form ;
+    ontolex:writtenRep "각지"@ko, "各地"@ko-Hani ;
+    ontolex:phoneticRep "각찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s15107-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの諸地域。"@ja ;
+    kg:japaneseEquivalent "各地"@ja ;
+    kg:englishEquivalent "various places; all parts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14307> a ontolex:Word ;
+    rdfs:label "각방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14307> ;
+    kg:japaneseForm "各房"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14307> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14307-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14307> a ontolex:Form ;
+    ontolex:writtenRep "각방"@ko, "各房"@ko-Hani ;
+    ontolex:phoneticRep "각빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14307-1> a ontolex:LexicalSense ;
+    skos:definition "おのおのの部屋。"@ja ;
+    kg:japaneseEquivalent "各部屋"@ja, "別室"@ja ;
+    kg:englishEquivalent "each room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14306> a ontolex:Word ;
+    rdfs:label "각방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14306> ;
+    kg:japaneseForm "各方"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    kg:japaneseReading "おのおのがた"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14306> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E6%96%B9> ;
+    kg:jmdictEntry "1852760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14306-1>, <https://realcdh.github.io/kanjigo-lod/k/5404#s14306-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14306> a ontolex:Form ;
+    ontolex:writtenRep "각방"@ko, "各方"@ko-Hani ;
+    ontolex:phoneticRep "각빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14306-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの方面。"@ja ;
+    kg:japaneseEquivalent "各方面"@ja ;
+    kg:englishEquivalent "everywhere; every direction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14306-2> a ontolex:LexicalSense ;
+    skos:definition "それぞれの立場。"@ja ;
+    kg:japaneseEquivalent "各方面"@ja ;
+    kg:englishEquivalent "each team"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w15158> a ontolex:Word ;
+    rdfs:label "각파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f15158> ;
+    kg:japaneseForm "各派"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji> ;
+    kg:japaneseReading "かくは"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15158> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E6%B4%BE> ;
+    kg:jmdictEntry "1205120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s15158-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f15158> a ontolex:Form ;
+    ontolex:writtenRep "각파"@ko, "各派"@ko-Hani ;
+    ontolex:phoneticRep "각파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s15158-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの部類。"@ja ;
+    kg:japaneseEquivalent "各派"@ja ;
+    kg:englishEquivalent "each group; each faction; each party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14280> a ontolex:Word ;
+    rdfs:label "각계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14280> ;
+    kg:japaneseForm "各界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "かっかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14280> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E7%95%8C> ;
+    kg:jmdictEntry "1204910" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14280-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14280> a ontolex:Form ;
+    ontolex:writtenRep "각계"@ko, "各界"@ko-Hani ;
+    ontolex:phoneticRep "각꼐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14280-1> a ontolex:LexicalSense ;
+    skos:definition "社会の様々な活動分野。"@ja ;
+    kg:japaneseEquivalent "各界"@ja ;
+    kg:englishEquivalent "diverse fields"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14296> a ontolex:Word ;
+    rdfs:label "각급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14296> ;
+    kg:japaneseForm "各級"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D1A#kanji> ;
+    kg:japaneseReading "かくきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14296> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14296-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14296> a ontolex:Form ;
+    ontolex:writtenRep "각급"@ko, "各級"@ko-Hani ;
+    ontolex:phoneticRep "각끕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14296-1> a ontolex:LexicalSense ;
+    skos:definition "それぞれの等級。また、様々な等級。"@ja ;
+    kg:japaneseEquivalent "各級"@ja ;
+    kg:englishEquivalent "each class"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14594> a ontolex:Word ;
+    rdfs:label "각색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14594> ;
+    kg:japaneseForm "各色"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14594> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14594-1>, <https://realcdh.github.io/kanjigo-lod/k/5404#s14594-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14594> a ontolex:Form ;
+    ontolex:writtenRep "각색"@ko, "各色"@ko-Hani ;
+    ontolex:phoneticRep "각쌕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14594-1> a ontolex:LexicalSense ;
+    skos:definition "いろいろな色。"@ja ;
+    kg:japaneseEquivalent "色取り取り"@ja ;
+    kg:englishEquivalent "diverse colors"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14594-2> a ontolex:LexicalSense ;
+    skos:definition "いろいろな種類。"@ja ;
+    kg:japaneseEquivalent "色取り取り"@ja ;
+    kg:englishEquivalent "variety; assortment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14300> a ontolex:Word ;
+    rdfs:label "각론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14300> ;
+    kg:japaneseForm "各論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "かくろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14300> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E8%AB%96> ;
+    kg:jmdictEntry "1205170" ;
+    kg:japaneseLexeme wd:L1406262 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14300-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14300> a ontolex:Form ;
+    ontolex:writtenRep "각론"@ko, "各論"@ko-Hani ;
+    ontolex:phoneticRep "강논"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14300-1> a ontolex:LexicalSense ;
+    skos:definition "一つの大きなテーマを構成するそれぞれの小さなテーマに関する議論。"@ja ;
+    kg:japaneseEquivalent "各論"@ja ;
+    kg:englishEquivalent "details"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14421> a ontolex:Word ;
+    rdfs:label "각부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14421> ;
+    kg:japaneseForm "各部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "かくぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14421> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E9%83%A8> ;
+    kg:jmdictEntry "1205150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14421-1>, <https://realcdh.github.io/kanjigo-lod/k/5404#s14421-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14421> a ontolex:Form ;
+    ontolex:writtenRep "각부"@ko, "各部"@ko-Hani ;
+    ontolex:phoneticRep "각뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14421-1> a ontolex:LexicalSense ;
+    skos:definition "一つの単位を構成するそれぞれの部分。"@ja ;
+    kg:japaneseEquivalent "各部"@ja ;
+    kg:englishEquivalent "each part"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14421-2> a ontolex:LexicalSense ;
+    skos:definition "それぞれの部門。それぞれの省。"@ja ;
+    kg:japaneseEquivalent "各部"@ja ;
+    kg:englishEquivalent "each department; each section; each bureau"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w15014> a ontolex:Word ;
+    rdfs:label "각양각색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f15014> ;
+    kg:japaneseForm "各様各色"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/69D8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15014> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s15014-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f15014> a ontolex:Form ;
+    ontolex:writtenRep "각양각색"@ko, "各樣各色"@ko-Hani ;
+    ontolex:phoneticRep "가걍각쌕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s15014-1> a ontolex:LexicalSense ;
+    skos:definition "様々な模様と色。"@ja ;
+    kg:japaneseEquivalent "色とりどり"@ja, "様様"@ja, "色色"@ja ;
+    kg:englishEquivalent "varieties; all sorts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5404#w14288> a ontolex:Word ;
+    rdfs:label "각계각층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5404#f14288> ;
+    kg:japaneseForm "各界各層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5404#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "かっかいかくそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14288> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%84%E7%95%8C%E5%90%84%E5%B1%A4> ;
+    kg:jmdictEntry "2132110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5404#s14288-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5404#f14288> a ontolex:Form ;
+    ontolex:writtenRep "각계각층"@ko, "各界各層"@ko-Hani ;
+    ontolex:phoneticRep "각꼐각층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5404#s14288-1> a ontolex:LexicalSense ;
+    skos:definition "社会の様々な活動分野と階層。"@ja ;
+    kg:japaneseEquivalent "各界各層"@ja ;
+    kg:englishEquivalent "diverse fields and classes"@en .

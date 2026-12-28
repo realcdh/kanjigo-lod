@@ -1,0 +1,37 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/594E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/594E#kanji> a kg:Kanji ;
+    rdfs:label "奎"@ja ;
+    skos:exactMatch wd:Q109740603 .
+<https://realcdh.github.io/kanjigo-lod/k/594E#w68829> a ontolex:Word ;
+    rdfs:label "규장각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/594E#f68829> ;
+    kg:japaneseForm "奎章閣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/594E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AE0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A3#kanji> ;
+    kg:japaneseReading "きゅじゃんがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68829> ;
+    ontolex:denotes wd:Q712922 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/594E#s68829-1> .
+<https://realcdh.github.io/kanjigo-lod/k/594E#f68829> a ontolex:Form ;
+    ontolex:writtenRep "규장각"@ko, "奎章閣"@ko-Hani ;
+    ontolex:phoneticRep "규장각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/594E#s68829-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代に設立された王室の図書館。歴代王の御筆や御製などを保管していた所で、国家レベルで図書を収集、編纂、印刷した。1894年の甲午改革の時に廃止された。"@ja ;
+    kg:japaneseEquivalent "奎章閣"@ja ;
+    kg:englishEquivalent "Gyujanggak Library"@en .

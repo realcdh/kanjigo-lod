@@ -1,0 +1,193 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D20.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> a kg:Kanji ;
+    rdfs:label "素"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901488 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151240000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7D20#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#r1> a kg:SoundPair ;
+    kg:onyomi "ソ"@ja-Kana ;
+    kg:hangul "소"@ko ;
+    kg:wordCount 35 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#w49252> a ontolex:Word ;
+    rdfs:label "소재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D20#f49252> ;
+    kg:japaneseForm "素材"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji> ;
+    kg:japaneseReading "そざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49252> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%A0%E6%9D%90> ;
+    kg:jmdictEntry "1397220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D20#s49252-1>, <https://realcdh.github.io/kanjigo-lod/k/7D20#s49252-2>, <https://realcdh.github.io/kanjigo-lod/k/7D20#s49252-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#f49252> a ontolex:Form ;
+    ontolex:writtenRep "소재"@ko, "素材"@ko-Hani ;
+    ontolex:phoneticRep "소재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s49252-1> a ontolex:LexicalSense ;
+    skos:definition "もとになる材料。"@ja ;
+    kg:japaneseEquivalent "素材"@ja, "原料"@ja ;
+    kg:englishEquivalent "material"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s49252-2> a ontolex:LexicalSense ;
+    skos:definition "芸術作品を作る際にそのもとになる具体的かつ抽象的な対象。"@ja ;
+    kg:japaneseEquivalent "素材"@ja, "題材"@ja ;
+    kg:englishEquivalent "subject matter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s49252-3> a ontolex:LexicalSense ;
+    skos:definition "書き物の内容の材料。"@ja ;
+    kg:japaneseEquivalent "素材"@ja ;
+    kg:englishEquivalent "material"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#w63514> a ontolex:Word ;
+    rdfs:label "소묘"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D20#f63514> ;
+    kg:japaneseForm "素描"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63CF#kanji> ;
+    kg:japaneseReading "そびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63514> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%A0%E6%8F%8F> ;
+    kg:jmdictEntry "1397370" ;
+    ontolex:denotes wd:Q93184 ;
+    kg:japaneseLexeme wd:L1262944 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D20#s63514-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#f63514> a ontolex:Form ;
+    ontolex:writtenRep "소묘"@ko, "素描"@ko-Hani ;
+    ontolex:phoneticRep "소ː묘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s63514-1> a ontolex:LexicalSense ;
+    skos:definition "鉛筆や木炭などを使用して物の形象を表し陰影をつけて明暗度を主に描いた絵。"@ja ;
+    kg:japaneseEquivalent "素描"@ja, "デッサン"@ja, "ドローイング"@ja ;
+    kg:englishEquivalent "drawing; sketch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#w63603> a ontolex:Word ;
+    rdfs:label "소수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D20#f63603> ;
+    kg:japaneseForm "素数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "そすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63603> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%A0%E6%95%B0> ;
+    kg:jmdictEntry "1397280" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571462> ;
+    kg:japaneseLexeme wd:L1831719 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D20#s63603-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#f63603> a ontolex:Form ;
+    ontolex:writtenRep "소수"@ko, "素數"@ko-Hani ;
+    ontolex:phoneticRep "소쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s63603-1> a ontolex:LexicalSense ;
+    skos:definition "1と自分自身以外の自然数では割ることができない自然数。"@ja ;
+    kg:japaneseEquivalent "素数"@ja ;
+    kg:englishEquivalent "prime number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#w63773> a ontolex:Word ;
+    rdfs:label "소복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D20#f63773> ;
+    kg:japaneseForm "素服"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/670D#kanji> ;
+    kg:japaneseReading "そふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63773> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%A0%E6%9C%8D> ;
+    kg:jmdictEntry "2856799" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D20#s63773-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#f63773> a ontolex:Form ;
+    ontolex:writtenRep "소복"@ko, "素服"@ko-Hani ;
+    ontolex:phoneticRep "소ː복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s63773-1> a ontolex:LexicalSense ;
+    skos:definition "普通、喪服として着る白色の服。"@ja ;
+    kg:japaneseEquivalent "素服"@ja ;
+    kg:englishEquivalent "sobok"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#w49256> a ontolex:Word ;
+    rdfs:label "소질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D20#f49256> ;
+    kg:japaneseForm "素質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "そしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49256> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%A0%E8%B3%AA> ;
+    kg:jmdictEntry "1397240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D20#s49256-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#f49256> a ontolex:Form ;
+    ontolex:writtenRep "소질"@ko, "素質"@ko-Hani ;
+    ontolex:phoneticRep "소질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s49256-1> a ontolex:LexicalSense ;
+    skos:definition "生まれ付き持っている能力や性質。"@ja ;
+    kg:japaneseEquivalent "素質"@ja ;
+    kg:englishEquivalent "talent; aptitude"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#w63788> a ontolex:Word ;
+    rdfs:label "소양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D20#f63788> ;
+    kg:japaneseForm "素養"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/990A#kanji> ;
+    kg:japaneseReading "そよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63788> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%A0%E9%A4%8A> ;
+    kg:jmdictEntry "1397420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D20#s63788-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#f63788> a ontolex:Form ;
+    ontolex:writtenRep "소양"@ko, "素養"@ko-Hani ;
+    ontolex:phoneticRep "소양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s63788-1> a ontolex:LexicalSense ;
+    skos:definition "普段の学習によって身につけた学問や知識。"@ja ;
+    kg:japaneseEquivalent "素養"@ja, "嗜み"@ja ;
+    kg:englishEquivalent "knowledge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#w63459> a ontolex:Word ;
+    rdfs:label "소립자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D20#f63459> ;
+    kg:japaneseForm "素粒子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C92#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "そりゅうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63459> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%A0%E7%B2%92%E5%AD%90> ;
+    kg:jmdictEntry "1397430" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571436> ;
+    kg:japaneseLexeme wd:L1831721 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D20#s63459-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#f63459> a ontolex:Form ;
+    ontolex:writtenRep "소립자"@ko, "素粒子"@ko-Hani ;
+    ontolex:phoneticRep "소ː립짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D20#s63459-1> a ontolex:LexicalSense ;
+    skos:definition "これ以上細かく分けられない、物質を構成する最も基本的な要素。"@ja ;
+    kg:japaneseEquivalent "素粒子"@ja ;
+    kg:englishEquivalent "elementary particle; fundamental particle"@en .

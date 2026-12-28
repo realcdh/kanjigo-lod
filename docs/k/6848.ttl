@@ -1,0 +1,299 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6848.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6848#kanji> a kg:Kanji ;
+    rdfs:label "案"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879214 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140020000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6848#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#r1> a kg:SoundPair ;
+    kg:onyomi "アン"@ja-Kana ;
+    kg:hangul "안"@ko ;
+    kg:wordCount 56 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w88853> a ontolex:Word ;
+    rdfs:label "안내"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f88853> ;
+    kg:japaneseForm "案内"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji> ;
+    kg:japaneseReading "あんない"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88%E5%86%85> ;
+    kg:jmdictEntry "1154860" ;
+    kg:japaneseLexeme wd:L1546352 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s88853-1>, <https://realcdh.github.io/kanjigo-lod/k/6848#s88853-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f88853> a ontolex:Form ;
+    ontolex:writtenRep "안내"@ko, "案內"@ko-Hani ;
+    ontolex:phoneticRep "안ː내"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s88853-1> a ontolex:LexicalSense ;
+    skos:definition "ある内容を紹介して知らせること。また、その仕事。"@ja ;
+    kg:japaneseEquivalent "案内"@ja, "お知らせ"@ja ;
+    kg:englishEquivalent "introduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s88853-2> a ontolex:LexicalSense ;
+    skos:definition "ある人がよく知らないところまでその人を連れて行ったり、その人が行こうとするところまで送ってあげること。"@ja ;
+    kg:japaneseEquivalent "案内"@ja ;
+    kg:englishEquivalent "guidance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w66386> a ontolex:Word ;
+    rdfs:label "안내인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f66386> ;
+    kg:japaneseForm "案内人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "あんないにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66386> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88%E5%86%85%E4%BA%BA> ;
+    kg:jmdictEntry "2105800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s66386-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f66386> a ontolex:Form ;
+    ontolex:writtenRep "안내인"@ko, "案內人"@ko-Hani ;
+    ontolex:phoneticRep "안ː내인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s66386-1> a ontolex:LexicalSense ;
+    skos:definition "案内をする人。"@ja ;
+    kg:japaneseEquivalent "案内人"@ja, "ガイド"@ja ;
+    kg:englishEquivalent "guide; docent; receptionist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w23344> a ontolex:Word ;
+    rdfs:label "안내문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f23344> ;
+    kg:japaneseForm "案内文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "あんないぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23344> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s23344-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f23344> a ontolex:Form ;
+    ontolex:writtenRep "안내문"@ko, "案內文"@ko-Hani ;
+    ontolex:phoneticRep "안ː내문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s23344-1> a ontolex:LexicalSense ;
+    skos:definition "ある内容を紹介して知らせる文書。"@ja ;
+    kg:japaneseEquivalent "案内文"@ja, "お知らせ"@ja ;
+    kg:englishEquivalent "letter of notice; notice; introduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w66385> a ontolex:Word ;
+    rdfs:label "안내원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f66385> ;
+    kg:japaneseForm "案内員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "あんないいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66385> ;
+    ontolex:denotes wd:Q11537146 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s66385-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f66385> a ontolex:Form ;
+    ontolex:writtenRep "안내원"@ko, "案內員"@ko-Hani ;
+    ontolex:phoneticRep "안ː내원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s66385-1> a ontolex:LexicalSense ;
+    skos:definition "案内することを職業とする人。"@ja ;
+    kg:japaneseEquivalent "案内員"@ja, "案内係"@ja ;
+    kg:englishEquivalent "guide; docent; receptionist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w23341> a ontolex:Word ;
+    rdfs:label "안내소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f23341> ;
+    kg:japaneseForm "案内所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "あんないじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23341> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88%E5%86%85%E6%89%80> ;
+    kg:jmdictEntry "1154880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s23341-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f23341> a ontolex:Form ;
+    ontolex:writtenRep "안내소"@ko, "案內所"@ko-Hani ;
+    ontolex:phoneticRep "안ː내소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s23341-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所や品物などを紹介して知らせる業務を行う施設。"@ja ;
+    kg:japaneseEquivalent "案内所"@ja, "インフォメーションセンター"@ja, "インフォメーションデスク"@ja ;
+    kg:englishEquivalent "information desk; information booth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w93435> a ontolex:Word ;
+    rdfs:label "안내서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f93435> ;
+    kg:japaneseForm "案内書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "あんないしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93435> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88%E5%86%85%E6%9B%B8> ;
+    kg:jmdictEntry "1154890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s93435-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f93435> a ontolex:Form ;
+    ontolex:writtenRep "안내서"@ko, "案內書"@ko-Hani ;
+    ontolex:phoneticRep "안ː내서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s93435-1> a ontolex:LexicalSense ;
+    skos:definition "ある内容を紹介して知らせる本や文章。"@ja ;
+    kg:japaneseEquivalent "案内書"@ja, "ガイドブック"@ja ;
+    kg:englishEquivalent "handbook"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w66388> a ontolex:Word ;
+    rdfs:label "안내판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f66388> ;
+    kg:japaneseForm "案内板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "あんないばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66388> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88%E5%86%85%E6%9D%BF> ;
+    kg:jmdictEntry "2839354" ;
+    kg:japaneseLexeme wd:L1554771 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s66388-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f66388> a ontolex:Form ;
+    ontolex:writtenRep "안내판"@ko, "案內板"@ko-Hani ;
+    ontolex:phoneticRep "안ː내판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s66388-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄や行事を紹介したり事情を知らせる内容が貼ってある掲示板。"@ja ;
+    kg:japaneseEquivalent "案内板"@ja, "案内掲示板"@ja ;
+    kg:englishEquivalent "notice board; information board"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w601376> a ontolex:Word ;
+    rdfs:label "안내견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f601376> ;
+    kg:japaneseForm "案内犬"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72AC#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601376> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s601376-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f601376> a ontolex:Form ;
+    ontolex:writtenRep "안내견"@ko, "案內犬"@ko-Hani ;
+    ontolex:phoneticRep "안ː내견"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s601376-1> a ontolex:LexicalSense ;
+    skos:definition "視覚障害者を安全に誘導するように特別な訓練を受けた犬。"@ja ;
+    kg:japaneseEquivalent "盲導犬"@ja ;
+    kg:englishEquivalent "guide dog"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w66387> a ontolex:Word ;
+    rdfs:label "안내장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f66387> ;
+    kg:japaneseForm "案内状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "あんないじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66387> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88%E5%86%85%E7%8A%B6> ;
+    kg:jmdictEntry "1757340" ;
+    kg:japaneseLexeme wd:L1546354 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s66387-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f66387> a ontolex:Form ;
+    ontolex:writtenRep "안내장"@ko, "案內狀"@ko-Hani ;
+    ontolex:phoneticRep "안ː내짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s66387-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄や行事を紹介して知らせる書状。"@ja ;
+    kg:japaneseEquivalent "案内状"@ja ;
+    kg:englishEquivalent "letter of invitation; letter of notice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w14773> a ontolex:Word ;
+    rdfs:label "안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f14773> ;
+    kg:japaneseForm "案"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:japaneseReading "あん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14773> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88> ;
+    kg:jmdictEntry "1154770" ;
+    kg:koreanLexeme wd:L742360 ;
+    kg:japaneseLexeme wd:L1221289 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s14773-1>, <https://realcdh.github.io/kanjigo-lod/k/6848#s14773-2>, <https://realcdh.github.io/kanjigo-lod/k/6848#s14773-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f14773> a ontolex:Form ;
+    ontolex:writtenRep "안"@ko, "案"@ko-Hani ;
+    ontolex:phoneticRep "안ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s14773-1> a ontolex:LexicalSense ;
+    skos:definition "多数の人が集まって議論したり見ておくべき項目や内容。"@ja ;
+    kg:japaneseEquivalent "案"@ja ;
+    kg:englishEquivalent "item on the agenda; case"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s14773-2> a ontolex:LexicalSense ;
+    skos:definition "いろいろ考えた末に出したアイデアや計画。"@ja ;
+    kg:japaneseEquivalent "案"@ja ;
+    kg:englishEquivalent "idea; plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s14773-3> a ontolex:LexicalSense ;
+    skos:definition "「案件」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "案"@ja ;
+    kg:englishEquivalent "item on the agenda; case"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w66377> a ontolex:Word ;
+    rdfs:label "안건"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f66377> ;
+    kg:japaneseForm "案件"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EF6#kanji> ;
+    kg:japaneseReading "あんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66377> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A1%88%E4%BB%B6> ;
+    kg:jmdictEntry "1154830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s66377-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f66377> a ontolex:Form ;
+    ontolex:writtenRep "안건"@ko, "案件"@ko-Hani ;
+    ontolex:phoneticRep "안ː껀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s66377-1> a ontolex:LexicalSense ;
+    skos:definition "みんなで討論したり調査する必要がある項目や内容。"@ja ;
+    kg:japaneseEquivalent "案件"@ja ;
+    kg:englishEquivalent "item on the agenda; case"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6848#w23476> a ontolex:Word ;
+    rdfs:label "안전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6848#f23476> ;
+    kg:japaneseForm "案前"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23476> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6848#s23476-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6848#f23476> a ontolex:Form ;
+    ontolex:writtenRep "안전"@ko, "案前"@ko-Hani ;
+    ontolex:phoneticRep "안ː전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6848#s23476-1> a ontolex:LexicalSense ;
+    skos:definition "目上の人や身分の高い人の座の前。"@ja ;
+    kg:japaneseEquivalent "御前"@ja ;
+    kg:englishEquivalent "before one's eyes"@en .

@@ -1,0 +1,50 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/866B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/866B#kanji> a kg:Kanji ;
+    rdfs:label "虫"@ja ;
+    kg:koreanForm "蟲"@ko-Hani ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q3595013 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110600000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/866B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/866B#r1> a kg:SoundPair ;
+    kg:onyomi "チュウ"@ja-Kana ;
+    kg:hangul "충"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/866B#w78873> a ontolex:Word ;
+    rdfs:label "충치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/866B#f78873> ;
+    kg:japaneseForm "虫歯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/866B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji> ;
+    kg:japaneseReading "むしば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78873> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%99%AB%E6%AD%AF> ;
+    kg:jmdictEntry "1604850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/866B#s78873-1> .
+<https://realcdh.github.io/kanjigo-lod/k/866B#f78873> a ontolex:Form ;
+    ontolex:writtenRep "충치"@ko, "蟲齒"@ko-Hani ;
+    ontolex:phoneticRep "충치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/866B#s78873-1> a ontolex:LexicalSense ;
+    skos:definition "細菌などの影響で虫が食い込んだように歯が痛む病気。また、その状態の歯。"@ja ;
+    kg:japaneseEquivalent "虫歯"@ja, "虫食い歯"@ja, "齲歯"@ja ;
+    kg:englishEquivalent "tooth cavity; decayed tooth; carious tooth"@en .

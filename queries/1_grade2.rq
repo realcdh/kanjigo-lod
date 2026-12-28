@@ -1,0 +1,11 @@
+# 小学2年までの漢字だけで書ける、初級の韓国語
+PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT DISTINCT ?漢字 ?韓国語 ?学年 WHERE {
+  ?w kg:readableFromGrade ?学年 ; kg:level "初級"@ja ; kg:matchType kg:SameWord ;
+     kg:japaneseForm ?漢字 ; rdfs:label ?韓国語 .
+  FILTER(?学年 <= 2 && STRLEN(?漢字) >= 2)
+} ORDER BY ?学年 ?漢字

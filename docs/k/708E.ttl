@@ -1,0 +1,50 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/708E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/708E#kanji> a kg:Kanji ;
+    rdfs:label "炎"@ja ;
+    kg:koreanForm "焰"@ko-Hani ;
+    skos:exactMatch wd:Q22947603 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/708E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/708E#r1> a kg:SoundPair ;
+    kg:onyomi "エン"@ja-Kana ;
+    kg:hangul "염"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/708E#w67648> a ontolex:Word ;
+    rdfs:label "염증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/708E#f67648> ;
+    kg:japaneseForm "炎症"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/708E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    kg:japaneseReading "えんしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67648> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%8E%E7%97%87> ;
+    kg:jmdictEntry "1177100" ;
+    ontolex:denotes wd:Q101991 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562014> ;
+    kg:japaneseLexeme wd:L1328094 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/708E#s67648-1> .
+<https://realcdh.github.io/kanjigo-lod/k/708E#f67648> a ontolex:Form ;
+    ontolex:writtenRep "염증"@ko, "炎症"@ko-Hani ;
+    ontolex:phoneticRep "염쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/708E#s67648-1> a ontolex:LexicalSense ;
+    skos:definition "人間や動物の体が損傷を被った時に起こる反応で、発熱・腫れ・痛みなどを伴う症状。"@ja ;
+    kg:japaneseEquivalent "炎症"@ja ;
+    kg:englishEquivalent "inflammation"@en .

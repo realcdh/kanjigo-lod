@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51A5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51A5#kanji> a kg:Kanji ;
+    rdfs:label "冥"@ja ;
+    skos:exactMatch wd:Q22947585 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/51A5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A5#r1> a kg:SoundPair ;
+    kg:onyomi "メイ"@ja-Kana ;
+    kg:hangul "명"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/51A5#w54413> a ontolex:Word ;
+    rdfs:label "명부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A5#f54413> ;
+    kg:japaneseForm "冥府"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E9C#kanji> ;
+    kg:japaneseReading "めいふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54413> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%86%A5%E5%BA%9C> ;
+    kg:jmdictEntry "1531300" ;
+    kg:japaneseLexeme wd:L1420588 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A5#s54413-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A5#f54413> a ontolex:Form ;
+    ontolex:writtenRep "명부"@ko, "冥府"@ko-Hani ;
+    ontolex:phoneticRep "명부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A5#s54413-1> a ontolex:LexicalSense ;
+    skos:definition "佛教で、死後に行くといわれる霊魂の世界。"@ja ;
+    kg:japaneseEquivalent "冥府"@ja ;
+    kg:englishEquivalent "afterworld"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A5#w54411> a ontolex:Word ;
+    rdfs:label "명복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A5#f54411> ;
+    kg:japaneseForm "冥福"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/798F#kanji> ;
+    kg:japaneseReading "めいふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54411> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%86%A5%E7%A6%8F> ;
+    kg:jmdictEntry "1531310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A5#s54411-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A5#f54411> a ontolex:Form ;
+    ontolex:writtenRep "명복"@ko, "冥福"@ko-Hani ;
+    ontolex:phoneticRep "명복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A5#s54411-1> a ontolex:LexicalSense ;
+    skos:definition "人が死んだ後、その霊魂が受ける幸福。"@ja ;
+    kg:japaneseEquivalent "冥福"@ja ;
+    kg:englishEquivalent "repose of the departed; happiness in the next life"@en .

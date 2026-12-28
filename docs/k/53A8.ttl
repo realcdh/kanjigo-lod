@@ -1,0 +1,115 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53A8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53A8#kanji> a kg:Kanji ;
+    rdfs:label "厨"@ja ;
+    kg:koreanForm "廚"@ko-Hani ;
+    skos:exactMatch wd:Q109738649 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53A8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#r1> a kg:SoundPair ;
+    kg:onyomi "チュウ"@ja-Kana ;
+    kg:hangul "주"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#w25953> a ontolex:Word ;
+    rdfs:label "주방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53A8#f25953> ;
+    kg:japaneseForm "厨房"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    kg:japaneseReading "ちゅうぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25953> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%A8%E6%88%BF> ;
+    kg:jmdictEntry "1370550" ;
+    kg:japaneseLexeme wd:L1412088 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53A8#s25953-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#f25953> a ontolex:Form ;
+    ontolex:writtenRep "주방"@ko, "廚房"@ko-Hani ;
+    ontolex:phoneticRep "주방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#s25953-1> a ontolex:LexicalSense ;
+    skos:definition "料理をしたり、食事の支度をしたりする所。"@ja ;
+    kg:japaneseEquivalent "厨房"@ja, "台所"@ja, "キッチン"@ja ;
+    kg:englishEquivalent "kitchen"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#w75190> a ontolex:MultiwordExpression ;
+    rdfs:label "주방 기구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53A8#f75190> ;
+    kg:japaneseForm "厨房器具"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5177#kanji> ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75190> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53A8#s75190-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#f75190> a ontolex:Form ;
+    ontolex:writtenRep "주방 기구"@ko, "廚房器具"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#s75190-1> a ontolex:LexicalSense ;
+    skos:definition "料理をしたり食事の支度をしたりする時に用いる道具。"@ja ;
+    kg:japaneseEquivalent "厨房機器"@ja, "調理器具"@ja ;
+    kg:englishEquivalent "cooking utensil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#w75192> a ontolex:MultiwordExpression ;
+    rdfs:label "주방 세제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53A8#f75192> ;
+    kg:japaneseForm "厨房洗剤"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75192> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53A8#s75192-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#f75192> a ontolex:Form ;
+    ontolex:writtenRep "주방 세제"@ko, "廚房洗劑"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#s75192-1> a ontolex:LexicalSense ;
+    skos:definition "厨房で使う道具に付いた汚れを洗うのに用いる物質。"@ja ;
+    kg:japaneseEquivalent "食器用洗剤"@ja, "キッチン用洗剤"@ja ;
+    kg:englishEquivalent "kitchen detergent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#w75193> a ontolex:MultiwordExpression ;
+    rdfs:label "주방 용품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53A8#f75193> ;
+    kg:japaneseForm "厨房用品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "ちゅうぼうようひん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75193> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53A8#s75193-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#f75193> a ontolex:Form ;
+    ontolex:writtenRep "주방 용품"@ko, "廚房用品"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#s75193-1> a ontolex:LexicalSense ;
+    skos:definition "料理をしたり食事の支度をしたりする時に用いる物品。"@ja ;
+    kg:japaneseEquivalent "厨房用品"@ja, "調理道具"@ja, "キッチン用品"@ja ;
+    kg:englishEquivalent "kitchenware"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#w75194> a ontolex:Word ;
+    rdfs:label "주방장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53A8#f75194> ;
+    kg:japaneseForm "厨房長"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75194> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53A8#s75194-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#f75194> a ontolex:Form ;
+    ontolex:writtenRep "주방장"@ko, "廚房長"@ko-Hani ;
+    ontolex:phoneticRep "주방장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53A8#s75194-1> a ontolex:LexicalSense ;
+    skos:definition "食堂で調理する所の責任者。"@ja ;
+    kg:japaneseEquivalent "シェフ"@ja, "コック長"@ja, "料理長"@ja ;
+    kg:englishEquivalent "chef"@en .

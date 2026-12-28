@@ -1,0 +1,134 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D44.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D44#kanji> a kg:Kanji ;
+    rdfs:label "浄"@ja ;
+    kg:koreanForm "淨"@ko-Hani, "滌"@ko-Hani ;
+    skos:exactMatch wd:Q55765877 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6D44#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#r1> a kg:SoundPair ;
+    kg:onyomi "ジョウ"@ja-Kana ;
+    kg:hangul "정"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#w76553> a ontolex:Word ;
+    rdfs:label "정수기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D44#f76553> ;
+    kg:japaneseForm "浄水器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "じょうすいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76553> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%84%E6%B0%B4%E5%99%A8> ;
+    kg:jmdictEntry "1356650" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00932173> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D44#s76553-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#f76553> a ontolex:Form ;
+    ontolex:writtenRep "정수기"@ko, "淨水器"@ko-Hani ;
+    ontolex:phoneticRep "정수기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#s76553-1> a ontolex:LexicalSense ;
+    skos:definition "水をきれいに濾過する器具。"@ja ;
+    kg:japaneseEquivalent "浄水器"@ja ;
+    kg:englishEquivalent "water purifier"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#w75449> a ontolex:Word ;
+    rdfs:label "정화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D44#f75449> ;
+    kg:japaneseForm "浄化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "じょうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75449> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%84%E5%8C%96> ;
+    kg:jmdictEntry "1356630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D44#s75449-1>, <https://realcdh.github.io/kanjigo-lod/k/6D44#s75449-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#f75449> a ontolex:Form ;
+    ontolex:writtenRep "정화"@ko, "淨化"@ko-Hani ;
+    ontolex:phoneticRep "정화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#s75449-1> a ontolex:LexicalSense ;
+    skos:definition "汚れやけがれを取り除いて、きれいにすること。"@ja ;
+    kg:japaneseEquivalent "浄化"@ja ;
+    kg:englishEquivalent "purification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#s75449-2> a ontolex:LexicalSense ;
+    skos:definition "心の中の憂鬱、不安、緊張などを解消して、心をきれいにすること。"@ja ;
+    kg:japaneseEquivalent "浄化"@ja ;
+    kg:englishEquivalent "purification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#w92031> a ontolex:Word ;
+    rdfs:label "정수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D44#f92031> ;
+    kg:japaneseForm "浄水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "じょうすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92031> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%84%E6%B0%B4> ;
+    kg:jmdictEntry "1356640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D44#s92031-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#f92031> a ontolex:Form ;
+    ontolex:writtenRep "정수"@ko, "淨水"@ko-Hani ;
+    ontolex:phoneticRep "정수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#s92031-1> a ontolex:LexicalSense ;
+    skos:definition "水をきれいで清らかにすること。また、その水。"@ja ;
+    kg:japaneseEquivalent "浄水"@ja ;
+    kg:englishEquivalent "water purification; purified water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#w74971> a ontolex:Word ;
+    rdfs:label "정결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D44#f74971> ;
+    kg:japaneseForm "浄潔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F54#kanji> ;
+    kg:japaneseReading "じょうけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74971> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D44#s74971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#f74971> a ontolex:Form ;
+    ontolex:writtenRep "정결"@ko, "淨潔"@ko-Hani ;
+    ontolex:phoneticRep "정결"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#s74971-1> a ontolex:LexicalSense ;
+    skos:definition "清くいさぎよいこと。"@ja ;
+    kg:japaneseEquivalent "浄潔"@ja ;
+    kg:englishEquivalent "cleanness; purity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#w75927> a ontolex:Word ;
+    rdfs:label "정죄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D44#f75927> ;
+    kg:japaneseForm "浄罪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6A#kanji> ;
+    kg:japaneseReading "じょうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75927> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%84%E7%BD%AA> ;
+    kg:jmdictEntry "1751070" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D44#s75927-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#f75927> a ontolex:Form ;
+    ontolex:writtenRep "정죄"@ko, "淨罪"@ko-Hani ;
+    ontolex:phoneticRep "정죄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D44#s75927-1> a ontolex:LexicalSense ;
+    skos:definition "罪を清めること。"@ja ;
+    kg:japaneseEquivalent "浄罪"@ja ;
+    kg:englishEquivalent "being cleared of sins"@en .

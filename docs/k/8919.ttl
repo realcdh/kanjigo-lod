@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8919.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8919#kanji> a kg:Kanji ;
+    rdfs:label "褙"@ja ;
+    skos:exactMatch wd:Q109762216 .
+<https://realcdh.github.io/kanjigo-lod/k/8919#w58229> a ontolex:Word ;
+    rdfs:label "배접"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8919#f58229> ;
+    kg:japaneseForm "褙接"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8919#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58229> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8919#s58229-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8919#f58229> a ontolex:Form ;
+    ontolex:writtenRep "배접"@ko, "褙接"@ko-Hani ;
+    ontolex:phoneticRep "배ː접"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8919#s58229-1> a ontolex:LexicalSense ;
+    skos:definition "紙や布などの薄い切れを幾重にもあてて張り合わせること。"@ja ;
+    kg:japaneseEquivalent "裏打ち"@ja ;
+    kg:englishEquivalent "attaching in many layers; affixing with multiple folds"@en .

@@ -1,0 +1,63 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9D1B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#kanji> a kg:Kanji ;
+    rdfs:label "鴛"@ja ;
+    skos:exactMatch wd:Q109770379 .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#w69977> a ontolex:Word ;
+    rdfs:label "원앙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9D1B#f69977> ;
+    kg:japaneseForm "鴛鴦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9D1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9D26#kanji> ;
+    kg:japaneseReading "おしどり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69977> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%B4%9B%E9%B4%A6> ;
+    kg:jmdictEntry "1178610" ;
+    kg:japaneseLexeme wd:L1327845 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9D1B#s69977-1>, <https://realcdh.github.io/kanjigo-lod/k/9D1B#s69977-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#f69977> a ontolex:Form ;
+    ontolex:writtenRep "원앙"@ko, "鴛鴦"@ko-Hani ;
+    ontolex:phoneticRep "워낭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#s69977-1> a ontolex:LexicalSense ;
+    skos:definition "くちばしが短くて水掻きがあり、雄は羽の色が白、オレンジ色、煉瓦色などで美しく、雌は褐色に灰色の斑がある、主に水に棲む鳥。"@ja ;
+    kg:japaneseEquivalent "鴛鴦"@ja ;
+    kg:englishEquivalent "mandarin duck"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#s69977-2> a ontolex:LexicalSense ;
+    skos:definition "仲の良い夫婦を比喩的に言う語。"@ja ;
+    kg:japaneseEquivalent "鴛鴦"@ja ;
+    kg:englishEquivalent "lovebird"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#w69978> a ontolex:Word ;
+    rdfs:label "원앙금침"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9D1B#f69978> ;
+    kg:japaneseForm "鴛鴦衾枕"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9D1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9D26#kanji>, <https://realcdh.github.io/kanjigo-lod/k/887E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6795#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69978> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9D1B#s69978-1>, <https://realcdh.github.io/kanjigo-lod/k/9D1B#s69978-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#f69978> a ontolex:Form ;
+    ontolex:writtenRep "원앙금침"@ko, "鴛鴦衾枕"@ko-Hani ;
+    ontolex:phoneticRep "워낭금침"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#s69978-1> a ontolex:LexicalSense ;
+    skos:definition "オシドリを様々な色糸で刺繍した布団と枕。"@ja ;
+    kg:englishEquivalent "lovebird bedding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9D1B#s69978-2> a ontolex:LexicalSense ;
+    skos:definition "夫婦が一緒に使う布団と枕。"@ja ;
+    kg:englishEquivalent "lovebird bedding"@en .

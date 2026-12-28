@@ -1,0 +1,123 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B57.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B57#kanji> a kg:Kanji ;
+    rdfs:label "字"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q3594960 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110300000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B57#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#r1> a kg:SoundPair ;
+    kg:onyomi "ジ"@ja-Kana ;
+    kg:hangul "자"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#w24758> a ontolex:Word ;
+    rdfs:label "자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B57#f24758> ;
+    kg:japaneseForm "字"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji> ;
+    kg:japaneseReading "じ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24758> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%97> ;
+    kg:jmdictEntry "1315130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B57#s24758-1>, <https://realcdh.github.io/kanjigo-lod/k/5B57#s24758-2>, <https://realcdh.github.io/kanjigo-lod/k/5B57#s24758-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#f24758> a ontolex:Form ;
+    ontolex:writtenRep "자"@ko, "字"@ko-Hani ;
+    ontolex:phoneticRep "자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#s24758-1> a ontolex:LexicalSense ;
+    skos:definition "言葉を書き表す記号。"@ja ;
+    kg:japaneseEquivalent "字"@ja ;
+    kg:englishEquivalent "letter; character"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#s24758-2> a ontolex:LexicalSense ;
+    skos:definition "文字を数える単位。"@ja ;
+    kg:japaneseEquivalent "字"@ja ;
+    kg:englishEquivalent "letter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#s24758-3> a ontolex:LexicalSense ;
+    skos:definition "ある年のある月の何日。"@ja ;
+    kg:japaneseEquivalent "付け"@ja, "附け"@ja ;
+    kg:englishEquivalent "date"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#w73529> a ontolex:Word ;
+    rdfs:label "자막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B57#f73529> ;
+    kg:japaneseForm "字幕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E55#kanji> ;
+    kg:japaneseReading "じまく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73529> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%97%E5%B9%95> ;
+    kg:jmdictEntry "1315220" ;
+    ontolex:denotes wd:Q204028 ;
+    kg:japaneseLexeme wd:L1233496 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B57#s73529-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#f73529> a ontolex:Form ;
+    ontolex:writtenRep "자막"@ko, "字幕"@ko-Hani ;
+    ontolex:phoneticRep "자막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#s73529-1> a ontolex:LexicalSense ;
+    skos:definition "映画やテレビなどで観客や視聴者が読めるように題名や対話、説明などを画面に映し出す文字。"@ja ;
+    kg:japaneseEquivalent "字幕"@ja ;
+    kg:englishEquivalent "subtitles; caption"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#w24802> a ontolex:Word ;
+    rdfs:label "자판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B57#f24802> ;
+    kg:japaneseForm "字板"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24802> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B57#s24802-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#f24802> a ontolex:Form ;
+    ontolex:writtenRep "자판"@ko, "字板"@ko-Hani ;
+    ontolex:phoneticRep "자판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#s24802-1> a ontolex:LexicalSense ;
+    skos:definition "コンピューターで、文字や記号を入力する文字盤。"@ja ;
+    kg:japaneseEquivalent "キーボード"@ja ;
+    kg:englishEquivalent "keyboard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#w73542> a ontolex:Word ;
+    rdfs:label "자모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B57#f73542> ;
+    kg:japaneseForm "字母"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    kg:japaneseReading "じぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73542> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%97%E6%AF%8D> ;
+    kg:jmdictEntry "1772110" ;
+    ontolex:denotes wd:Q9788 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B57#s73542-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#f73542> a ontolex:Form ;
+    ontolex:writtenRep "자모"@ko, "字母"@ko-Hani ;
+    ontolex:phoneticRep "자모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B57#s73542-1> a ontolex:LexicalSense ;
+    skos:definition "一つの音節を子音と母音に分けて表記することができる一つ一つの字。"@ja ;
+    kg:japaneseEquivalent "字母"@ja ;
+    kg:englishEquivalent "single letter; alphabet"@en .

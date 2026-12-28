@@ -1,0 +1,306 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6761.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6761#kanji> a kg:Kanji ;
+    rdfs:label "条"@ja ;
+    kg:koreanForm "條"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901450 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151050000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6761#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#r1> a kg:SoundPair ;
+    kg:onyomi "ジョウ"@ja-Kana ;
+    kg:hangul "조"@ko ;
+    kg:wordCount 27 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w91696> a ontolex:Word ;
+    rdfs:label "조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f91696> ;
+    kg:japaneseForm "条"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji> ;
+    kg:japaneseReading "じょう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91696> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1> ;
+    kg:jmdictEntry "2078550" ;
+    kg:japaneseLexeme wd:L1557169 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s91696-1>, <https://realcdh.github.io/kanjigo-lod/k/6761#s91696-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f91696> a ontolex:Form ;
+    ontolex:writtenRep "조"@ko, "條"@ko-Hani ;
+    ontolex:phoneticRep "조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s91696-1> a ontolex:LexicalSense ;
+    skos:definition "条目や条項。"@ja ;
+    kg:japaneseEquivalent "条"@ja ;
+    kg:englishEquivalent "article; clause"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s91696-2> a ontolex:LexicalSense ;
+    skos:definition "名目や条件。"@ja ;
+    kg:englishEquivalent "precondition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w91749> a ontolex:Word ;
+    rdfs:label "조건"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f91749> ;
+    kg:japaneseForm "条件"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EF6#kanji> ;
+    kg:japaneseReading "じょうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91749> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E4%BB%B6> ;
+    kg:jmdictEntry "1356510" ;
+    ontolex:denotes wd:Q11270894 ;
+    kg:japaneseLexeme wd:L1267723 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s91749-1>, <https://realcdh.github.io/kanjigo-lod/k/6761#s91749-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f91749> a ontolex:Form ;
+    ontolex:writtenRep "조건"@ko, "條件"@ko-Hani ;
+    ontolex:phoneticRep "조껀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s91749-1> a ontolex:LexicalSense ;
+    skos:definition "ある物事が成立・実現するために必要な状態や要素。"@ja ;
+    kg:japaneseEquivalent "条件"@ja ;
+    kg:englishEquivalent "condition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s91749-2> a ontolex:LexicalSense ;
+    skos:definition "何かをする前に示す要求や見解。"@ja ;
+    kg:japaneseEquivalent "条件"@ja ;
+    kg:englishEquivalent "condition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75611> a ontolex:Word ;
+    rdfs:label "조례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75611> ;
+    kg:japaneseForm "条例"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F8B#kanji> ;
+    kg:japaneseReading "じょうれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75611> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E4%BE%8B> ;
+    kg:jmdictEntry "1356610" ;
+    ontolex:denotes wd:Q679847 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575033> ;
+    kg:japaneseLexeme wd:L1530817 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75611-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75611> a ontolex:Form ;
+    ontolex:writtenRep "조례"@ko, "條例"@ko-Hani ;
+    ontolex:phoneticRep "조례"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75611-1> a ontolex:LexicalSense ;
+    skos:definition "地方自治体がその地方の事務に関し、地方議会の議決により制定する法律。"@ja ;
+    kg:japaneseEquivalent "条例"@ja, "条令"@ja ;
+    kg:englishEquivalent "ordinance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w601120> a ontolex:Word ;
+    rdfs:label "조문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f601120> ;
+    kg:japaneseForm "条文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "じょうぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601120> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E6%96%87> ;
+    kg:jmdictEntry "1356560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s601120-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f601120> a ontolex:Form ;
+    ontolex:writtenRep "조문"@ko, "條文"@ko-Hani ;
+    ontolex:phoneticRep "조문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s601120-1> a ontolex:LexicalSense ;
+    skos:definition "規定や法律、命令などでそれぞれの部門に分けて書いた文。"@ja ;
+    kg:japaneseEquivalent "条文"@ja ;
+    kg:englishEquivalent "legal text"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75432> a ontolex:Word ;
+    rdfs:label "조리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75432> ;
+    kg:japaneseForm "条理"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji> ;
+    kg:japaneseReading "じょうり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75432> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E7%90%86> ;
+    kg:jmdictEntry "1356600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75432-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75432> a ontolex:Form ;
+    ontolex:writtenRep "조리"@ko, "條理"@ko-Hani ;
+    ontolex:phoneticRep "조리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75432-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や文章、または仕事や行動などが前後がきちんと合って論理的であること。"@ja ;
+    kg:japaneseEquivalent "条理"@ja, "筋道"@ja ;
+    kg:englishEquivalent "reason; logic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75549> a ontolex:Word ;
+    rdfs:label "조목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75549> ;
+    kg:japaneseForm "条目"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76EE#kanji> ;
+    kg:japaneseReading "じょうもく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75549> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E7%9B%AE> ;
+    kg:jmdictEntry "1635510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75549-1>, <https://realcdh.github.io/kanjigo-lod/k/6761#s75549-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75549> a ontolex:Form ;
+    ontolex:writtenRep "조목"@ko, "條目"@ko-Hani ;
+    ontolex:phoneticRep "조목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75549-1> a ontolex:LexicalSense ;
+    skos:definition "法律や規定などの各項目。"@ja ;
+    kg:japaneseEquivalent "条目"@ja ;
+    kg:englishEquivalent "provision"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75549-2> a ontolex:LexicalSense ;
+    skos:definition "ある物事を構成する各部分。"@ja ;
+    kg:japaneseEquivalent "項目"@ja, "箇条"@ja, "個条"@ja ;
+    kg:englishEquivalent "part; item"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75355> a ontolex:Word ;
+    rdfs:label "조약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75355> ;
+    kg:japaneseForm "条約"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D04#kanji> ;
+    kg:japaneseReading "じょうやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75355> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E7%B4%84> ;
+    kg:jmdictEntry "1356580" ;
+    ontolex:denotes wd:Q131569 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575059> ;
+    kg:japaneseLexeme wd:L1829733 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75355-1>, <https://realcdh.github.io/kanjigo-lod/k/6761#s75355-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75355> a ontolex:Form ;
+    ontolex:writtenRep "조약"@ko, "條約"@ko-Hani ;
+    ontolex:phoneticRep "조약"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75355-1> a ontolex:LexicalSense ;
+    skos:definition "細部項目を示して結んだ約束。"@ja ;
+    kg:japaneseEquivalent "条約"@ja ;
+    kg:englishEquivalent "contract"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75355-2> a ontolex:LexicalSense ;
+    skos:definition "国家間の合意に基づき、互いの権利と義務を項目別に定めた約束。また、その文書。"@ja ;
+    kg:japaneseEquivalent "条約"@ja ;
+    kg:englishEquivalent "treaty; pact"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w76029> a ontolex:Word ;
+    rdfs:label "조항"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f76029> ;
+    kg:japaneseForm "条項"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9805#kanji> ;
+    kg:japaneseReading "じょうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76029> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E9%A0%85> ;
+    kg:jmdictEntry "1356550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s76029-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f76029> a ontolex:Form ;
+    ontolex:writtenRep "조항"@ko, "條項"@ko-Hani ;
+    ontolex:phoneticRep "조항"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s76029-1> a ontolex:LexicalSense ;
+    skos:definition "法律や規定などの一つ一つの項目。"@ja ;
+    kg:japaneseEquivalent "条項"@ja ;
+    kg:englishEquivalent "clause"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75575> a ontolex:Word ;
+    rdfs:label "조건부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75575> ;
+    kg:japaneseForm "条件附"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9644#kanji> ;
+    kg:japaneseReading "じょうけんつき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75575> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E4%BB%B6%E4%BB%98%E3%81%8D> ;
+    kg:jmdictEntry "1356520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75575-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75575> a ontolex:Form ;
+    ontolex:writtenRep "조건부"@ko, "條件附"@ko-Hani ;
+    ontolex:phoneticRep "조껀부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75575-1> a ontolex:LexicalSense ;
+    skos:definition "制限されたり制限したりすること。また、その制限。"@ja ;
+    kg:japaneseEquivalent "条件付き"@ja ;
+    kg:englishEquivalent "condition; being conditional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75574> a ontolex:MultiwordExpression ;
+    rdfs:label "조건 반사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75574> ;
+    kg:japaneseForm "条件反射"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C04#kanji> ;
+    kg:japaneseReading "じょうけんはんしゃ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75574> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A1%E4%BB%B6%E5%8F%8D%E5%B0%84> ;
+    kg:jmdictEntry "1771100" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575020> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75574-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75574> a ontolex:Form ;
+    ontolex:writtenRep "조건 반사"@ko, "條件反射"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75574-1> a ontolex:LexicalSense ;
+    skos:definition "学習によって後天的に起こる反応。"@ja ;
+    kg:japaneseEquivalent "条件反射"@ja ;
+    kg:englishEquivalent "conditioned reflex"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75550> a ontolex:Word ;
+    rdfs:label "조목조목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75550> ;
+    kg:japaneseForm "条目条目"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76EE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75550> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75550-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75550> a ontolex:Form ;
+    ontolex:writtenRep "조목조목"@ko, "條目條目"@ko-Hani ;
+    ontolex:phoneticRep "조목쪼목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75550-1> a ontolex:LexicalSense ;
+    skos:definition "個々の項目。"@ja ;
+    kg:japaneseEquivalent "一一"@ja, "一つ一つ"@ja ;
+    kg:englishEquivalent "detail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6761#w75551> a ontolex:Word ;
+    rdfs:label "조목조목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6761#f75551> ;
+    kg:japaneseForm "条目条目"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76EE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75551> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6761#s75551-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6761#f75551> a ontolex:Form ;
+    ontolex:writtenRep "조목조목"@ko, "條目條目"@ko-Hani ;
+    ontolex:phoneticRep "조목쪼목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6761#s75551-1> a ontolex:LexicalSense ;
+    skos:definition "個々の項目ごとに。"@ja ;
+    kg:japaneseEquivalent "一一"@ja, "一つ一つ"@ja ;
+    kg:englishEquivalent "one by one; in detail"@en .

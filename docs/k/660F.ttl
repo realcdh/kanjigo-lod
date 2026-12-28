@@ -1,0 +1,102 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/660F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/660F#kanji> a kg:Kanji ;
+    rdfs:label "昏"@ja ;
+    skos:exactMatch wd:Q109749320 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/660F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/660F#r1> a kg:SoundPair ;
+    kg:onyomi "コン"@ja-Kana ;
+    kg:hangul "혼"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/660F#w89029> a ontolex:Word ;
+    rdfs:label "혼수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660F#f89029> ;
+    kg:japaneseForm "昏睡"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7761#kanji> ;
+    kg:japaneseReading "こんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89029> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8F%E7%9D%A1> ;
+    kg:jmdictEntry "1289950" ;
+    kg:japaneseLexeme wd:L1829345 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660F#s89029-1>, <https://realcdh.github.io/kanjigo-lod/k/660F#s89029-2> .
+<https://realcdh.github.io/kanjigo-lod/k/660F#f89029> a ontolex:Form ;
+    ontolex:writtenRep "혼수"@ko, "昏睡"@ko-Hani ;
+    ontolex:phoneticRep "혼수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660F#s89029-1> a ontolex:LexicalSense ;
+    skos:definition "たわい無く眠ること。"@ja ;
+    kg:japaneseEquivalent "熟睡"@ja, "爆睡"@ja ;
+    kg:englishEquivalent "deep sleep; sound sleep; sopor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660F#s89029-2> a ontolex:LexicalSense ;
+    skos:definition "外部からの強い刺激に反応せず、呼んだり揺すって起こしても正気を取り戻せないほど意識を失った状態。"@ja ;
+    kg:japaneseEquivalent "昏睡"@ja ;
+    kg:englishEquivalent "coma"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660F#w89017> a ontolex:Word ;
+    rdfs:label "혼미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660F#f89017> ;
+    kg:japaneseForm "昏迷"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FF7#kanji> ;
+    kg:japaneseReading "こんめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89017> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8F%E8%BF%B7> ;
+    kg:jmdictEntry "1290545" ;
+    kg:japaneseLexeme wd:L1829346 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660F#s89017-1>, <https://realcdh.github.io/kanjigo-lod/k/660F#s89017-2>, <https://realcdh.github.io/kanjigo-lod/k/660F#s89017-3> .
+<https://realcdh.github.io/kanjigo-lod/k/660F#f89017> a ontolex:Form ;
+    ontolex:writtenRep "혼미"@ko, "昏迷"@ko-Hani ;
+    ontolex:phoneticRep "혼미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660F#s89017-1> a ontolex:LexicalSense ;
+    skos:definition "意識がはっきりしていないこと。また、その状態。"@ja ;
+    kg:japaneseEquivalent "混迷"@ja ;
+    kg:englishEquivalent "fuddle; confusion; haziness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660F#s89017-2> a ontolex:LexicalSense ;
+    skos:definition "人の行動や性格が愚かで、のろまであること。"@ja ;
+    kg:japaneseEquivalent "混迷"@ja ;
+    kg:englishEquivalent "stupidity; dullness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660F#s89017-3> a ontolex:LexicalSense ;
+    skos:definition "政治と社会が不安定であること。また、その状態。"@ja ;
+    kg:japaneseEquivalent "混迷"@ja ;
+    kg:englishEquivalent "confusion; chaos"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660F#w87336> a ontolex:Word ;
+    rdfs:label "혼수상태"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660F#f87336> ;
+    kg:japaneseForm "昏睡状態"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7761#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji> ;
+    kg:japaneseReading "こんすいじょうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87336> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8F%E7%9D%A1%E7%8A%B6%E6%85%8B> ;
+    kg:jmdictEntry "1289960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660F#s87336-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660F#f87336> a ontolex:Form ;
+    ontolex:writtenRep "혼수상태"@ko, "昏睡狀態"@ko-Hani ;
+    ontolex:phoneticRep "혼수상태"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660F#s87336-1> a ontolex:LexicalSense ;
+    skos:definition "外部からの強い刺激に反応せず、呼んだり揺すって起こしても正気を取り戻せないほど意識を失った状態。"@ja ;
+    kg:japaneseEquivalent "昏睡状態"@ja, "コーマ"@ja ;
+    kg:englishEquivalent "coma"@en .

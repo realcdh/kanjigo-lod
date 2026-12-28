@@ -1,0 +1,50 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5CFB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5CFB#kanji> a kg:Kanji ;
+    rdfs:label "峻"@ja ;
+    skos:exactMatch wd:Q109741664 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5CFB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5CFB#r1> a kg:SoundPair ;
+    kg:onyomi "シュン"@ja-Kana ;
+    kg:hangul "준"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5CFB#w76750> a ontolex:Word ;
+    rdfs:label "준령"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5CFB#f76750> ;
+    kg:japaneseForm "峻嶺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5CFB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DBA#kanji> ;
+    kg:japaneseReading "しゅんれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76750> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B3%BB%E5%B6%BA> ;
+    kg:jmdictEntry "1653740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5CFB#s76750-1>, <https://realcdh.github.io/kanjigo-lod/k/5CFB#s76750-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5CFB#f76750> a ontolex:Form ;
+    ontolex:writtenRep "준령"@ko, "峻嶺"@ko-Hani ;
+    ontolex:phoneticRep "줄ː령"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5CFB#s76750-1> a ontolex:LexicalSense ;
+    skos:definition "険しく高い峰。"@ja ;
+    kg:japaneseEquivalent "峻嶺"@ja, "峻峰"@ja ;
+    kg:englishEquivalent "steep mountain pass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5CFB#s76750-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）つらくて厳しい時期。"@ja ;
+    kg:japaneseEquivalent "山"@ja, "山場"@ja, "峠"@ja ;
+    kg:englishEquivalent "crisis"@en .

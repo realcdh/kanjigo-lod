@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EA6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EA6#kanji> a kg:Kanji ;
+    rdfs:label "亦"@ja ;
+    skos:exactMatch wd:Q109737062 .
+<https://realcdh.github.io/kanjigo-lod/k/4EA6#w67372> a ontolex:Word ;
+    rdfs:label "역시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EA6#f67372> ;
+    kg:japaneseForm "亦是"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/662F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67372> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-1>, <https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-2>, <https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-3>, <https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-4> .
+<https://realcdh.github.io/kanjigo-lod/k/4EA6#f67372> a ontolex:Form ;
+    ontolex:writtenRep "역시"@ko, "亦是"@ko-Hani ;
+    ontolex:phoneticRep "역씨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-1> a ontolex:LexicalSense ;
+    skos:definition "同様に。"@ja ;
+    kg:japaneseEquivalent "又"@ja, "矢張り"@ja, "矢っ張り"@ja ;
+    kg:englishEquivalent "also; as well"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-2> a ontolex:LexicalSense ;
+    skos:definition "予想通り。"@ja ;
+    kg:japaneseEquivalent "矢張り"@ja, "矢っ張り"@ja ;
+    kg:englishEquivalent "as one expected; as expected"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-3> a ontolex:LexicalSense ;
+    skos:definition "以前と同様に。"@ja ;
+    kg:japaneseEquivalent "又"@ja, "矢張り"@ja, "矢っ張り"@ja ;
+    kg:englishEquivalent "as always"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EA6#s67372-4> a ontolex:LexicalSense ;
+    skos:definition "いくら考えても。"@ja ;
+    kg:japaneseEquivalent "矢張り"@ja, "矢っ張り"@ja ;
+    kg:englishEquivalent "after all"@en .

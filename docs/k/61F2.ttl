@@ -1,0 +1,160 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/61F2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/61F2#kanji> a kg:Kanji ;
+    rdfs:label "懲"@ja ;
+    skos:exactMatch wd:Q55414422 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/61F2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#r1> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "징"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#w77732> a ontolex:Word ;
+    rdfs:label "징역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/61F2#f77732> ;
+    kg:japaneseForm "懲役"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/61F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F79#kanji> ;
+    kg:japaneseReading "ちょうえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77732> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%87%B2%E5%BD%B9> ;
+    kg:jmdictEntry "1428220" ;
+    kg:japaneseLexeme wd:L1412652 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/61F2#s77732-1> .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#f77732> a ontolex:Form ;
+    ontolex:writtenRep "징역"@ko, "懲役"@ko-Hani ;
+    ontolex:phoneticRep "징역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#s77732-1> a ontolex:LexicalSense ;
+    skos:definition "受刑者を刑務所に拘禁し、所定の作業を行わせる刑罰。"@ja ;
+    kg:japaneseEquivalent "懲役"@ja ;
+    kg:englishEquivalent "imprisonment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#w77711> a ontolex:Word ;
+    rdfs:label "징계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/61F2#f77711> ;
+    kg:japaneseForm "懲戒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/61F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6212#kanji> ;
+    kg:japaneseReading "ちょうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77711> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%87%B2%E6%88%92> ;
+    kg:jmdictEntry "1428200" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/001141163> ;
+    kg:japaneseLexeme wd:L1412651 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/61F2#s77711-1>, <https://realcdh.github.io/kanjigo-lod/k/61F2#s77711-2> .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#f77711> a ontolex:Form ;
+    ontolex:writtenRep "징계"@ko, "懲戒"@ko-Hani ;
+    ontolex:phoneticRep "징계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#s77711-1> a ontolex:LexicalSense ;
+    skos:definition "過失を反省するようにたしなめ、言い聞かせること。"@ja ;
+    kg:japaneseEquivalent "懲戒"@ja ;
+    kg:englishEquivalent "punishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#s77711-2> a ontolex:LexicalSense ;
+    skos:definition "正しくない行為に対して罰を与えて、懲らしめること。"@ja ;
+    kg:japaneseEquivalent "懲戒"@ja ;
+    kg:englishEquivalent "disciplinary action; punishment; penalty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#w77720> a ontolex:Word ;
+    rdfs:label "징벌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/61F2#f77720> ;
+    kg:japaneseForm "懲罰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/61F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F70#kanji> ;
+    kg:japaneseReading "ちょうばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77720> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%87%B2%E7%BD%B0> ;
+    kg:jmdictEntry "1428210" ;
+    ontolex:denotes wd:Q11495312 ;
+    kg:japaneseLexeme wd:L1412654 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/61F2#s77720-1> .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#f77720> a ontolex:Form ;
+    ontolex:writtenRep "징벌"@ko, "懲罰"@ko-Hani ;
+    ontolex:phoneticRep "징벌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#s77720-1> a ontolex:LexicalSense ;
+    skos:definition "正しくない行為をしたり罪を犯した人に対して罰を与えて懲らしめること。また、その罰。"@ja ;
+    kg:japaneseEquivalent "懲罰"@ja ;
+    kg:englishEquivalent "punishment; penalty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#w77735> a ontolex:Word ;
+    rdfs:label "징역형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/61F2#f77735> ;
+    kg:japaneseForm "懲役刑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/61F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F79#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5211#kanji> ;
+    kg:japaneseReading "ちょうえきけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77735> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%87%B2%E5%BD%B9%E5%88%91> ;
+    kg:jmdictEntry "2129540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/61F2#s77735-1> .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#f77735> a ontolex:Form ;
+    ontolex:writtenRep "징역형"@ko, "懲役刑"@ko-Hani ;
+    ontolex:phoneticRep "징여켱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#s77735-1> a ontolex:LexicalSense ;
+    skos:definition "懲役刑を受けて刑務所で暮らす刑罰。"@ja ;
+    kg:japaneseEquivalent "懲役刑"@ja ;
+    kg:englishEquivalent "prison sentence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#w601435> a ontolex:Word ;
+    rdfs:label "징벌적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/61F2#f601435> ;
+    kg:japaneseForm "懲罰的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/61F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ちょうばつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601435> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%87%B2%E7%BD%B0%E7%9A%84> ;
+    kg:jmdictEntry "2861002" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/61F2#s601435-1> .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#f601435> a ontolex:Form ;
+    ontolex:writtenRep "징벌적"@ko, "懲罰的"@ko-Hani ;
+    ontolex:phoneticRep "징벌적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#s601435-1> a ontolex:LexicalSense ;
+    skos:definition "正しくない行為をしたり罪を犯した人に対して罰を与えて懲らしめること。"@ja ;
+    kg:japaneseEquivalent "懲罰的"@ja ;
+    kg:englishEquivalent "punitive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#w601345> a ontolex:Word ;
+    rdfs:label "징벌적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/61F2#f601345> ;
+    kg:japaneseForm "懲罰的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/61F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ちょうばつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601345> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%87%B2%E7%BD%B0%E7%9A%84> ;
+    kg:jmdictEntry "2861002" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/61F2#s601345-1> .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#f601345> a ontolex:Form ;
+    ontolex:writtenRep "징벌적"@ko, "懲罰的"@ko-Hani ;
+    ontolex:phoneticRep "징벌적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/61F2#s601345-1> a ontolex:LexicalSense ;
+    skos:definition "正しくない行為をしたり罪を犯した人に対して罰を与えて懲らしめるさま。"@ja ;
+    kg:japaneseEquivalent "懲罰的"@ja ;
+    kg:englishEquivalent "punitive"@en .

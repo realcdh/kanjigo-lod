@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7669.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7669#kanji> a kg:Kanji ;
+    rdfs:label "癩"@ja ;
+    skos:exactMatch wd:Q109754930 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7669#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7669#r1> a kg:SoundPair ;
+    kg:onyomi "ライ"@ja-Kana ;
+    kg:hangul "라"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" ;
+    kg:initialForm "나"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7669#w17936> a ontolex:Word ;
+    rdfs:label "나병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7669#f17936> ;
+    kg:japaneseForm "癩病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7669#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "らいびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17936> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%99%A9%E7%97%85> ;
+    kg:jmdictEntry "1569700" ;
+    kg:japaneseLexeme wd:L1504367 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7669#s17936-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7669#f17936> a ontolex:Form ;
+    ontolex:writtenRep "나병"@ko, "癩病"@ko-Hani ;
+    ontolex:phoneticRep "나ː병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7669#s17936-1> a ontolex:LexicalSense ;
+    skos:definition "眉が抜け皮膚が腐って手足や顔が変形し、目が見えなくなる伝染病。"@ja ;
+    kg:japaneseEquivalent "癩病"@ja, "ハンセン病"@ja, "天刑病"@ja ;
+    kg:englishEquivalent "leprosy; Hansen´s disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7669#w38940> a ontolex:Word ;
+    rdfs:label "나환자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7669#f38940> ;
+    kg:japaneseForm "癩患者"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7669#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "らいがんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38940> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%99%A9%E6%82%A3%E8%80%85> ;
+    kg:jmdictEntry "2866891" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7669#s38940-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7669#f38940> a ontolex:Form ;
+    ontolex:writtenRep "나환자"@ko, "癩患者"@ko-Hani ;
+    ontolex:phoneticRep "나ː환자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7669#s38940-1> a ontolex:LexicalSense ;
+    skos:definition "ハンセン病を痛んでいる患者。"@ja ;
+    kg:japaneseEquivalent "ハンセン病患者"@ja ;
+    kg:englishEquivalent "leper"@en .

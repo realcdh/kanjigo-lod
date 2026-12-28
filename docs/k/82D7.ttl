@@ -1,0 +1,59 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/82D7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/82D7#kanji> a kg:Kanji ;
+    rdfs:label "苗"@ja ;
+    skos:exactMatch wd:Q55814580 .
+<https://realcdh.github.io/kanjigo-lod/k/82D7#w54733> a ontolex:Word ;
+    rdfs:label "묘목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/82D7#f54733> ;
+    kg:japaneseForm "苗木"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/82D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji> ;
+    kg:japaneseReading "なえぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54733> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8B%97%E6%9C%A8> ;
+    kg:jmdictEntry "1490500" ;
+    ontolex:denotes wd:Q2275001 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567968> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/82D7#s54733-1> .
+<https://realcdh.github.io/kanjigo-lod/k/82D7#f54733> a ontolex:Form ;
+    ontolex:writtenRep "묘목"@ko, "苗木"@ko-Hani ;
+    ontolex:phoneticRep "묘ː목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/82D7#s54733-1> a ontolex:LexicalSense ;
+    skos:definition "移植するために育てる幼い木。"@ja ;
+    kg:japaneseEquivalent "苗木"@ja ;
+    kg:englishEquivalent "sapling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/82D7#w54825> a ontolex:Word ;
+    rdfs:label "묘판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/82D7#f54825> ;
+    kg:japaneseForm "苗板"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/82D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54825> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/82D7#s54825-1> .
+<https://realcdh.github.io/kanjigo-lod/k/82D7#f54825> a ontolex:Form ;
+    ontolex:writtenRep "묘판"@ko, "苗板"@ko-Hani ;
+    ontolex:phoneticRep "묘ː판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/82D7#s54825-1> a ontolex:LexicalSense ;
+    skos:definition "田植えの前に、稲の種をまいて苗を育てるところ。"@ja ;
+    kg:japaneseEquivalent "苗代"@ja ;
+    kg:englishEquivalent "nursery"@en .

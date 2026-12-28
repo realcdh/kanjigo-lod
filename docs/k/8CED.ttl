@@ -1,0 +1,95 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CED.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CED#kanji> a kg:Kanji ;
+    rdfs:label "賭"@ja ;
+    skos:exactMatch wd:Q55851942 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CED#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#r1> a kg:SoundPair ;
+    kg:onyomi "ト"@ja-Kana ;
+    kg:hangul "도"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#w47111> a ontolex:Word ;
+    rdfs:label "도박"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CED#f47111> ;
+    kg:japaneseForm "賭博"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/535A#kanji> ;
+    kg:japaneseReading "とばく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47111> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AD%E5%8D%9A> ;
+    kg:jmdictEntry "1444860" ;
+    ontolex:denotes wd:Q11416 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573140> ;
+    kg:japaneseLexeme wd:L1326558 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CED#s47111-1>, <https://realcdh.github.io/kanjigo-lod/k/8CED#s47111-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#f47111> a ontolex:Form ;
+    ontolex:writtenRep "도박"@ko, "賭博"@ko-Hani ;
+    ontolex:phoneticRep "도박"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#s47111-1> a ontolex:LexicalSense ;
+    skos:definition "金銭または財物をかけて花札、トランプ、マージャンなどをすること。"@ja ;
+    kg:japaneseEquivalent "賭博"@ja, "ばくち"@ja, "ギャンブル"@ja ;
+    kg:englishEquivalent "gambling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#s47111-2> a ontolex:LexicalSense ;
+    skos:definition "幸運を期待して不可能だったり危険だったりすることに手を出すこと。"@ja ;
+    kg:japaneseEquivalent "賭博"@ja, "ばくち"@ja, "ギャンブル"@ja ;
+    kg:englishEquivalent "gamble"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#w47115> a ontolex:Word ;
+    rdfs:label "도박장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CED#f47115> ;
+    kg:japaneseForm "賭博場"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "とばくじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47115> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AD%E5%8D%9A%E5%A0%B4> ;
+    kg:jmdictEntry "1943670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CED#s47115-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#f47115> a ontolex:Form ;
+    ontolex:writtenRep "도박장"@ko, "賭博場"@ko-Hani ;
+    ontolex:phoneticRep "도박짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#s47115-1> a ontolex:LexicalSense ;
+    skos:definition "人々が集まって金品をかけてする賭けが行われる場所。"@ja ;
+    kg:japaneseEquivalent "賭場"@ja, "博打場"@ja ;
+    kg:englishEquivalent "gambling house"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#w47114> a ontolex:Word ;
+    rdfs:label "도박사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CED#f47114> ;
+    kg:japaneseForm "賭博師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/535A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "とばくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47114> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%AD%E5%8D%9A%E5%B8%AB> ;
+    kg:jmdictEntry "2040080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CED#s47114-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#f47114> a ontolex:Form ;
+    ontolex:writtenRep "도박사"@ko, "賭博師"@ko-Hani ;
+    ontolex:phoneticRep "도박싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CED#s47114-1> a ontolex:LexicalSense ;
+    skos:definition "金品をかけてする賭けを職業とする人。"@ja ;
+    kg:japaneseEquivalent "賭博師"@ja ;
+    kg:englishEquivalent "gambler"@en .

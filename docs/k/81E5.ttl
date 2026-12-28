@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81E5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81E5#kanji> a kg:Kanji ;
+    rdfs:label "臥"@ja ;
+    skos:exactMatch wd:Q109759250 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/81E5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/81E5#r1> a kg:SoundPair ;
+    kg:onyomi "ガ"@ja-Kana ;
+    kg:hangul "와"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/81E5#w68650> a ontolex:Word ;
+    rdfs:label "와병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/81E5#f68650> ;
+    kg:japaneseForm "臥病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/81E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "がびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68650> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/81E5#s68650-1> .
+<https://realcdh.github.io/kanjigo-lod/k/81E5#f68650> a ontolex:Form ;
+    ontolex:writtenRep "와병"@ko, "臥病"@ko-Hani ;
+    ontolex:phoneticRep "와ː병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/81E5#s68650-1> a ontolex:LexicalSense ;
+    skos:definition "病気で床につくこと。また、病を患っていること。"@ja ;
+    kg:japaneseEquivalent "病臥"@ja, "臥病"@ja ;
+    kg:englishEquivalent "lying sick in bed; being bed-ridden with an illness; being down with an illness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/81E5#w68652> a ontolex:Word ;
+    rdfs:label "와신상담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/81E5#f68652> ;
+    kg:japaneseForm "臥薪嘗胆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/81E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5617#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80C6#kanji> ;
+    kg:japaneseReading "がしんしょうたん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68652> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%87%A5%E8%96%AA%E5%98%97%E8%83%86> ;
+    kg:jmdictEntry "1197700" ;
+    ontolex:denotes wd:Q5356314 ;
+    kg:japaneseLexeme wd:L1407114 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/81E5#s68652-1> .
+<https://realcdh.github.io/kanjigo-lod/k/81E5#f68652> a ontolex:Form ;
+    ontolex:writtenRep "와신상담"@ko, "臥薪嘗膽"@ko-Hani ;
+    ontolex:phoneticRep "와ː신상담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/81E5#s68652-1> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）復讐や目的を達成するために数々の苦労を重ね、苦しくても辛抱して耐えること。"@ja ;
+    kg:japaneseEquivalent "臥薪嘗胆"@ja, "嘗胆"@ja ;
+    kg:englishEquivalent "taking an uncomfortable sleep on a heap of brushwood and tasting bitter gall bladder"@en .

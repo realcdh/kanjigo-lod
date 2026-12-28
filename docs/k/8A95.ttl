@@ -1,0 +1,100 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A95.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A95#kanji> a kg:Kanji ;
+    rdfs:label "誕"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54912004 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161240000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A95#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#r1> a kg:SoundPair ;
+    kg:onyomi "タン"@ja-Kana ;
+    kg:hangul "탄"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#w49273> a ontolex:Word ;
+    rdfs:label "탄생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A95#f49273> ;
+    kg:japaneseForm "誕生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A95#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "たんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49273> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%95%E7%94%9F> ;
+    kg:jmdictEntry "1419080" ;
+    kg:japaneseLexeme wd:L1411039 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A95#s49273-1>, <https://realcdh.github.io/kanjigo-lod/k/8A95#s49273-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#f49273> a ontolex:Form ;
+    ontolex:writtenRep "탄생"@ko, "誕生"@ko-Hani ;
+    ontolex:phoneticRep "탄ː생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#s49273-1> a ontolex:LexicalSense ;
+    skos:definition "人が生まれること。"@ja ;
+    kg:japaneseEquivalent "誕生"@ja ;
+    kg:englishEquivalent "birth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#s49273-2> a ontolex:LexicalSense ;
+    skos:definition "機関や組織、制度などが新しくできること。"@ja ;
+    kg:japaneseEquivalent "誕生"@ja, "発足"@ja ;
+    kg:englishEquivalent "establishment; start; opening"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#w81445> a ontolex:Word ;
+    rdfs:label "탄생일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A95#f81445> ;
+    kg:japaneseForm "誕生日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A95#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "たんじょうび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81445> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%95%E7%94%9F%E6%97%A5> ;
+    kg:jmdictEntry "1419110" ;
+    kg:japaneseLexeme wd:L1405193 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A95#s81445-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#f81445> a ontolex:Form ;
+    ontolex:writtenRep "탄생일"@ko, "誕生日"@ko-Hani ;
+    ontolex:phoneticRep "탄ː생일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#s81445-1> a ontolex:LexicalSense ;
+    skos:definition "誕生日を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "お誕生日"@ja, "ご誕辰"@ja ;
+    kg:englishEquivalent "birthday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#w81439> a ontolex:Word ;
+    rdfs:label "탄생석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A95#f81439> ;
+    kg:japaneseForm "誕生石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A95#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "たんじょうせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81439> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%95%E7%94%9F%E7%9F%B3> ;
+    kg:jmdictEntry "1419100" ;
+    ontolex:denotes wd:Q1144700 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A95#s81439-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#f81439> a ontolex:Form ;
+    ontolex:writtenRep "탄생석"@ko, "誕生石"@ko-Hani ;
+    ontolex:phoneticRep "탄ː생석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A95#s81439-1> a ontolex:LexicalSense ;
+    skos:definition "生まれた月を表す宝石。"@ja ;
+    kg:japaneseEquivalent "誕生石"@ja ;
+    kg:englishEquivalent "birthstone"@en .

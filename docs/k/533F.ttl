@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/533F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/533F#kanji> a kg:Kanji ;
+    rdfs:label "匿"@ja ;
+    skos:exactMatch wd:Q55408113 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/533F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/533F#r1> a kg:SoundPair ;
+    kg:onyomi "トク"@ja-Kana ;
+    kg:hangul "닉"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" ;
+    kg:initialForm "익"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/533F#w72932> a ontolex:Word ;
+    rdfs:label "익명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533F#f72932> ;
+    kg:japaneseForm "匿名"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    kg:japaneseReading "とくめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72932> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BF%E5%90%8D> ;
+    kg:jmdictEntry "1454470" ;
+    ontolex:denotes wd:Q308859 ;
+    kg:japaneseLexeme wd:L1036403 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533F#s72932-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533F#f72932> a ontolex:Form ;
+    ontolex:writtenRep "익명"@ko, "匿名"@ko-Hani ;
+    ontolex:phoneticRep "잉명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533F#s72932-1> a ontolex:LexicalSense ;
+    skos:definition "名前を知らせないこと。または、隠した名前や本名の代わりに用いる名前。"@ja ;
+    kg:japaneseEquivalent "匿名"@ja ;
+    kg:englishEquivalent "anonymity; pseudonym"@en .
+<https://realcdh.github.io/kanjigo-lod/k/533F#w600252> a ontolex:Word ;
+    rdfs:label "익명성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/533F#f600252> ;
+    kg:japaneseForm "匿名性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/533F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "とくめいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600252> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8C%BF%E5%90%8D%E6%80%A7> ;
+    kg:jmdictEntry "1454480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/533F#s600252-1> .
+<https://realcdh.github.io/kanjigo-lod/k/533F#f600252> a ontolex:Form ;
+    ontolex:writtenRep "익명성"@ko, "匿名性"@ko-Hani ;
+    ontolex:phoneticRep "잉명썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/533F#s600252-1> a ontolex:LexicalSense ;
+    skos:definition "自分の正体を現さない特性。"@ja ;
+    kg:japaneseEquivalent "匿名性"@ja ;
+    kg:englishEquivalent "anonymity"@en .

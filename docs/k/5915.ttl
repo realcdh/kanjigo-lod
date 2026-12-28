@@ -1,0 +1,122 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5915.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5915#kanji> a kg:Kanji ;
+    rdfs:label "夕"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q54373539 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110460000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5915#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5915#r1> a kg:SoundPair ;
+    kg:onyomi "セキ"@ja-Kana ;
+    kg:hangul "석"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5915#w78153> a ontolex:Word ;
+    rdfs:label "석식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5915#f78153> ;
+    kg:japaneseForm "夕食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5915#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "ゆうしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78153> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%95%E9%A3%9F> ;
+    kg:jmdictEntry "1542730" ;
+    kg:japaneseLexeme wd:L740309 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5915#s78153-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5915#f78153> a ontolex:Form ;
+    ontolex:writtenRep "석식"@ko, "夕食"@ko-Hani ;
+    ontolex:phoneticRep "석씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5915#s78153-1> a ontolex:LexicalSense ;
+    skos:definition "夕刻や晩に食べる食事。"@ja ;
+    kg:japaneseEquivalent "夕食"@ja, "晩御飯"@ja, "夕餉"@ja, "晩餐"@ja ;
+    kg:englishEquivalent "dinner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5915#w78132> a ontolex:Word ;
+    rdfs:label "석간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5915#f78132> ;
+    kg:japaneseForm "夕刊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5915#kanji>, <https://realcdh.github.io/kanjigo-lod/k/520A#kanji> ;
+    kg:japaneseReading "ゆうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78132> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%95%E5%88%8A> ;
+    kg:jmdictEntry "1542690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5915#s78132-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5915#f78132> a ontolex:Form ;
+    ontolex:writtenRep "석간"@ko, "夕刊"@ko-Hani ;
+    ontolex:phoneticRep "석깐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5915#s78132-1> a ontolex:LexicalSense ;
+    skos:definition "毎日の夕方に発行される新聞。"@ja ;
+    kg:japaneseEquivalent "夕刊"@ja, "夕刊新聞"@ja, "夕刊紙"@ja ;
+    kg:englishEquivalent "evening paper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5915#w78154> a ontolex:Word ;
+    rdfs:label "석양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5915#f78154> ;
+    kg:japaneseForm "夕陽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5915#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji> ;
+    kg:japaneseReading "せきよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78154> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%95%E9%99%BD> ;
+    kg:jmdictEntry "2863726" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5915#s78154-1>, <https://realcdh.github.io/kanjigo-lod/k/5915#s78154-2>, <https://realcdh.github.io/kanjigo-lod/k/5915#s78154-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5915#f78154> a ontolex:Form ;
+    ontolex:writtenRep "석양"@ko, "夕陽"@ko-Hani ;
+    ontolex:phoneticRep "서걍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5915#s78154-1> a ontolex:LexicalSense ;
+    skos:definition "夕方の光。また、その太陽。"@ja ;
+    kg:japaneseEquivalent "夕日"@ja, "夕陽"@ja ;
+    kg:englishEquivalent "sunset; setting sun"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5915#s78154-2> a ontolex:LexicalSense ;
+    skos:definition "日の暮れるころ。"@ja ;
+    kg:japaneseEquivalent "夕暮れ"@ja, "日暮れ"@ja, "黄昏"@ja ;
+    kg:englishEquivalent "dusk; twilight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5915#s78154-3> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）年老いた頃。"@ja ;
+    kg:japaneseEquivalent "黄昏"@ja ;
+    kg:englishEquivalent "dusk; twilight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5915#w78134> a ontolex:Word ;
+    rdfs:label "석간신문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5915#f78134> ;
+    kg:japaneseForm "夕刊新聞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5915#kanji>, <https://realcdh.github.io/kanjigo-lod/k/520A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/805E#kanji> ;
+    kg:japaneseReading "ゆうかんしんぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78134> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5915#s78134-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5915#f78134> a ontolex:Form ;
+    ontolex:writtenRep "석간신문"@ko, "夕刊新聞"@ko-Hani ;
+    ontolex:phoneticRep "석깐신문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5915#s78134-1> a ontolex:LexicalSense ;
+    skos:definition "毎日の夕方に発行される新聞。"@ja ;
+    kg:japaneseEquivalent "夕刊新聞"@ja, "夕刊"@ja, "夕刊紙"@ja ;
+    kg:englishEquivalent "evening paper"@en .

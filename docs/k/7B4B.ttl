@@ -1,0 +1,130 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7B4B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#kanji> a kg:Kanji ;
+    rdfs:label "筋"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911427 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160310000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7B4B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#r1> a kg:SoundPair ;
+    kg:onyomi "キン"@ja-Kana ;
+    kg:hangul "근"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#w37191> a ontolex:Word ;
+    rdfs:label "근육"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B4B#f37191> ;
+    kg:japaneseForm "筋肉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8089#kanji> ;
+    kg:japaneseReading "きんにく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37191> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%8B%E8%82%89> ;
+    kg:jmdictEntry "1241810" ;
+    ontolex:denotes wd:Q7365 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565842> ;
+    kg:japaneseLexeme wd:L1374406 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B4B#s37191-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#f37191> a ontolex:Form ;
+    ontolex:writtenRep "근육"@ko, "筋肉"@ko-Hani ;
+    ontolex:phoneticRep "그뉵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#s37191-1> a ontolex:LexicalSense ;
+    skos:definition "人や動物の体を動かせる筋と肉。"@ja ;
+    kg:japaneseEquivalent "筋肉"@ja, "マッスル"@ja ;
+    kg:englishEquivalent "muscle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#w32202> a ontolex:Word ;
+    rdfs:label "근육통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B4B#f32202> ;
+    kg:japaneseForm "筋肉痛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8089#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75DB#kanji> ;
+    kg:japaneseReading "きんにくつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32202> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%8B%E8%82%89%E7%97%9B> ;
+    kg:jmdictEntry "1241820" ;
+    ontolex:denotes wd:Q474959 ;
+    kg:japaneseLexeme wd:L1831617 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B4B#s32202-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#f32202> a ontolex:Form ;
+    ontolex:writtenRep "근육통"@ko, "筋肉痛"@ko-Hani ;
+    ontolex:phoneticRep "그뉵통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#s32202-1> a ontolex:LexicalSense ;
+    skos:definition "筋肉がずきずきして痛む症状。"@ja ;
+    kg:japaneseEquivalent "筋肉痛"@ja ;
+    kg:englishEquivalent "muscular pain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#w32201> a ontolex:Word ;
+    rdfs:label "근육질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B4B#f32201> ;
+    kg:japaneseForm "筋肉質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8089#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "きんにくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32201> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%8B%E8%82%89%E8%B3%AA> ;
+    kg:jmdictEntry "1933510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B4B#s32201-1>, <https://realcdh.github.io/kanjigo-lod/k/7B4B#s32201-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#f32201> a ontolex:Form ;
+    ontolex:writtenRep "근육질"@ko, "筋肉質"@ko-Hani ;
+    ontolex:phoneticRep "그뉵찔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#s32201-1> a ontolex:LexicalSense ;
+    skos:definition "筋肉となっている肉。"@ja ;
+    kg:japaneseEquivalent "筋肉質"@ja ;
+    kg:englishEquivalent "muscularity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#s32201-2> a ontolex:LexicalSense ;
+    skos:definition "筋肉が発達している体。"@ja ;
+    kg:japaneseEquivalent "筋肉質"@ja ;
+    kg:englishEquivalent "muscular body"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#w35946> a ontolex:Word ;
+    rdfs:label "근력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B4B#f35946> ;
+    kg:japaneseForm "筋力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "きんりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35946> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%8B%E5%8A%9B> ;
+    kg:jmdictEntry "1241840" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565855> ;
+    kg:japaneseLexeme wd:L1374867 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B4B#s35946-1>, <https://realcdh.github.io/kanjigo-lod/k/7B4B#s35946-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#f35946> a ontolex:Form ;
+    ontolex:writtenRep "근력"@ko, "筋力"@ko-Hani ;
+    ontolex:phoneticRep "글력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#s35946-1> a ontolex:LexicalSense ;
+    skos:definition "筋肉の力。"@ja ;
+    kg:japaneseEquivalent "筋力"@ja ;
+    kg:englishEquivalent "muscular strength"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B4B#s35946-2> a ontolex:LexicalSense ;
+    skos:definition "働ける肉体的な力。"@ja ;
+    kg:japaneseEquivalent "体力"@ja ;
+    kg:englishEquivalent "physical strength"@en .

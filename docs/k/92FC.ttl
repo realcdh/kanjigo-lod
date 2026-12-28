@@ -1,0 +1,120 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/92FC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/92FC#kanji> a kg:Kanji ;
+    rdfs:label "鋼"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911563 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160520000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/92FC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "강"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#w21790> a ontolex:Word ;
+    rdfs:label "강판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/92FC#f21790> ;
+    kg:japaneseForm "鋼板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/92FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "こうはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21790> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%8B%BC%E6%9D%BF> ;
+    kg:jmdictEntry "1578870" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566216> ;
+    kg:japaneseLexeme wd:L1087514 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/92FC#s21790-1> .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#f21790> a ontolex:Form ;
+    ontolex:writtenRep "강판"@ko, "鋼板"@ko-Hani ;
+    ontolex:phoneticRep "강판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#s21790-1> a ontolex:LexicalSense ;
+    skos:definition "鋼鉄で作った鉄板。"@ja ;
+    kg:japaneseEquivalent "鋼板"@ja ;
+    kg:englishEquivalent "steel sheet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#w19650> a ontolex:Word ;
+    rdfs:label "강철"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/92FC#f19650> ;
+    kg:japaneseForm "鋼鉄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/92FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9244#kanji> ;
+    kg:japaneseReading "こうてつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19650> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%8B%BC%E9%89%84> ;
+    kg:jmdictEntry "1282740" ;
+    kg:japaneseLexeme wd:L1085892 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/92FC#s19650-1>, <https://realcdh.github.io/kanjigo-lod/k/92FC#s19650-2> .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#f19650> a ontolex:Form ;
+    ontolex:writtenRep "강철"@ko, "鋼鐵"@ko-Hani ;
+    ontolex:phoneticRep "강철"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#s19650-1> a ontolex:LexicalSense ;
+    skos:definition "熱と圧力を利用して硬く出来上がった鉄。"@ja ;
+    kg:japaneseEquivalent "鋼鉄"@ja ;
+    kg:englishEquivalent "steel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#s19650-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)不屈で非常に硬いもの。"@ja ;
+    kg:japaneseEquivalent "鋼鉄"@ja ;
+    kg:englishEquivalent "something hard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#w19652> a ontolex:Word ;
+    rdfs:label "강철판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/92FC#f19652> ;
+    kg:japaneseForm "鋼鉄板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/92FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9244#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "こうてつばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19652> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%8B%BC%E9%89%84%E6%9D%BF> ;
+    kg:jmdictEntry "1811120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/92FC#s19652-1> .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#f19652> a ontolex:Form ;
+    ontolex:writtenRep "강철판"@ko, "鋼鐵板"@ko-Hani ;
+    ontolex:phoneticRep "강철판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#s19652-1> a ontolex:LexicalSense ;
+    skos:definition "硬い鋼鉄を引き延ばして板状にしたもの。"@ja ;
+    kg:japaneseEquivalent "鋼板"@ja, "鋼鉄板"@ja ;
+    kg:englishEquivalent "steel sheet; steel plate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#w19651> a ontolex:Word ;
+    rdfs:label "강철봉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/92FC#f19651> ;
+    kg:japaneseForm "鋼鉄棒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/92FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9244#kanji>, <https://realcdh.github.io/kanjigo-lod/k/68D2#kanji> ;
+    kg:japaneseReading "こうてつぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19651> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/92FC#s19651-1> .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#f19651> a ontolex:Form ;
+    ontolex:writtenRep "강철봉"@ko, "鋼鐵棒"@ko-Hani ;
+    ontolex:phoneticRep "강철봉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/92FC#s19651-1> a ontolex:LexicalSense ;
+    skos:definition "硬い鋼で作った棒。"@ja ;
+    kg:japaneseEquivalent "鋼鉄棒"@ja ;
+    kg:englishEquivalent "steel bar"@en .

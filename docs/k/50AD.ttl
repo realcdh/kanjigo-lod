@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/50AD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/50AD#kanji> a kg:Kanji ;
+    rdfs:label "傭"@ja ;
+    skos:exactMatch wd:Q109737725 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/50AD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/50AD#r1> a kg:SoundPair ;
+    kg:onyomi "ヨウ"@ja-Kana ;
+    kg:hangul "용"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/50AD#w69240> a ontolex:Word ;
+    rdfs:label "용병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/50AD#f69240> ;
+    kg:japaneseForm "傭兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/50AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "ようへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69240> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%82%AD%E5%85%B5> ;
+    kg:jmdictEntry "1545090" ;
+    ontolex:denotes wd:Q178197 ;
+    kg:japaneseLexeme wd:L1574980 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/50AD#s69240-1> .
+<https://realcdh.github.io/kanjigo-lod/k/50AD#f69240> a ontolex:Form ;
+    ontolex:writtenRep "용병"@ko, "傭兵"@ko-Hani ;
+    ontolex:phoneticRep "용병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/50AD#s69240-1> a ontolex:LexicalSense ;
+    skos:definition "俸給を与えて兵士を働かせること。また、俸給を与えて働かせる兵士。"@ja ;
+    kg:japaneseEquivalent "傭兵"@ja, "雇兵"@ja ;
+    kg:englishEquivalent "mercenary; hired solider"@en .

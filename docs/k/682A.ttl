@@ -1,0 +1,262 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/682A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/682A#kanji> a kg:Kanji ;
+    rdfs:label "株"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911398 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160160000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/682A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#r1> a kg:SoundPair ;
+    kg:onyomi "シュ"@ja-Kana ;
+    kg:hangul "주"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w25956> a ontolex:Word ;
+    rdfs:label "주식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f25956> ;
+    kg:japaneseForm "株式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "かぶしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25956> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA%E5%BC%8F> ;
+    kg:jmdictEntry "1208970" ;
+    ontolex:denotes wd:Q11692 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564376> ;
+    kg:japaneseLexeme wd:L1548223 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s25956-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f25956> a ontolex:Form ;
+    ontolex:writtenRep "주식"@ko, "株式"@ko-Hani ;
+    ontolex:phoneticRep "주식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s25956-1> a ontolex:LexicalSense ;
+    skos:definition "株式会社の資本を同じ価格で細分化した単位や証券。"@ja ;
+    kg:japaneseEquivalent "株式"@ja ;
+    kg:englishEquivalent "share; stock"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w90814> a ontolex:Word ;
+    rdfs:label "주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f90814> ;
+    kg:japaneseForm "株"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji> ;
+    kg:japaneseReading "かぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90814> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA> ;
+    kg:jmdictEntry "1208920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s90814-1>, <https://realcdh.github.io/kanjigo-lod/k/682A#s90814-2>, <https://realcdh.github.io/kanjigo-lod/k/682A#s90814-3>, <https://realcdh.github.io/kanjigo-lod/k/682A#s90814-4>, <https://realcdh.github.io/kanjigo-lod/k/682A#s90814-5> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f90814> a ontolex:Form ;
+    ontolex:writtenRep "주"@ko, "株"@ko-Hani ;
+    ontolex:phoneticRep "주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s90814-1> a ontolex:LexicalSense ;
+    skos:definition "株式会社の資本を構成する単位。"@ja ;
+    kg:japaneseEquivalent "株"@ja ;
+    kg:englishEquivalent "share; stock"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s90814-2> a ontolex:LexicalSense ;
+    skos:definition "株主が出資した金額に対して発行する有価証券。"@ja ;
+    kg:japaneseEquivalent "株"@ja ;
+    kg:englishEquivalent "share; stock"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s90814-3> a ontolex:LexicalSense ;
+    skos:definition "株式や株券を数える単位。"@ja ;
+    kg:japaneseEquivalent "株"@ja ;
+    kg:englishEquivalent "share"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s90814-4> a ontolex:LexicalSense ;
+    skos:definition "「株式会社」の意を表す表示。"@ja ;
+    kg:japaneseEquivalent "株"@ja ;
+    kg:englishEquivalent "Co.; Ltd."@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s90814-5> a ontolex:LexicalSense ;
+    skos:definition "「株式」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "株"@ja ;
+    kg:englishEquivalent "share"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w77083> a ontolex:Word ;
+    rdfs:label "주주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f77083> ;
+    kg:japaneseForm "株主"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "かぶぬし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77083> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA%E4%B8%BB> ;
+    kg:jmdictEntry "1209010" ;
+    ontolex:denotes wd:Q381136 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564374> ;
+    kg:japaneseLexeme wd:L1548229 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s77083-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f77083> a ontolex:Form ;
+    ontolex:writtenRep "주주"@ko, "株主"@ko-Hani ;
+    ontolex:phoneticRep "주주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s77083-1> a ontolex:LexicalSense ;
+    skos:definition "株式を所有して、会社の経営に直接的または間接的に参加する人や会社。"@ja ;
+    kg:japaneseEquivalent "株主"@ja ;
+    kg:englishEquivalent "shareholder; stockholder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w75824> a ontolex:Word ;
+    rdfs:label "주가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f75824> ;
+    kg:japaneseForm "株価"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    kg:japaneseReading "かぶか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75824> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA%E4%BE%A1> ;
+    kg:jmdictEntry "1208950" ;
+    ontolex:denotes wd:Q1020013 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s75824-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f75824> a ontolex:Form ;
+    ontolex:writtenRep "주가"@ko, "株價"@ko-Hani ;
+    ontolex:phoneticRep "주까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s75824-1> a ontolex:LexicalSense ;
+    skos:definition "株式市場で形成される相場に基づいて決定される株式の価格。"@ja ;
+    kg:japaneseEquivalent "株価"@ja ;
+    kg:englishEquivalent "stock price; share price"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w90668> a ontolex:Word ;
+    rdfs:label "주총"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f90668> ;
+    kg:japaneseForm "株総"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DCF#kanji> ;
+    kg:japaneseReading "しゅそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90668> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s90668-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f90668> a ontolex:Form ;
+    ontolex:writtenRep "주총"@ko, "株總"@ko-Hani ;
+    ontolex:phoneticRep "주총"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s90668-1> a ontolex:LexicalSense ;
+    skos:definition "「株主総会」の略。"@ja ;
+    kg:japaneseEquivalent "株総"@ja ;
+    kg:englishEquivalent "stockholders' meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w90667> a ontolex:MultiwordExpression ;
+    rdfs:label "주주 총회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f90667> ;
+    kg:japaneseForm "株主総会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DCF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "かぶぬしそうかい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90667> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA%E4%B8%BB%E7%B7%8F%E4%BC%9A> ;
+    kg:jmdictEntry "1209020" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564375> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s90667-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f90667> a ontolex:Form ;
+    ontolex:writtenRep "주주 총회"@ko, "株主總會"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s90667-1> a ontolex:LexicalSense ;
+    skos:definition "株式を所有して会社の経営に参加する人々が集まって会社に関する意思を決定する最高機関。"@ja ;
+    kg:japaneseEquivalent "株主総会"@ja ;
+    kg:englishEquivalent "shareholders' meeting; stockholders' meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w75825> a ontolex:MultiwordExpression ;
+    rdfs:label "주가 지수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f75825> ;
+    kg:japaneseForm "株価指数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6307#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "かぶかしすう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75825> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA%E4%BE%A1%E6%8C%87%E6%95%B0> ;
+    kg:jmdictEntry "1978910" ;
+    ontolex:denotes wd:Q223371 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s75825-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f75825> a ontolex:Form ;
+    ontolex:writtenRep "주가 지수"@ko, "株價指數"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s75825-1> a ontolex:LexicalSense ;
+    skos:definition "株価の変動を表す指数。"@ja ;
+    kg:japaneseEquivalent "株価指数"@ja ;
+    kg:englishEquivalent "stock price index"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w76971> a ontolex:Word ;
+    rdfs:label "주식회사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f76971> ;
+    kg:japaneseForm "株式会社"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "かぶしきがいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76971> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE> ;
+    kg:jmdictEntry "1208980" ;
+    ontolex:denotes wd:Q134161 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564377> ;
+    kg:japaneseLexeme wd:L1829827 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s76971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f76971> a ontolex:Form ;
+    ontolex:writtenRep "주식회사"@ko, "株式會社"@ko-Hani ;
+    ontolex:phoneticRep "주시쾨사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s76971-1> a ontolex:LexicalSense ;
+    skos:definition "株式を発行して多数の人から投資を受け、投資額に応じて利益を配当する、資本と経営が分離された会社。"@ja ;
+    kg:japaneseEquivalent "株式会社"@ja ;
+    kg:englishEquivalent "joint-stock company; limited company"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w76970> a ontolex:MultiwordExpression ;
+    rdfs:label "주식 시장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f76970> ;
+    kg:japaneseForm "株式市場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "かぶしきしじょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76970> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A0%AA%E5%BC%8F%E5%B8%82%E5%A0%B4> ;
+    kg:jmdictEntry "1692100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s76970-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f76970> a ontolex:Form ;
+    ontolex:writtenRep "주식 시장"@ko, "株式市場"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s76970-1> a ontolex:LexicalSense ;
+    skos:definition "株式の売買が行われる市場。"@ja ;
+    kg:japaneseEquivalent "株式市場"@ja ;
+    kg:englishEquivalent "stock market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/682A#w89511> a ontolex:MultiwordExpression ;
+    rdfs:label "주식 거래소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/682A#f89511> ;
+    kg:japaneseForm "株式去来所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/682A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89511> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/682A#s89511-1> .
+<https://realcdh.github.io/kanjigo-lod/k/682A#f89511> a ontolex:Form ;
+    ontolex:writtenRep "주식 거래소"@ko, "株式去來所"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/682A#s89511-1> a ontolex:LexicalSense ;
+    skos:definition "証券の売買が行われる市場。"@ja ;
+    kg:japaneseEquivalent "証券取引所"@ja ;
+    kg:englishEquivalent "stock exchange"@en .

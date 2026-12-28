@@ -1,0 +1,85 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/66A6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/66A6#kanji> a kg:Kanji ;
+    rdfs:label "暦"@ja ;
+    kg:koreanForm "曆"@ko-Hani ;
+    skos:exactMatch wd:Q55765812 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/66A6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#r1> a kg:SoundPair ;
+    kg:onyomi "レキ"@ja-Kana ;
+    kg:hangul "력"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" ;
+    kg:initialForm "역"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#w22843> a ontolex:Word ;
+    rdfs:label "역서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/66A6#f22843> ;
+    kg:japaneseForm "暦書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/66A6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "れきしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22843> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/66A6#s22843-1> .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#f22843> a ontolex:Form ;
+    ontolex:writtenRep "역서"@ko, "曆書"@ko-Hani ;
+    ontolex:phoneticRep "역써"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#s22843-1> a ontolex:LexicalSense ;
+    skos:definition "一年間の天体の動きや節季、気象の変化などを日を追って記した書物。"@ja ;
+    kg:japaneseEquivalent "暦書"@ja ;
+    kg:englishEquivalent "almanac"@en .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#w22856> a ontolex:Word ;
+    rdfs:label "역술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/66A6#f22856> ;
+    kg:japaneseForm "暦術"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/66A6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "れきじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22856> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9A%A6%E8%A1%93> ;
+    kg:jmdictEntry "1557990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/66A6#s22856-1> .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#f22856> a ontolex:Form ;
+    ontolex:writtenRep "역술"@ko, "曆術"@ko-Hani ;
+    ontolex:phoneticRep "역쑬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#s22856-1> a ontolex:LexicalSense ;
+    skos:definition "天の理と人の運命との関係を研究して占うこと。"@ja ;
+    kg:japaneseEquivalent "易断"@ja, "占い"@ja, "占い術"@ja ;
+    kg:englishEquivalent "divination; fortune-telling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#w67371> a ontolex:Word ;
+    rdfs:label "역술가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/66A6#f67371> ;
+    kg:japaneseForm "暦術家"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/66A6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67371> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/66A6#s67371-1> .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#f67371> a ontolex:Form ;
+    ontolex:writtenRep "역술가"@ko, "曆術家"@ko-Hani ;
+    ontolex:phoneticRep "역쑬가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/66A6#s67371-1> a ontolex:LexicalSense ;
+    skos:definition "物事の筋道と人間の運命との関係を研究し、易などによる占いを職業とする人。"@ja ;
+    kg:japaneseEquivalent "易者"@ja, "占い師"@ja, "売卜者"@ja, "八卦見"@ja ;
+    kg:englishEquivalent "diviner; fortune teller"@en .

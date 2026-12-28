@@ -1,0 +1,148 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/900F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/900F#kanji> a kg:Kanji ;
+    rdfs:label "透"@ja ;
+    skos:exactMatch wd:Q55814979 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/900F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/900F#r1> a kg:SoundPair ;
+    kg:onyomi "トウ"@ja-Kana ;
+    kg:hangul "투"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/900F#w82943> a ontolex:Word ;
+    rdfs:label "투사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/900F#f82943> ;
+    kg:japaneseForm "透射"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/900F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C04#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82943> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/900F#s82943-1> .
+<https://realcdh.github.io/kanjigo-lod/k/900F#f82943> a ontolex:Form ;
+    ontolex:writtenRep "투사"@ko, "透射"@ko-Hani ;
+    ontolex:phoneticRep "투사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s82943-1> a ontolex:LexicalSense ;
+    skos:definition "光が物体を貫くこと。"@ja ;
+    kg:japaneseEquivalent "投射"@ja, "入射"@ja ;
+    kg:englishEquivalent "projection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#w82936> a ontolex:Word ;
+    rdfs:label "투명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/900F#f82936> ;
+    kg:japaneseForm "透明"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/900F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji> ;
+    kg:japaneseReading "とうめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82936> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%8F%E6%98%8E> ;
+    kg:jmdictEntry "1450590" ;
+    ontolex:denotes wd:Q487623 ;
+    kg:japaneseLexeme wd:L1416082 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/900F#s82936-1>, <https://realcdh.github.io/kanjigo-lod/k/900F#s82936-2>, <https://realcdh.github.io/kanjigo-lod/k/900F#s82936-3> .
+<https://realcdh.github.io/kanjigo-lod/k/900F#f82936> a ontolex:Form ;
+    ontolex:writtenRep "투명"@ko, "透明"@ko-Hani ;
+    ontolex:phoneticRep "투명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s82936-1> a ontolex:LexicalSense ;
+    skos:definition "ある物の中が透き通っていること。"@ja ;
+    kg:japaneseEquivalent "透明"@ja ;
+    kg:englishEquivalent "clarity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s82936-2> a ontolex:LexicalSense ;
+    skos:definition "人の話し方や態度、現在の状況などが明らかであること。"@ja ;
+    kg:japaneseEquivalent "透明"@ja ;
+    kg:englishEquivalent "certainty; clarity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s82936-3> a ontolex:LexicalSense ;
+    skos:definition "今後の動きや未来の見込みなどが予想できるほど明らかであること。"@ja ;
+    kg:englishEquivalent "certainty; clarity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#w82956> a ontolex:Word ;
+    rdfs:label "투시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/900F#f82956> ;
+    kg:japaneseForm "透視"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/900F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8996#kanji> ;
+    kg:japaneseReading "とうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82956> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%8F%E8%A6%96> ;
+    kg:jmdictEntry "1450560" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573348> ;
+    kg:japaneseLexeme wd:L1416083 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/900F#s82956-1>, <https://realcdh.github.io/kanjigo-lod/k/900F#s82956-2> .
+<https://realcdh.github.io/kanjigo-lod/k/900F#f82956> a ontolex:Form ;
+    ontolex:writtenRep "투시"@ko, "透視"@ko-Hani ;
+    ontolex:phoneticRep "투시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s82956-1> a ontolex:LexicalSense ;
+    skos:definition "見えない物体の中を透かし見ること。"@ja ;
+    kg:japaneseEquivalent "透視"@ja ;
+    kg:englishEquivalent "seeing through; penetration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s82956-2> a ontolex:LexicalSense ;
+    skos:definition "ある対象の奥に潜む意味まで分かること。"@ja ;
+    kg:japaneseEquivalent "透視"@ja ;
+    kg:englishEquivalent "understanding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#w82920> a ontolex:Word ;
+    rdfs:label "투과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/900F#f82920> ;
+    kg:japaneseForm "透過"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/900F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904E#kanji> ;
+    kg:japaneseReading "とうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82920> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%8F%E9%81%8E> ;
+    kg:jmdictEntry "1450540" ;
+    kg:japaneseLexeme wd:L1416084 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/900F#s82920-1> .
+<https://realcdh.github.io/kanjigo-lod/k/900F#f82920> a ontolex:Form ;
+    ontolex:writtenRep "투과"@ko, "透過"@ko-Hani ;
+    ontolex:phoneticRep "투과"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s82920-1> a ontolex:LexicalSense ;
+    skos:definition "光・液体・音などが物体を通り抜けること。"@ja ;
+    kg:japaneseEquivalent "透過"@ja ;
+    kg:englishEquivalent "penetration; going through"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#w601240> a ontolex:Word ;
+    rdfs:label "투명성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/900F#f601240> ;
+    kg:japaneseForm "透明性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/900F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "とうめいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601240> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%8F%E6%98%8E%E6%80%A7> ;
+    kg:jmdictEntry "1450600" ;
+    kg:japaneseLexeme wd:L1833240 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/900F#s601240-1>, <https://realcdh.github.io/kanjigo-lod/k/900F#s601240-2> .
+<https://realcdh.github.io/kanjigo-lod/k/900F#f601240> a ontolex:Form ;
+    ontolex:writtenRep "투명성"@ko, "透明性"@ko-Hani ;
+    ontolex:phoneticRep "투명썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s601240-1> a ontolex:LexicalSense ;
+    skos:definition "物が透けて見える性質。"@ja ;
+    kg:japaneseEquivalent "透明性"@ja ;
+    kg:englishEquivalent "transparency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/900F#s601240-2> a ontolex:LexicalSense ;
+    skos:definition "仕事の状況や性質などが隠されることなく、すっきりとしてはっきりした性質。"@ja ;
+    kg:japaneseEquivalent "透明性"@ja ;
+    kg:englishEquivalent "transparency"@en .

@@ -1,0 +1,479 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/52B4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/52B4#kanji> a kg:Kanji ;
+    rdfs:label "労"@ja ;
+    kg:koreanForm "勞"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884717 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040142010000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/52B4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#r1> a kg:SoundPair ;
+    kg:onyomi "ロウ"@ja-Kana ;
+    kg:hangul "로"@ko ;
+    kg:wordCount 30 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" ;
+    kg:initialForm "노"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w28568> a ontolex:Word ;
+    rdfs:label "노동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f28568> ;
+    kg:japaneseForm "労働"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji> ;
+    kg:japaneseReading "ろうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28568> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%8B%95> ;
+    kg:jmdictEntry "1606450" ;
+    kg:japaneseLexeme wd:L1258215 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s28568-1>, <https://realcdh.github.io/kanjigo-lod/k/52B4#s28568-2> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f28568> a ontolex:Form ;
+    ontolex:writtenRep "노동"@ko, "勞動"@ko-Hani ;
+    ontolex:phoneticRep "노동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s28568-1> a ontolex:LexicalSense ;
+    skos:definition "人間が必要な食物や物資を得るため、肉体的かつ精神的に働くこと。"@ja ;
+    kg:japaneseEquivalent "労働"@ja ;
+    kg:englishEquivalent "labor; work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s28568-2> a ontolex:LexicalSense ;
+    skos:definition "体を使って働くこと。"@ja ;
+    kg:japaneseEquivalent "労働"@ja ;
+    kg:englishEquivalent "labor; work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w24149> a ontolex:Word ;
+    rdfs:label "노력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f24149> ;
+    kg:japaneseForm "労力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "ろうりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24149> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%8A%9B> ;
+    kg:jmdictEntry "1560650" ;
+    kg:japaneseLexeme wd:L1531571 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s24149-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f24149> a ontolex:Form ;
+    ontolex:writtenRep "노력"@ko, "勞力"@ko-Hani ;
+    ontolex:phoneticRep "노력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24149-1> a ontolex:LexicalSense ;
+    skos:definition "力を尽くして働くこと。"@ja ;
+    kg:japaneseEquivalent "労力"@ja, "苦労"@ja, "尽力"@ja ;
+    kg:englishEquivalent "labor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w62907> a ontolex:Word ;
+    rdfs:label "노동자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f62907> ;
+    kg:japaneseForm "労働者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ろうどうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62907> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%8B%95%E8%80%85> ;
+    kg:jmdictEntry "1560470" ;
+    kg:japaneseLexeme wd:L1826315 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s62907-1>, <https://realcdh.github.io/kanjigo-lod/k/52B4#s62907-2> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f62907> a ontolex:Form ;
+    ontolex:writtenRep "노동자"@ko, "勞動者"@ko-Hani ;
+    ontolex:phoneticRep "노동자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s62907-1> a ontolex:LexicalSense ;
+    skos:definition "働いて稼いだ金で生活をする者。"@ja ;
+    kg:japaneseEquivalent "労働者"@ja, "労務者"@ja ;
+    kg:englishEquivalent "worker; working people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s62907-2> a ontolex:LexicalSense ;
+    skos:definition "肉体労働をして稼いだ金で生活する者。"@ja ;
+    kg:japaneseEquivalent "労働者"@ja, "肉体労働者"@ja ;
+    kg:englishEquivalent "worker; laborer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w24219> a ontolex:Word ;
+    rdfs:label "노작"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f24219> ;
+    kg:japaneseForm "労作"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji> ;
+    kg:japaneseReading "ろうさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24219> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E4%BD%9C> ;
+    kg:jmdictEntry "1560310" ;
+    kg:japaneseLexeme wd:L1291170 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s24219-1>, <https://realcdh.github.io/kanjigo-lod/k/52B4#s24219-2> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f24219> a ontolex:Form ;
+    ontolex:writtenRep "노작"@ko, "勞作"@ko-Hani ;
+    ontolex:phoneticRep "노작"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24219-1> a ontolex:LexicalSense ;
+    skos:definition "全力をつくして得た作品。"@ja ;
+    kg:japaneseEquivalent "労作"@ja ;
+    kg:englishEquivalent "laborious work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24219-2> a ontolex:LexicalSense ;
+    skos:definition "全力で一生懸命に働くこと。"@ja ;
+    kg:japaneseEquivalent "労作"@ja ;
+    kg:englishEquivalent "toiling and moiling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w93371> a ontolex:Word ;
+    rdfs:label "노사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f93371> ;
+    kg:japaneseForm "労使"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F7F#kanji> ;
+    kg:japaneseReading "ろうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93371> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E4%BD%BF> ;
+    kg:jmdictEntry "1560330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s93371-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f93371> a ontolex:Form ;
+    ontolex:writtenRep "노사"@ko, "勞使"@ko-Hani ;
+    ontolex:phoneticRep "노사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s93371-1> a ontolex:LexicalSense ;
+    skos:definition "労働者と使用者。賃金をもらって働く人と、賃金を支払って働かせる人とを合わせていう語。"@ja ;
+    kg:japaneseEquivalent "労使"@ja ;
+    kg:englishEquivalent "labor and management; workers and employers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w24211> a ontolex:Word ;
+    rdfs:label "노역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f24211> ;
+    kg:japaneseForm "労役"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F79#kanji> ;
+    kg:japaneseReading "ろうえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24211> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%BD%B9> ;
+    kg:jmdictEntry "1560630" ;
+    kg:japaneseLexeme wd:L1531572 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s24211-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f24211> a ontolex:Form ;
+    ontolex:writtenRep "노역"@ko, "勞役"@ko-Hani ;
+    ontolex:phoneticRep "노역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24211-1> a ontolex:LexicalSense ;
+    skos:definition "ひどく疲れる肉体的な労働。"@ja ;
+    kg:japaneseEquivalent "労役"@ja ;
+    kg:englishEquivalent "toil; drudgery; exertion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w42900> a ontolex:Word ;
+    rdfs:label "노조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f42900> ;
+    kg:japaneseForm "労組"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D44#kanji> ;
+    kg:japaneseReading "ろうそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42900> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E7%B5%84> ;
+    kg:jmdictEntry "1560350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s42900-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f42900> a ontolex:Form ;
+    ontolex:writtenRep "노조"@ko, "勞組"@ko-Hani ;
+    ontolex:phoneticRep "노조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s42900-1> a ontolex:LexicalSense ;
+    skos:definition "労働者が中心となって、よりよい労働条件を作り、社会的かつ経済的な地位を高めるために活動する団体。"@ja ;
+    kg:japaneseEquivalent "労組"@ja ;
+    kg:englishEquivalent "labor union"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w41857> a ontolex:Word ;
+    rdfs:label "노고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f41857> ;
+    kg:japaneseForm "労苦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82E6#kanji> ;
+    kg:japaneseReading "ろうく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E8%8B%A6> ;
+    kg:jmdictEntry "1560270" ;
+    kg:japaneseLexeme wd:L1531573 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s41857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f41857> a ontolex:Form ;
+    ontolex:writtenRep "노고"@ko, "勞苦"@ko-Hani ;
+    ontolex:phoneticRep "노고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s41857-1> a ontolex:LexicalSense ;
+    skos:definition "苦労して努力すること。"@ja ;
+    kg:japaneseEquivalent "労苦"@ja ;
+    kg:englishEquivalent "labor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w42893> a ontolex:Word ;
+    rdfs:label "노임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f42893> ;
+    kg:japaneseForm "労賃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CC3#kanji> ;
+    kg:japaneseReading "ろうちん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42893> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E8%B3%83> ;
+    kg:jmdictEntry "1560360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s42893-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f42893> a ontolex:Form ;
+    ontolex:writtenRep "노임"@ko, "勞賃"@ko-Hani ;
+    ontolex:phoneticRep "노임"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s42893-1> a ontolex:LexicalSense ;
+    skos:definition "労働に対する報酬。"@ja ;
+    kg:japaneseEquivalent "労賃"@ja, "労銀"@ja ;
+    kg:englishEquivalent "pay; wage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w40085> a ontolex:Word ;
+    rdfs:label "노동력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f40085> ;
+    kg:japaneseForm "労働力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "ろうどうりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40085> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%83%8D%E5%8A%9B> ;
+    kg:jmdictEntry "1560560" ;
+    ontolex:denotes wd:Q3748888 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569617> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s40085-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f40085> a ontolex:Form ;
+    ontolex:writtenRep "노동력"@ko, "勞動力"@ko-Hani ;
+    ontolex:phoneticRep "노동녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s40085-1> a ontolex:LexicalSense ;
+    skos:definition "仕事をするのに費やされる人間の精神的かつ肉体的な能力。"@ja ;
+    kg:japaneseEquivalent "労働力"@ja, "労力"@ja ;
+    kg:englishEquivalent "labor power; workforce; manpower"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w24138> a ontolex:Word ;
+    rdfs:label "노동일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f24138> ;
+    kg:japaneseForm "労働日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "ろうどうび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24138> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%83%8D%E6%97%A5> ;
+    kg:jmdictEntry "2848252" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s24138-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f24138> a ontolex:Form ;
+    ontolex:writtenRep "노동일"@ko, "勞動日"@ko-Hani ;
+    ontolex:phoneticRep "노동일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24138-1> a ontolex:LexicalSense ;
+    skos:definition "職業を持つ人が一日に働く時間を一つの単位としていう言葉。"@ja ;
+    kg:japaneseEquivalent "労働日"@ja ;
+    kg:englishEquivalent "workday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w24134> a ontolex:Word ;
+    rdfs:label "노동권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f24134> ;
+    kg:japaneseForm "労働権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "ろうどうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24134> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%83%8D%E6%A8%A9> ;
+    kg:jmdictEntry "1796920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s24134-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f24134> a ontolex:Form ;
+    ontolex:writtenRep "노동권"@ko, "勞動權"@ko-Hani ;
+    ontolex:phoneticRep "노동꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24134-1> a ontolex:LexicalSense ;
+    skos:definition "働く能力のある人が国に対し、働く機会を要求することのできる権利。"@ja ;
+    kg:japaneseEquivalent "労働権"@ja ;
+    kg:englishEquivalent "right to work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w40087> a ontolex:Word ;
+    rdfs:label "노동부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f40087> ;
+    kg:japaneseForm "労働部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "ろうどうぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40087> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s40087-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f40087> a ontolex:Form ;
+    ontolex:writtenRep "노동부"@ko, "勞動部"@ko-Hani ;
+    ontolex:phoneticRep "노동부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s40087-1> a ontolex:LexicalSense ;
+    skos:definition "雇用と労働に関する業務を行う政府の行政部署。"@ja ;
+    kg:japaneseEquivalent "労働部"@ja ;
+    kg:englishEquivalent "Ministry of Labor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w24135> a ontolex:Word ;
+    rdfs:label "노동량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f24135> ;
+    kg:japaneseForm "労働量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "ろうどうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24135> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s24135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f24135> a ontolex:Form ;
+    ontolex:writtenRep "노동량"@ko, "勞動量"@ko-Hani ;
+    ontolex:phoneticRep "노동냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24135-1> a ontolex:LexicalSense ;
+    skos:definition "仕事の量。"@ja ;
+    kg:japaneseEquivalent "労働量"@ja ;
+    kg:englishEquivalent "amount of labor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w24137> a ontolex:Word ;
+    rdfs:label "노동요"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f24137> ;
+    kg:japaneseForm "労動謡"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B21#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24137> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s24137-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f24137> a ontolex:Form ;
+    ontolex:writtenRep "노동요"@ko, "勞動謠"@ko-Hani ;
+    ontolex:phoneticRep "노동요"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s24137-1> a ontolex:LexicalSense ;
+    skos:definition "楽しく効率的に働くため、働きながら歌う歌。"@ja ;
+    kg:japaneseEquivalent "労働歌"@ja, "労作歌"@ja, "仕事歌"@ja ;
+    kg:englishEquivalent "work song"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w42842> a ontolex:Word ;
+    rdfs:label "노무자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f42842> ;
+    kg:japaneseForm "労務者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ろうむしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42842> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%8B%99%E8%80%85> ;
+    kg:jmdictEntry "1560620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s42842-1>, <https://realcdh.github.io/kanjigo-lod/k/52B4#s42842-2> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f42842> a ontolex:Form ;
+    ontolex:writtenRep "노무자"@ko, "勞務者"@ko-Hani ;
+    ontolex:phoneticRep "노무자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s42842-1> a ontolex:LexicalSense ;
+    skos:definition "働いて稼いだ金で生活する者。"@ja ;
+    kg:japaneseEquivalent "労務者"@ja, "労働者"@ja ;
+    kg:englishEquivalent "worker; working people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s42842-2> a ontolex:LexicalSense ;
+    skos:definition "肉体労働をして稼いだ金で生活する者。"@ja ;
+    kg:japaneseEquivalent "労務者"@ja, "肉体労働者"@ja ;
+    kg:englishEquivalent "worker; laborer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w42906> a ontolex:Word ;
+    rdfs:label "노조원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f42906> ;
+    kg:japaneseForm "労組員"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42906> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s42906-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f42906> a ontolex:Form ;
+    ontolex:writtenRep "노조원"@ko, "勞組員"@ko-Hani ;
+    ontolex:phoneticRep "노조원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s42906-1> a ontolex:LexicalSense ;
+    skos:definition "労働組合に加入した労働者。"@ja ;
+    kg:japaneseEquivalent "労働組合員"@ja ;
+    kg:englishEquivalent "labor union member"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w40088> a ontolex:Word ;
+    rdfs:label "노동조합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f40088> ;
+    kg:japaneseForm "労働組合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "ろうどうくみあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40088> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%B4%E5%83%8D%E7%B5%84%E5%90%88> ;
+    kg:jmdictEntry "1560510" ;
+    ontolex:denotes wd:Q178790 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569612> ;
+    kg:japaneseLexeme wd:L1258218 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s40088-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f40088> a ontolex:Form ;
+    ontolex:writtenRep "노동조합"@ko, "勞動組合"@ko-Hani ;
+    ontolex:phoneticRep "노동조합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s40088-1> a ontolex:LexicalSense ;
+    skos:definition "労働者中心で、よりよい労働条件を作り、社会的、経済的な地位を高めるために活動する団体。"@ja ;
+    kg:japaneseEquivalent "労働組合"@ja ;
+    kg:englishEquivalent "labor union"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w42874> a ontolex:Word ;
+    rdfs:label "노심초사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f42874> ;
+    kg:japaneseForm "労心焦思"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7126#kanji>, <https://realcdh.github.io/kanjigo-lod/k/601D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42874> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s42874-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f42874> a ontolex:Form ;
+    ontolex:writtenRep "노심초사"@ko, "勞心焦思"@ko-Hani ;
+    ontolex:phoneticRep "노심초사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s42874-1> a ontolex:LexicalSense ;
+    skos:definition "とても気を使い、心配して気をもむこと。"@ja ;
+    kg:japaneseEquivalent "焦思"@ja, "焦慮"@ja ;
+    kg:englishEquivalent "heavy cares; constant worry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#w90440> a ontolex:Word ;
+    rdfs:label "노동조합원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/52B4#f90440> ;
+    kg:japaneseForm "労働組合員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "ろうどうくみあいいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90440> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/52B4#s90440-1> .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#f90440> a ontolex:Form ;
+    ontolex:writtenRep "노동조합원"@ko, "勞動組合員"@ko-Hani ;
+    ontolex:phoneticRep "노동조하붠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/52B4#s90440-1> a ontolex:LexicalSense ;
+    skos:definition "労働組合に加入して活動する人。"@ja ;
+    kg:japaneseEquivalent "労働組合員"@ja ;
+    kg:englishEquivalent "member of a labor union"@en .

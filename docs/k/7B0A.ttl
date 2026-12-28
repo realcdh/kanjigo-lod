@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7B0A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7B0A#kanji> a kg:Kanji ;
+    rdfs:label "笊"@ja ;
+    skos:exactMatch wd:Q109756292 .
+<https://realcdh.github.io/kanjigo-lod/k/7B0A#w75431> a ontolex:Word ;
+    rdfs:label "조리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B0A#f75431> ;
+    kg:japaneseForm "笊籬"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C6C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75431> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B0A#s75431-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B0A#f75431> a ontolex:Form ;
+    ontolex:writtenRep "조리"@ko, "笊籬"@ko-Hani ;
+    ontolex:phoneticRep "조ː리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B0A#s75431-1> a ontolex:LexicalSense ;
+    skos:definition "穀物を水に入れて、食べられないものをより分けて捨てるのに用いる道具。"@ja ;
+    kg:japaneseEquivalent "笊"@ja ;
+    kg:englishEquivalent "jori"@en .

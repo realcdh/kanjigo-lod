@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4FF8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4FF8#kanji> a kg:Kanji ;
+    rdfs:label "俸"@ja ;
+    skos:exactMatch wd:Q55406177 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4FF8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FF8#r1> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "봉"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/4FF8#w59858> a ontolex:Word ;
+    rdfs:label "봉급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FF8#f59858> ;
+    kg:japaneseForm "俸給"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FF8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji> ;
+    kg:japaneseReading "ほうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59858> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BF%B8%E7%B5%A6> ;
+    kg:jmdictEntry "1515280" ;
+    kg:japaneseLexeme wd:L1522783 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FF8#s59858-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FF8#f59858> a ontolex:Form ;
+    ontolex:writtenRep "봉급"@ko, "俸給"@ko-Hani ;
+    ontolex:phoneticRep "봉ː급"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FF8#s59858-1> a ontolex:LexicalSense ;
+    skos:definition "一定の職場で働いた代価としてもらう定期的な報酬。"@ja ;
+    kg:japaneseEquivalent "俸給"@ja, "給料"@ja, "サラリー"@ja ;
+    kg:englishEquivalent "salary; pay"@en .

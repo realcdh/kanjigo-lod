@@ -1,0 +1,97 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8FBA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#kanji> a kg:Kanji ;
+    rdfs:label "辺"@ja ;
+    kg:koreanForm "邊"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884396 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141720000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8FBA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#r1> a kg:SoundPair ;
+    kg:onyomi "ヘン"@ja-Kana ;
+    kg:hangul "변"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#w58233> a ontolex:Word ;
+    rdfs:label "변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FBA#f58233> ;
+    kg:japaneseForm "辺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FBA#kanji> ;
+    kg:japaneseReading "へん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58233> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%BA> ;
+    kg:jmdictEntry "1512070" ;
+    kg:japaneseLexeme wd:L1833140 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FBA#s58233-1>, <https://realcdh.github.io/kanjigo-lod/k/8FBA#s58233-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#f58233> a ontolex:Form ;
+    ontolex:writtenRep "변"@ko, "邊"@ko-Hani ;
+    ontolex:phoneticRep "변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#s58233-1> a ontolex:LexicalSense ;
+    skos:definition "場所や物体などの周り。"@ja ;
+    kg:japaneseEquivalent "淵"@ja ;
+    kg:englishEquivalent "side"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#s58233-2> a ontolex:LexicalSense ;
+    skos:definition "数学で、図形をなす線。"@ja ;
+    kg:japaneseEquivalent "辺"@ja ;
+    kg:englishEquivalent "side"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#w58235> a ontolex:Word ;
+    rdfs:label "변경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FBA#f58235> ;
+    kg:japaneseForm "辺境"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji> ;
+    kg:japaneseReading "へんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58235> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BE%BA%E5%A2%83> ;
+    kg:jmdictEntry "1512100" ;
+    kg:japaneseLexeme wd:L1227434 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FBA#s58235-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#f58235> a ontolex:Form ;
+    ontolex:writtenRep "변경"@ko, "邊境"@ko-Hani ;
+    ontolex:phoneticRep "변경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#s58235-1> a ontolex:LexicalSense ;
+    skos:definition "国と国の間の境界になる地。"@ja ;
+    kg:japaneseEquivalent "辺境"@ja, "国境"@ja ;
+    kg:englishEquivalent "frontier; border"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#w58674> a ontolex:Word ;
+    rdfs:label "변방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FBA#f58674> ;
+    kg:japaneseForm "辺方"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58674> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FBA#s58674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#f58674> a ontolex:Form ;
+    ontolex:writtenRep "변방"@ko, "邊方"@ko-Hani ;
+    ontolex:phoneticRep "변방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FBA#s58674-1> a ontolex:LexicalSense ;
+    skos:definition "都市から遠く離れていたり、国と国の間の境になる地域。"@ja ;
+    kg:japaneseEquivalent "辺境"@ja ;
+    kg:englishEquivalent "remote area; frontier"@en .

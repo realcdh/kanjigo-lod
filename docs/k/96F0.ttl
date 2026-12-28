@@ -1,0 +1,59 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96F0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96F0#kanji> a kg:Kanji ;
+    rdfs:label "雰"@ja ;
+    skos:exactMatch wd:Q55814936 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/96F0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/96F0#r1> a kg:SoundPair ;
+    kg:onyomi "フン"@ja-Kana ;
+    kg:hangul "분"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/96F0#w65855> a ontolex:Word ;
+    rdfs:label "분위기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96F0#f65855> ;
+    kg:japaneseForm "雰囲気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "ふんいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65855> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%B0%E5%9B%B2%E6%B0%97> ;
+    kg:jmdictEntry "1505070" ;
+    kg:japaneseLexeme wd:L1037215 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-1>, <https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-2>, <https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-3>, <https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-4> .
+<https://realcdh.github.io/kanjigo-lod/k/96F0#f65855> a ontolex:Form ;
+    ontolex:writtenRep "분위기"@ko, "雰圍氣"@ko-Hani ;
+    ontolex:phoneticRep "부뉘기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所や場面で感じられる気分。"@ja ;
+    kg:japaneseEquivalent "雰囲気"@ja, "ムード"@ja, "空気"@ja ;
+    kg:englishEquivalent "mood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-2> a ontolex:LexicalSense ;
+    skos:definition "周りの状況や環境。"@ja ;
+    kg:japaneseEquivalent "雰囲気"@ja ;
+    kg:englishEquivalent "mood; ambience"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-3> a ontolex:LexicalSense ;
+    skos:definition "ある人や物が持つ独特な感じ。"@ja ;
+    kg:japaneseEquivalent "雰囲気"@ja ;
+    kg:englishEquivalent "quality; mood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96F0#s65855-4> a ontolex:LexicalSense ;
+    skos:definition "ある集団の中に漂う全体的な気運。"@ja ;
+    kg:japaneseEquivalent "空気"@ja ;
+    kg:englishEquivalent "atmosphere"@en .

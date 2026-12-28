@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DD8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#kanji> a kg:Kanji ;
+    rdfs:label "緘"@ja ;
+    skos:exactMatch wd:Q109757120 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7DD8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "함"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#w84256> a ontolex:Word ;
+    rdfs:label "함구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD8#f84256> ;
+    kg:japaneseForm "緘口"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji> ;
+    kg:japaneseReading "かんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84256> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%98%E5%8F%A3> ;
+    kg:jmdictEntry "1683260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD8#s84256-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#f84256> a ontolex:Form ;
+    ontolex:writtenRep "함구"@ko, "緘口"@ko-Hani ;
+    ontolex:phoneticRep "함구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#s84256-1> a ontolex:LexicalSense ;
+    skos:definition "口を閉じて何も言わないこと。"@ja ;
+    kg:japaneseEquivalent "箝口"@ja, "緘口"@ja, "緘黙"@ja ;
+    kg:englishEquivalent "holding one's tongue; zipping one's lips; silence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#w84257> a ontolex:Word ;
+    rdfs:label "함구령"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD8#f84257> ;
+    kg:japaneseForm "緘口令"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE4#kanji> ;
+    kg:japaneseReading "かんこうれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84257> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%98%E5%8F%A3%E4%BB%A4> ;
+    kg:jmdictEntry "1570280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD8#s84257-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#f84257> a ontolex:Form ;
+    ontolex:writtenRep "함구령"@ko, "緘口令"@ko-Hani ;
+    ontolex:phoneticRep "함구령"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD8#s84257-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄に関する発言を禁じる命令。"@ja ;
+    kg:japaneseEquivalent "箝口令"@ja ;
+    kg:englishEquivalent "gag; gag order"@en .

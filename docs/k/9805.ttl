@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9805.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9805#kanji> a kg:Kanji ;
+    rdfs:label "項"@ja ;
+    skos:exactMatch wd:Q55814984 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9805#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9805#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "항"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9805#w90318> a ontolex:Word ;
+    rdfs:label "항"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9805#f90318> ;
+    kg:japaneseForm "項"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9805#kanji> ;
+    kg:japaneseReading "こう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90318> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%85> ;
+    kg:jmdictEntry "1282980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9805#s90318-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9805#f90318> a ontolex:Form ;
+    ontolex:writtenRep "항"@ko, "項"@ko-Hani ;
+    ontolex:phoneticRep "항ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9805#s90318-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄を体系的に分類して記述する単位。"@ja ;
+    kg:japaneseEquivalent "項"@ja, "項目"@ja ;
+    kg:englishEquivalent "section; clause; paragraph"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9805#w85362> a ontolex:Word ;
+    rdfs:label "항목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9805#f85362> ;
+    kg:japaneseForm "項目"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9805#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76EE#kanji> ;
+    kg:japaneseReading "こうもく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85362> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%85%E7%9B%AE> ;
+    kg:jmdictEntry "1283000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9805#s85362-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9805#f85362> a ontolex:Form ;
+    ontolex:writtenRep "항목"@ko, "項目"@ko-Hani ;
+    ontolex:phoneticRep "항ː목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9805#s85362-1> a ontolex:LexicalSense ;
+    skos:definition "法律や規定などの一つ一つの部分。"@ja ;
+    kg:japaneseEquivalent "項"@ja, "項目"@ja ;
+    kg:englishEquivalent "clause; article; item"@en .

@@ -1,0 +1,30 @@
+[
+ {
+  "title": "小学2年までの漢字だけで書ける、初級の韓国語",
+  "text": "PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>\nPREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\n\nSELECT DISTINCT ?漢字 ?韓国語 ?学年 WHERE {\n  ?w kg:readableFromGrade ?学年 ; kg:level \"初級\"@ja ; kg:matchType kg:SameWord ;\n     kg:japaneseForm ?漢字 ; rdfs:label ?韓国語 .\n  FILTER(?学年 <= 2 && STRLEN(?漢字) >= 2)\n} ORDER BY ?学年 ?漢字"
+ },
+ {
+  "title": "漢字は同じなのに訳語がちがう、初級と中級の語",
+  "text": "PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>\nPREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\n\nSELECT ?漢字 ?韓国語 (GROUP_CONCAT(DISTINCT ?訳; separator=\"、\") AS ?日本語の訳) WHERE {\n  ?w kg:matchType kg:ShiftedMeaning ; kg:level ?レベル ;\n     kg:japaneseForm ?漢字 ; rdfs:label ?韓国語 ; ontolex:sense/kg:japaneseEquivalent ?訳 .\n  FILTER(?レベル IN (\"初級\"@ja, \"中級\"@ja) && STRLEN(?漢字) >= 2)\n} GROUP BY ?w ?漢字 ?韓国語 ORDER BY ?漢字"
+ },
+ {
+  "title": "音読みの終わり方ごとに、韓国の漢字音のパッチムを数える",
+  "text": "PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>\nPREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\n\nSELECT ?音読みの終わり方 ?パッチム (COUNT(?p) AS ?対の数) WHERE {\n  ?p kg:tail/skos:prefLabel ?音読みの終わり方 ; kg:final ?パッチム .\n} GROUP BY ?音読みの終わり方 ?パッチム ORDER BY ?音読みの終わり方 DESC(?対の数)"
+ },
+ {
+  "title": "「学」を含み、JMdictにない漢字語",
+  "text": "PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>\nPREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\n\nSELECT ?漢字 ?韓国語 (GROUP_CONCAT(DISTINCT ?t; separator=\"、\") AS ?訳) WHERE {\n  ?k rdfs:label \"学\"@ja .\n  ?w kg:character ?k ; kg:matchType kg:NotInJMdict ;\n     kg:japaneseForm ?漢字 ; rdfs:label ?韓国語 ; ontolex:sense/kg:japaneseEquivalent ?t .\n} GROUP BY ?w ?漢字 ?韓国語 ORDER BY ?漢字"
+ },
+ {
+  "title": "Wikidataと国立国会図書館件名標目の両方につながる初級の語",
+  "text": "PREFIX dct: <http://purl.org/dc/terms/>\nPREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>\nPREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\n\nSELECT ?漢字 ?韓国語 ?wikidata ?件名標目 WHERE {\n  ?w ontolex:denotes ?wikidata ; dct:subject ?件名標目 ; kg:level \"初級\"@ja ;\n     kg:japaneseForm ?漢字 ; rdfs:label ?韓国語 .\n} ORDER BY ?漢字"
+ },
+ {
+  "title": "韓国の漢字音が2つ以上ある配当漢字",
+  "text": "PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>\nPREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\n\nSELECT ?漢字 ?学年 (GROUP_CONCAT(DISTINCT ?音; separator=\"・\") AS ?韓国の音) WHERE {\n  ?k a kg:Kanji ; rdfs:label ?漢字 ; kg:grade ?学年 ; kg:soundPair/kg:hangul ?音 .\n} GROUP BY ?k ?漢字 ?学年 HAVING(COUNT(DISTINCT ?音) > 1) ORDER BY ?学年 ?漢字"
+ },
+ {
+  "title": "日本語とは漢字の順がちがう語",
+  "text": "PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?韓国語 ?韓国の順 ?日本の順 ?レベル WHERE {\n  ?w kg:reorderedForm ?日本の順 ; kg:japaneseForm ?韓国の順 ; rdfs:label ?韓国語 .\n  OPTIONAL { ?w kg:level ?レベル }\n} ORDER BY ?日本の順"
+ }
+]

@@ -1,0 +1,252 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FB3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji> a kg:Kanji ;
+    rdfs:label "徳"@ja ;
+    kg:koreanForm "德"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54901603 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141480000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5FB3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#r1> a kg:SoundPair ;
+    kg:onyomi "トク"@ja-Kana ;
+    kg:hangul "덕"@ko ;
+    kg:wordCount 31 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w47410> a ontolex:Word ;
+    rdfs:label "덕분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f47410> ;
+    kg:japaneseForm "徳分"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji> ;
+    kg:japaneseReading "とくぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47410> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%B3%E5%88%86> ;
+    kg:jmdictEntry "1638730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s47410-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f47410> a ontolex:Form ;
+    ontolex:writtenRep "덕분"@ko, "德分"@ko-Hani ;
+    ontolex:phoneticRep "덕뿐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s47410-1> a ontolex:LexicalSense ;
+    skos:definition "ある人から受けた恩恵や助け。または、ある事が起こったことから生じた利益。"@ja ;
+    kg:japaneseEquivalent "御陰"@ja, "御蔭"@ja ;
+    kg:englishEquivalent "indebtedness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w14738> a ontolex:Word ;
+    rdfs:label "덕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f14738> ;
+    kg:japaneseForm "徳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji> ;
+    kg:japaneseReading "とく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14738> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%B3> ;
+    kg:jmdictEntry "2080970" ;
+    ontolex:denotes wd:Q1179705 ;
+    kg:japaneseLexeme wd:L1180729 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s14738-1>, <https://realcdh.github.io/kanjigo-lod/k/5FB3#s14738-2>, <https://realcdh.github.io/kanjigo-lod/k/5FB3#s14738-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f14738> a ontolex:Form ;
+    ontolex:writtenRep "덕"@ko, "德"@ko-Hani ;
+    ontolex:phoneticRep "덕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s14738-1> a ontolex:LexicalSense ;
+    skos:definition "他人を理解し受け入れる、寛大で道徳的な人格。"@ja ;
+    kg:japaneseEquivalent "徳"@ja ;
+    kg:englishEquivalent "virtue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s14738-2> a ontolex:LexicalSense ;
+    skos:definition "他人が施した恩恵や助け。"@ja ;
+    kg:japaneseEquivalent "恩恵"@ja, "おかげ"@ja ;
+    kg:englishEquivalent "help; favor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s14738-3> a ontolex:LexicalSense ;
+    skos:definition "善良な事をして積んだ業績や優れた人品。"@ja ;
+    kg:japaneseEquivalent "徳"@ja ;
+    kg:englishEquivalent "virtue; character"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w47420> a ontolex:Word ;
+    rdfs:label "덕택"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f47420> ;
+    kg:japaneseForm "徳沢"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CA2#kanji> ;
+    kg:japaneseReading "とくたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47420> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%B3%E6%B2%A2> ;
+    kg:jmdictEntry "1788730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s47420-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f47420> a ontolex:Form ;
+    ontolex:writtenRep "덕택"@ko, "德澤"@ko-Hani ;
+    ontolex:phoneticRep "덕택"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s47420-1> a ontolex:LexicalSense ;
+    skos:definition "ある人から受けた恩恵や助け。"@ja ;
+    kg:japaneseEquivalent "御陰"@ja, "御蔭"@ja ;
+    kg:englishEquivalent "indebtedness; favor; help"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w47405> a ontolex:Word ;
+    rdfs:label "덕담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f47405> ;
+    kg:japaneseForm "徳談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "とくだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47405> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s47405-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f47405> a ontolex:Form ;
+    ontolex:writtenRep "덕담"@ko, "德談"@ko-Hani ;
+    ontolex:phoneticRep "덕땀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s47405-1> a ontolex:LexicalSense ;
+    skos:definition "相手の幸運を祈りながらする話。"@ja ;
+    kg:japaneseEquivalent "祝辞"@ja, "徳談"@ja ;
+    kg:englishEquivalent "words of blessing; well-wishing remarks"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w47412> a ontolex:Word ;
+    rdfs:label "덕성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f47412> ;
+    kg:japaneseForm "徳性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "とくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47412> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%B3%E6%80%A7> ;
+    kg:jmdictEntry "1788750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s47412-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f47412> a ontolex:Form ;
+    ontolex:writtenRep "덕성"@ko, "德性"@ko-Hani ;
+    ontolex:phoneticRep "덕썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s47412-1> a ontolex:LexicalSense ;
+    skos:definition "人を広く理解する寛大な性格。"@ja ;
+    kg:japaneseEquivalent "徳性"@ja ;
+    kg:englishEquivalent "virtue; moral nature"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w47406> a ontolex:Word ;
+    rdfs:label "덕망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f47406> ;
+    kg:japaneseForm "徳望"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671B#kanji> ;
+    kg:japaneseReading "とくぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47406> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%B3%E6%9C%9B> ;
+    kg:jmdictEntry "1788770" ;
+    kg:japaneseLexeme wd:L1417882 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s47406-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f47406> a ontolex:Form ;
+    ontolex:writtenRep "덕망"@ko, "德望"@ko-Hani ;
+    ontolex:phoneticRep "덩망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s47406-1> a ontolex:LexicalSense ;
+    skos:definition "道徳的、倫理的に人格が優れていて、多くの人々から得た賞賛や名誉。"@ja ;
+    kg:japaneseEquivalent "徳望"@ja ;
+    kg:englishEquivalent "moral reputation; being respected for virtue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w47409> a ontolex:Word ;
+    rdfs:label "덕목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f47409> ;
+    kg:japaneseForm "徳目"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76EE#kanji> ;
+    kg:japaneseReading "とくもく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47409> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%B3%E7%9B%AE> ;
+    kg:jmdictEntry "1788720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s47409-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f47409> a ontolex:Form ;
+    ontolex:writtenRep "덕목"@ko, "德目"@ko-Hani ;
+    ontolex:phoneticRep "덩목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s47409-1> a ontolex:LexicalSense ;
+    skos:definition "道徳的、倫理的に実現すべき理想の種類。"@ja ;
+    kg:japaneseEquivalent "徳目"@ja, "徳性"@ja ;
+    kg:englishEquivalent "virtue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w48646> a ontolex:Word ;
+    rdfs:label "덕행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f48646> ;
+    kg:japaneseForm "徳行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "とっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48646> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BE%B3%E8%A1%8C> ;
+    kg:jmdictEntry "1661670" ;
+    kg:japaneseLexeme wd:L1417875 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s48646-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f48646> a ontolex:Form ;
+    ontolex:writtenRep "덕행"@ko, "德行"@ko-Hani ;
+    ontolex:phoneticRep "더캥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s48646-1> a ontolex:LexicalSense ;
+    skos:definition "善良で寛大な行い。"@ja ;
+    kg:japaneseEquivalent "徳行"@ja ;
+    kg:englishEquivalent "moral conduct; virtue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w47407> a ontolex:Word ;
+    rdfs:label "덕망가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f47407> ;
+    kg:japaneseForm "徳望家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "とくぼうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47407> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s47407-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f47407> a ontolex:Form ;
+    ontolex:writtenRep "덕망가"@ko, "德望家"@ko-Hani ;
+    ontolex:phoneticRep "덩망가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s47407-1> a ontolex:LexicalSense ;
+    skos:definition "道徳的、倫理的に人格が優れていて、多くの人々から賞賛される人。"@ja ;
+    kg:japaneseEquivalent "徳望家"@ja ;
+    kg:englishEquivalent "man of virtue; man of good reputation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#w68316> a ontolex:Word ;
+    rdfs:label "덕수궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FB3#f68316> ;
+    kg:japaneseForm "徳寿宮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BFF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> ;
+    kg:japaneseReading "とくすぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68316> ;
+    ontolex:denotes wd:Q482631 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FB3#s68316-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#f68316> a ontolex:Form ;
+    ontolex:writtenRep "덕수궁"@ko, "德壽宮"@ko-Hani ;
+    ontolex:phoneticRep "덕쑤궁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FB3#s68316-1> a ontolex:LexicalSense ;
+    skos:definition "ソウルにある朝鮮(チョソン)時代の宮殿。壬辰倭乱(文祿・慶長の役)の後に王宮とし、朝鮮(チョソン)末期には高宗(コジョン)が居住していた。宮殿の中では規模の小さいほうに入る。"@ja ;
+    kg:japaneseEquivalent "徳寿宮"@ja ;
+    kg:englishEquivalent "Deoksugung Palace"@en .

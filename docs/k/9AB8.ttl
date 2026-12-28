@@ -1,0 +1,54 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9AB8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9AB8#kanji> a kg:Kanji ;
+    rdfs:label "骸"@ja ;
+    skos:exactMatch wd:Q55851839 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9AB8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9AB8#r1> a kg:SoundPair ;
+    kg:onyomi "ガイ"@ja-Kana ;
+    kg:hangul "해"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9AB8#w85137> a ontolex:Word ;
+    rdfs:label "해골"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9AB8#f85137> ;
+    kg:japaneseForm "骸骨"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9AB8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AA8#kanji> ;
+    kg:japaneseReading "がいこつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85137> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AA%B8%E9%AA%A8> ;
+    kg:jmdictEntry "1204750" ;
+    kg:japaneseLexeme wd:L1082832 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9AB8#s85137-1>, <https://realcdh.github.io/kanjigo-lod/k/9AB8#s85137-2>, <https://realcdh.github.io/kanjigo-lod/k/9AB8#s85137-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9AB8#f85137> a ontolex:Form ;
+    ontolex:writtenRep "해골"@ko, "骸骨"@ko-Hani ;
+    ontolex:phoneticRep "해골"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9AB8#s85137-1> a ontolex:LexicalSense ;
+    skos:definition "死体の肉が腐り落ちて、骨だけになったもの。"@ja ;
+    kg:japaneseEquivalent "骸骨"@ja ;
+    kg:englishEquivalent "skeleton"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9AB8#s85137-2> a ontolex:LexicalSense ;
+    skos:definition "肉が腐り落ちた、死体の頭骨。"@ja ;
+    kg:japaneseEquivalent "髑髏"@ja, "野晒し"@ja, "スカル"@ja ;
+    kg:englishEquivalent "skull"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9AB8#s85137-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)ひどく痩せている人。"@ja ;
+    kg:englishEquivalent "skeleton"@en .

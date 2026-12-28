@@ -1,0 +1,55 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80F4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80F4#kanji> a kg:Kanji ;
+    rdfs:label "胴"@ja ;
+    skos:exactMatch wd:Q55814843 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/80F4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/80F4#r1> a kg:SoundPair ;
+    kg:onyomi "ドウ"@ja-Kana ;
+    kg:hangul "동"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/80F4#w48110> a ontolex:Word ;
+    rdfs:label "동체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80F4#f48110> ;
+    kg:japaneseForm "胴体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80F4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "どうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48110> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%83%B4%E4%BD%93> ;
+    kg:jmdictEntry "1454050" ;
+    kg:japaneseLexeme wd:L1832114 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80F4#s48110-1>, <https://realcdh.github.io/kanjigo-lod/k/80F4#s48110-2>, <https://realcdh.github.io/kanjigo-lod/k/80F4#s48110-3> .
+<https://realcdh.github.io/kanjigo-lod/k/80F4#f48110> a ontolex:Form ;
+    ontolex:writtenRep "동체"@ko, "胴體"@ko-Hani ;
+    ontolex:phoneticRep "동체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80F4#s48110-1> a ontolex:LexicalSense ;
+    skos:definition "物体の中心となる部分。"@ja ;
+    kg:japaneseEquivalent "胴体"@ja ;
+    kg:englishEquivalent "main body"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80F4#s48110-2> a ontolex:LexicalSense ;
+    skos:definition "人や動物の体で、頭・首・腕・脚・尾・羽などを除いた胴の部分。"@ja ;
+    kg:japaneseEquivalent "胴体"@ja, "胴"@ja ;
+    kg:englishEquivalent "body; trunk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80F4#s48110-3> a ontolex:LexicalSense ;
+    skos:definition "飛行機やヘリなどで羽と尾を除いた中心の部分。"@ja ;
+    kg:japaneseEquivalent "胴体"@ja, "主体"@ja ;
+    kg:englishEquivalent "body"@en .

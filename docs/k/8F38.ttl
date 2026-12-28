@@ -1,0 +1,471 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8F38.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8F38#kanji> a kg:Kanji ;
+    rdfs:label "輸"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901681 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151870000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8F38#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#r1> a kg:SoundPair ;
+    kg:onyomi "ユ"@ja-Kana ;
+    kg:hangul "수"@ko ;
+    kg:wordCount 29 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w71093> a ontolex:Word ;
+    rdfs:label "수입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f71093> ;
+    kg:japaneseForm "輸入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "ゆにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71093> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%85%A5> ;
+    kg:jmdictEntry "1538870" ;
+    kg:japaneseLexeme wd:L1500483 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s71093-1>, <https://realcdh.github.io/kanjigo-lod/k/8F38#s71093-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f71093> a ontolex:Form ;
+    ontolex:writtenRep "수입"@ko, "輸入"@ko-Hani ;
+    ontolex:phoneticRep "수입"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s71093-1> a ontolex:LexicalSense ;
+    skos:definition "外国の物品や技術などを国内へ買い入れること。"@ja ;
+    kg:japaneseEquivalent "輸入"@ja, "インポート"@ja ;
+    kg:englishEquivalent "import"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s71093-2> a ontolex:LexicalSense ;
+    skos:definition "他国の思想・文化・風俗などを自国へ取り入れること。"@ja ;
+    kg:japaneseEquivalent "輸入"@ja ;
+    kg:englishEquivalent "import"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w64804> a ontolex:Word ;
+    rdfs:label "수출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f64804> ;
+    kg:japaneseForm "輸出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "ゆしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64804> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%87%BA> ;
+    kg:jmdictEntry "1538820" ;
+    ontolex:denotes wd:Q182722 ;
+    kg:japaneseLexeme wd:L1500484 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s64804-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f64804> a ontolex:Form ;
+    ontolex:writtenRep "수출"@ko, "輸出"@ko-Hani ;
+    ontolex:phoneticRep "수출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s64804-1> a ontolex:LexicalSense ;
+    skos:definition "外国に物品などを売ること。"@ja ;
+    kg:japaneseEquivalent "輸出"@ja ;
+    kg:englishEquivalent "export"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w15750> a ontolex:Word ;
+    rdfs:label "수입품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f15750> ;
+    kg:japaneseForm "輸入品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "ゆにゅうひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15750> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%85%A5%E5%93%81> ;
+    kg:jmdictEntry "1695310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s15750-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f15750> a ontolex:Form ;
+    ontolex:writtenRep "수입품"@ko, "輸入品"@ko-Hani ;
+    ontolex:phoneticRep "수입품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s15750-1> a ontolex:LexicalSense ;
+    skos:definition "他の国から買い入れる物品。"@ja ;
+    kg:japaneseEquivalent "輸入品"@ja ;
+    kg:englishEquivalent "imports"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w64843> a ontolex:Word ;
+    rdfs:label "수출품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f64843> ;
+    kg:japaneseForm "輸出品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "ゆしゅつひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64843> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%87%BA%E5%93%81> ;
+    kg:jmdictEntry "1695420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s64843-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f64843> a ontolex:Form ;
+    ontolex:writtenRep "수출품"@ko, "輸出品"@ko-Hani ;
+    ontolex:phoneticRep "수출품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s64843-1> a ontolex:LexicalSense ;
+    skos:definition "外国に売る商品。"@ja ;
+    kg:japaneseEquivalent "輸出品"@ja ;
+    kg:englishEquivalent "export"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w65413> a ontolex:Word ;
+    rdfs:label "수액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f65413> ;
+    kg:japaneseForm "輸液"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6DB2#kanji> ;
+    kg:japaneseReading "ゆえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65413> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E6%B6%B2> ;
+    kg:jmdictEntry "1538800" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574428> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s65413-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f65413> a ontolex:Form ;
+    ontolex:writtenRep "수액"@ko, "輸液"@ko-Hani ;
+    ontolex:phoneticRep "수액"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s65413-1> a ontolex:LexicalSense ;
+    skos:definition "患者に体内の水分と類似した成分の液体を注射などによって投与すること。また、その液。"@ja ;
+    kg:japaneseEquivalent "輸液"@ja ;
+    kg:englishEquivalent "medical fluid; saline solution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w64757> a ontolex:Word ;
+    rdfs:label "수혈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f64757> ;
+    kg:japaneseForm "輸血"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8840#kanji> ;
+    kg:japaneseReading "ゆけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64757> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E8%A1%80> ;
+    kg:jmdictEntry "1538810" ;
+    ontolex:denotes wd:Q183605 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574459> ;
+    kg:japaneseLexeme wd:L1291060 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s64757-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f64757> a ontolex:Form ;
+    ontolex:writtenRep "수혈"@ko, "輸血"@ko-Hani ;
+    ontolex:phoneticRep "수혈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s64757-1> a ontolex:LexicalSense ;
+    skos:definition "治療のために健康な人の血を患者に注入すること。"@ja ;
+    kg:japaneseEquivalent "輸血"@ja ;
+    kg:englishEquivalent "blood transfusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w65352> a ontolex:Word ;
+    rdfs:label "수송"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f65352> ;
+    kg:japaneseForm "輸送"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji> ;
+    kg:japaneseReading "ゆそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65352> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E9%80%81> ;
+    kg:jmdictEntry "1538850" ;
+    kg:koreanLexeme wd:L1477144 ;
+    kg:japaneseLexeme wd:L1500485 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s65352-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f65352> a ontolex:Form ;
+    ontolex:writtenRep "수송"@ko, "輸送"@ko-Hani ;
+    ontolex:phoneticRep "수송"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s65352-1> a ontolex:LexicalSense ;
+    skos:definition "列車・自動車・船・航空機などを利用して人や物資を運ぶこと。"@ja ;
+    kg:japaneseEquivalent "輸送"@ja ;
+    kg:englishEquivalent "transportation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w74201> a ontolex:Word ;
+    rdfs:label "수입상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f74201> ;
+    kg:japaneseForm "輸入商"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji> ;
+    kg:japaneseReading "ゆにゅうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74201> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s74201-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f74201> a ontolex:Form ;
+    ontolex:writtenRep "수입상"@ko, "輸入商"@ko-Hani ;
+    ontolex:phoneticRep "수입쌍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s74201-1> a ontolex:LexicalSense ;
+    skos:definition "他の国から物品などを買い取る商売。また、その人。"@ja ;
+    kg:japaneseEquivalent "輸入商"@ja ;
+    kg:englishEquivalent "importer; import trader"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w74199> a ontolex:Word ;
+    rdfs:label "수입국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f74199> ;
+    kg:japaneseForm "輸入国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "ゆにゅうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74199> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%85%A5%E5%9B%BD> ;
+    kg:jmdictEntry "2136810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s74199-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f74199> a ontolex:Form ;
+    ontolex:writtenRep "수입국"@ko, "輸入國"@ko-Hani ;
+    ontolex:phoneticRep "수입꾹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s74199-1> a ontolex:LexicalSense ;
+    skos:definition "他の国から物品や技術などを買い入れる国。"@ja ;
+    kg:japaneseEquivalent "輸入国"@ja ;
+    kg:englishEquivalent "importing country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w600642> a ontolex:Word ;
+    rdfs:label "수입산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f600642> ;
+    kg:japaneseForm "輸入産"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600642> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s600642-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f600642> a ontolex:Form ;
+    ontolex:writtenRep "수입산"@ko, "輸入産"@ko-Hani ;
+    ontolex:phoneticRep "수입싼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s600642-1> a ontolex:LexicalSense ;
+    skos:definition "他国で生産し、国内に持ち込むこと。またはその品。"@ja ;
+    kg:japaneseEquivalent "外国産"@ja, "輸入品"@ja ;
+    kg:englishEquivalent "imported product"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w74204> a ontolex:Word ;
+    rdfs:label "수입액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f74204> ;
+    kg:japaneseForm "輸入額"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji> ;
+    kg:japaneseReading "ゆにゅうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74204> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%85%A5%E9%A1%8D> ;
+    kg:jmdictEntry "1538880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s74204-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f74204> a ontolex:Form ;
+    ontolex:writtenRep "수입액"@ko, "輸入額"@ko-Hani ;
+    ontolex:phoneticRep "수이백"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s74204-1> a ontolex:LexicalSense ;
+    skos:definition "他の国から物品などを買い入れるのにかかった金額。"@ja ;
+    kg:japaneseEquivalent "輸入額"@ja ;
+    kg:englishEquivalent "import costs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w64832> a ontolex:Word ;
+    rdfs:label "수출입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f64832> ;
+    kg:japaneseForm "輸出入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "ゆしゅつにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64832> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%87%BA%E5%85%A5> ;
+    kg:jmdictEntry "1538840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s64832-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f64832> a ontolex:Form ;
+    ontolex:writtenRep "수출입"@ko, "輸出入"@ko-Hani ;
+    ontolex:phoneticRep "수추립"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s64832-1> a ontolex:LexicalSense ;
+    skos:definition "輸出と輸入。"@ja ;
+    kg:japaneseEquivalent "輸出入"@ja ;
+    kg:englishEquivalent "import and export"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w64823> a ontolex:Word ;
+    rdfs:label "수출국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f64823> ;
+    kg:japaneseForm "輸出国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "ゆしゅつこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64823> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%87%BA%E5%9B%BD> ;
+    kg:jmdictEntry "2201700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s64823-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f64823> a ontolex:Form ;
+    ontolex:writtenRep "수출국"@ko, "輸出國"@ko-Hani ;
+    ontolex:phoneticRep "수출국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s64823-1> a ontolex:LexicalSense ;
+    skos:definition "物品や技術などを他の国に売る国。"@ja ;
+    kg:japaneseEquivalent "輸出国"@ja ;
+    kg:englishEquivalent "exporting country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w64830> a ontolex:Word ;
+    rdfs:label "수출용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f64830> ;
+    kg:japaneseForm "輸出用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "ゆしゅつよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64830> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s64830-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f64830> a ontolex:Form ;
+    ontolex:writtenRep "수출용"@ko, "輸出用"@ko-Hani ;
+    ontolex:phoneticRep "수출룡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s64830-1> a ontolex:LexicalSense ;
+    skos:definition "外国に売ることを目的とする商品や技術。"@ja ;
+    kg:japaneseEquivalent "輸出用"@ja ;
+    kg:englishEquivalent "being export-bound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w64827> a ontolex:Word ;
+    rdfs:label "수출액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f64827> ;
+    kg:japaneseForm "輸出額"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji> ;
+    kg:japaneseReading "ゆしゅつがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64827> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E5%87%BA%E9%A1%8D> ;
+    kg:jmdictEntry "2105600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s64827-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f64827> a ontolex:Form ;
+    ontolex:writtenRep "수출액"@ko, "輸出額"@ko-Hani ;
+    ontolex:phoneticRep "수추랙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s64827-1> a ontolex:LexicalSense ;
+    skos:definition "外国に物品などを売って稼いだ金額。"@ja ;
+    kg:japaneseEquivalent "輸出額"@ja ;
+    kg:englishEquivalent "exports; amount of export"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w65354> a ontolex:Word ;
+    rdfs:label "수송기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f65354> ;
+    kg:japaneseForm "輸送機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "ゆそうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65354> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E9%80%81%E6%A9%9F> ;
+    kg:jmdictEntry "1538860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s65354-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f65354> a ontolex:Form ;
+    ontolex:writtenRep "수송기"@ko, "輸送機"@ko-Hani ;
+    ontolex:phoneticRep "수송기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s65354-1> a ontolex:LexicalSense ;
+    skos:definition "人や貨物などを輸送するための飛行機。"@ja ;
+    kg:japaneseEquivalent "輸送機"@ja ;
+    kg:englishEquivalent "cargo aircraft; transport aircraft"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w65353> a ontolex:Word ;
+    rdfs:label "수송관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f65353> ;
+    kg:japaneseForm "輸送管"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BA1#kanji> ;
+    kg:japaneseReading "ゆそうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65353> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E9%80%81%E7%AE%A1> ;
+    kg:jmdictEntry "2828392" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s65353-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f65353> a ontolex:Form ;
+    ontolex:writtenRep "수송관"@ko, "輸送管"@ko-Hani ;
+    ontolex:phoneticRep "수송관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s65353-1> a ontolex:LexicalSense ;
+    skos:definition "気体や液体などを輸送するパイプ。"@ja ;
+    kg:japaneseEquivalent "輸送管"@ja, "輸送パイプライン"@ja ;
+    kg:englishEquivalent "pipe; pipeline"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w65357> a ontolex:Word ;
+    rdfs:label "수송자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f65357> ;
+    kg:japaneseForm "輸送者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ゆそうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65357> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s65357-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f65357> a ontolex:Form ;
+    ontolex:writtenRep "수송자"@ko, "輸送者"@ko-Hani ;
+    ontolex:phoneticRep "수송자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s65357-1> a ontolex:LexicalSense ;
+    skos:definition "汽車・自動車・船・航空機などを利用して人や貨物を運ぶ仕事を担当する人。"@ja ;
+    kg:japaneseEquivalent "輸送者"@ja ;
+    kg:englishEquivalent "transporter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w83447> a ontolex:Word ;
+    rdfs:label "수송차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f83447> ;
+    kg:japaneseForm "輸送車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "ゆそうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83447> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E9%80%81%E8%BB%8A> ;
+    kg:jmdictEntry "2405500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s83447-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f83447> a ontolex:Form ;
+    ontolex:writtenRep "수송차"@ko, "輸送車"@ko-Hani ;
+    ontolex:phoneticRep "수송차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s83447-1> a ontolex:LexicalSense ;
+    skos:definition "人や貨物などを運び送るための車。"@ja ;
+    kg:japaneseEquivalent "輸送車"@ja ;
+    kg:englishEquivalent "delivery car; transportation car"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#w65355> a ontolex:Word ;
+    rdfs:label "수송량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8F38#f65355> ;
+    kg:japaneseForm "輸送量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8F38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "ゆそうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65355> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BC%B8%E9%80%81%E9%87%8F> ;
+    kg:jmdictEntry "1695500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8F38#s65355-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#f65355> a ontolex:Form ;
+    ontolex:writtenRep "수송량"@ko, "輸送量"@ko-Hani ;
+    ontolex:phoneticRep "수송냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8F38#s65355-1> a ontolex:LexicalSense ;
+    skos:definition "汽車・自動車・船・航空機などが運び送る人や貨物の量。"@ja ;
+    kg:japaneseEquivalent "輸送量"@ja ;
+    kg:englishEquivalent "transported volume"@en .

@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F11.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F11#kanji> a kg:Kanji ;
+    rdfs:label "弑"@ja ;
+    skos:exactMatch wd:Q109742279 .
+<https://realcdh.github.io/kanjigo-lod/k/5F11#w65749> a ontolex:Word ;
+    rdfs:label "시해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F11#f65749> ;
+    kg:japaneseForm "弑害"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65749> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F11#s65749-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F11#f65749> a ontolex:Form ;
+    ontolex:writtenRep "시해"@ko, "弑害"@ko-Hani ;
+    ontolex:phoneticRep "시ː해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F11#s65749-1> a ontolex:LexicalSense ;
+    skos:definition "父母や大統領、国王など目上の人や地位の高い人を殺すこと。"@ja ;
+    kg:japaneseEquivalent "弑逆"@ja ;
+    kg:englishEquivalent "assassination; murder"@en .

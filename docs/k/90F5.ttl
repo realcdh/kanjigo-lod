@@ -1,0 +1,298 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90F5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90F5#kanji> a kg:Kanji ;
+    rdfs:label "郵"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918715 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161780000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/90F5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#r1> a kg:SoundPair ;
+    kg:onyomi "ユウ"@ja-Kana ;
+    kg:hangul "우"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w26680> a ontolex:Word ;
+    rdfs:label "우표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f26680> ;
+    kg:japaneseForm "郵票"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26680> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s26680-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f26680> a ontolex:Form ;
+    ontolex:writtenRep "우표"@ko, "郵票"@ko-Hani ;
+    ontolex:phoneticRep "우표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s26680-1> a ontolex:LexicalSense ;
+    skos:definition "郵便料金を支払った証票として郵便物に貼る紙片。"@ja ;
+    kg:japaneseEquivalent "郵便切手"@ja, "切手"@ja ;
+    kg:englishEquivalent "postage stamp"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w31486> a ontolex:Word ;
+    rdfs:label "우체국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f31486> ;
+    kg:japaneseForm "郵逓局"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9013#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31486> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s31486-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f31486> a ontolex:Form ;
+    ontolex:writtenRep "우체국"@ko, "郵遞局"@ko-Hani ;
+    ontolex:phoneticRep "우체국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s31486-1> a ontolex:LexicalSense ;
+    skos:definition "手紙、小包みの発送や預金の管理などを行う公共機関。"@ja ;
+    kg:japaneseEquivalent "郵便局"@ja ;
+    kg:englishEquivalent "post office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w90653> a ontolex:MultiwordExpression ;
+    rdfs:label "우편 요금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f90653> ;
+    kg:japaneseForm "郵便料金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ゆうびんりょうきん"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90653> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B5%E4%BE%BF%E6%96%99%E9%87%91> ;
+    kg:jmdictEntry "1542500" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574398> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s90653-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f90653> a ontolex:Form ;
+    ontolex:writtenRep "우편 요금"@ko, "郵便料金"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s90653-1> a ontolex:LexicalSense ;
+    skos:definition "郵便物の差出人や受取人が郵便局に納付する料金。"@ja ;
+    kg:japaneseEquivalent "郵便料金"@ja ;
+    kg:englishEquivalent "postage; postal charges"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w68973> a ontolex:MultiwordExpression ;
+    rdfs:label "우편 번호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f68973> ;
+    kg:japaneseForm "郵便番号"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:japaneseReading "ゆうびんばんごう"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68973> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B5%E4%BE%BF%E7%95%AA%E5%8F%B7> ;
+    kg:jmdictEntry "1542480" ;
+    kg:japaneseLexeme wd:L1833423 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s68973-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f68973> a ontolex:Form ;
+    ontolex:writtenRep "우편 번호"@ko, "郵便番號"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s68973-1> a ontolex:LexicalSense ;
+    skos:definition "郵便物の効率的な分類のために地域ごとにつけられた番号。"@ja ;
+    kg:japaneseEquivalent "郵便番号"@ja ;
+    kg:englishEquivalent "zip code; postal code"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w26676> a ontolex:Word ;
+    rdfs:label "우편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f26676> ;
+    kg:japaneseForm "郵便"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "ゆうびん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26676> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B5%E4%BE%BF> ;
+    kg:jmdictEntry "1605680" ;
+    ontolex:denotes wd:Q49845 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574389> ;
+    kg:japaneseLexeme wd:L1101131 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s26676-1>, <https://realcdh.github.io/kanjigo-lod/k/90F5#s26676-2> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f26676> a ontolex:Form ;
+    ontolex:writtenRep "우편"@ko, "郵便"@ko-Hani ;
+    ontolex:phoneticRep "우편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s26676-1> a ontolex:LexicalSense ;
+    skos:definition "手紙や小包などをやりとりすること。"@ja ;
+    kg:japaneseEquivalent "郵便"@ja ;
+    kg:englishEquivalent "mail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s26676-2> a ontolex:LexicalSense ;
+    skos:definition "手紙や小包などのように、郵便でやりとりする手紙や物品。"@ja ;
+    kg:japaneseEquivalent "郵便"@ja, "郵便物"@ja ;
+    kg:englishEquivalent "mail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w68975> a ontolex:Word ;
+    rdfs:label "우편함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f68975> ;
+    kg:japaneseForm "郵便函"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68975> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s68975-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f68975> a ontolex:Form ;
+    ontolex:writtenRep "우편함"@ko, "郵便函"@ko-Hani ;
+    ontolex:phoneticRep "우편함"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s68975-1> a ontolex:LexicalSense ;
+    skos:definition "郵便物を受け取るために壁やドア、建物の入口などに設ける小さい箱。"@ja ;
+    kg:japaneseEquivalent "郵便受け"@ja, "郵便箱"@ja, "ポスト"@ja ;
+    kg:englishEquivalent "mailbox"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w68971> a ontolex:Word ;
+    rdfs:label "우편물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f68971> ;
+    kg:japaneseForm "郵便物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "ゆうびんぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68971> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B5%E4%BE%BF%E7%89%A9> ;
+    kg:jmdictEntry "1542490" ;
+    kg:japaneseLexeme wd:L1546614 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s68971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f68971> a ontolex:Form ;
+    ontolex:writtenRep "우편물"@ko, "郵便物"@ko-Hani ;
+    ontolex:phoneticRep "우편물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s68971-1> a ontolex:LexicalSense ;
+    skos:definition "手紙や小包などのように、郵便でやりとりする手紙や物品。"@ja ;
+    kg:japaneseEquivalent "郵便物"@ja, "郵便"@ja ;
+    kg:englishEquivalent "mail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w69406> a ontolex:Word ;
+    rdfs:label "우체부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f69406> ;
+    kg:japaneseForm "郵逓夫"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9013#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69406> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s69406-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f69406> a ontolex:Form ;
+    ontolex:writtenRep "우체부"@ko, "郵遞夫"@ko-Hani ;
+    ontolex:phoneticRep "우체부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s69406-1> a ontolex:LexicalSense ;
+    skos:definition "郵便物を郵便箱から収集して、受取人に配達する仕事をする人。"@ja ;
+    kg:japaneseEquivalent "郵便集配人"@ja, "郵便配達人"@ja ;
+    kg:englishEquivalent "mailman; postman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w69407> a ontolex:Word ;
+    rdfs:label "우체통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f69407> ;
+    kg:japaneseForm "郵逓筒"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9013#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B52#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69407> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s69407-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f69407> a ontolex:Form ;
+    ontolex:writtenRep "우체통"@ko, "郵遞筒"@ko-Hani ;
+    ontolex:phoneticRep "우체통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s69407-1> a ontolex:LexicalSense ;
+    skos:definition "手紙などの郵便物を投函するための箱。"@ja ;
+    kg:japaneseEquivalent "郵便箱"@ja, "ポスト"@ja ;
+    kg:englishEquivalent "post box; mail box"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w68974> a ontolex:Word ;
+    rdfs:label "우편엽서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f68974> ;
+    kg:japaneseForm "郵便葉書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8449#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "ゆうびんはがき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68974> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B5%E4%BE%BF%E8%91%89%E6%9B%B8> ;
+    kg:jmdictEntry "1747020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s68974-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f68974> a ontolex:Form ;
+    ontolex:writtenRep "우편엽서"@ko, "郵便葉書"@ko-Hani ;
+    ontolex:phoneticRep "우편녑써"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s68974-1> a ontolex:LexicalSense ;
+    skos:definition "切手を貼らずに送れるように郵便料金の支払い済みの証票が印刷されている葉書。"@ja ;
+    kg:japaneseEquivalent "郵便葉書"@ja ;
+    kg:englishEquivalent "postcard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w68972> a ontolex:Word ;
+    rdfs:label "우편배달부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f68972> ;
+    kg:japaneseForm "郵便配達夫"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/914D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9054#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    kg:japaneseReading "ゆうびんはいたつふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68972> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B5%E4%BE%BF%E9%85%8D%E9%81%94%E5%A4%AB> ;
+    kg:jmdictEntry "2871644" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s68972-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f68972> a ontolex:Form ;
+    ontolex:writtenRep "우편배달부"@ko, "郵便配達夫"@ko-Hani ;
+    ontolex:phoneticRep "우편배달부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s68972-1> a ontolex:LexicalSense ;
+    skos:definition "郵便物を郵便箱から収集して、受取人に配達する仕事をする人。"@ja ;
+    kg:japaneseEquivalent "郵便配達人"@ja, "郵便集配人"@ja ;
+    kg:englishEquivalent "mailman; postman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w69479> a ontolex:Word ;
+    rdfs:label "우송"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f69479> ;
+    kg:japaneseForm "郵送"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji> ;
+    kg:japaneseReading "ゆうそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69479> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B5%E9%80%81> ;
+    kg:jmdictEntry "1542380" ;
+    kg:japaneseLexeme wd:L1502944 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s69479-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f69479> a ontolex:Form ;
+    ontolex:writtenRep "우송"@ko, "郵送"@ko-Hani ;
+    ontolex:phoneticRep "우송"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s69479-1> a ontolex:LexicalSense ;
+    skos:definition "郵便で送ること。"@ja ;
+    kg:japaneseEquivalent "郵送"@ja ;
+    kg:englishEquivalent "mailing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#w89415> a ontolex:Word ;
+    rdfs:label "우편집배원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F5#f89415> ;
+    kg:japaneseForm "郵便集配員"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/914D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89415> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F5#s89415-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#f89415> a ontolex:Form ;
+    ontolex:writtenRep "우편집배원"@ko, "郵便集配員"@ko-Hani ;
+    ontolex:phoneticRep "우편집빼원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F5#s89415-1> a ontolex:LexicalSense ;
+    skos:definition "郵便物を郵便箱から収集して、受取人に配達する仕事をする人。"@ja ;
+    kg:japaneseEquivalent "郵便集配人"@ja, "郵便配達人"@ja ;
+    kg:englishEquivalent "mailman; postman"@en .

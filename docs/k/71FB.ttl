@@ -1,0 +1,49 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/71FB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/71FB#kanji> a kg:Kanji ;
+    rdfs:label "燻"@ja ;
+    skos:exactMatch wd:Q109753634 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/71FB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/71FB#r1> a kg:SoundPair ;
+    kg:onyomi "クン"@ja-Kana ;
+    kg:hangul "훈"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/71FB#w87187> a ontolex:Word ;
+    rdfs:label "훈제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/71FB#f87187> ;
+    kg:japaneseForm "燻製"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/71FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88FD#kanji> ;
+    kg:japaneseReading "くんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87187> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%87%BB%E8%A3%BD> ;
+    kg:jmdictEntry "1247350" ;
+    ontolex:denotes wd:Q193713 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567000> ;
+    kg:japaneseLexeme wd:L1398074 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/71FB#s87187-1> .
+<https://realcdh.github.io/kanjigo-lod/k/71FB#f87187> a ontolex:Form ;
+    ontolex:writtenRep "훈제"@ko, "燻製"@ko-Hani ;
+    ontolex:phoneticRep "훈제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/71FB#s87187-1> a ontolex:LexicalSense ;
+    skos:definition "塩漬けした肉を煙で燻して乾燥させること。また、その食品。"@ja ;
+    kg:japaneseEquivalent "燻製"@ja ;
+    kg:englishEquivalent "smoke; smoked food"@en .

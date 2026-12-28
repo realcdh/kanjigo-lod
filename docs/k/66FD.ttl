@@ -1,0 +1,103 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/66FD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/66FD#kanji> a kg:Kanji ;
+    rdfs:label "曽"@ja ;
+    kg:koreanForm "曾"@ko-Hani ;
+    skos:exactMatch wd:Q55851908 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/66FD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "증"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#w91644> a ontolex:Word ;
+    rdfs:label "증조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/66FD#f91644> ;
+    kg:japaneseForm "曽祖"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/66FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7956#kanji> ;
+    kg:japaneseReading "そうそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91644> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/66FD#s91644-1> .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#f91644> a ontolex:Form ;
+    ontolex:writtenRep "증조"@ko, "曾祖"@ko-Hani ;
+    ontolex:phoneticRep "증조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#s91644-1> a ontolex:LexicalSense ;
+    skos:definition "父親のお祖父さん。"@ja ;
+    kg:japaneseEquivalent "曽祖"@ja, "曽祖父"@ja, "曽祖父さん"@ja, "ひいじじ"@ja, "ひじじ"@ja ;
+    kg:englishEquivalent "great-grandfather"@en .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#w77668> a ontolex:Word ;
+    rdfs:label "증손녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/66FD#f77668> ;
+    kg:japaneseForm "曽孫女"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/66FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77668> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/66FD#s77668-1> .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#f77668> a ontolex:Form ;
+    ontolex:writtenRep "증손녀"@ko, "曾孫女"@ko-Hani ;
+    ontolex:phoneticRep "증손녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#s77668-1> a ontolex:LexicalSense ;
+    skos:definition "孫の娘。または娘の孫。"@ja ;
+    kg:japaneseEquivalent "曾孫"@ja, "ひ孫"@ja, "女のひ孫"@ja ;
+    kg:englishEquivalent "great-grandchild; great-granddaughter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#w77669> a ontolex:Word ;
+    rdfs:label "증손자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/66FD#f77669> ;
+    kg:japaneseForm "曽孫子"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/66FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77669> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/66FD#s77669-1> .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#f77669> a ontolex:Form ;
+    ontolex:writtenRep "증손자"@ko, "曾孫子"@ko-Hani ;
+    ontolex:phoneticRep "증손자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#s77669-1> a ontolex:LexicalSense ;
+    skos:definition "孫の息子。または息子の孫。"@ja ;
+    kg:japaneseEquivalent "曾孫"@ja, "ひ孫"@ja ;
+    kg:englishEquivalent "great-grandchild; great-grandson"@en .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#w91646> a ontolex:Word ;
+    rdfs:label "증조부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/66FD#f91646> ;
+    kg:japaneseForm "曽祖父"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/66FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7236#kanji> ;
+    kg:japaneseReading "そうそふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91646> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9B%BD%E7%A5%96%E7%88%B6> ;
+    kg:jmdictEntry "1581220" ;
+    kg:japaneseLexeme wd:L1016910 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/66FD#s91646-1> .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#f91646> a ontolex:Form ;
+    ontolex:writtenRep "증조부"@ko, "曾祖父"@ko-Hani ;
+    ontolex:phoneticRep "증조부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/66FD#s91646-1> a ontolex:LexicalSense ;
+    skos:definition "父親のお祖父さん。"@ja ;
+    kg:japaneseEquivalent "曽祖"@ja, "曽祖父"@ja, "曽祖父さん"@ja, "ひいじじ"@ja, "ひじじ"@ja ;
+    kg:englishEquivalent "great-grandfather"@en .

@@ -1,0 +1,322 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/770B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/770B#kanji> a kg:Kanji ;
+    rdfs:label "看"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911405 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160190000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/770B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "간"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w15151> a ontolex:Word ;
+    rdfs:label "간호원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f15151> ;
+    kg:japaneseForm "看護員"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15151> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s15151-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f15151> a ontolex:Form ;
+    ontolex:writtenRep "간호원"@ko, "看護員"@ko-Hani ;
+    ontolex:phoneticRep "간호원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s15151-1> a ontolex:LexicalSense ;
+    skos:definition "以前、「간호사（看護士）」のことを指す語。"@ja ;
+    kg:japaneseEquivalent "看護婦"@ja, "看護士"@ja ;
+    kg:englishEquivalent "nurse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w31450> a ontolex:Word ;
+    rdfs:label "간호사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f31450> ;
+    kg:japaneseForm "看護師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "かんごし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31450> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E8%AD%B7%E5%B8%AB> ;
+    kg:jmdictEntry "1928100" ;
+    ontolex:denotes wd:Q186360 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564876> ;
+    kg:japaneseLexeme wd:L1556489 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s31450-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f31450> a ontolex:Form ;
+    ontolex:writtenRep "간호사"@ko, "看護師"@ko-Hani ;
+    ontolex:phoneticRep "간호사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s31450-1> a ontolex:LexicalSense ;
+    skos:definition "病院で医師を手伝って、患者の看病に携わっている人。"@ja ;
+    kg:japaneseEquivalent "看護師"@ja, "ナース"@ja ;
+    kg:englishEquivalent "nurse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w16219> a ontolex:Word ;
+    rdfs:label "간판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f16219> ;
+    kg:japaneseForm "看板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "かんばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16219> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E6%9D%BF> ;
+    kg:jmdictEntry "1213990" ;
+    ontolex:denotes wd:Q623149 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564847> ;
+    kg:japaneseLexeme wd:L1080463 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s16219-1>, <https://realcdh.github.io/kanjigo-lod/k/770B#s16219-2>, <https://realcdh.github.io/kanjigo-lod/k/770B#s16219-3> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f16219> a ontolex:Form ;
+    ontolex:writtenRep "간판"@ko, "看板"@ko-Hani ;
+    ontolex:phoneticRep "간판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s16219-1> a ontolex:LexicalSense ;
+    skos:definition "店や機関などの名を書いて人目につくよう、建物の外にかけたり、貼り付けたり、立てたりする板状のもの。"@ja ;
+    kg:japaneseEquivalent "看板"@ja ;
+    kg:englishEquivalent "sign; signboard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s16219-2> a ontolex:LexicalSense ;
+    skos:definition "代表して打ち出せる価値のあるものを比喩的にいう語。"@ja ;
+    kg:japaneseEquivalent "看板"@ja ;
+    kg:englishEquivalent "front"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s16219-3> a ontolex:LexicalSense ;
+    skos:definition "表向きの外貌、学歴、経歴などの名分や資格を俗にいう語。"@ja ;
+    kg:japaneseEquivalent "看板"@ja, "見せ掛け"@ja ;
+    kg:englishEquivalent "background; qualification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w15460> a ontolex:Word ;
+    rdfs:label "간병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f15460> ;
+    kg:japaneseForm "看病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "かんびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15460> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E7%97%85> ;
+    kg:jmdictEntry "1214030" ;
+    kg:japaneseLexeme wd:L1548899 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s15460-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f15460> a ontolex:Form ;
+    ontolex:writtenRep "간병"@ko, "看病"@ko-Hani ;
+    ontolex:phoneticRep "간병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s15460-1> a ontolex:LexicalSense ;
+    skos:definition "病人に付き添って世話をすること。"@ja ;
+    kg:japaneseEquivalent "看病"@ja, "看取り"@ja ;
+    kg:englishEquivalent "nursing; care; attendance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w14869> a ontolex:Word ;
+    rdfs:label "간호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f14869> ;
+    kg:japaneseForm "看護"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji> ;
+    kg:japaneseReading "かんご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14869> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E8%AD%B7> ;
+    kg:jmdictEntry "1213810" ;
+    ontolex:denotes wd:Q121176 ;
+    kg:japaneseLexeme wd:L1548784 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s14869-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f14869> a ontolex:Form ;
+    ontolex:writtenRep "간호"@ko, "看護"@ko-Hani ;
+    ontolex:phoneticRep "간호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s14869-1> a ontolex:LexicalSense ;
+    skos:definition "病人の世話をすること。"@ja ;
+    kg:japaneseEquivalent "看護"@ja ;
+    kg:englishEquivalent "nursing; attendance; care"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w15463> a ontolex:Word ;
+    rdfs:label "간병인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f15463> ;
+    kg:japaneseForm "看病人"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "かんびょうにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15463> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E7%97%85%E4%BA%BA> ;
+    kg:jmdictEntry "1214040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s15463-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f15463> a ontolex:Form ;
+    ontolex:writtenRep "간병인"@ko, "看病人"@ko-Hani ;
+    ontolex:phoneticRep "간병인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s15463-1> a ontolex:LexicalSense ;
+    skos:definition "病人の世話をする人。"@ja ;
+    kg:japaneseEquivalent "介護者"@ja, "介護人"@ja ;
+    kg:englishEquivalent "care worker; person attending the sick; caregiver"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w15147> a ontolex:Word ;
+    rdfs:label "간호복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f15147> ;
+    kg:japaneseForm "看護服"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/670D#kanji> ;
+    kg:japaneseReading "かんごふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15147> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s15147-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f15147> a ontolex:Form ;
+    ontolex:writtenRep "간호복"@ko, "看護服"@ko-Hani ;
+    ontolex:phoneticRep "간호복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s15147-1> a ontolex:LexicalSense ;
+    skos:definition "看護師が着る服。"@ja ;
+    kg:japaneseEquivalent "看護服"@ja ;
+    kg:englishEquivalent "nurse uniform"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w15143> a ontolex:MultiwordExpression ;
+    rdfs:label "간호 대학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f15143> ;
+    kg:japaneseForm "看護大学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "かんごだいがく"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15143> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E8%AD%B7%E5%A4%A7%E5%AD%A6> ;
+    kg:jmdictEntry "2856923" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s15143-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f15143> a ontolex:Form ;
+    ontolex:writtenRep "간호 대학"@ko, "看護大學"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s15143-1> a ontolex:LexicalSense ;
+    skos:definition "看護師になるために必要なものを教える大学。"@ja ;
+    kg:japaneseEquivalent "看護大学"@ja ;
+    kg:englishEquivalent "college of nursing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w14057> a ontolex:Word ;
+    rdfs:label "간주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f14057> ;
+    kg:japaneseForm "看做"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/505A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14057> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s14057-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f14057> a ontolex:Form ;
+    ontolex:writtenRep "간주"@ko, "看做"@ko-Hani ;
+    ontolex:phoneticRep "간주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s14057-1> a ontolex:LexicalSense ;
+    skos:definition "…と思うこと。…と判断すること。"@ja ;
+    kg:japaneseEquivalent "見做すこと"@ja, "見立てること"@ja, "推し量ること"@ja ;
+    kg:englishEquivalent "regard; consideration; count"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w88837> a ontolex:Word ;
+    rdfs:label "간수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f88837> ;
+    kg:japaneseForm "看守"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B88#kanji> ;
+    kg:japaneseReading "かんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88837> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E5%AE%88> ;
+    kg:jmdictEntry "1213950" ;
+    kg:japaneseLexeme wd:L1548834 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s88837-1>, <https://realcdh.github.io/kanjigo-lod/k/770B#s88837-2> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f88837> a ontolex:Form ;
+    ontolex:writtenRep "간수"@ko, "看守"@ko-Hani ;
+    ontolex:phoneticRep "간수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s88837-1> a ontolex:LexicalSense ;
+    skos:definition "貴いものを大切にし、きちんと守ること。"@ja ;
+    kg:japaneseEquivalent "看守"@ja ;
+    kg:englishEquivalent "keeping; treasuring; safekeeping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s88837-2> a ontolex:LexicalSense ;
+    skos:definition "刑務所で囚人の指導や管理に携わる公務員。"@ja ;
+    kg:japaneseEquivalent "看守"@ja, "刑務官"@ja ;
+    kg:englishEquivalent "guard; prison officer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w15102> a ontolex:Word ;
+    rdfs:label "간파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f15102> ;
+    kg:japaneseForm "看破"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7834#kanji> ;
+    kg:japaneseReading "かんぱ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15102> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E7%A0%B4> ;
+    kg:jmdictEntry "1213980" ;
+    kg:japaneseLexeme wd:L1548893 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s15102-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f15102> a ontolex:Form ;
+    ontolex:writtenRep "간파"@ko, "看破"@ko-Hani ;
+    ontolex:phoneticRep "간파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s15102-1> a ontolex:LexicalSense ;
+    skos:definition "表にあらわれていないものを見通すこと。"@ja ;
+    kg:japaneseEquivalent "看破"@ja ;
+    kg:englishEquivalent "detection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w35621> a ontolex:Word ;
+    rdfs:label "간과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f35621> ;
+    kg:japaneseForm "看過"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904E#kanji> ;
+    kg:japaneseReading "かんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35621> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9C%8B%E9%81%8E> ;
+    kg:jmdictEntry "1213780" ;
+    kg:japaneseLexeme wd:L1548724 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s35621-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f35621> a ontolex:Form ;
+    ontolex:writtenRep "간과"@ko, "看過"@ko-Hani ;
+    ontolex:phoneticRep "간과"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s35621-1> a ontolex:LexicalSense ;
+    skos:definition "大きな関心がなく、ざっと見てそのまま見過ごすこと。"@ja ;
+    kg:japaneseEquivalent "看過"@ja ;
+    kg:englishEquivalent "overlooking; passing over; ignoring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/770B#w600058> a ontolex:Word ;
+    rdfs:label "간호조무사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/770B#f600058> ;
+    kg:japaneseForm "看護助務士"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600058> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/770B#s600058-1> .
+<https://realcdh.github.io/kanjigo-lod/k/770B#f600058> a ontolex:Form ;
+    ontolex:writtenRep "간호조무사"@ko, "看護助務士"@ko-Hani ;
+    ontolex:phoneticRep "간호조무사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/770B#s600058-1> a ontolex:LexicalSense ;
+    skos:definition "医者や看護師の指示に従って患者の世話をしたり診療業務を補助する人。"@ja ;
+    kg:japaneseEquivalent "准看護師"@ja ;
+    kg:englishEquivalent "nursing assistant"@en .

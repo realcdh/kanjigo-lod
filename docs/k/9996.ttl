@@ -1,0 +1,430 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9996.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9996#kanji> a kg:Kanji ;
+    rdfs:label "首"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553150 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120750000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9996#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#r1> a kg:SoundPair ;
+    kg:onyomi "シュ"@ja-Kana ;
+    kg:hangul "수"@ko ;
+    kg:wordCount 23 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w65201> a ontolex:Word ;
+    rdfs:label "수상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f65201> ;
+    kg:japaneseForm "首相"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F8#kanji> ;
+    kg:japaneseReading "しゅしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65201> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E7%9B%B8> ;
+    kg:jmdictEntry "1329300" ;
+    ontolex:denotes wd:Q14212 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s65201-1>, <https://realcdh.github.io/kanjigo-lod/k/9996#s65201-2>, <https://realcdh.github.io/kanjigo-lod/k/9996#s65201-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f65201> a ontolex:Form ;
+    ontolex:writtenRep "수상"@ko, "首相"@ko-Hani ;
+    ontolex:phoneticRep "수상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s65201-1> a ontolex:LexicalSense ;
+    skos:definition "高麗(コリョ)時代と朝鮮(チョソン)時代の最も高い地位の臣下。"@ja ;
+    kg:japaneseEquivalent "首相"@ja ;
+    kg:englishEquivalent "prime minister"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s65201-2> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代に国家の政策決定と行政執行などを担当していた議政府(行政府の最高機関)の最高官職。"@ja ;
+    kg:japaneseEquivalent "首相"@ja ;
+    kg:englishEquivalent "prime minister of the Joseon Dynasty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s65201-3> a ontolex:LexicalSense ;
+    skos:definition "議院内閣制で、内閣の最高責任者。"@ja ;
+    kg:japaneseEquivalent "首相"@ja ;
+    kg:englishEquivalent "prime minister"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w15622> a ontolex:Word ;
+    rdfs:label "수도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f15622> ;
+    kg:japaneseForm "首都"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji> ;
+    kg:japaneseReading "しゅと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15622> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E9%83%BD> ;
+    kg:jmdictEntry "1329340" ;
+    ontolex:denotes wd:Q5119 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572463> ;
+    kg:japaneseLexeme wd:L1559639 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s15622-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f15622> a ontolex:Form ;
+    ontolex:writtenRep "수도"@ko, "首都"@ko-Hani ;
+    ontolex:phoneticRep "수도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s15622-1> a ontolex:LexicalSense ;
+    skos:definition "その国の中央政府のある都市。"@ja ;
+    kg:japaneseEquivalent "首都"@ja ;
+    kg:englishEquivalent "capital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w15624> a ontolex:Word ;
+    rdfs:label "수도권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f15624> ;
+    kg:japaneseForm "首都圏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/570F#kanji> ;
+    kg:japaneseReading "しゅとけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15624> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E9%83%BD%E5%9C%8F> ;
+    kg:jmdictEntry "1329350" ;
+    ontolex:denotes wd:Q1062177 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s15624-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f15624> a ontolex:Form ;
+    ontolex:writtenRep "수도권"@ko, "首都圈"@ko-Hani ;
+    ontolex:phoneticRep "수도꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s15624-1> a ontolex:LexicalSense ;
+    skos:definition "首都とその周辺を含む地域。"@ja ;
+    kg:japaneseEquivalent "首都圏"@ja ;
+    kg:englishEquivalent "capital area; metropolitan area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64163> a ontolex:Word ;
+    rdfs:label "수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64163> ;
+    kg:japaneseForm "首"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji> ;
+    kg:japaneseReading "しゅ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64163> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96> ;
+    kg:jmdictEntry "1994890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64163-1>, <https://realcdh.github.io/kanjigo-lod/k/9996#s64163-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64163> a ontolex:Form ;
+    ontolex:writtenRep "수"@ko, "首"@ko-Hani ;
+    ontolex:phoneticRep "수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64163-1> a ontolex:LexicalSense ;
+    skos:definition "詩や歌を数える単位。"@ja ;
+    kg:japaneseEquivalent "首"@ja ;
+    kg:englishEquivalent "su"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64163-2> a ontolex:LexicalSense ;
+    skos:definition "獣や魚、虫などを数える単位。"@ja ;
+    kg:japaneseEquivalent "羽"@ja, "匹"@ja ;
+    kg:englishEquivalent "su"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w65434> a ontolex:Word ;
+    rdfs:label "수위"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f65434> ;
+    kg:japaneseForm "首位"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F4D#kanji> ;
+    kg:japaneseReading "しゅい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65434> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E4%BD%8D> ;
+    kg:jmdictEntry "1594690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s65434-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f65434> a ontolex:Form ;
+    ontolex:writtenRep "수위"@ko, "首位"@ko-Hani ;
+    ontolex:phoneticRep "수위"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s65434-1> a ontolex:LexicalSense ;
+    skos:definition "等級や順位などで第一のこと。"@ja ;
+    kg:japaneseEquivalent "首位"@ja ;
+    kg:englishEquivalent "first place"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64859> a ontolex:Word ;
+    rdfs:label "수훈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64859> ;
+    kg:japaneseForm "首勲"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52F2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64859> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64859-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64859> a ontolex:Form ;
+    ontolex:writtenRep "수훈"@ko, "首勳"@ko-Hani ;
+    ontolex:phoneticRep "수훈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64859-1> a ontolex:LexicalSense ;
+    skos:definition "国や会社などの団体のために挙げた最も大きな功労。"@ja ;
+    kg:japaneseEquivalent "殊勲"@ja ;
+    kg:englishEquivalent "distinguished services"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w15634> a ontolex:Word ;
+    rdfs:label "수석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f15634> ;
+    kg:japaneseForm "首席"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2D#kanji> ;
+    kg:japaneseReading "しゅせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15634> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E5%B8%AD> ;
+    kg:jmdictEntry "1325740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s15634-1>, <https://realcdh.github.io/kanjigo-lod/k/9996#s15634-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f15634> a ontolex:Form ;
+    ontolex:writtenRep "수석"@ko, "首席"@ko-Hani ;
+    ontolex:phoneticRep "수석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s15634-1> a ontolex:LexicalSense ;
+    skos:definition "職位や地位で最も高い席。"@ja ;
+    kg:japaneseEquivalent "首席"@ja ;
+    kg:englishEquivalent "chief; head"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s15634-2> a ontolex:LexicalSense ;
+    skos:definition "最も良い成績。また、最も良い成績をあげた人。"@ja ;
+    kg:japaneseEquivalent "首席"@ja ;
+    kg:englishEquivalent "top; first"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w83437> a ontolex:Word ;
+    rdfs:label "수반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f83437> ;
+    kg:japaneseForm "首班"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/73ED#kanji> ;
+    kg:japaneseReading "しゅはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83437> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E7%8F%AD> ;
+    kg:jmdictEntry "1329380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s83437-1>, <https://realcdh.github.io/kanjigo-lod/k/9996#s83437-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f83437> a ontolex:Form ;
+    ontolex:writtenRep "수반"@ko, "首班"@ko-Hani ;
+    ontolex:phoneticRep "수반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s83437-1> a ontolex:LexicalSense ;
+    skos:definition "身分・等級などの順番で最も高い席。"@ja ;
+    kg:japaneseEquivalent "首班"@ja ;
+    kg:englishEquivalent "top; first"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s83437-2> a ontolex:LexicalSense ;
+    skos:definition "行政府の最も高い席にいる人。"@ja ;
+    kg:japaneseEquivalent "首班"@ja, "首長"@ja ;
+    kg:englishEquivalent "head; leader"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64129> a ontolex:Word ;
+    rdfs:label "수긍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64129> ;
+    kg:japaneseForm "首肯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80AF#kanji> ;
+    kg:japaneseReading "しゅこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64129> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E8%82%AF> ;
+    kg:jmdictEntry "1329270" ;
+    kg:japaneseLexeme wd:L1224178 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64129-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64129> a ontolex:Form ;
+    ontolex:writtenRep "수긍"@ko, "首肯"@ko-Hani ;
+    ontolex:phoneticRep "수긍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64129-1> a ontolex:LexicalSense ;
+    skos:definition "正しいと思い、認めること。"@ja ;
+    kg:japaneseEquivalent "首肯"@ja ;
+    kg:englishEquivalent "assent; consent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64534> a ontolex:Word ;
+    rdfs:label "수뇌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64534> ;
+    kg:japaneseForm "首脳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8133#kanji> ;
+    kg:japaneseReading "しゅのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64534> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E8%84%B3> ;
+    kg:jmdictEntry "1329360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64534-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64534> a ontolex:Form ;
+    ontolex:writtenRep "수뇌"@ko, "首腦"@ko-Hani ;
+    ontolex:phoneticRep "수뇌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64534-1> a ontolex:LexicalSense ;
+    skos:definition "組織や団体の中で、最も重要な地位の人。"@ja ;
+    kg:japaneseEquivalent "首脳"@ja ;
+    kg:englishEquivalent "head; leader; chief"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w65548> a ontolex:Word ;
+    rdfs:label "수장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f65548> ;
+    kg:japaneseForm "首長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "しゅちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65548> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E9%95%B7> ;
+    kg:jmdictEntry "1329320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s65548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f65548> a ontolex:Form ;
+    ontolex:writtenRep "수장"@ko, "首長"@ko-Hani ;
+    ontolex:phoneticRep "수장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s65548-1> a ontolex:LexicalSense ;
+    skos:definition "ある集団や団体を統率する人。"@ja ;
+    kg:japaneseEquivalent "首長"@ja ;
+    kg:englishEquivalent "head; chief"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64792> a ontolex:Word ;
+    rdfs:label "수령"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64792> ;
+    kg:japaneseForm "首領"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9818#kanji> ;
+    kg:japaneseReading "しゅりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64792> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E9%A0%98> ;
+    kg:jmdictEntry "1594880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64792-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64792> a ontolex:Form ;
+    ontolex:writtenRep "수령"@ko, "首領"@ko-Hani ;
+    ontolex:phoneticRep "수령"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64792-1> a ontolex:LexicalSense ;
+    skos:definition "団体や組織の長。"@ja ;
+    kg:japaneseEquivalent "首領"@ja, "親分"@ja, "頭"@ja ;
+    kg:englishEquivalent "leader; chief"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64065> a ontolex:Word ;
+    rdfs:label "수괴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64065> ;
+    kg:japaneseForm "首魁"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B41#kanji> ;
+    kg:japaneseReading "しゅかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64065> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E9%AD%81> ;
+    kg:jmdictEntry "1696830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64065-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64065> a ontolex:Form ;
+    ontolex:writtenRep "수괴"@ko, "首魁"@ko-Hani ;
+    ontolex:phoneticRep "수괴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64065-1> a ontolex:LexicalSense ;
+    skos:definition "悪事を行う集団の頭。"@ja ;
+    kg:japaneseEquivalent "首謀者"@ja ;
+    kg:englishEquivalent "ringleader; boss"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w65454> a ontolex:Word ;
+    rdfs:label "수제자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f65454> ;
+    kg:japaneseForm "首弟子"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65454> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s65454-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f65454> a ontolex:Form ;
+    ontolex:writtenRep "수제자"@ko, "首弟子"@ko-Hani ;
+    ontolex:phoneticRep "수제자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s65454-1> a ontolex:LexicalSense ;
+    skos:definition "多くの弟子の中で学問や技術などの学びが最も優れた弟子。"@ja ;
+    kg:japaneseEquivalent "一番弟子"@ja ;
+    kg:englishEquivalent "best pupil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64535> a ontolex:Word ;
+    rdfs:label "수뇌부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64535> ;
+    kg:japaneseForm "首脳部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8133#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "しゅのうぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64535> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%96%E8%84%B3%E9%83%A8> ;
+    kg:jmdictEntry "1659110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64535-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64535> a ontolex:Form ;
+    ontolex:writtenRep "수뇌부"@ko, "首腦部"@ko-Hani ;
+    ontolex:phoneticRep "수뇌부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64535-1> a ontolex:LexicalSense ;
+    skos:definition "組織や団体の中で最も重要な地位にいる人たち。"@ja ;
+    kg:japaneseEquivalent "首脳部"@ja ;
+    kg:englishEquivalent "chief executives"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w65291> a ontolex:Word ;
+    rdfs:label "수석대표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f65291> ;
+    kg:japaneseForm "首席代表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "しゅせきだいひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65291> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s65291-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f65291> a ontolex:Form ;
+    ontolex:writtenRep "수석대표"@ko, "首席代表"@ko-Hani ;
+    ontolex:phoneticRep "수석때표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s65291-1> a ontolex:LexicalSense ;
+    skos:definition "複数の代表の中で最も高い人。"@ja ;
+    kg:japaneseEquivalent "首席代表"@ja ;
+    kg:englishEquivalent "chief delegate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w64017> a ontolex:Word ;
+    rdfs:label "수간호사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f64017> ;
+    kg:japaneseForm "首看護師"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/770B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64017> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s64017-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f64017> a ontolex:Form ;
+    ontolex:writtenRep "수간호사"@ko, "首看護師"@ko-Hani ;
+    ontolex:phoneticRep "수간호사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s64017-1> a ontolex:LexicalSense ;
+    skos:definition "総合病院で、各病棟にいる看護師のトップリーダー。"@ja ;
+    kg:japaneseEquivalent "師長"@ja, "婦長"@ja, "看護師長"@ja ;
+    kg:englishEquivalent "head nurse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9996#w67882> a ontolex:Word ;
+    rdfs:label "수로왕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9996#f67882> ;
+    kg:japaneseForm "首露王"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9732#kanji>, <https://realcdh.github.io/kanjigo-lod/k/738B#kanji> ;
+    kg:japaneseReading "すろおう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67882> ;
+    ontolex:denotes wd:Q496836 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9996#s67882-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9996#f67882> a ontolex:Form ;
+    ontolex:writtenRep "수로왕"@ko, "首露王"@ko-Hani ;
+    ontolex:phoneticRep "수로왕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9996#s67882-1> a ontolex:LexicalSense ;
+    skos:definition "伽倻(カヤ)国を建てた王(？～199)。天から降りた金の卵から生まれたと伝えられ、金海(キムヘ)金(キム)氏の始祖となった。"@ja ;
+    kg:japaneseEquivalent "首露王"@ja ;
+    kg:englishEquivalent "Surowang"@en .

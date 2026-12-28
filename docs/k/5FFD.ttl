@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FFD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#kanji> a kg:Kanji ;
+    rdfs:label "忽"@ja ;
+    skos:exactMatch wd:Q109742531 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5FFD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#r1> a kg:SoundPair ;
+    kg:onyomi "コツ"@ja-Kana ;
+    kg:hangul "홀"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#w87289> a ontolex:Word ;
+    rdfs:label "홀대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FFD#f87289> ;
+    kg:japaneseForm "忽待"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FFD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F85#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87289> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FFD#s87289-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#f87289> a ontolex:Form ;
+    ontolex:writtenRep "홀대"@ko, "忽待"@ko-Hani ;
+    ontolex:phoneticRep "홀때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#s87289-1> a ontolex:LexicalSense ;
+    skos:definition "心をこめずに、雑にもてなすこと。"@ja ;
+    kg:japaneseEquivalent "冷遇"@ja, "ぶあしらい"@ja ;
+    kg:englishEquivalent "poor treatment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#w87613> a ontolex:Word ;
+    rdfs:label "홀연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FFD#f87613> ;
+    kg:japaneseForm "忽然"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FFD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7136#kanji> ;
+    kg:japaneseReading "こつぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87613> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%BD%E7%84%B6> ;
+    kg:jmdictEntry "1722410" ;
+    kg:koreanLexeme wd:L1700128 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FFD#s87613-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#f87613> a ontolex:Form ;
+    ontolex:writtenRep "홀연"@ko, "忽然"@ko-Hani ;
+    ontolex:phoneticRep "호련"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FFD#s87613-1> a ontolex:LexicalSense ;
+    skos:definition "不意に突然。"@ja ;
+    kg:japaneseEquivalent "忽然"@ja ;
+    kg:englishEquivalent "suddenly; abruptly"@en .

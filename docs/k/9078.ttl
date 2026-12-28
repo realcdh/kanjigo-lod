@@ -1,0 +1,816 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9078.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9078#kanji> a kg:Kanji ;
+    rdfs:label "選"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881813 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141200000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9078#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "선"@ko ;
+    kg:wordCount 69 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w62050> a ontolex:Word ;
+    rdfs:label "선수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f62050> ;
+    kg:japaneseForm "選手"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    kg:japaneseReading "せんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62050> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%89%8B> ;
+    kg:jmdictEntry "1392250" ;
+    kg:japaneseLexeme wd:L1263864 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s62050-1>, <https://realcdh.github.io/kanjigo-lod/k/9078#s62050-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f62050> a ontolex:Form ;
+    ontolex:writtenRep "선수"@ko, "選手"@ko-Hani ;
+    ontolex:phoneticRep "선ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s62050-1> a ontolex:LexicalSense ;
+    skos:definition "スポーツ競技などで代表として選ばれた人。また、スポーツを職業にする人。"@ja ;
+    kg:japaneseEquivalent "選手"@ja, "プレーヤー"@ja ;
+    kg:englishEquivalent "athlete; player; representative player"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s62050-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある事に上手だったり、頻繁にそれをする人。"@ja ;
+    kg:japaneseEquivalent "達人"@ja, "ベテラン"@ja ;
+    kg:englishEquivalent "master; expert"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63164> a ontolex:Word ;
+    rdfs:label "선택"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63164> ;
+    kg:japaneseForm "選択"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629E#kanji> ;
+    kg:japaneseReading "せんたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63164> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8A%9E> ;
+    kg:jmdictEntry "1392290" ;
+    kg:japaneseLexeme wd:L1224746 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63164-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63164> a ontolex:Form ;
+    ontolex:writtenRep "선택"@ko, "選擇"@ko-Hani ;
+    ontolex:phoneticRep "선ː택"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63164-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から必要なものを選び出すこと。"@ja ;
+    kg:japaneseEquivalent "選択"@ja ;
+    kg:englishEquivalent "choice; selection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63190> a ontolex:Word ;
+    rdfs:label "선호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63190> ;
+    kg:japaneseForm "選好"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/597D#kanji> ;
+    kg:japaneseReading "せんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63190> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E5%A5%BD> ;
+    kg:jmdictEntry "2423980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63190-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63190> a ontolex:Form ;
+    ontolex:writtenRep "선호"@ko, "選好"@ko-Hani ;
+    ontolex:phoneticRep "선ː호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63190-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から特定のものを特別に好むこと。"@ja ;
+    kg:japaneseEquivalent "選好"@ja ;
+    kg:englishEquivalent "preference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w64410> a ontolex:Word ;
+    rdfs:label "선정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f64410> ;
+    kg:japaneseForm "選定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "せんてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64410> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E5%AE%9A> ;
+    kg:jmdictEntry "1392360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s64410-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f64410> a ontolex:Form ;
+    ontolex:writtenRep "선정"@ko, "選定"@ko-Hani ;
+    ontolex:phoneticRep "선ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s64410-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から目的に合うものを選び定めること。"@ja ;
+    kg:japaneseEquivalent "選定"@ja ;
+    kg:englishEquivalent "selection; choice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w16617> a ontolex:Word ;
+    rdfs:label "선거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f16617> ;
+    kg:japaneseForm "選挙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji> ;
+    kg:japaneseReading "せんきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16617> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99> ;
+    kg:jmdictEntry "1392190" ;
+    ontolex:denotes wd:Q40231 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570692> ;
+    kg:japaneseLexeme wd:L1072472 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s16617-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f16617> a ontolex:Form ;
+    ontolex:writtenRep "선거"@ko, "選擧"@ko-Hani ;
+    ontolex:phoneticRep "선ː거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s16617-1> a ontolex:LexicalSense ;
+    skos:definition "一定の組織や集団において、投票を通して代表者や役員を選出すること。"@ja ;
+    kg:japaneseEquivalent "選挙"@ja ;
+    kg:englishEquivalent "election"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63167> a ontolex:Word ;
+    rdfs:label "선택적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63167> ;
+    kg:japaneseForm "選択的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんたくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63167> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8A%9E%E7%9A%84> ;
+    kg:jmdictEntry "2370220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63167-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63167> a ontolex:Form ;
+    ontolex:writtenRep "선택적"@ko, "選擇的"@ko-Hani ;
+    ontolex:phoneticRep "선ː택쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63167-1> a ontolex:LexicalSense ;
+    skos:definition "多数の中から必要なものを選び出すさま。"@ja ;
+    kg:japaneseEquivalent "選択的"@ja ;
+    kg:englishEquivalent "choosing; selective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63326> a ontolex:Word ;
+    rdfs:label "선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63326> ;
+    kg:japaneseForm "選"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji> ;
+    kg:japaneseReading "せん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8> ;
+    kg:jmdictEntry "1956560" ;
+    kg:japaneseLexeme wd:L1225201 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63326> a ontolex:Form ;
+    ontolex:writtenRep "선"@ko, "選"@ko-Hani ;
+    ontolex:phoneticRep "선ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63326-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から選ばれた回数や順序を数える単位。"@ja ;
+    kg:japaneseEquivalent "選"@ja ;
+    kg:englishEquivalent "seon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w62688> a ontolex:Word ;
+    rdfs:label "선임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f62688> ;
+    kg:japaneseForm "選任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "せんにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62688> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E4%BB%BB> ;
+    kg:jmdictEntry "1392370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s62688-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f62688> a ontolex:Form ;
+    ontolex:writtenRep "선임"@ko, "選任"@ko-Hani ;
+    ontolex:phoneticRep "서ː님"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s62688-1> a ontolex:LexicalSense ;
+    skos:definition "ある職や任務を担当する人を選抜すること。"@ja ;
+    kg:japaneseEquivalent "選任"@ja ;
+    kg:englishEquivalent "appointing; electing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63158> a ontolex:Word ;
+    rdfs:label "선출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63158> ;
+    kg:japaneseForm "選出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "せんしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63158> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E5%87%BA> ;
+    kg:jmdictEntry "1392280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63158-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63158> a ontolex:Form ;
+    ontolex:writtenRep "선출"@ko, "選出"@ko-Hani ;
+    ontolex:phoneticRep "선ː출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63158-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から選び出すこと。"@ja ;
+    kg:japaneseEquivalent "選出"@ja ;
+    kg:englishEquivalent "election"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63150> a ontolex:Word ;
+    rdfs:label "선별"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63150> ;
+    kg:japaneseForm "選別"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji> ;
+    kg:japaneseReading "せんべつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63150> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E5%88%A5> ;
+    kg:jmdictEntry "1392390" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63150-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63150> a ontolex:Form ;
+    ontolex:writtenRep "선별"@ko, "選別"@ko-Hani ;
+    ontolex:phoneticRep "선ː별"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63150-1> a ontolex:LexicalSense ;
+    skos:definition "一定の基準に従って選び分けること。"@ja ;
+    kg:japaneseEquivalent "選別"@ja ;
+    kg:englishEquivalent "selection; sorting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63139> a ontolex:Word ;
+    rdfs:label "선발"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63139> ;
+    kg:japaneseForm "選抜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629C#kanji> ;
+    kg:japaneseReading "せんばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63139> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8A%9C> ;
+    kg:jmdictEntry "1392380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63139-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63139> a ontolex:Form ;
+    ontolex:writtenRep "선발"@ko, "選拔"@ko-Hani ;
+    ontolex:phoneticRep "선ː발"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63139-1> a ontolex:LexicalSense ;
+    skos:definition "多数の中から選び抜くこと。"@ja ;
+    kg:japaneseEquivalent "選抜"@ja ;
+    kg:englishEquivalent "selection; picking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63098> a ontolex:Word ;
+    rdfs:label "선량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63098> ;
+    kg:japaneseForm "選良"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/826F#kanji> ;
+    kg:japaneseReading "せんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63098> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E8%89%AF> ;
+    kg:jmdictEntry "1824380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63098-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63098> a ontolex:Form ;
+    ontolex:writtenRep "선량"@ko, "選良"@ko-Hani ;
+    ontolex:phoneticRep "설ː량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63098-1> a ontolex:LexicalSense ;
+    skos:definition "優れた人を選び出す。また、そのように選ばれた人。"@ja ;
+    kg:japaneseEquivalent "選良"@ja ;
+    kg:englishEquivalent "choice of the best; being chosen; being picked out"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w64425> a ontolex:Word ;
+    rdfs:label "선집"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f64425> ;
+    kg:japaneseForm "選集"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji> ;
+    kg:japaneseReading "せんしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64425> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E9%9B%86> ;
+    kg:jmdictEntry "1392270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s64425-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f64425> a ontolex:Form ;
+    ontolex:writtenRep "선집"@ko, "選集"@ko-Hani ;
+    ontolex:phoneticRep "선ː집"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s64425-1> a ontolex:LexicalSense ;
+    skos:definition "一定の基準に従って個人または複数の人の作品を選び、まとめて編集した書物。"@ja ;
+    kg:japaneseEquivalent "選集"@ja ;
+    kg:englishEquivalent "collection; anthology"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63153> a ontolex:Word ;
+    rdfs:label "선별적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63153> ;
+    kg:japaneseForm "選別的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんべつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63153> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63153-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63153> a ontolex:Form ;
+    ontolex:writtenRep "선별적"@ko, "選別的"@ko-Hani ;
+    ontolex:phoneticRep "선ː별쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63153-1> a ontolex:LexicalSense ;
+    skos:definition "一定の基準に従って選び分けたり、選び抜くこと。"@ja ;
+    kg:japaneseEquivalent "選別的"@ja ;
+    kg:englishEquivalent "being selective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63152> a ontolex:Word ;
+    rdfs:label "선별적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63152> ;
+    kg:japaneseForm "選別的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんべつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63152> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63152-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63152> a ontolex:Form ;
+    ontolex:writtenRep "선별적"@ko, "選別的"@ko-Hani ;
+    ontolex:phoneticRep "선ː별쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63152-1> a ontolex:LexicalSense ;
+    skos:definition "一定の基準に従って選び分けたり、選び抜くさま。"@ja ;
+    kg:japaneseEquivalent "選別的"@ja ;
+    kg:englishEquivalent "selective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63425> a ontolex:Word ;
+    rdfs:label "선다형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63425> ;
+    kg:japaneseForm "選多型"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/591A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/578B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63425> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63425-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63425> a ontolex:Form ;
+    ontolex:writtenRep "선다형"@ko, "選多型"@ko-Hani ;
+    ontolex:phoneticRep "선ː다형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63425-1> a ontolex:LexicalSense ;
+    skos:definition "一つの問題にいくつかの項目を提示し、その中から正しい答えを選び出すようにする問題形式。"@ja ;
+    kg:japaneseEquivalent "多肢選択法"@ja, "マルチョイ"@ja ;
+    kg:englishEquivalent "being multiple-choice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63191> a ontolex:Word ;
+    rdfs:label "선호도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63191> ;
+    kg:japaneseForm "選好度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/597D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "せんこうど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63191> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63191-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63191> a ontolex:Form ;
+    ontolex:writtenRep "선호도"@ko, "選好度"@ko-Hani ;
+    ontolex:phoneticRep "선ː호도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63191-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から特定のものを特別に好む程度。"@ja ;
+    kg:japaneseEquivalent "選好度"@ja ;
+    kg:englishEquivalent "preference level"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w62950> a ontolex:Word ;
+    rdfs:label "선수단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f62950> ;
+    kg:japaneseForm "選手団"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    kg:japaneseReading "せんしゅだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62950> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%89%8B%E5%9B%A3> ;
+    kg:jmdictEntry "1824330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s62950-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f62950> a ontolex:Form ;
+    ontolex:writtenRep "선수단"@ko, "選手團"@ko-Hani ;
+    ontolex:phoneticRep "선ː수단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s62950-1> a ontolex:LexicalSense ;
+    skos:definition "スポーツ競技のために選抜された選手で構成された団体。"@ja ;
+    kg:japaneseEquivalent "選手団"@ja ;
+    kg:englishEquivalent "team; squad"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w601618> a ontolex:Word ;
+    rdfs:label "선수복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f601618> ;
+    kg:japaneseForm "選手服"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/670D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601618> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s601618-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f601618> a ontolex:Form ;
+    ontolex:writtenRep "선수복"@ko, "選手服"@ko-Hani ;
+    ontolex:phoneticRep "선ː수복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s601618-1> a ontolex:LexicalSense ;
+    skos:definition "選手たちが着る服。"@ja ;
+    kg:japaneseEquivalent "選手ユニホーム"@ja ;
+    kg:englishEquivalent "player uniform"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w62951> a ontolex:Word ;
+    rdfs:label "선수촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f62951> ;
+    kg:japaneseForm "選手村"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    kg:japaneseReading "せんしゅむら"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62951> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%89%8B%E6%9D%91> ;
+    kg:jmdictEntry "1824340" ;
+    ontolex:denotes wd:Q866623 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s62951-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f62951> a ontolex:Form ;
+    ontolex:writtenRep "선수촌"@ko, "選手村"@ko-Hani ;
+    ontolex:phoneticRep "선ː수촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s62951-1> a ontolex:LexicalSense ;
+    skos:definition "スポーツ選手が団体で宿泊しながら訓練できるように施設を備えておいた場所。"@ja ;
+    kg:japaneseEquivalent "選手村"@ja ;
+    kg:englishEquivalent "athletes' village; training center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w62949> a ontolex:Word ;
+    rdfs:label "선수권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f62949> ;
+    kg:japaneseForm "選手権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "せんしゅけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62949> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%89%8B%E6%A8%A9> ;
+    kg:jmdictEntry "1392260" ;
+    kg:japaneseLexeme wd:L1833381 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s62949-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f62949> a ontolex:Form ;
+    ontolex:writtenRep "선수권"@ko, "選手權"@ko-Hani ;
+    ontolex:phoneticRep "선ː수꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s62949-1> a ontolex:LexicalSense ;
+    skos:definition "ある競技で優勝した選手個人あるいは団体に与える地位や資格。"@ja ;
+    kg:japaneseEquivalent "選手権"@ja, "チャンピオンシップ"@ja ;
+    kg:englishEquivalent "championship; title-holder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63145> a ontolex:Word ;
+    rdfs:label "선발전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63145> ;
+    kg:japaneseForm "選抜戦"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63145> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63145-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63145> a ontolex:Form ;
+    ontolex:writtenRep "선발전"@ko, "選拔戰"@ko-Hani ;
+    ontolex:phoneticRep "선ː발쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63145-1> a ontolex:LexicalSense ;
+    skos:definition "多数の選手の中から実力の優れた選手を選ぶための試合。"@ja ;
+    kg:japaneseEquivalent "選抜試合"@ja ;
+    kg:englishEquivalent "team trials"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63165> a ontolex:Word ;
+    rdfs:label "선택권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63165> ;
+    kg:japaneseForm "選択権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "せんたくけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63165> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8A%9E%E6%A8%A9> ;
+    kg:jmdictEntry "1824410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63165-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63165> a ontolex:Form ;
+    ontolex:writtenRep "선택권"@ko, "選擇權"@ko-Hani ;
+    ontolex:phoneticRep "선ː택꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63165-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から気に入るものや必要なものを選び出せる権利。"@ja ;
+    kg:japaneseEquivalent "選択権"@ja ;
+    kg:englishEquivalent "option; choice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63168> a ontolex:Word ;
+    rdfs:label "선택적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63168> ;
+    kg:japaneseForm "選択的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんたくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63168> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8A%9E%E7%9A%84> ;
+    kg:jmdictEntry "2370220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63168-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63168> a ontolex:Form ;
+    ontolex:writtenRep "선택적"@ko, "選擇的"@ko-Hani ;
+    ontolex:phoneticRep "선ː택쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63168-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中から必要なものを選び出すこと。"@ja ;
+    kg:japaneseEquivalent "選択的"@ja ;
+    kg:englishEquivalent "being selective"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63330> a ontolex:Word ;
+    rdfs:label "선거구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63330> ;
+    kg:japaneseForm "選挙区"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/533A#kanji> ;
+    kg:japaneseReading "せんきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63330> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E5%8C%BA> ;
+    kg:jmdictEntry "1646080" ;
+    ontolex:denotes wd:Q192611 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570698> ;
+    kg:japaneseLexeme wd:L1833384 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63330-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63330> a ontolex:Form ;
+    ontolex:writtenRep "선거구"@ko, "選擧區"@ko-Hani ;
+    ontolex:phoneticRep "선ː거구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63330-1> a ontolex:LexicalSense ;
+    skos:definition "議員や団体の代表を選出するために、居住地域を一定の単位として区分した区域。"@ja ;
+    kg:japaneseEquivalent "選挙区"@ja ;
+    kg:englishEquivalent "electoral district; constituency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63334> a ontolex:Word ;
+    rdfs:label "선거전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63334> ;
+    kg:japaneseForm "選挙戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "せんきょせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63334> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E6%88%A6> ;
+    kg:jmdictEntry "1392220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63334-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63334> a ontolex:Form ;
+    ontolex:writtenRep "선거전"@ko, "選擧戰"@ko-Hani ;
+    ontolex:phoneticRep "선ː거전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63334-1> a ontolex:LexicalSense ;
+    skos:definition "選挙に出馬した候補者たちが当選のために繰り広げる競争。"@ja ;
+    kg:japaneseEquivalent "選挙戦"@ja ;
+    kg:englishEquivalent "election campaign"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63329> a ontolex:Word ;
+    rdfs:label "선거일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63329> ;
+    kg:japaneseForm "選挙日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "せんきょび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63329> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E6%97%A5> ;
+    kg:jmdictEntry "1824490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63329-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63329> a ontolex:Form ;
+    ontolex:writtenRep "선거일"@ko, "選擧日"@ko-Hani ;
+    ontolex:phoneticRep "선ː거일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63329-1> a ontolex:LexicalSense ;
+    skos:definition "選挙の日。"@ja ;
+    kg:japaneseEquivalent "選挙日"@ja, "投票日"@ja ;
+    kg:englishEquivalent "election day"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63331> a ontolex:Word ;
+    rdfs:label "선거권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63331> ;
+    kg:japaneseForm "選挙権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "せんきょけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63331> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E6%A8%A9> ;
+    kg:jmdictEntry "1392200" ;
+    kg:japaneseLexeme wd:L1262879 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63331-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63331> a ontolex:Form ;
+    ontolex:writtenRep "선거권"@ko, "選擧權"@ko-Hani ;
+    ontolex:phoneticRep "선ː거꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63331-1> a ontolex:LexicalSense ;
+    skos:definition "選挙に参加して投票できる権利。"@ja ;
+    kg:japaneseEquivalent "選挙権"@ja ;
+    kg:englishEquivalent "suffrage; right to vote"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w600906> a ontolex:Word ;
+    rdfs:label "선거법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f600906> ;
+    kg:japaneseForm "選挙法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "せんきょほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600906> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E6%B3%95> ;
+    kg:jmdictEntry "1824510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570695> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s600906-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f600906> a ontolex:Form ;
+    ontolex:writtenRep "선거법"@ko, "選擧法"@ko-Hani ;
+    ontolex:phoneticRep "선ː거뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s600906-1> a ontolex:LexicalSense ;
+    skos:definition "選挙に関する法律。"@ja ;
+    kg:japaneseEquivalent "選挙法"@ja ;
+    kg:englishEquivalent "election law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63333> a ontolex:Word ;
+    rdfs:label "선거인단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63333> ;
+    kg:japaneseForm "選挙人団"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    kg:japaneseReading "せんきょにんだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63333> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E4%BA%BA%E5%9B%A3> ;
+    kg:jmdictEntry "2637950" ;
+    ontolex:denotes wd:Q1141323 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63333-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63333> a ontolex:Form ;
+    ontolex:writtenRep "선거인단"@ko, "選擧人團"@ko-Hani ;
+    ontolex:phoneticRep "선ː거인단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63333-1> a ontolex:LexicalSense ;
+    skos:definition "間接選挙において、国家首脳や集団の代表などを選出する時、その選挙に参加する権限を持つ有権者の団体。"@ja ;
+    kg:japaneseEquivalent "選挙人団"@ja ;
+    kg:englishEquivalent "electoral college"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63328> a ontolex:MultiwordExpression ;
+    rdfs:label "선거 공약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63328> ;
+    kg:japaneseForm "選挙公約"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/516C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D04#kanji> ;
+    kg:japaneseReading "せんきょこうやく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63328> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63328-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63328> a ontolex:Form ;
+    ontolex:writtenRep "선거 공약"@ko, "選擧公約"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63328-1> a ontolex:LexicalSense ;
+    skos:definition "選挙運動をする時に、選挙の立候補者が有権者に提示する公的な約束。"@ja ;
+    kg:japaneseEquivalent "選挙公約"@ja, "マニフェスト"@ja ;
+    kg:englishEquivalent "election pledges"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63332> a ontolex:MultiwordExpression ;
+    rdfs:label "선거 운동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63332> ;
+    kg:japaneseForm "選挙運動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "せんきょうんどう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63332> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E9%81%8B%E5%8B%95> ;
+    kg:jmdictEntry "1824520" ;
+    ontolex:denotes wd:Q11642595 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570701> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63332-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63332> a ontolex:Form ;
+    ontolex:writtenRep "선거 운동"@ko, "選擧運動"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63332-1> a ontolex:LexicalSense ;
+    skos:definition "選挙において特定の候補者の当選を目的として、有権者を相手にして展開する各種の活動。"@ja ;
+    kg:japaneseEquivalent "選挙運動"@ja ;
+    kg:englishEquivalent "election campaign"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63133> a ontolex:Word ;
+    rdfs:label "선민사상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63133> ;
+    kg:japaneseForm "選民思想"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/601D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60F3#kanji> ;
+    kg:japaneseReading "せんみんしそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63133> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%B0%91%E6%80%9D%E6%83%B3> ;
+    kg:jmdictEntry "1824350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63133-1>, <https://realcdh.github.io/kanjigo-lod/k/9078#s63133-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63133> a ontolex:Form ;
+    ontolex:writtenRep "선민사상"@ko, "選民思想"@ko-Hani ;
+    ontolex:phoneticRep "선ː민사상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63133-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会で社会的な地位が高かったり富を持つ人たちの集団が、自分たちだけが特別な存在だと感じる優越感。"@ja ;
+    kg:japaneseEquivalent "選民思想"@ja, "選民意識"@ja ;
+    kg:englishEquivalent "elitism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63133-2> a ontolex:LexicalSense ;
+    skos:definition "ユダヤ人が自分たちを神に選ばれた民族であるとする宗教的、民族的な優越感。"@ja ;
+    kg:japaneseEquivalent "選民思想"@ja, "選民意識"@ja ;
+    kg:englishEquivalent "proud as a chosen people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w63135> a ontolex:Word ;
+    rdfs:label "선민의식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f63135> ;
+    kg:japaneseForm "選民意識"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji> ;
+    kg:japaneseReading "せんみんいしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63135> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%B0%91%E6%84%8F%E8%AD%98> ;
+    kg:jmdictEntry "2049010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s63135-1>, <https://realcdh.github.io/kanjigo-lod/k/9078#s63135-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f63135> a ontolex:Form ;
+    ontolex:writtenRep "선민의식"@ko, "選民意識"@ko-Hani ;
+    ontolex:phoneticRep "선ː미늬식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63135-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会で社会的な地位が高かったり富を持つ人たちの集団が、自分たちだけが特別な存在だと感じる優越感。"@ja ;
+    kg:japaneseEquivalent "選民意識"@ja, "選民思想"@ja ;
+    kg:englishEquivalent "elitism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s63135-2> a ontolex:LexicalSense ;
+    skos:definition "ユダヤ人が自分たちを神に選ばれた民族であるとする宗教的、民族的な優越感。"@ja ;
+    kg:japaneseEquivalent "選民意識"@ja, "選民思想"@ja ;
+    kg:englishEquivalent "proud as a chosen people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w601989> a ontolex:MultiwordExpression ;
+    rdfs:label "선거 관리 위원회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f601989> ;
+    kg:japaneseForm "選挙管理委員会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BA1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59D4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "せんきょかんりいいんかい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601989> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8C%99%E7%AE%A1%E7%90%86%E5%A7%94%E5%93%A1%E4%BC%9A> ;
+    kg:jmdictEntry "1824540" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570696> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s601989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f601989> a ontolex:Form ;
+    ontolex:writtenRep "선거 관리 위원회"@ko, "選擧管理委員會"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s601989-1> a ontolex:LexicalSense ;
+    skos:definition "選挙と国民投票の公正な管理、政党に関する事務を処理する機関。"@ja ;
+    kg:japaneseEquivalent "選挙管理委員会"@ja ;
+    kg:englishEquivalent "election commission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9078#w600441> a ontolex:Word ;
+    rdfs:label "선택지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9078#f600441> ;
+    kg:japaneseForm "選択肢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9078#kanji>, <https://realcdh.github.io/kanjigo-lod/k/629E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80A2#kanji> ;
+    kg:japaneseReading "せんたくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600441> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%B8%E6%8A%9E%E8%82%A2> ;
+    kg:jmdictEntry "1392330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9078#s600441-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9078#f600441> a ontolex:Form ;
+    ontolex:writtenRep "선택지"@ko, "選擇肢"@ko-Hani ;
+    ontolex:phoneticRep "선ː택찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9078#s600441-1> a ontolex:LexicalSense ;
+    skos:definition "複数の中から必要なものを選択して選べるように提示したリスト。"@ja ;
+    kg:japaneseEquivalent "選択肢"@ja ;
+    kg:englishEquivalent "options"@en .

@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/820E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/820E#kanji> a kg:Kanji ;
+    rdfs:label "舎"@ja ;
+    kg:koreanForm "舍"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901430 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150930000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/820E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/820E#r1> a kg:SoundPair ;
+    kg:onyomi "シャ"@ja-Kana ;
+    kg:hangul "사"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/820E#w61680> a ontolex:Word ;
+    rdfs:label "사랑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/820E#f61680> ;
+    kg:japaneseForm "舎廊"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/820E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5ECA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61680> ;
+    kg:koreanLexeme wd:L741214 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/820E#s61680-1> .
+<https://realcdh.github.io/kanjigo-lod/k/820E#f61680> a ontolex:Form ;
+    ontolex:writtenRep "사랑"@ko, "舍廊"@ko-Hani ;
+    ontolex:phoneticRep "사랑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/820E#s61680-1> a ontolex:LexicalSense ;
+    skos:definition "家の母屋と離れている、主に家の男の主人が過ごしながら客を迎えるところ。"@ja ;
+    kg:englishEquivalent "guest room; reception room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/820E#w61682> a ontolex:Word ;
+    rdfs:label "사랑방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/820E#f61682> ;
+    kg:japaneseForm "舎廊房"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/820E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    kg:japaneseReading "さらんばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61682> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/820E#s61682-1> .
+<https://realcdh.github.io/kanjigo-lod/k/820E#f61682> a ontolex:Form ;
+    ontolex:writtenRep "사랑방"@ko, "舍廊房"@ko-Hani ;
+    ontolex:phoneticRep "사랑방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/820E#s61682-1> a ontolex:LexicalSense ;
+    skos:definition "母屋と離れている、主に家の主人の居室で客人の接待が行われる部屋。"@ja ;
+    kg:japaneseEquivalent "舎廊房"@ja ;
+    kg:englishEquivalent "sarangbang"@en .

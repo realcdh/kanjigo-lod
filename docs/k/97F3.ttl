@@ -1,0 +1,778 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/97F3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/97F3#kanji> a kg:Kanji ;
+    rdfs:label "音"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q3595033 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110060000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/97F3#r1>, <https://realcdh.github.io/kanjigo-lod/k/97F3#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#r1> a kg:SoundPair ;
+    kg:onyomi "オン"@ja-Kana ;
+    kg:hangul "음"@ko ;
+    kg:wordCount 77 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#r2> a kg:SoundPair ;
+    kg:onyomi "イン"@ja-Kana ;
+    kg:hangul "음"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71115> a ontolex:Word ;
+    rdfs:label "음악"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71115> ;
+    kg:japaneseForm "音楽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji> ;
+    kg:japaneseReading "おんがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71115> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A5%BD> ;
+    kg:jmdictEntry "1183720" ;
+    ontolex:denotes wd:Q638 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568825> ;
+    kg:japaneseLexeme wd:L305124 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71115-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71115> a ontolex:Form ;
+    ontolex:writtenRep "음악"@ko, "音樂"@ko-Hani ;
+    ontolex:phoneticRep "으막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71115-1> a ontolex:LexicalSense ;
+    skos:definition "声や楽器で、拍子とリズムを用いて音を出し、考えや感情を表現する芸術。"@ja ;
+    kg:japaneseEquivalent "音楽"@ja ;
+    kg:englishEquivalent "music"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71117> a ontolex:Word ;
+    rdfs:label "음악가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71117> ;
+    kg:japaneseForm "音楽家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "おんがくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71117> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A5%BD%E5%AE%B6> ;
+    kg:jmdictEntry "1649500" ;
+    ontolex:denotes wd:Q639669 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568864> ;
+    kg:japaneseLexeme wd:L1081666 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71117-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71117> a ontolex:Form ;
+    ontolex:writtenRep "음악가"@ko, "音樂家"@ko-Hani ;
+    ontolex:phoneticRep "으막까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71117-1> a ontolex:LexicalSense ;
+    skos:definition "作曲家、演奏家、声楽家などのように、音楽を専門の仕事とする人。"@ja ;
+    kg:japaneseEquivalent "音楽家"@ja, "ミュージシャン"@ja ;
+    kg:englishEquivalent "musician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w24050> a ontolex:Word ;
+    rdfs:label "음성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f24050> ;
+    kg:japaneseForm "音声"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji> ;
+    kg:japaneseReading "おんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24050> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E5%A3%B0> ;
+    kg:jmdictEntry "1183880" ;
+    kg:japaneseLexeme wd:L1081913 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s24050-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f24050> a ontolex:Form ;
+    ontolex:writtenRep "음성"@ko, "音聲"@ko-Hani ;
+    ontolex:phoneticRep "음성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s24050-1> a ontolex:LexicalSense ;
+    skos:definition "人の声や話し声。"@ja ;
+    kg:japaneseEquivalent "音声"@ja ;
+    kg:englishEquivalent "voice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w24048> a ontolex:Word ;
+    rdfs:label "음반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f24048> ;
+    kg:japaneseForm "音盤"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76E4#kanji> ;
+    kg:japaneseReading "おんばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24048> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E7%9B%A4> ;
+    kg:jmdictEntry "1184020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s24048-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f24048> a ontolex:Form ;
+    ontolex:writtenRep "음반"@ko, "音盤"@ko-Hani ;
+    ontolex:phoneticRep "음반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s24048-1> a ontolex:LexicalSense ;
+    skos:definition "複数の曲を収めたCDやカセットテープ、レコード。"@ja ;
+    kg:japaneseEquivalent "アルバム"@ja ;
+    kg:englishEquivalent "record; disk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71495> a ontolex:Word ;
+    rdfs:label "음악회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71495> ;
+    kg:japaneseForm "音楽会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "おんがくかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71495> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A5%BD%E4%BC%9A> ;
+    kg:jmdictEntry "1183740" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568866> ;
+    kg:japaneseLexeme wd:L1415486 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71495-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71495> a ontolex:Form ;
+    ontolex:writtenRep "음악회"@ko, "音樂會"@ko-Hani ;
+    ontolex:phoneticRep "으마쾨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71495-1> a ontolex:LexicalSense ;
+    skos:definition "音楽の演奏を聴かせる会。"@ja ;
+    kg:japaneseEquivalent "音楽会"@ja, "コンサート"@ja ;
+    kg:englishEquivalent "music concert"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71492> a ontolex:Word ;
+    rdfs:label "음악적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71492> ;
+    kg:japaneseForm "音楽的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "おんがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71492> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A5%BD%E7%9A%84> ;
+    kg:jmdictEntry "2630120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71492-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71492> a ontolex:Form ;
+    ontolex:writtenRep "음악적"@ko, "音樂的"@ko-Hani ;
+    ontolex:phoneticRep "으막쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71492-1> a ontolex:LexicalSense ;
+    skos:definition "音楽の特性を持っていたり音楽に関わること。"@ja ;
+    kg:japaneseEquivalent "音楽的"@ja ;
+    kg:englishEquivalent "being musical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71491> a ontolex:Word ;
+    rdfs:label "음악적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71491> ;
+    kg:japaneseForm "音楽的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "おんがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71491> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A5%BD%E7%9A%84> ;
+    kg:jmdictEntry "2630120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71491-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71491> a ontolex:Form ;
+    ontolex:writtenRep "음악적"@ko, "音樂的"@ko-Hani ;
+    ontolex:phoneticRep "으막쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71491-1> a ontolex:LexicalSense ;
+    skos:definition "音楽の特性を持っていたり音楽に関わるさま。"@ja ;
+    kg:japaneseEquivalent "音楽的"@ja ;
+    kg:englishEquivalent "musical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w600675> a ontolex:Word ;
+    rdfs:label "음"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f600675> ;
+    kg:japaneseForm "音"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji> ;
+    kg:japaneseReading "おん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600675> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3> ;
+    kg:jmdictEntry "2859161" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-1>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-2>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-3>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-4> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f600675> a ontolex:Form ;
+    ontolex:writtenRep "음"@ko, "音"@ko-Hani ;
+    ontolex:phoneticRep "음"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-1> a ontolex:LexicalSense ;
+    skos:definition "字の音。"@ja ;
+    kg:japaneseEquivalent "音"@ja ;
+    kg:englishEquivalent "sound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-2> a ontolex:LexicalSense ;
+    skos:definition "物体の振動による音。"@ja ;
+    kg:japaneseEquivalent "音"@ja ;
+    kg:englishEquivalent "sound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-3> a ontolex:LexicalSense ;
+    skos:definition "高さと強さ、長さなどを利用して音楽を成す音。"@ja ;
+    kg:japaneseEquivalent "音"@ja ;
+    kg:englishEquivalent "sound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s600675-4> a ontolex:LexicalSense ;
+    skos:definition "前に来る言葉とともにその音を表す語。"@ja ;
+    kg:japaneseEquivalent "音"@ja ;
+    kg:englishEquivalent "sound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71503> a ontolex:Word ;
+    rdfs:label "음가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71503> ;
+    kg:japaneseForm "音価"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    kg:japaneseReading "おんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71503> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E4%BE%A1> ;
+    kg:jmdictEntry "1183700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71503-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71503> a ontolex:Form ;
+    ontolex:writtenRep "음가"@ko, "音價"@ko-Hani ;
+    ontolex:phoneticRep "음까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71503-1> a ontolex:LexicalSense ;
+    skos:definition "文字の一つ一つに対応する音声。"@ja ;
+    kg:japaneseEquivalent "音価"@ja ;
+    kg:englishEquivalent "phonetic value"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71737> a ontolex:Word ;
+    rdfs:label "음률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71737> ;
+    kg:japaneseForm "音律"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8B#kanji> ;
+    kg:japaneseReading "おんりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71737> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E5%BE%8B> ;
+    kg:jmdictEntry "1184110" ;
+    ontolex:denotes wd:Q1080022 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575880> ;
+    kg:japaneseLexeme wd:L1082266 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71737-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71737> a ontolex:Form ;
+    ontolex:writtenRep "음률"@ko, "音律"@ko-Hani ;
+    ontolex:phoneticRep "음뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71737-1> a ontolex:LexicalSense ;
+    skos:definition "音と楽音の調子。"@ja ;
+    kg:japaneseEquivalent "音律"@ja ;
+    kg:englishEquivalent "melody; tune"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71259> a ontolex:Word ;
+    rdfs:label "음표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71259> ;
+    kg:japaneseForm "音標"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A19#kanji> ;
+    kg:japaneseReading "おんぴょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71259> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A8%99> ;
+    kg:jmdictEntry "1863480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71259-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71259> a ontolex:Form ;
+    ontolex:writtenRep "음표"@ko, "音標"@ko-Hani ;
+    ontolex:phoneticRep "음표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71259-1> a ontolex:LexicalSense ;
+    skos:definition "楽譜で音の長短や高低を表す記号。"@ja ;
+    kg:japaneseEquivalent "音符"@ja ;
+    kg:englishEquivalent "musical note"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71258> a ontolex:Word ;
+    rdfs:label "음파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71258> ;
+    kg:japaneseForm "音波"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CE2#kanji> ;
+    kg:japaneseReading "おんぱ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71258> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%B3%A2> ;
+    kg:jmdictEntry "1184010" ;
+    ontolex:denotes wd:Q3882459 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568891> ;
+    kg:japaneseLexeme wd:L1338961 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71258-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71258> a ontolex:Form ;
+    ontolex:writtenRep "음파"@ko, "音波"@ko-Hani ;
+    ontolex:phoneticRep "음파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71258-1> a ontolex:LexicalSense ;
+    skos:definition "音の震動による波動。"@ja ;
+    kg:japaneseEquivalent "音波"@ja ;
+    kg:englishEquivalent "sound wave"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w600202> a ontolex:Word ;
+    rdfs:label "음원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f600202> ;
+    kg:japaneseForm "音源"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E90#kanji> ;
+    kg:japaneseReading "おんげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600202> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%BA%90> ;
+    kg:jmdictEntry "1183820" ;
+    ontolex:denotes wd:Q267228 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s600202-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f600202> a ontolex:Form ;
+    ontolex:writtenRep "음원"@ko, "音源"@ko-Hani ;
+    ontolex:phoneticRep "으뭔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s600202-1> a ontolex:LexicalSense ;
+    skos:definition "電子機器で再生される音楽や音。"@ja ;
+    kg:japaneseEquivalent "音源"@ja ;
+    kg:englishEquivalent "music source"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71252> a ontolex:Word ;
+    rdfs:label "음치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71252> ;
+    kg:japaneseForm "音痴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75F4#kanji> ;
+    kg:japaneseReading "おんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71252> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E7%97%B4> ;
+    kg:jmdictEntry "1607660" ;
+    ontolex:denotes wd:Q2784967 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71252-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71252> a ontolex:Form ;
+    ontolex:writtenRep "음치"@ko, "音癡"@ko-Hani ;
+    ontolex:phoneticRep "음치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71252-1> a ontolex:LexicalSense ;
+    skos:definition "音楽に対する感覚が鈍くて、音を正しく区別したり発声したりすることができない人。"@ja ;
+    kg:japaneseEquivalent "音痴"@ja ;
+    kg:englishEquivalent "tone-deaf person; bad singer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71535> a ontolex:Word ;
+    rdfs:label "음정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71535> ;
+    kg:japaneseForm "音程"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0B#kanji> ;
+    kg:japaneseReading "おんてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71535> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E7%A8%8B> ;
+    kg:jmdictEntry "1183970" ;
+    ontolex:denotes wd:Q189962 ;
+    kg:japaneseLexeme wd:L1082029 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71535-1>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s71535-2> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71535> a ontolex:Form ;
+    ontolex:writtenRep "음정"@ko, "音程"@ko-Hani ;
+    ontolex:phoneticRep "음정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71535-1> a ontolex:LexicalSense ;
+    skos:definition "二つの音の高さの隔たり。"@ja ;
+    kg:japaneseEquivalent "音程"@ja ;
+    kg:englishEquivalent "pitch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71535-2> a ontolex:LexicalSense ;
+    skos:definition "音一つ一つの高低の程度。"@ja ;
+    kg:japaneseEquivalent "音程"@ja ;
+    kg:englishEquivalent "pitch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71531> a ontolex:Word ;
+    rdfs:label "음절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71531> ;
+    kg:japaneseForm "音節"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    kg:japaneseReading "おんせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71531> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E7%AF%80> ;
+    kg:jmdictEntry "1183910" ;
+    ontolex:denotes wd:Q8188 ;
+    kg:japaneseLexeme wd:L1338655 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71531-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71531> a ontolex:Form ;
+    ontolex:writtenRep "음절"@ko, "音節"@ko-Hani ;
+    ontolex:phoneticRep "음절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71531-1> a ontolex:LexicalSense ;
+    skos:definition "母音、母音と子音、子音と母音、子音と母音と子音が一つになって発音される単位。"@ja ;
+    kg:japaneseEquivalent "音節"@ja ;
+    kg:englishEquivalent "syllable"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71754> a ontolex:Word ;
+    rdfs:label "음소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71754> ;
+    kg:japaneseForm "音素"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> ;
+    kg:japaneseReading "おんそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71754> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E7%B4%A0> ;
+    kg:jmdictEntry "1183930" ;
+    ontolex:denotes wd:Q8183 ;
+    kg:japaneseLexeme wd:L1833916 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71754-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71754> a ontolex:Form ;
+    ontolex:writtenRep "음소"@ko, "音素"@ko-Hani ;
+    ontolex:phoneticRep "음소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71754-1> a ontolex:LexicalSense ;
+    skos:definition "言葉の意味を区別する音声の最小単位。"@ja ;
+    kg:japaneseEquivalent "音素"@ja ;
+    kg:englishEquivalent "phoneme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71533> a ontolex:Word ;
+    rdfs:label "음색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71533> ;
+    kg:japaneseForm "音色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "おんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71533> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E8%89%B2> ;
+    kg:jmdictEntry "1576910" ;
+    ontolex:denotes wd:Q176501 ;
+    kg:japaneseLexeme wd:L1312756 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71533-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71533> a ontolex:Form ;
+    ontolex:writtenRep "음색"@ko, "音色"@ko-Hani ;
+    ontolex:phoneticRep "음색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71533-1> a ontolex:LexicalSense ;
+    skos:definition "声の特色。"@ja ;
+    kg:japaneseEquivalent "音色"@ja ;
+    kg:englishEquivalent "voice color"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71515> a ontolex:Word ;
+    rdfs:label "음독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71515> ;
+    kg:japaneseForm "音読"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji> ;
+    kg:japaneseReading "おんどく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71515> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E8%AA%AD> ;
+    kg:jmdictEntry "1183990" ;
+    kg:japaneseLexeme wd:L1082031 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71515-1>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s71515-2> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71515> a ontolex:Form ;
+    ontolex:writtenRep "음독"@ko, "音讀"@ko-Hani ;
+    ontolex:phoneticRep "음독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71515-1> a ontolex:LexicalSense ;
+    skos:definition "声を出して文章を読むこと。"@ja ;
+    kg:japaneseEquivalent "音読"@ja ;
+    kg:englishEquivalent "reading aloud"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71515-2> a ontolex:LexicalSense ;
+    skos:definition "漢字を字音で読むこと。"@ja ;
+    kg:japaneseEquivalent "音読"@ja, "音読み"@ja ;
+    kg:englishEquivalent "reading Chinese characters phonetically"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71249> a ontolex:Word ;
+    rdfs:label "음조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71249> ;
+    kg:japaneseForm "音調"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ABF#kanji> ;
+    kg:japaneseReading "おんちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71249> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E8%AA%BF> ;
+    kg:jmdictEntry "1183960" ;
+    kg:japaneseLexeme wd:L1082030 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71249-1>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s71249-2>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s71249-3> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71249> a ontolex:Form ;
+    ontolex:writtenRep "음조"@ko, "音調"@ko-Hani ;
+    ontolex:phoneticRep "음조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71249-1> a ontolex:LexicalSense ;
+    skos:definition "音の高低や強弱、速さなどの具合。"@ja ;
+    kg:japaneseEquivalent "音調"@ja ;
+    kg:englishEquivalent "tone; tune"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71249-2> a ontolex:LexicalSense ;
+    skos:definition "詩歌で、音の高低、強弱、長短などの韻律。"@ja ;
+    kg:japaneseEquivalent "音調"@ja ;
+    kg:englishEquivalent "rhythm; meter; beat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71249-3> a ontolex:LexicalSense ;
+    skos:definition "音の高低の精度と純粋な程度。"@ja ;
+    kg:japaneseEquivalent "調子"@ja ;
+    kg:englishEquivalent "tune"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71253> a ontolex:Word ;
+    rdfs:label "음질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71253> ;
+    kg:japaneseForm "音質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "おんしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71253> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E8%B3%AA> ;
+    kg:jmdictEntry "1183860" ;
+    ontolex:denotes wd:Q7564808 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71253-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71253> a ontolex:Form ;
+    ontolex:writtenRep "음질"@ko, "音質"@ko-Hani ;
+    ontolex:phoneticRep "음질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71253-1> a ontolex:LexicalSense ;
+    skos:definition "発音されたり録音されりした音の良し悪し。"@ja ;
+    kg:japaneseEquivalent "音質"@ja ;
+    kg:englishEquivalent "sound quality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71725> a ontolex:Word ;
+    rdfs:label "음량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71725> ;
+    kg:japaneseForm "音量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "おんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71725> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E9%87%8F> ;
+    kg:jmdictEntry "1184120" ;
+    kg:japaneseLexeme wd:L1082267 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71725-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71725> a ontolex:Form ;
+    ontolex:writtenRep "음량"@ko, "音量"@ko-Hani ;
+    ontolex:phoneticRep "음냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71725-1> a ontolex:LexicalSense ;
+    skos:definition "音の大きさの度合い。"@ja ;
+    kg:japaneseEquivalent "音量"@ja, "ボリューム"@ja ;
+    kg:englishEquivalent "volume"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w92455> a ontolex:Word ;
+    rdfs:label "음계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f92455> ;
+    kg:japaneseForm "音階"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/968E#kanji> ;
+    kg:japaneseReading "おんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92455> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E9%9A%8E> ;
+    kg:jmdictEntry "1183710" ;
+    ontolex:denotes wd:Q179651 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568882> ;
+    kg:japaneseLexeme wd:L1081649 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s92455-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f92455> a ontolex:Form ;
+    ontolex:writtenRep "음계"@ko, "音階"@ko-Hani ;
+    ontolex:phoneticRep "음계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s92455-1> a ontolex:LexicalSense ;
+    skos:definition "楽音を一定の高さの順に並べたもの。東洋音楽は五音音階、西洋音楽は七音音階を基本とする。"@ja ;
+    kg:japaneseEquivalent "音階"@ja, "スケール"@ja ;
+    kg:englishEquivalent "scale"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71520> a ontolex:Word ;
+    rdfs:label "음운"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71520> ;
+    kg:japaneseForm "音韻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97FB#kanji> ;
+    kg:japaneseReading "おんいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71520> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E9%9F%BB> ;
+    kg:jmdictEntry "1183680" ;
+    kg:japaneseLexeme wd:L1082270 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71520-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71520> a ontolex:Form ;
+    ontolex:writtenRep "음운"@ko, "音韻"@ko-Hani ;
+    ontolex:phoneticRep "으문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71520-1> a ontolex:LexicalSense ;
+    skos:definition "言葉の意味を区別する音声の最小単位。"@ja ;
+    kg:japaneseEquivalent "音韻"@ja ;
+    kg:englishEquivalent "phoneme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71264> a ontolex:Word ;
+    rdfs:label "음향"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71264> ;
+    kg:japaneseForm "音響"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97FF#kanji> ;
+    kg:japaneseReading "おんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71264> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E9%9F%BF> ;
+    kg:jmdictEntry "1183780" ;
+    kg:japaneseLexeme wd:L1081886 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71264-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71264> a ontolex:Form ;
+    ontolex:writtenRep "음향"@ko, "音響"@ko-Hani ;
+    ontolex:phoneticRep "음향"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71264-1> a ontolex:LexicalSense ;
+    skos:definition "物体から出る音とその響き。"@ja ;
+    kg:japaneseEquivalent "音響"@ja ;
+    kg:englishEquivalent "sound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w601353> a ontolex:Word ;
+    rdfs:label "음성학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f601353> ;
+    kg:japaneseForm "音声学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "おんせいがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601353> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E5%A3%B0%E5%AD%A6> ;
+    kg:jmdictEntry "1183900" ;
+    ontolex:denotes wd:Q35395 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568892> ;
+    kg:japaneseLexeme wd:L1833903 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s601353-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f601353> a ontolex:Form ;
+    ontolex:writtenRep "음성학"@ko, "音聲學"@ko-Hani ;
+    ontolex:phoneticRep "음성학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s601353-1> a ontolex:LexicalSense ;
+    skos:definition "言語音の構造や特徴などを研究する学問。"@ja ;
+    kg:japaneseEquivalent "音声学"@ja ;
+    kg:englishEquivalent "phonetics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71760> a ontolex:Word ;
+    rdfs:label "음악성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71760> ;
+    kg:japaneseForm "音楽性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "おんがくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71760> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A5%BD%E6%80%A7> ;
+    kg:jmdictEntry "1930890" ;
+    ontolex:denotes wd:Q4130159 ;
+    kg:japaneseLexeme wd:L1833913 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71760-1>, <https://realcdh.github.io/kanjigo-lod/k/97F3#s71760-2> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71760> a ontolex:Form ;
+    ontolex:writtenRep "음악성"@ko, "音樂性"@ko-Hani ;
+    ontolex:phoneticRep "으막썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71760-1> a ontolex:LexicalSense ;
+    skos:definition "音楽的な性質。"@ja ;
+    kg:japaneseEquivalent "音楽性"@ja ;
+    kg:englishEquivalent "musicality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71760-2> a ontolex:LexicalSense ;
+    skos:definition "音楽的な感性や素質。"@ja ;
+    kg:japaneseEquivalent "音楽性"@ja ;
+    kg:englishEquivalent "musicianship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71494> a ontolex:Word ;
+    rdfs:label "음악제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71494> ;
+    kg:japaneseForm "音楽祭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/796D#kanji> ;
+    kg:japaneseReading "おんがくさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71494> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E6%A5%BD%E7%A5%AD> ;
+    kg:jmdictEntry "1607580" ;
+    ontolex:denotes wd:Q868557 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01037181> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71494-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71494> a ontolex:Form ;
+    ontolex:writtenRep "음악제"@ko, "音樂祭"@ko-Hani ;
+    ontolex:phoneticRep "으막쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71494-1> a ontolex:LexicalSense ;
+    skos:definition "記念行事や祭りなどで開催される音楽会。また、一定時期に開かれる大規模な音楽会。"@ja ;
+    kg:japaneseEquivalent "音楽祭"@ja ;
+    kg:englishEquivalent "music festival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71265> a ontolex:Word ;
+    rdfs:label "음향기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71265> ;
+    kg:japaneseForm "音響機"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97FF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "おんきょうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71265> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E9%9F%BF%E6%A9%9F> ;
+    kg:jmdictEntry "2630090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71265-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71265> a ontolex:Form ;
+    ontolex:writtenRep "음향기"@ko, "音響機"@ko-Hani ;
+    ontolex:phoneticRep "음향기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71265-1> a ontolex:LexicalSense ;
+    skos:definition "音を出す機器。"@ja ;
+    kg:japaneseEquivalent "音響機器"@ja ;
+    kg:englishEquivalent "sounder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71541> a ontolex:MultiwordExpression ;
+    rdfs:label "음성 문자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71541> ;
+    kg:japaneseForm "音声文字"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji> ;
+    kg:japaneseReading "おんせいもじ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71541> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71541-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71541> a ontolex:Form ;
+    ontolex:writtenRep "음성 문자"@ko, "音聲文字"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71541-1> a ontolex:LexicalSense ;
+    skos:definition "文字一つ一つが、別に意味をもたず音声のみを表す文字。"@ja ;
+    kg:japaneseEquivalent "音声文字"@ja ;
+    kg:englishEquivalent "phonetic alphabet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#w71851> a ontolex:MultiwordExpression ;
+    rdfs:label "음성 언어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97F3#f71851> ;
+    kg:japaneseForm "音声言語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "おんせいげんご"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71851> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%B3%E5%A3%B0%E8%A8%80%E8%AA%9E> ;
+    kg:jmdictEntry "1684020" ;
+    ontolex:denotes wd:Q1322198 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97F3#s71851-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#f71851> a ontolex:Form ;
+    ontolex:writtenRep "음성 언어"@ko, "音聲言語"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/97F3#s71851-1> a ontolex:LexicalSense ;
+    skos:definition "音声で表す言語。"@ja ;
+    kg:japaneseEquivalent "音声言語"@ja ;
+    kg:englishEquivalent "vocal language"@en .

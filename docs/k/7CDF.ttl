@@ -1,0 +1,39 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7CDF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7CDF#kanji> a kg:Kanji ;
+    rdfs:label "糟"@ja ;
+    skos:exactMatch wd:Q109756853 .
+<https://realcdh.github.io/kanjigo-lod/k/7CDF#w75569> a ontolex:Word ;
+    rdfs:label "조강지처"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7CDF#f75569> ;
+    kg:japaneseForm "糟糠之妻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7CDF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CE0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59BB#kanji> ;
+    kg:japaneseReading "そうこうのつま"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75569> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B3%9F%E7%B3%A0%E3%81%AE%E5%A6%BB> ;
+    kg:jmdictEntry "2569580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7CDF#s75569-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7CDF#f75569> a ontolex:Form ;
+    ontolex:writtenRep "조강지처"@ko, "糟糠之妻"@ko-Hani ;
+    ontolex:phoneticRep "조강지처"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7CDF#s75569-1> a ontolex:LexicalSense ;
+    skos:definition "貧しい頃から共に苦労を重ねてきた妻。"@ja ;
+    kg:japaneseEquivalent "糟糠の妻"@ja ;
+    kg:englishEquivalent "faithful wife"@en .

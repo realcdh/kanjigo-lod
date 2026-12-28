@@ -1,0 +1,170 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5426.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5426#kanji> a kg:Kanji ;
+    rdfs:label "否"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918668 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161550000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5426#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5426#r1> a kg:SoundPair ;
+    kg:onyomi "ヒ"@ja-Kana ;
+    kg:hangul "부"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5426#w59805> a ontolex:Word ;
+    rdfs:label "부정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5426#f59805> ;
+    kg:japaneseForm "否定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5426#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "ひてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59805> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%A6%E5%AE%9A> ;
+    kg:jmdictEntry "1482990" ;
+    kg:japaneseLexeme wd:L1085888 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5426#s59805-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5426#f59805> a ontolex:Form ;
+    ontolex:writtenRep "부정"@ko, "否定"@ko-Hani ;
+    ontolex:phoneticRep "부ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s59805-1> a ontolex:LexicalSense ;
+    skos:definition "そうでないと判断して決定するか、非として反対すること。"@ja ;
+    kg:japaneseEquivalent "否定"@ja ;
+    kg:englishEquivalent "negation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5426#w26326> a ontolex:Word ;
+    rdfs:label "부정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5426#f26326> ;
+    kg:japaneseForm "否定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5426#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ひていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%A6%E5%AE%9A%E7%9A%84> ;
+    kg:jmdictEntry "1483020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5426#s26326-1>, <https://realcdh.github.io/kanjigo-lod/k/5426#s26326-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5426#f26326> a ontolex:Form ;
+    ontolex:writtenRep "부정적"@ko, "否定的"@ko-Hani ;
+    ontolex:phoneticRep "부ː정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s26326-1> a ontolex:LexicalSense ;
+    skos:definition "そうではないと断定したり、正しくないと反対したりすること。"@ja ;
+    kg:japaneseEquivalent "否定的"@ja ;
+    kg:englishEquivalent "being contradictory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s26326-2> a ontolex:LexicalSense ;
+    skos:definition "望ましくないこと。"@ja ;
+    kg:japaneseEquivalent "否定的"@ja ;
+    kg:englishEquivalent "being negative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5426#w26325> a ontolex:Word ;
+    rdfs:label "부정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5426#f26325> ;
+    kg:japaneseForm "否定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5426#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ひていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26325> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%A6%E5%AE%9A%E7%9A%84> ;
+    kg:jmdictEntry "1483020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5426#s26325-1>, <https://realcdh.github.io/kanjigo-lod/k/5426#s26325-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5426#f26325> a ontolex:Form ;
+    ontolex:writtenRep "부정적"@ko, "否定的"@ko-Hani ;
+    ontolex:phoneticRep "부ː정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s26325-1> a ontolex:LexicalSense ;
+    skos:definition "そうではないと断定したり、正しくないと反対したりするさま。"@ja ;
+    kg:japaneseEquivalent "否定的"@ja ;
+    kg:englishEquivalent "contradictory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s26325-2> a ontolex:LexicalSense ;
+    skos:definition "望ましくないさま。"@ja ;
+    kg:japaneseEquivalent "否定的"@ja ;
+    kg:englishEquivalent "negative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5426#w59394> a ontolex:Word ;
+    rdfs:label "부결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5426#f59394> ;
+    kg:japaneseForm "否決"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5426#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C7A#kanji> ;
+    kg:japaneseReading "ひけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59394> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%A6%E6%B1%BA> ;
+    kg:jmdictEntry "1482980" ;
+    kg:japaneseLexeme wd:L1416568 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5426#s59394-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5426#f59394> a ontolex:Form ;
+    ontolex:writtenRep "부결"@ko, "否決"@ko-Hani ;
+    ontolex:phoneticRep "부ː결"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s59394-1> a ontolex:LexicalSense ;
+    skos:definition "会議で話し合った案件に反対して受け入れないことにすること。また、その決定。"@ja ;
+    kg:japaneseEquivalent "否決"@ja ;
+    kg:englishEquivalent "rejection; voting down"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5426#w59711> a ontolex:Word ;
+    rdfs:label "부인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5426#f59711> ;
+    kg:japaneseForm "否認"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5426#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A8D#kanji> ;
+    kg:japaneseReading "ひにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59711> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%A6%E8%AA%8D> ;
+    kg:jmdictEntry "1483040" ;
+    kg:japaneseLexeme wd:L1416571 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5426#s59711-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5426#f59711> a ontolex:Form ;
+    ontolex:writtenRep "부인"@ko, "否認"@ko-Hani ;
+    ontolex:phoneticRep "부ː인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s59711-1> a ontolex:LexicalSense ;
+    skos:definition "ある内容や事実を認めないこと。"@ja ;
+    kg:japaneseEquivalent "否認"@ja ;
+    kg:englishEquivalent "denial"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5426#w59808> a ontolex:Word ;
+    rdfs:label "부정문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5426#f59808> ;
+    kg:japaneseForm "否定文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5426#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "ひていぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59808> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%A6%E5%AE%9A%E6%96%87> ;
+    kg:jmdictEntry "1483030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5426#s59808-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5426#f59808> a ontolex:Form ;
+    ontolex:writtenRep "부정문"@ko, "否定文"@ko-Hani ;
+    ontolex:phoneticRep "부ː정문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5426#s59808-1> a ontolex:LexicalSense ;
+    skos:definition "否定の意味を表す文。"@ja ;
+    kg:japaneseEquivalent "否定文"@ja ;
+    kg:englishEquivalent "negative sentence"@en .

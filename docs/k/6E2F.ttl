@@ -1,0 +1,90 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E2F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#kanji> a kg:Kanji ;
+    rdfs:label "港"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874227 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130560000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6E2F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "항"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#w85340> a ontolex:Word ;
+    rdfs:label "항구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E2F#f85340> ;
+    kg:japaneseForm "港口"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji> ;
+    kg:japaneseReading "こうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85340> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%AF%E5%8F%A3> ;
+    kg:jmdictEntry "1280000" ;
+    kg:japaneseLexeme wd:L1085326 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E2F#s85340-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#f85340> a ontolex:Form ;
+    ontolex:writtenRep "항구"@ko, "港口"@ko-Hani ;
+    ontolex:phoneticRep "항ː구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#s85340-1> a ontolex:LexicalSense ;
+    skos:definition "船舶が出入りできるように川辺や海辺につくった施設。"@ja ;
+    kg:japaneseEquivalent "港"@ja, "港湾"@ja ;
+    kg:englishEquivalent "port; harbor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#w85361> a ontolex:Word ;
+    rdfs:label "항만"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E2F#f85361> ;
+    kg:japaneseForm "港湾"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E7E#kanji> ;
+    kg:japaneseReading "こうわん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85361> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%AF%E6%B9%BE> ;
+    kg:jmdictEntry "1280030" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566851> ;
+    kg:japaneseLexeme wd:L1087657 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E2F#s85361-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#f85361> a ontolex:Form ;
+    ontolex:writtenRep "항만"@ko, "港灣"@ko-Hani ;
+    ontolex:phoneticRep "항ː만"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#s85361-1> a ontolex:LexicalSense ;
+    skos:definition "海が陸地に入り込んでいて、船舶が安全に停泊でき、貨物の積み降ろしや旅客の乗降などに便利な場所。また、そのようにつくった場所。"@ja ;
+    kg:japaneseEquivalent "港湾"@ja, "港"@ja ;
+    kg:englishEquivalent "port; harbor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#w90675> a ontolex:MultiwordExpression ;
+    rdfs:label "항구 도시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E2F#f90675> ;
+    kg:japaneseForm "港口都市"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90675> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E2F#s90675-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#f90675> a ontolex:Form ;
+    ontolex:writtenRep "항구 도시"@ko, "港口都市"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6E2F#s90675-1> a ontolex:LexicalSense ;
+    skos:definition "港のある海辺の町。"@ja ;
+    kg:japaneseEquivalent "港町"@ja, "港湾都市"@ja, "港市"@ja ;
+    kg:englishEquivalent "port city"@en .

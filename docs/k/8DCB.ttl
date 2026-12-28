@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8DCB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#kanji> a kg:Kanji ;
+    rdfs:label "跋"@ja ;
+    skos:exactMatch wd:Q109763585 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8DCB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#r1> a kg:SoundPair ;
+    kg:onyomi "ハツ"@ja-Kana ;
+    kg:hangul "발"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#w57973> a ontolex:Word ;
+    rdfs:label "발호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8DCB#f57973> ;
+    kg:japaneseForm "跋扈"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8DCB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6248#kanji> ;
+    kg:japaneseReading "ばっこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57973> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B7%8B%E6%89%88> ;
+    kg:jmdictEntry "1573260" ;
+    kg:japaneseLexeme wd:L1036545 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8DCB#s57973-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#f57973> a ontolex:Form ;
+    ontolex:writtenRep "발호"@ko, "跋扈"@ko-Hani ;
+    ontolex:phoneticRep "발호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#s57973-1> a ontolex:LexicalSense ;
+    skos:definition "権力を勝手に使い、無礼に振舞うこと。"@ja ;
+    kg:japaneseEquivalent "跋扈"@ja ;
+    kg:englishEquivalent "domineering state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#w56818> a ontolex:Word ;
+    rdfs:label "발문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8DCB#f56818> ;
+    kg:japaneseForm "跋文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8DCB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "ばつぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56818> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B7%8B%E6%96%87> ;
+    kg:jmdictEntry "1680140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8DCB#s56818-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#f56818> a ontolex:Form ;
+    ontolex:writtenRep "발문"@ko, "跋文"@ko-Hani ;
+    ontolex:phoneticRep "발문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8DCB#s56818-1> a ontolex:LexicalSense ;
+    skos:definition "書物の終わりにあらすじと作者をほめる内容を書いた文。"@ja ;
+    kg:japaneseEquivalent "跋文"@ja, "跋語"@ja ;
+    kg:englishEquivalent "epilogue; postscript"@en .

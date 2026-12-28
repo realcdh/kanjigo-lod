@@ -1,0 +1,74 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/74F6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/74F6#kanji> a kg:Kanji ;
+    rdfs:label "瓶"@ja ;
+    kg:koreanForm "甁"@ko-Hani ;
+    skos:exactMatch wd:Q55765967 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/74F6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#r1> a kg:SoundPair ;
+    kg:onyomi "ビン"@ja-Kana ;
+    kg:hangul "병"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#w62777> a ontolex:Word ;
+    rdfs:label "병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/74F6#f62777> ;
+    kg:japaneseForm "瓶"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/74F6#kanji> ;
+    kg:japaneseReading "びん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62777> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%93%B6> ;
+    kg:jmdictEntry "1491120" ;
+    kg:japaneseLexeme wd:L1494018 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/74F6#s62777-1>, <https://realcdh.github.io/kanjigo-lod/k/74F6#s62777-2>, <https://realcdh.github.io/kanjigo-lod/k/74F6#s62777-3> .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#f62777> a ontolex:Form ;
+    ontolex:writtenRep "병"@ko, "甁"@ko-Hani ;
+    ontolex:phoneticRep "병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#s62777-1> a ontolex:LexicalSense ;
+    skos:definition "主に液体や粉を入れるのに用いる、首が長くて細い器。"@ja ;
+    kg:japaneseEquivalent "瓶"@ja, "ボトル"@ja, "とくり"@ja ;
+    kg:englishEquivalent "bottle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#s62777-2> a ontolex:LexicalSense ;
+    skos:definition "液体や粉などを瓶に入れて、その分量をかぞえる単位。"@ja ;
+    kg:japaneseEquivalent "本"@ja ;
+    kg:englishEquivalent "bottle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#s62777-3> a ontolex:LexicalSense ;
+    skos:definition "「何かを入れるための容器」を表す語。"@ja ;
+    kg:japaneseEquivalent "瓶"@ja ;
+    kg:englishEquivalent "bottle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#w59032> a ontolex:Word ;
+    rdfs:label "병맥주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/74F6#f59032> ;
+    kg:japaneseForm "瓶麦酒"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/74F6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59032> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/74F6#s59032-1> .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#f59032> a ontolex:Form ;
+    ontolex:writtenRep "병맥주"@ko, "甁麥酒"@ko-Hani ;
+    ontolex:phoneticRep "병맥쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/74F6#s59032-1> a ontolex:LexicalSense ;
+    skos:definition "瓶詰めのビール。"@ja ;
+    kg:japaneseEquivalent "瓶ビール"@ja ;
+    kg:englishEquivalent "bottled beer"@en .

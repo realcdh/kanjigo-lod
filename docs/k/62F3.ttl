@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62F3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62F3#kanji> a kg:Kanji ;
+    rdfs:label "拳"@ja ;
+    skos:exactMatch wd:Q55852144 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/62F3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/62F3#r1> a kg:SoundPair ;
+    kg:onyomi "ケン"@ja-Kana ;
+    kg:hangul "권"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/62F3#w37397> a ontolex:Word ;
+    rdfs:label "권총"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62F3#f37397> ;
+    kg:japaneseForm "拳銃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9283#kanji> ;
+    kg:japaneseReading "けんじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37397> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%B3%E9%8A%83> ;
+    kg:jmdictEntry "1257760" ;
+    ontolex:denotes wd:Q1574963 ;
+    kg:japaneseLexeme wd:L1828916 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62F3#s37397-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62F3#f37397> a ontolex:Form ;
+    ontolex:writtenRep "권총"@ko, "拳銃"@ko-Hani ;
+    ontolex:phoneticRep "권ː총"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62F3#s37397-1> a ontolex:LexicalSense ;
+    skos:definition "片手に握って使用する小さくて短い銃。"@ja ;
+    kg:japaneseEquivalent "拳銃"@ja ;
+    kg:englishEquivalent "pistol"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62F3#w37403> a ontolex:Word ;
+    rdfs:label "권투"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62F3#f37403> ;
+    kg:japaneseForm "拳闘"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95D8#kanji> ;
+    kg:japaneseReading "けんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37403> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%B3%E9%97%98> ;
+    kg:jmdictEntry "1257770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62F3#s37403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62F3#f37403> a ontolex:Form ;
+    ontolex:writtenRep "권투"@ko, "拳鬪"@ko-Hani ;
+    ontolex:phoneticRep "권ː투"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62F3#s37403-1> a ontolex:LexicalSense ;
+    skos:definition "2人が両手にグローブをはめて、相手を打ち合って勝負を決める運動競技。"@ja ;
+    kg:japaneseEquivalent "拳闘"@ja, "ボクシング"@ja ;
+    kg:englishEquivalent "boxing"@en .

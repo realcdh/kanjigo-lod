@@ -1,0 +1,318 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/821E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/821E#kanji> a kg:Kanji ;
+    rdfs:label "舞"@ja ;
+    skos:exactMatch wd:Q55814571 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/821E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#r1> a kg:SoundPair ;
+    kg:onyomi "ブ"@ja-Kana ;
+    kg:hangul "무"@ko ;
+    kg:wordCount 26 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w15524> a ontolex:Word ;
+    rdfs:label "무대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f15524> ;
+    kg:japaneseForm "舞台"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    kg:japaneseReading "ぶたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15524> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E5%8F%B0> ;
+    kg:jmdictEntry "1499150" ;
+    ontolex:denotes wd:Q194428 ;
+    kg:japaneseLexeme wd:L1248774 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s15524-1>, <https://realcdh.github.io/kanjigo-lod/k/821E#s15524-2>, <https://realcdh.github.io/kanjigo-lod/k/821E#s15524-3> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f15524> a ontolex:Form ;
+    ontolex:writtenRep "무대"@ko, "舞臺"@ko-Hani ;
+    ontolex:phoneticRep "무ː대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s15524-1> a ontolex:LexicalSense ;
+    skos:definition "演劇・舞踊・音楽などを公演するため、客席の前にやや高く設けられた広い場所。"@ja ;
+    kg:japaneseEquivalent "舞台"@ja, "ステージ"@ja ;
+    kg:englishEquivalent "stage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s15524-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 主に活動する場所や分野。"@ja ;
+    kg:japaneseEquivalent "舞台"@ja ;
+    kg:englishEquivalent "stage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s15524-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 話の背景になる場所。"@ja ;
+    kg:japaneseEquivalent "舞台"@ja ;
+    kg:englishEquivalent "set"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w61513> a ontolex:Word ;
+    rdfs:label "무용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f61513> ;
+    kg:japaneseForm "舞踊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E0A#kanji> ;
+    kg:japaneseReading "ぶよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61513> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E8%B8%8A> ;
+    kg:jmdictEntry "1499220" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561135> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s61513-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f61513> a ontolex:Form ;
+    ontolex:writtenRep "무용"@ko, "舞踊"@ko-Hani ;
+    ontolex:phoneticRep "무ː용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s61513-1> a ontolex:LexicalSense ;
+    skos:definition "音楽に合わせて、様々な身振りをして美しさを表現する芸術。"@ja ;
+    kg:japaneseEquivalent "舞踊"@ja ;
+    kg:englishEquivalent "dance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55938> a ontolex:MultiwordExpression ;
+    rdfs:label "무대 감독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55938> ;
+    kg:japaneseForm "舞台監督"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7763#kanji> ;
+    kg:japaneseReading "ぶたいかんとく"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55938> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E5%8F%B0%E7%9B%A3%E7%9D%A3> ;
+    kg:jmdictEntry "1673970" ;
+    kg:japaneseLexeme wd:L1248775 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55938-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55938> a ontolex:Form ;
+    ontolex:writtenRep "무대 감독"@ko, "舞臺監督"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55938-1> a ontolex:LexicalSense ;
+    skos:definition "公演と関連した一連の作業すべてを指揮して進行管理をする責任者。"@ja ;
+    kg:japaneseEquivalent "舞台監督"@ja ;
+    kg:englishEquivalent "stage director"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55940> a ontolex:MultiwordExpression ;
+    rdfs:label "무대 예술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55940> ;
+    kg:japaneseForm "舞台芸術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "ぶたいげいじゅつ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55940> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E5%8F%B0%E8%8A%B8%E8%A1%93> ;
+    kg:jmdictEntry "1673870" ;
+    kg:japaneseLexeme wd:L1248773 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55940-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55940> a ontolex:Form ;
+    ontolex:writtenRep "무대 예술"@ko, "舞臺藝術"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55940-1> a ontolex:LexicalSense ;
+    skos:definition "演劇・音楽・舞踊など舞台で公演する芸術。"@ja ;
+    kg:japaneseEquivalent "舞台芸術"@ja ;
+    kg:englishEquivalent "stage art"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55941> a ontolex:MultiwordExpression ;
+    rdfs:label "무대 의상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55941> ;
+    kg:japaneseForm "舞台衣装"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8863#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji> ;
+    kg:japaneseReading "ぶたいいしょう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55941> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E5%8F%B0%E8%A1%A3%E8%A3%85> ;
+    kg:jmdictEntry "1673860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55941-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55941> a ontolex:Form ;
+    ontolex:writtenRep "무대 의상"@ko, "舞臺衣裳"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55941-1> a ontolex:LexicalSense ;
+    skos:definition "舞台の上で公演をする時に着る衣装。"@ja ;
+    kg:japaneseEquivalent "舞台衣装"@ja, "ステージ衣装"@ja ;
+    kg:englishEquivalent "stage costume"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w56077> a ontolex:Word ;
+    rdfs:label "무희"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f56077> ;
+    kg:japaneseForm "舞姫"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59EB#kanji> ;
+    kg:japaneseReading "ぶき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56077> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E5%A7%AB> ;
+    kg:jmdictEntry "1499210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s56077-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f56077> a ontolex:Form ;
+    ontolex:writtenRep "무희"@ko, "舞姬"@ko-Hani ;
+    ontolex:phoneticRep "무ː히"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s56077-1> a ontolex:LexicalSense ;
+    skos:definition "踊りをおどることを業とする女性。"@ja ;
+    kg:japaneseEquivalent "踊り手"@ja ;
+    kg:englishEquivalent "female dancer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55939> a ontolex:Word ;
+    rdfs:label "무대극"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55939> ;
+    kg:japaneseForm "舞台劇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5287#kanji> ;
+    kg:japaneseReading "ぶたいげき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55939> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E5%8F%B0%E5%8A%87> ;
+    kg:jmdictEntry "1673960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55939-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55939> a ontolex:Form ;
+    ontolex:writtenRep "무대극"@ko, "舞臺劇"@ko-Hani ;
+    ontolex:phoneticRep "무ː대극"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55939-1> a ontolex:LexicalSense ;
+    skos:definition "観客を前にして、舞台で演じる劇。"@ja ;
+    kg:japaneseEquivalent "舞台劇"@ja ;
+    kg:englishEquivalent "stage play"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55014> a ontolex:Word ;
+    rdfs:label "무용단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55014> ;
+    kg:japaneseForm "舞踊団"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    kg:japaneseReading "ぶようだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55014> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E8%B8%8A%E5%9B%A3> ;
+    kg:jmdictEntry "1946170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55014-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55014> a ontolex:Form ;
+    ontolex:writtenRep "무용단"@ko, "舞踊團"@ko-Hani ;
+    ontolex:phoneticRep "무ː용단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55014-1> a ontolex:LexicalSense ;
+    skos:definition "舞踊を研究したり公演する仕事を専門に行う人々の団体。"@ja ;
+    kg:japaneseEquivalent "舞踊団"@ja ;
+    kg:englishEquivalent "dance company"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w15330> a ontolex:Word ;
+    rdfs:label "무용가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f15330> ;
+    kg:japaneseForm "舞踊家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "ぶようか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15330> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E8%B8%8A%E5%AE%B6> ;
+    kg:jmdictEntry "1946160" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561146> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s15330-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f15330> a ontolex:Form ;
+    ontolex:writtenRep "무용가"@ko, "舞踊家"@ko-Hani ;
+    ontolex:phoneticRep "무ː용가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s15330-1> a ontolex:LexicalSense ;
+    skos:definition "舞踊を専門にする人。"@ja ;
+    kg:japaneseEquivalent "舞踊家"@ja, "ダンサー"@ja ;
+    kg:englishEquivalent "dancer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55010> a ontolex:Word ;
+    rdfs:label "무용수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55010> ;
+    kg:japaneseForm "舞踊手"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    kg:japaneseReading "ぶようしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55010> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55010-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55010> a ontolex:Form ;
+    ontolex:writtenRep "무용수"@ko, "舞踊手"@ko-Hani ;
+    ontolex:phoneticRep "무ː용수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55010-1> a ontolex:LexicalSense ;
+    skos:definition "舞踊団などに所属し、舞踊を専門にする人。"@ja ;
+    kg:japaneseEquivalent "舞踊手"@ja, "ダンサー"@ja ;
+    kg:englishEquivalent "dancer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55008> a ontolex:Word ;
+    rdfs:label "무용복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55008> ;
+    kg:japaneseForm "舞踊服"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/670D#kanji> ;
+    kg:japaneseReading "ぶようふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55008> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55008-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55008> a ontolex:Form ;
+    ontolex:writtenRep "무용복"@ko, "舞踊服"@ko-Hani ;
+    ontolex:phoneticRep "무ː용복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55008-1> a ontolex:LexicalSense ;
+    skos:definition "舞踊の時に着る服。"@ja ;
+    kg:japaneseEquivalent "舞踊服"@ja ;
+    kg:englishEquivalent "dance costume"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w55945> a ontolex:Word ;
+    rdfs:label "무도회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f55945> ;
+    kg:japaneseForm "舞踏会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8E0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "ぶとうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55945> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E8%B8%8F%E4%BC%9A> ;
+    kg:jmdictEntry "1499190" ;
+    ontolex:denotes wd:Q478515 ;
+    kg:japaneseLexeme wd:L1832339 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s55945-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f55945> a ontolex:Form ;
+    ontolex:writtenRep "무도회"@ko, "舞蹈會"@ko-Hani ;
+    ontolex:phoneticRep "무ː도회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s55945-1> a ontolex:LexicalSense ;
+    skos:definition "複数の人が一緒にダンスを楽しみながら親睦を深める集まり。"@ja ;
+    kg:japaneseEquivalent "舞踏会"@ja ;
+    kg:englishEquivalent "ball"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w601172> a ontolex:MultiwordExpression ;
+    rdfs:label "무대 연출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f601172> ;
+    kg:japaneseForm "舞台演出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "ぶたいえんしゅつ"@ja-Hira ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601172> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s601172-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f601172> a ontolex:Form ;
+    ontolex:writtenRep "무대 연출"@ko, "舞臺演出"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s601172-1> a ontolex:LexicalSense ;
+    skos:definition "舞台の装置や照明を活用して、舞台を芸術的に完成させる作業を指示したり監督すること。"@ja ;
+    kg:japaneseEquivalent "舞台演出"@ja ;
+    kg:englishEquivalent "stage production"@en .
+<https://realcdh.github.io/kanjigo-lod/k/821E#w601665> a ontolex:MultiwordExpression ;
+    rdfs:label "무대 장치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/821E#f601665> ;
+    kg:japaneseForm "舞台装置"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/821E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6E#kanji> ;
+    kg:japaneseReading "ぶたいそうち"@ja-Hira ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601665> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%9E%E5%8F%B0%E8%A3%85%E7%BD%AE> ;
+    kg:jmdictEntry "1638890" ;
+    kg:japaneseLexeme wd:L1248776 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/821E#s601665-1> .
+<https://realcdh.github.io/kanjigo-lod/k/821E#f601665> a ontolex:Form ;
+    ontolex:writtenRep "무대 장치"@ko, "舞臺裝置"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/821E#s601665-1> a ontolex:LexicalSense ;
+    skos:definition "公演のために舞台を飾ること。 または、背景、構造物、小物などの装置。"@ja ;
+    kg:japaneseEquivalent "舞台装置"@ja ;
+    kg:englishEquivalent "stage setting"@en .

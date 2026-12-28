@@ -1,0 +1,70 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8217.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8217#kanji> a kg:Kanji ;
+    rdfs:label "舗"@ja ;
+    kg:koreanForm "鋪"@ko-Hani ;
+    skos:exactMatch wd:Q55814570 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8217#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8217#r1> a kg:SoundPair ;
+    kg:onyomi "ホ"@ja-Kana ;
+    kg:hangul "포"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8217#w84600> a ontolex:Word ;
+    rdfs:label "포장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8217#f84600> ;
+    kg:japaneseForm "舗装"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji> ;
+    kg:japaneseReading "ほそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84600> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%97%E8%A3%85> ;
+    kg:jmdictEntry "1514070" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563494> ;
+    kg:japaneseLexeme wd:L1549027 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8217#s84600-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8217#f84600> a ontolex:Form ;
+    ontolex:writtenRep "포장"@ko, "鋪裝"@ko-Hani ;
+    ontolex:phoneticRep "포장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8217#s84600-1> a ontolex:LexicalSense ;
+    skos:definition "道路に石や砂などを敷いて、その上をセメントやアスファルトなどで覆うことで、地面を強く平坦にすること。"@ja ;
+    kg:japaneseEquivalent "舗装"@ja ;
+    kg:englishEquivalent "pavement; surfacing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8217#w84601> a ontolex:Word ;
+    rdfs:label "포장도로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8217#f84601> ;
+    kg:japaneseForm "舗装道路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "ほそうどうろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84601> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%97%E8%A3%85%E9%81%93%E8%B7%AF> ;
+    kg:jmdictEntry "1514080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8217#s84601-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8217#f84601> a ontolex:Form ;
+    ontolex:writtenRep "포장도로"@ko, "鋪裝道路"@ko-Hani ;
+    ontolex:phoneticRep "포장도로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8217#s84601-1> a ontolex:LexicalSense ;
+    skos:definition "人や車が通りやすくするために、道路に石や砂などを敷いて、その上をセメントやアスファルトなどで覆うことで、強く平坦にした広い道。"@ja ;
+    kg:japaneseEquivalent "舗装道路"@ja ;
+    kg:englishEquivalent "paved road; paved street; pavement"@en .

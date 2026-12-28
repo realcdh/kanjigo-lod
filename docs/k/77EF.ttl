@@ -1,0 +1,108 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77EF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77EF#kanji> a kg:Kanji ;
+    rdfs:label "矯"@ja ;
+    skos:exactMatch wd:Q55766001 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/77EF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "교"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#w30680> a ontolex:Word ;
+    rdfs:label "교도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77EF#f30680> ;
+    kg:japaneseForm "矯導"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C0E#kanji> ;
+    kg:japaneseReading "きょうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30680> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77EF#s30680-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#f30680> a ontolex:Form ;
+    ontolex:writtenRep "교도"@ko, "矯導"@ko-Hani ;
+    ontolex:phoneticRep "교ː도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#s30680-1> a ontolex:LexicalSense ;
+    skos:definition "過ちを犯した者を正しい方向へ導き、指導すること。"@ja ;
+    kg:japaneseEquivalent "矯導"@ja ;
+    kg:englishEquivalent "correctional discipline; rehabilitation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#w35154> a ontolex:Word ;
+    rdfs:label "교정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77EF#f35154> ;
+    kg:japaneseForm "矯正"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B63#kanji> ;
+    kg:japaneseReading "きょうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35154> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9F%AF%E6%AD%A3> ;
+    kg:jmdictEntry "1237800" ;
+    kg:japaneseLexeme wd:L1368303 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77EF#s35154-1>, <https://realcdh.github.io/kanjigo-lod/k/77EF#s35154-2> .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#f35154> a ontolex:Form ;
+    ontolex:writtenRep "교정"@ko, "矯正"@ko-Hani ;
+    ontolex:phoneticRep "교ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#s35154-1> a ontolex:LexicalSense ;
+    skos:definition "不ぞろいで、曲がったり正しくないものを正すこと。"@ja ;
+    kg:japaneseEquivalent "矯正"@ja ;
+    kg:englishEquivalent "correction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#s35154-2> a ontolex:LexicalSense ;
+    skos:definition "刑務所や少年院などで罪を犯した人の品性と行動を矯めること。"@ja ;
+    kg:japaneseEquivalent "矯正"@ja ;
+    kg:englishEquivalent "correction; remediation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#w30681> a ontolex:Word ;
+    rdfs:label "교도관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77EF#f30681> ;
+    kg:japaneseForm "矯導官"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji> ;
+    kg:japaneseReading "きょうどうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30681> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77EF#s30681-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#f30681> a ontolex:Form ;
+    ontolex:writtenRep "교도관"@ko, "矯導官"@ko-Hani ;
+    ontolex:phoneticRep "교ː도관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#s30681-1> a ontolex:LexicalSense ;
+    skos:definition "刑務所で服役者を指導し、管理する仕事をする公務員。"@ja ;
+    kg:japaneseEquivalent "矯導官"@ja, "刑務官"@ja ;
+    kg:englishEquivalent "prison guard; prison officer; correctional officer; corrections officer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#w30682> a ontolex:Word ;
+    rdfs:label "교도소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77EF#f30682> ;
+    kg:japaneseForm "矯導所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C0E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "きょうどうしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30682> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77EF#s30682-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#f30682> a ontolex:Form ;
+    ontolex:writtenRep "교도소"@ko, "矯導所"@ko-Hani ;
+    ontolex:phoneticRep "교ː도소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77EF#s30682-1> a ontolex:LexicalSense ;
+    skos:definition "罪を犯した者を収容して管理する施設。"@ja ;
+    kg:japaneseEquivalent "矯導所"@ja, "刑務所"@ja ;
+    kg:englishEquivalent "prison; jail"@en .

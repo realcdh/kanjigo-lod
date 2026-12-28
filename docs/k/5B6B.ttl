@@ -1,0 +1,91 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B6B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji> a kg:Kanji ;
+    rdfs:label "孫"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881916 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141290000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B6B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#r1> a kg:SoundPair ;
+    kg:onyomi "ソン"@ja-Kana ;
+    kg:hangul "손"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#w15599> a ontolex:Word ;
+    rdfs:label "손녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B6B#f15599> ;
+    kg:japaneseForm "孫女"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15599> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B6B#s15599-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#f15599> a ontolex:Form ;
+    ontolex:writtenRep "손녀"@ko, "孫女"@ko-Hani ;
+    ontolex:phoneticRep "손녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#s15599-1> a ontolex:LexicalSense ;
+    skos:definition "息子の娘。また、娘の娘。"@ja ;
+    kg:japaneseEquivalent "孫娘"@ja ;
+    kg:englishEquivalent "granddaughter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#w63880> a ontolex:Word ;
+    rdfs:label "손자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B6B#f63880> ;
+    kg:japaneseForm "孫子"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "そんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63880> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%AB%E5%AD%90> ;
+    kg:jmdictEntry "2153710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B6B#s63880-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#f63880> a ontolex:Form ;
+    ontolex:writtenRep "손자"@ko, "孫子"@ko-Hani ;
+    ontolex:phoneticRep "손자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#s63880-1> a ontolex:LexicalSense ;
+    skos:definition "息子の息子。また、娘の息子。"@ja ;
+    kg:japaneseEquivalent "孫"@ja, "孫息子"@ja ;
+    kg:englishEquivalent "grandson"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#w63905> a ontolex:Word ;
+    rdfs:label "손"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B6B#f63905> ;
+    kg:japaneseForm "孫"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji> ;
+    kg:japaneseReading "そん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63905> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%AB> ;
+    kg:jmdictEntry "2843407" ;
+    kg:japaneseLexeme wd:L622607 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B6B#s63905-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#f63905> a ontolex:Form ;
+    ontolex:writtenRep "손"@ko, "孫"@ko-Hani ;
+    ontolex:phoneticRep "손ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B6B#s63905-1> a ontolex:LexicalSense ;
+    skos:definition "自分の世代から数世代が過ぎた後の子供をひっくるめて言う語。"@ja ;
+    kg:japaneseEquivalent "子孫"@ja, "子供"@ja ;
+    kg:englishEquivalent "descendant; posterity"@en .

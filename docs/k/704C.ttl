@@ -1,0 +1,90 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/704C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/704C#kanji> a kg:Kanji ;
+    rdfs:label "灌"@ja ;
+    skos:exactMatch wd:Q109753175 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/704C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/704C#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "관"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/704C#w34840> a ontolex:Word ;
+    rdfs:label "관목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/704C#f34840> ;
+    kg:japaneseForm "灌木"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/704C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji> ;
+    kg:japaneseReading "かんぼく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34840> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%81%8C%E6%9C%A8> ;
+    kg:jmdictEntry "1666950" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564850> ;
+    kg:japaneseLexeme wd:L1549075 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/704C#s34840-1> .
+<https://realcdh.github.io/kanjigo-lod/k/704C#f34840> a ontolex:Form ;
+    ontolex:writtenRep "관목"@ko, "灌木"@ko-Hani ;
+    ontolex:phoneticRep "관ː목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/704C#s34840-1> a ontolex:LexicalSense ;
+    skos:definition "丈が低く、下の方から枝がたくさん出て、大きい幹と枝とが区別しにくい、ムクゲやツツジ類の木。"@ja ;
+    kg:japaneseEquivalent "灌木"@ja, "低木"@ja ;
+    kg:englishEquivalent "shrub"@en .
+<https://realcdh.github.io/kanjigo-lod/k/704C#w22035> a ontolex:Word ;
+    rdfs:label "관개"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/704C#f22035> ;
+    kg:japaneseForm "灌漑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/704C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F11#kanji> ;
+    kg:japaneseReading "かんがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22035> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%81%8C%E6%BC%91> ;
+    kg:jmdictEntry "1213270" ;
+    ontolex:denotes wd:Q11453 ;
+    kg:japaneseLexeme wd:L1021640 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/704C#s22035-1> .
+<https://realcdh.github.io/kanjigo-lod/k/704C#f22035> a ontolex:Form ;
+    ontolex:writtenRep "관개"@ko, "灌漑"@ko-Hani ;
+    ontolex:phoneticRep "관ː개"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/704C#s22035-1> a ontolex:LexicalSense ;
+    skos:definition "農業に必要な水を田畑に引くこと。"@ja ;
+    kg:japaneseEquivalent "灌漑"@ja ;
+    kg:englishEquivalent "irrigation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/704C#w22024> a ontolex:Word ;
+    rdfs:label "관개수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/704C#f22024> ;
+    kg:japaneseForm "灌漑水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/704C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "かんがいすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22024> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/704C#s22024-1> .
+<https://realcdh.github.io/kanjigo-lod/k/704C#f22024> a ontolex:Form ;
+    ontolex:writtenRep "관개수"@ko, "灌漑水"@ko-Hani ;
+    ontolex:phoneticRep "관ː개수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/704C#s22024-1> a ontolex:LexicalSense ;
+    skos:definition "農業に必要で田畑に引く水。"@ja ;
+    kg:japaneseEquivalent "灌漑水"@ja ;
+    kg:englishEquivalent "irrigation water"@en .

@@ -1,0 +1,61 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/918B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/918B#kanji> a kg:Kanji ;
+    rdfs:label "醋"@ja ;
+    skos:exactMatch wd:Q109764664 .
+<https://realcdh.github.io/kanjigo-lod/k/918B#w79192> a ontolex:Word ;
+    rdfs:label "초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/918B#f79192> ;
+    kg:japaneseForm "醋"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/918B#kanji> ;
+    kg:japaneseReading "す"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79192> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%86%8B> ;
+    kg:jmdictEntry "1370270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/918B#s79192-1> .
+<https://realcdh.github.io/kanjigo-lod/k/918B#f79192> a ontolex:Form ;
+    ontolex:writtenRep "초"@ko, "醋"@ko-Hani ;
+    ontolex:phoneticRep "초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/918B#s79192-1> a ontolex:LexicalSense ;
+    skos:definition "原料を醗酵させて作る、酸味のする液体調味料。"@ja ;
+    kg:japaneseEquivalent "酢"@ja ;
+    kg:englishEquivalent "vinegar"@en .
+<https://realcdh.github.io/kanjigo-lod/k/918B#w79429> a ontolex:Word ;
+    rdfs:label "초장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/918B#f79429> ;
+    kg:japaneseForm "醋醤"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/918B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91A4#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79429> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/918B#s79429-1>, <https://realcdh.github.io/kanjigo-lod/k/918B#s79429-2> .
+<https://realcdh.github.io/kanjigo-lod/k/918B#f79429> a ontolex:Form ;
+    ontolex:writtenRep "초장"@ko, "醋醬"@ko-Hani ;
+    ontolex:phoneticRep "초장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/918B#s79429-1> a ontolex:LexicalSense ;
+    skos:definition "酢を入れたカンジャン。"@ja ;
+    kg:japaneseEquivalent "チョジャン"@ja, "チョガンジャン"@ja, "醋カンジャン"@ja ;
+    kg:englishEquivalent "vinegared soy sauce"@en .
+<https://realcdh.github.io/kanjigo-lod/k/918B#s79429-2> a ontolex:LexicalSense ;
+    skos:definition "酢を入れたコチュジャン。"@ja ;
+    kg:japaneseEquivalent "チョジャン"@ja, "チョゴチュジャン"@ja, "酢コチュジャン"@ja ;
+    kg:englishEquivalent "vinegared red pepper paste"@en .

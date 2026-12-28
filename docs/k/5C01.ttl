@@ -1,0 +1,345 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C01.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5C01#kanji> a kg:Kanji ;
+    rdfs:label "封"@ja ;
+    skos:exactMatch wd:Q55408490 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5C01#r1>, <https://realcdh.github.io/kanjigo-lod/k/5C01#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#r1> a kg:SoundPair ;
+    kg:onyomi "フウ"@ja-Kana ;
+    kg:hangul "봉"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#r2> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "봉"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59756> a ontolex:Word ;
+    rdfs:label "봉투"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59756> ;
+    kg:japaneseForm "封套"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5957#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59756> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59756-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59756> a ontolex:Form ;
+    ontolex:writtenRep "봉투"@ko, "封套"@ko-Hani ;
+    ontolex:phoneticRep "봉투"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59756-1> a ontolex:LexicalSense ;
+    skos:definition "手紙や書類などを入れるために紙で作った袋。"@ja ;
+    kg:japaneseEquivalent "封筒"@ja ;
+    kg:englishEquivalent "envelope"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59925> a ontolex:Word ;
+    rdfs:label "봉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59925> ;
+    kg:japaneseForm "封"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji> ;
+    kg:japaneseReading "ふう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59925> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81> ;
+    kg:jmdictEntry "1499580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59925-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59925> a ontolex:Form ;
+    ontolex:writtenRep "봉"@ko, "封"@ko-Hani ;
+    ontolex:phoneticRep "봉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59925-1> a ontolex:LexicalSense ;
+    skos:definition "ものを袋や封筒などに入れてその分量を数える単位。"@ja ;
+    kg:japaneseEquivalent "袋"@ja ;
+    kg:englishEquivalent "bong"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59344> a ontolex:Word ;
+    rdfs:label "봉지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59344> ;
+    kg:japaneseForm "封紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59344> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59344-1>, <https://realcdh.github.io/kanjigo-lod/k/5C01#s59344-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59344> a ontolex:Form ;
+    ontolex:writtenRep "봉지"@ko, "封紙"@ko-Hani ;
+    ontolex:phoneticRep "봉지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59344-1> a ontolex:LexicalSense ;
+    skos:definition "中に物を入れるために、紙やビニールなどで作ったもの。"@ja ;
+    kg:japaneseEquivalent "袋"@ja ;
+    kg:englishEquivalent "bag; pouch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59344-2> a ontolex:LexicalSense ;
+    skos:definition "小さい物や粉などを袋に入れて、その分量をかぞえる単位。"@ja ;
+    kg:japaneseEquivalent "袋"@ja ;
+    kg:englishEquivalent "bag; pouch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59340> a ontolex:Word ;
+    rdfs:label "봉인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59340> ;
+    kg:japaneseForm "封印"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5370#kanji> ;
+    kg:japaneseReading "ふういん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59340> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E5%8D%B0> ;
+    kg:jmdictEntry "1499610" ;
+    kg:japaneseLexeme wd:L1521874 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59340-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59340> a ontolex:Form ;
+    ontolex:writtenRep "봉인"@ko, "封印"@ko-Hani ;
+    ontolex:phoneticRep "봉인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59340-1> a ontolex:LexicalSense ;
+    skos:definition "封筒や箱などに封をして、そこに印を押すこと。また、その印。"@ja ;
+    kg:japaneseEquivalent "封印"@ja ;
+    kg:englishEquivalent "sealing; seal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59886> a ontolex:Word ;
+    rdfs:label "봉합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59886> ;
+    kg:japaneseForm "封合"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59886> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59886-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59886> a ontolex:Form ;
+    ontolex:writtenRep "봉합"@ko, "封合"@ko-Hani ;
+    ontolex:phoneticRep "봉합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59886-1> a ontolex:LexicalSense ;
+    skos:definition "封筒などにものを入れて開かないようにしっかり封じ合わせること。"@ja ;
+    kg:englishEquivalent "sealing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59868> a ontolex:Word ;
+    rdfs:label "봉분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59868> ;
+    kg:japaneseForm "封墳"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58B3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59868> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59868-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59868> a ontolex:Form ;
+    ontolex:writtenRep "봉분"@ko, "封墳"@ko-Hani ;
+    ontolex:phoneticRep "봉분"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59868-1> a ontolex:LexicalSense ;
+    skos:definition "土を丸く盛り上げて墓を作ること。また、その墓。"@ja ;
+    kg:englishEquivalent "burial mound; grave mound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59901> a ontolex:Word ;
+    rdfs:label "봉건"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59901> ;
+    kg:japaneseForm "封建"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji> ;
+    kg:japaneseReading "ほうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59901> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E5%BB%BA> ;
+    kg:jmdictEntry "1499620" ;
+    kg:japaneseLexeme wd:L1037256 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59901-1>, <https://realcdh.github.io/kanjigo-lod/k/5C01#s59901-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59901> a ontolex:Form ;
+    ontolex:writtenRep "봉건"@ko, "封建"@ko-Hani ;
+    ontolex:phoneticRep "봉건"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59901-1> a ontolex:LexicalSense ;
+    skos:definition "君主が諸侯に国の土地を分け与え、統治させること。"@ja ;
+    kg:japaneseEquivalent "封建"@ja ;
+    kg:englishEquivalent "feudality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59901-2> a ontolex:LexicalSense ;
+    skos:definition "昔、君主と諸侯の間の主従関係に基づいた政治制度。"@ja ;
+    kg:japaneseEquivalent "封建"@ja ;
+    kg:englishEquivalent "feudalism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59876> a ontolex:Word ;
+    rdfs:label "봉쇄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59876> ;
+    kg:japaneseForm "封鎖"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9396#kanji> ;
+    kg:japaneseReading "ふうさ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59876> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E9%8E%96> ;
+    kg:jmdictEntry "1499650" ;
+    ontolex:denotes wd:Q273976 ;
+    kg:japaneseLexeme wd:L1827858 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59876-1>, <https://realcdh.github.io/kanjigo-lod/k/5C01#s59876-2>, <https://realcdh.github.io/kanjigo-lod/k/5C01#s59876-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59876> a ontolex:Form ;
+    ontolex:writtenRep "봉쇄"@ko, "封鎖"@ko-Hani ;
+    ontolex:phoneticRep "봉쇄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59876-1> a ontolex:LexicalSense ;
+    skos:definition "出入りできないように封じたり閉ざしたりすること。"@ja ;
+    kg:japaneseEquivalent "封鎖"@ja ;
+    kg:englishEquivalent "blockade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59876-2> a ontolex:LexicalSense ;
+    skos:definition "他国の海上交通を封じること。"@ja ;
+    kg:japaneseEquivalent "封鎖"@ja ;
+    kg:englishEquivalent "blockade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59876-3> a ontolex:LexicalSense ;
+    skos:definition "対外的な経済交流を封じること。"@ja ;
+    kg:japaneseEquivalent "封鎖"@ja ;
+    kg:englishEquivalent "blockade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59889> a ontolex:Word ;
+    rdfs:label "봉건성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59889> ;
+    kg:japaneseForm "封建性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ほうけんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59889> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59889-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59889> a ontolex:Form ;
+    ontolex:writtenRep "봉건성"@ko, "封建性"@ko-Hani ;
+    ontolex:phoneticRep "봉건썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59889-1> a ontolex:LexicalSense ;
+    skos:definition "封建主義・封建思想によって政治・社会・文化などに現れる古くて閉鎖的な性質。"@ja ;
+    kg:japaneseEquivalent "封建性"@ja ;
+    kg:englishEquivalent "feudality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59894> a ontolex:Word ;
+    rdfs:label "봉건적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59894> ;
+    kg:japaneseForm "封建的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ほうけんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59894> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E5%BB%BA%E7%9A%84> ;
+    kg:jmdictEntry "1611510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59894-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59894> a ontolex:Form ;
+    ontolex:writtenRep "봉건적"@ko, "封建的"@ko-Hani ;
+    ontolex:phoneticRep "봉건적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59894-1> a ontolex:LexicalSense ;
+    skos:definition "封建制度のように上下関係の秩序を重要視し、近代以前の性格を持っていること。"@ja ;
+    kg:japaneseEquivalent "封建的"@ja ;
+    kg:englishEquivalent "being feudal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59891> a ontolex:Word ;
+    rdfs:label "봉건적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59891> ;
+    kg:japaneseForm "封建的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ほうけんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59891> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E5%BB%BA%E7%9A%84> ;
+    kg:jmdictEntry "1611510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59891-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59891> a ontolex:Form ;
+    ontolex:writtenRep "봉건적"@ko, "封建的"@ko-Hani ;
+    ontolex:phoneticRep "봉건적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59891-1> a ontolex:LexicalSense ;
+    skos:definition "封建制度のように上下関係の秩序を重要視し、近代以前の性格を持っているさま。"@ja ;
+    kg:japaneseEquivalent "封建的"@ja ;
+    kg:englishEquivalent "feudal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59878> a ontolex:Word ;
+    rdfs:label "봉쇄망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59878> ;
+    kg:japaneseForm "封鎖網"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9396#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB2#kanji> ;
+    kg:japaneseReading "ふうさもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59878> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59878-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59878> a ontolex:Form ;
+    ontolex:writtenRep "봉쇄망"@ko, "封鎖網"@ko-Hani ;
+    ontolex:phoneticRep "봉쇄망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59878-1> a ontolex:LexicalSense ;
+    skos:definition "互いに連結されたまま随所に広がっていて、何ひとつ入り込めないように防ぐ組織。"@ja ;
+    kg:japaneseEquivalent "封鎖網"@ja ;
+    kg:englishEquivalent "blockade network"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59899> a ontolex:Word ;
+    rdfs:label "봉건주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59899> ;
+    kg:japaneseForm "封建主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "ほうけんしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59899> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E5%BB%BA%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1611500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59899-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59899> a ontolex:Form ;
+    ontolex:writtenRep "봉건주의"@ko, "封建主義"@ko-Hani ;
+    ontolex:phoneticRep "봉건주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59899-1> a ontolex:LexicalSense ;
+    skos:definition "階級の高い人が権力を持って階級の低い人を従属させて治める封建社会の支配理念。"@ja ;
+    kg:japaneseEquivalent "封建主義"@ja ;
+    kg:englishEquivalent "feudalism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59897> a ontolex:MultiwordExpression ;
+    rdfs:label "봉건 제도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59897> ;
+    kg:japaneseForm "封建制度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "ほうけんせいど"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59897> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E5%BB%BA%E5%88%B6%E5%BA%A6> ;
+    kg:jmdictEntry "1499640" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563368> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59897-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59897> a ontolex:Form ;
+    ontolex:writtenRep "봉건 제도"@ko, "封建制度"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59897-1> a ontolex:LexicalSense ;
+    skos:definition "昔、君主と諸侯の間の主従関係に基づく政治制度。"@ja ;
+    kg:japaneseEquivalent "封建制度"@ja ;
+    kg:englishEquivalent "feudalism; the feudal system"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#w59884> a ontolex:MultiwordExpression ;
+    rdfs:label "봉건 사회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5C01#f59884> ;
+    kg:japaneseForm "封建社会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "ほうけんしゃかい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59884> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%81%E5%BB%BA%E7%A4%BE%E4%BC%9A> ;
+    kg:jmdictEntry "1729320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5C01#s59884-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#f59884> a ontolex:Form ;
+    ontolex:writtenRep "봉건 사회"@ko, "封建社會"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5C01#s59884-1> a ontolex:LexicalSense ;
+    skos:definition "中世において君主や諸侯などが自分の土地を農民に耕作させて農産物を収穫する生産様式に基づく社会。"@ja ;
+    kg:japaneseEquivalent "封建社会"@ja ;
+    kg:englishEquivalent "feudal society"@en .

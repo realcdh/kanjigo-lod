@@ -1,0 +1,38 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5ABD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5ABD#kanji> a kg:Kanji ;
+    rdfs:label "媽"@ja ;
+    skos:exactMatch wd:Q109741043 .
+<https://realcdh.github.io/kanjigo-lod/k/5ABD#w51779> a ontolex:Word ;
+    rdfs:label "마마"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5ABD#f51779> ;
+    kg:japaneseForm "媽媽"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5ABD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51779> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5ABD#s51779-1>, <https://realcdh.github.io/kanjigo-lod/k/5ABD#s51779-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5ABD#f51779> a ontolex:Form ;
+    ontolex:writtenRep "마마"@ko, "媽媽"@ko-Hani ;
+    ontolex:phoneticRep "마ː마"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5ABD#s51779-1> a ontolex:LexicalSense ;
+    skos:definition "痘瘡ウィルスに感染して起こり、高熱と全身に発疹が出る伝染病。"@ja ;
+    kg:japaneseEquivalent "痘瘡"@ja, "疱瘡"@ja, "天然痘"@ja ;
+    kg:englishEquivalent "smallpox"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5ABD#s51779-2> a ontolex:LexicalSense ;
+    skos:definition "王様やその家族と関連した言葉の後に付けて尊敬の意を表す語。"@ja ;
+    kg:englishEquivalent "your majesty; your highness"@en .

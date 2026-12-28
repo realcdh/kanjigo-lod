@@ -1,0 +1,103 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/69D8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/69D8#kanji> a kg:Kanji ;
+    rdfs:label "様"@ja ;
+    kg:koreanForm "樣"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875305 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131900000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/69D8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#r1> a kg:SoundPair ;
+    kg:onyomi "ヨウ"@ja-Kana ;
+    kg:hangul "양"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#w24028> a ontolex:Word ;
+    rdfs:label "양식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/69D8#f24028> ;
+    kg:japaneseForm "様式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/69D8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "ようしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24028> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A7%98%E5%BC%8F> ;
+    kg:jmdictEntry "1545830" ;
+    kg:japaneseLexeme wd:L1504326 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/69D8#s24028-1>, <https://realcdh.github.io/kanjigo-lod/k/69D8#s24028-2>, <https://realcdh.github.io/kanjigo-lod/k/69D8#s24028-3> .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#f24028> a ontolex:Form ;
+    ontolex:writtenRep "양식"@ko, "樣式"@ko-Hani ;
+    ontolex:phoneticRep "양식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#s24028-1> a ontolex:LexicalSense ;
+    skos:definition "何かをするのに必要な、一定の形式や方式。"@ja ;
+    kg:japaneseEquivalent "様式"@ja ;
+    kg:englishEquivalent "mode; form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#s24028-2> a ontolex:LexicalSense ;
+    skos:definition "長い時間を経て、自然に形成されてきた共通の方式。"@ja ;
+    kg:japaneseEquivalent "様式"@ja ;
+    kg:englishEquivalent "style; manner; way"@en .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#s24028-3> a ontolex:LexicalSense ;
+    skos:definition "時代や部類によって表れる、芸術作品や建築物などの独特な表現方法や形式。"@ja ;
+    kg:japaneseEquivalent "様式"@ja ;
+    kg:englishEquivalent "style; order"@en .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#w67243> a ontolex:Word ;
+    rdfs:label "양태"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/69D8#f67243> ;
+    kg:japaneseForm "様態"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/69D8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji> ;
+    kg:japaneseReading "ようたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67243> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A7%98%E6%85%8B> ;
+    kg:jmdictEntry "1545850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/69D8#s67243-1> .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#f67243> a ontolex:Form ;
+    ontolex:writtenRep "양태"@ko, "樣態"@ko-Hani ;
+    ontolex:phoneticRep "양태"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#s67243-1> a ontolex:LexicalSense ;
+    skos:definition "ある模様や状態。"@ja ;
+    kg:japaneseEquivalent "様態"@ja, "様相"@ja ;
+    kg:englishEquivalent "look; state; manifestation; pattern"@en .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#w90578> a ontolex:Word ;
+    rdfs:label "양상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/69D8#f90578> ;
+    kg:japaneseForm "様相"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/69D8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F8#kanji> ;
+    kg:japaneseReading "ようそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90578> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A7%98%E7%9B%B8> ;
+    kg:jmdictEntry "1545840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/69D8#s90578-1> .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#f90578> a ontolex:Form ;
+    ontolex:writtenRep "양상"@ko, "樣相"@ko-Hani ;
+    ontolex:phoneticRep "양상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/69D8#s90578-1> a ontolex:LexicalSense ;
+    skos:definition "事物・現象の模様や状態。"@ja ;
+    kg:japaneseEquivalent "様相"@ja ;
+    kg:englishEquivalent "look; aspect; status"@en .

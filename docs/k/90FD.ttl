@@ -1,0 +1,650 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90FD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90FD#kanji> a kg:Kanji ;
+    rdfs:label "都"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q3595023 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131360000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/90FD#r1>, <https://realcdh.github.io/kanjigo-lod/k/90FD#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#r1> a kg:SoundPair ;
+    kg:onyomi "ト"@ja-Kana ;
+    kg:hangul "도"@ko ;
+    kg:wordCount 28 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#r2> a kg:SoundPair ;
+    kg:onyomi "ツ"@ja-Kana ;
+    kg:hangul "도"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w70743> a ontolex:Word ;
+    rdfs:label "도시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f70743> ;
+    kg:japaneseForm "都市"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji> ;
+    kg:japaneseReading "とし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70743> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%B8%82> ;
+    kg:jmdictEntry "1444990" ;
+    ontolex:denotes wd:Q515 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573347> ;
+    kg:japaneseLexeme wd:L703899 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s70743-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f70743> a ontolex:Form ;
+    ontolex:writtenRep "도시"@ko, "都市"@ko-Hani ;
+    ontolex:phoneticRep "도시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s70743-1> a ontolex:LexicalSense ;
+    skos:definition "政治、経済、文化の中心となり、人々が多く住む地域。"@ja ;
+    kg:japaneseEquivalent "都市"@ja ;
+    kg:englishEquivalent "city"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w14394> a ontolex:Word ;
+    rdfs:label "도심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f14394> ;
+    kg:japaneseForm "都心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "としん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14394> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%BF%83> ;
+    kg:jmdictEntry "1445000" ;
+    ontolex:denotes wd:Q1468524 ;
+    kg:japaneseLexeme wd:L711170 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s14394-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f14394> a ontolex:Form ;
+    ontolex:writtenRep "도심"@ko, "都心"@ko-Hani ;
+    ontolex:phoneticRep "도심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s14394-1> a ontolex:LexicalSense ;
+    skos:definition "都市の中心。"@ja ;
+    kg:japaneseEquivalent "都心"@ja ;
+    kg:englishEquivalent "downtown"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47098> a ontolex:Word ;
+    rdfs:label "도매업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47098> ;
+    kg:japaneseForm "都売業"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47098> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47098-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47098> a ontolex:Form ;
+    ontolex:writtenRep "도매업"@ko, "都賣業"@ko-Hani ;
+    ontolex:phoneticRep "도매업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47098-1> a ontolex:LexicalSense ;
+    skos:definition "品物を単品で売らずに多くを一度に売る営業。"@ja ;
+    kg:japaneseEquivalent "卸売業"@ja ;
+    kg:englishEquivalent "wholesale"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w14385> a ontolex:Word ;
+    rdfs:label "도대체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f14385> ;
+    kg:japaneseForm "都大体"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14385> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s14385-1>, <https://realcdh.github.io/kanjigo-lod/k/90FD#s14385-2>, <https://realcdh.github.io/kanjigo-lod/k/90FD#s14385-3> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f14385> a ontolex:Form ;
+    ontolex:writtenRep "도대체"@ko, "都大體"@ko-Hani ;
+    ontolex:phoneticRep "도대체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s14385-1> a ontolex:LexicalSense ;
+    skos:definition "関係ない話は抜きにして大事なところだけ言うと。"@ja ;
+    kg:japaneseEquivalent "一体"@ja ;
+    kg:englishEquivalent "come to the point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s14385-2> a ontolex:LexicalSense ;
+    skos:definition "残念にも全然。"@ja ;
+    kg:japaneseEquivalent "全く"@ja, "全然"@ja, "とても"@ja ;
+    kg:englishEquivalent "(not) at all"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s14385-3> a ontolex:LexicalSense ;
+    skos:definition "本当に知りたくて尋ねるのですが。"@ja ;
+    kg:japaneseEquivalent "一体"@ja ;
+    kg:englishEquivalent "what on earth; how on earth; why on earth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47604> a ontolex:Word ;
+    rdfs:label "도시인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47604> ;
+    kg:japaneseForm "都市人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47604> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47604-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47604> a ontolex:Form ;
+    ontolex:writtenRep "도시인"@ko, "都市人"@ko-Hani ;
+    ontolex:phoneticRep "도시인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47604-1> a ontolex:LexicalSense ;
+    skos:definition "都市に住む人。"@ja ;
+    kg:japaneseEquivalent "都会人"@ja, "都市生活者"@ja ;
+    kg:englishEquivalent "city person; urbanite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47600> a ontolex:Word ;
+    rdfs:label "도시민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47600> ;
+    kg:japaneseForm "都市民"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47600> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47600-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47600> a ontolex:Form ;
+    ontolex:writtenRep "도시민"@ko, "都市民"@ko-Hani ;
+    ontolex:phoneticRep "도시민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47600-1> a ontolex:LexicalSense ;
+    skos:definition "都市に住む国民。"@ja ;
+    kg:japaneseEquivalent "市民"@ja ;
+    kg:englishEquivalent "urbanite; city dweller"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47594> a ontolex:MultiwordExpression ;
+    rdfs:label "도시 계획"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47594> ;
+    kg:japaneseForm "都市計画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "としけいかく"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47594> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%B8%82%E8%A8%88%E7%94%BB> ;
+    kg:jmdictEntry "1700860" ;
+    ontolex:denotes wd:Q69883 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573354> ;
+    kg:japaneseLexeme wd:L1234886 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47594-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47594> a ontolex:Form ;
+    ontolex:writtenRep "도시 계획"@ko, "都市計劃"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47594-1> a ontolex:LexicalSense ;
+    skos:definition "都市生活に必要な施設を都市の区域内に効率よく配置することで整備を図る計画。"@ja ;
+    kg:japaneseEquivalent "都市計画"@ja ;
+    kg:englishEquivalent "city plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48765> a ontolex:Word ;
+    rdfs:label "도회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48765> ;
+    kg:japaneseForm "都会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "とかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48765> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E4%BC%9A> ;
+    kg:jmdictEntry "1444970" ;
+    kg:japaneseLexeme wd:L1375705 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48765-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48765> a ontolex:Form ;
+    ontolex:writtenRep "도회"@ko, "都會"@ko-Hani ;
+    ontolex:phoneticRep "도회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48765-1> a ontolex:LexicalSense ;
+    skos:definition "人が大勢住んでいて、商工業が発達した賑やかな地域。"@ja ;
+    kg:japaneseEquivalent "都会"@ja ;
+    kg:englishEquivalent "city"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48781> a ontolex:Word ;
+    rdfs:label "도합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48781> ;
+    kg:japaneseForm "都合"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "つごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48781> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%90%88> ;
+    kg:jmdictEntry "1444980" ;
+    kg:japaneseLexeme wd:L1318059 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48781-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48781> a ontolex:Form ;
+    ontolex:writtenRep "도합"@ko, "都合"@ko-Hani ;
+    ontolex:phoneticRep "도합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48781-1> a ontolex:LexicalSense ;
+    skos:definition "全部合わせた数。"@ja ;
+    kg:japaneseEquivalent "合計"@ja, "全部"@ja ;
+    kg:englishEquivalent "total"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47588> a ontolex:Word ;
+    rdfs:label "도성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47588> ;
+    kg:japaneseForm "都城"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57CE#kanji> ;
+    kg:japaneseReading "とじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47588> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%9F%8E> ;
+    kg:jmdictEntry "2587380" ;
+    ontolex:denotes wd:Q11643523 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573485> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47588-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47588> a ontolex:Form ;
+    ontolex:writtenRep "도성"@ko, "都城"@ko-Hani ;
+    ontolex:phoneticRep "도성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47588-1> a ontolex:LexicalSense ;
+    skos:definition "城でめぐらされた一国の首都。ソウル。"@ja ;
+    kg:japaneseEquivalent "都城"@ja ;
+    kg:englishEquivalent "capital city; capital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47093> a ontolex:Word ;
+    rdfs:label "도매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47093> ;
+    kg:japaneseForm "都売"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47093> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47093-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47093> a ontolex:Form ;
+    ontolex:writtenRep "도매"@ko, "都賣"@ko-Hani ;
+    ontolex:phoneticRep "도매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47093-1> a ontolex:LexicalSense ;
+    skos:definition "品物を単品で売らず、多くを一度に売ること。"@ja ;
+    kg:japaneseEquivalent "卸"@ja, "卸売り"@ja ;
+    kg:englishEquivalent "wholesale"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47769> a ontolex:Word ;
+    rdfs:label "도급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47769> ;
+    kg:japaneseForm "都給"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47769> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47769-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47769> a ontolex:Form ;
+    ontolex:writtenRep "도급"@ko, "都給"@ko-Hani ;
+    ontolex:phoneticRep "도급"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47769-1> a ontolex:LexicalSense ;
+    skos:definition "一定の期間や時間内に終えるべき量の仕事を一度に引き受けたり、任せること。また、そう引き受けたり、任せた仕事。"@ja ;
+    kg:japaneseEquivalent "請負"@ja ;
+    kg:englishEquivalent "contracting; outsourcing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w46669> a ontolex:Word ;
+    rdfs:label "도통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f46669> ;
+    kg:japaneseForm "都統"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D71#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=46669> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s46669-1>, <https://realcdh.github.io/kanjigo-lod/k/90FD#s46669-2> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f46669> a ontolex:Form ;
+    ontolex:writtenRep "도통"@ko, "都統"@ko-Hani ;
+    ontolex:phoneticRep "도통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s46669-1> a ontolex:LexicalSense ;
+    skos:definition "どうしても。"@ja ;
+    kg:japaneseEquivalent "全然"@ja, "到底"@ja, "丸っ切り"@ja, "丸切り"@ja ;
+    kg:englishEquivalent "(not) at all; (not) in the least"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s46669-2> a ontolex:LexicalSense ;
+    skos:definition "何かということもなく非常に。"@ja ;
+    kg:japaneseEquivalent "全然"@ja, "到底"@ja, "丸っ切り"@ja, "丸切り"@ja ;
+    kg:englishEquivalent "utterly; entirely"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47091> a ontolex:Word ;
+    rdfs:label "도매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47091> ;
+    kg:japaneseForm "都買"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47091> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47091-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47091> a ontolex:Form ;
+    ontolex:writtenRep "도매"@ko, "都買"@ko-Hani ;
+    ontolex:phoneticRep "도매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47091-1> a ontolex:LexicalSense ;
+    skos:definition "品物を単品ではなく、多くを一度に買うこと。"@ja ;
+    kg:japaneseEquivalent "卸買い"@ja, "卸での買い付け"@ja ;
+    kg:englishEquivalent "buying something wholesale"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47789> a ontolex:Word ;
+    rdfs:label "도농"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47789> ;
+    kg:japaneseForm "都農"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47789> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47789-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47789> a ontolex:Form ;
+    ontolex:writtenRep "도농"@ko, "都農"@ko-Hani ;
+    ontolex:phoneticRep "도농"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47789-1> a ontolex:LexicalSense ;
+    skos:definition "都市と農村。"@ja ;
+    kg:japaneseEquivalent "都市農村"@ja ;
+    kg:englishEquivalent "city and country; being urban and rural"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48096> a ontolex:Word ;
+    rdfs:label "도읍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48096> ;
+    kg:japaneseForm "都邑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9091#kanji> ;
+    kg:japaneseReading "とゆう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48096> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E9%82%91> ;
+    kg:jmdictEntry "1653850" ;
+    kg:japaneseLexeme wd:L1414987 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48096-1>, <https://realcdh.github.io/kanjigo-lod/k/90FD#s48096-2> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48096> a ontolex:Form ;
+    ontolex:writtenRep "도읍"@ko, "都邑"@ko-Hani ;
+    ontolex:phoneticRep "도읍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48096-1> a ontolex:LexicalSense ;
+    skos:definition "一国の中央政府があるところ。"@ja ;
+    kg:japaneseEquivalent "都邑"@ja, "都"@ja ;
+    kg:englishEquivalent "capital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48096-2> a ontolex:LexicalSense ;
+    skos:definition "比較的に小さい都会。"@ja ;
+    kg:japaneseEquivalent "都会"@ja ;
+    kg:englishEquivalent "small town"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48786> a ontolex:Word ;
+    rdfs:label "도회지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48786> ;
+    kg:japaneseForm "都会地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "とかいち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48786> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48786-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48786> a ontolex:Form ;
+    ontolex:writtenRep "도회지"@ko, "都會地"@ko-Hani ;
+    ontolex:phoneticRep "도회지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48786-1> a ontolex:LexicalSense ;
+    skos:definition "人が大勢住んでいて、商工業が盛んな賑やかな地域。"@ja ;
+    kg:japaneseEquivalent "都会地"@ja ;
+    kg:englishEquivalent "city; urban area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48769> a ontolex:Word ;
+    rdfs:label "도회적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48769> ;
+    kg:japaneseForm "都会的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "とかいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48769> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E4%BC%9A%E7%9A%84> ;
+    kg:jmdictEntry "2119550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48769-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48769> a ontolex:Form ;
+    ontolex:writtenRep "도회적"@ko, "都會的"@ko-Hani ;
+    ontolex:phoneticRep "도회적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48769-1> a ontolex:LexicalSense ;
+    skos:definition "漂う雰囲気が都市に住んでいるようなこと。"@ja ;
+    kg:japaneseEquivalent "都会的"@ja ;
+    kg:englishEquivalent "urbanized; citified"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48779> a ontolex:Word ;
+    rdfs:label "도회적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48779> ;
+    kg:japaneseForm "都会的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "とかいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48779> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E4%BC%9A%E7%9A%84> ;
+    kg:jmdictEntry "2119550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48779-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48779> a ontolex:Form ;
+    ontolex:writtenRep "도회적"@ko, "都會的"@ko-Hani ;
+    ontolex:phoneticRep "도회적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48779-1> a ontolex:LexicalSense ;
+    skos:definition "漂う雰囲気が都市に住んでいるようなさま。"@ja ;
+    kg:japaneseEquivalent "都会的"@ja ;
+    kg:englishEquivalent "urbane"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47096> a ontolex:Word ;
+    rdfs:label "도매가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47096> ;
+    kg:japaneseForm "都売価"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47096> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47096-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47096> a ontolex:Form ;
+    ontolex:writtenRep "도매가"@ko, "都賣價"@ko-Hani ;
+    ontolex:phoneticRep "도매까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47096-1> a ontolex:LexicalSense ;
+    skos:definition "品物を単品で売らずに多くを一度に安く売る値段。"@ja ;
+    kg:japaneseEquivalent "卸値"@ja, "卸値段"@ja ;
+    kg:englishEquivalent "wholesale price"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47097> a ontolex:Word ;
+    rdfs:label "도매상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47097> ;
+    kg:japaneseForm "都売商"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47097> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47097-1>, <https://realcdh.github.io/kanjigo-lod/k/90FD#s47097-2> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47097> a ontolex:Form ;
+    ontolex:writtenRep "도매상"@ko, "都賣商"@ko-Hani ;
+    ontolex:phoneticRep "도매상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47097-1> a ontolex:LexicalSense ;
+    skos:definition "物をばらに販売せず、大量のものを一度で売ること。また、その人。"@ja ;
+    kg:japaneseEquivalent "卸売商"@ja ;
+    kg:englishEquivalent "wholesale trade; wholesaler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47097-2> a ontolex:LexicalSense ;
+    skos:definition "物をばらに販売せず、大量のものを一度に売る店。"@ja ;
+    kg:japaneseEquivalent "卸売商"@ja ;
+    kg:englishEquivalent "wholesale store"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47609> a ontolex:Word ;
+    rdfs:label "도시화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47609> ;
+    kg:japaneseForm "都市化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "としか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47609> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%B8%82%E5%8C%96> ;
+    kg:jmdictEntry "1700830" ;
+    ontolex:denotes wd:Q161078 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573353> ;
+    kg:japaneseLexeme wd:L1833427 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47609-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47609> a ontolex:Form ;
+    ontolex:writtenRep "도시화"@ko, "都市化"@ko-Hani ;
+    ontolex:phoneticRep "도시화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47609-1> a ontolex:LexicalSense ;
+    skos:definition "都市の文化が伝わって都市でない所が都市のようになること。また、そうすること。"@ja ;
+    kg:japaneseEquivalent "都市化"@ja ;
+    kg:englishEquivalent "urbanization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w600727> a ontolex:Word ;
+    rdfs:label "도시형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f600727> ;
+    kg:japaneseForm "都市型"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/578B#kanji> ;
+    kg:japaneseReading "としがた"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600727> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%B8%82%E5%9E%8B> ;
+    kg:jmdictEntry "2628120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s600727-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f600727> a ontolex:Form ;
+    ontolex:writtenRep "도시형"@ko, "都市型"@ko-Hani ;
+    ontolex:phoneticRep "도시형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s600727-1> a ontolex:LexicalSense ;
+    skos:definition "都市とよく合う、または似合うタイプ。"@ja ;
+    kg:japaneseEquivalent "都市型"@ja ;
+    kg:englishEquivalent "urban type"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47605> a ontolex:Word ;
+    rdfs:label "도시풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47605> ;
+    kg:japaneseForm "都市風"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    kg:japaneseReading "としふう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47605> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47605-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47605> a ontolex:Form ;
+    ontolex:writtenRep "도시풍"@ko, "都市風"@ko-Hani ;
+    ontolex:phoneticRep "도시풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47605-1> a ontolex:LexicalSense ;
+    skos:definition "都市の生活や文化を感じさせる雰囲気。"@ja ;
+    kg:japaneseEquivalent "都市風"@ja, "都会的"@ja, "アーバン"@ja ;
+    kg:englishEquivalent "being urban"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48067> a ontolex:Word ;
+    rdfs:label "도심지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48067> ;
+    kg:japaneseForm "都心地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "としんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48067> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48067-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48067> a ontolex:Form ;
+    ontolex:writtenRep "도심지"@ko, "都心地"@ko-Hani ;
+    ontolex:phoneticRep "도심지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48067-1> a ontolex:LexicalSense ;
+    skos:definition "都市の中心にある地域。"@ja ;
+    kg:japaneseEquivalent "都心地"@ja, "都心"@ja ;
+    kg:englishEquivalent "downtown area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w48101> a ontolex:Word ;
+    rdfs:label "도읍지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f48101> ;
+    kg:japaneseForm "都邑地"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9091#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48101> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s48101-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f48101> a ontolex:Form ;
+    ontolex:writtenRep "도읍지"@ko, "都邑地"@ko-Hani ;
+    ontolex:phoneticRep "도읍찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s48101-1> a ontolex:LexicalSense ;
+    skos:definition "昔、一国の首都をいう語。"@ja ;
+    kg:japaneseEquivalent "都"@ja, "首都"@ja ;
+    kg:englishEquivalent "capital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47095> a ontolex:MultiwordExpression ;
+    rdfs:label "도매 시장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47095> ;
+    kg:japaneseForm "都売市場"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47095> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47095-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47095> a ontolex:Form ;
+    ontolex:writtenRep "도매 시장"@ko, "都賣市場"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47095-1> a ontolex:LexicalSense ;
+    skos:definition "商品をばらで販売せずいくつかをまとめて販売する商店が集まっている市場。"@ja ;
+    kg:japaneseEquivalent "卸売市場"@ja ;
+    kg:englishEquivalent "wholesale market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w47596> a ontolex:MultiwordExpression ;
+    rdfs:label "도시 국가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f47596> ;
+    kg:japaneseForm "都市国家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "としこっか"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47596> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%BD%E5%B8%82%E5%9B%BD%E5%AE%B6> ;
+    kg:jmdictEntry "1700850" ;
+    kg:japaneseLexeme wd:L1833428 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s47596-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f47596> a ontolex:Form ;
+    ontolex:writtenRep "도시 국가"@ko, "都市國家"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s47596-1> a ontolex:LexicalSense ;
+    skos:definition "都市そのものが一つの国をなす国家。"@ja ;
+    kg:japaneseEquivalent "都市国家"@ja ;
+    kg:englishEquivalent "city state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#w600726> a ontolex:Word ;
+    rdfs:label "도소매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90FD#f600726> ;
+    kg:japaneseForm "都小売"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600726> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90FD#s600726-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#f600726> a ontolex:Form ;
+    ontolex:writtenRep "도소매"@ko, "都小賣"@ko-Hani ;
+    ontolex:phoneticRep "도소매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90FD#s600726-1> a ontolex:LexicalSense ;
+    skos:definition "卸売りと小売り。"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .

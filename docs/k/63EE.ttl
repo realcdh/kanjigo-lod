@@ -1,0 +1,92 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63EE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63EE#kanji> a kg:Kanji ;
+    rdfs:label "揮"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911415 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160230000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/63EE#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "휘"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#w88287> a ontolex:Word ;
+    rdfs:label "휘장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63EE#f88287> ;
+    kg:japaneseForm "揮帳"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63EE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E33#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88287> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63EE#s88287-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#f88287> a ontolex:Form ;
+    ontolex:writtenRep "휘장"@ko, "揮帳"@ko-Hani ;
+    ontolex:phoneticRep "휘장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#s88287-1> a ontolex:LexicalSense ;
+    skos:definition "大きい布をいくつか、つなげて周りをぐるりと囲む幕。"@ja ;
+    kg:japaneseEquivalent "帳"@ja, "幕"@ja ;
+    kg:englishEquivalent "curtain; drapes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#w87756> a ontolex:Word ;
+    rdfs:label "휘발성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63EE#f87756> ;
+    kg:japaneseForm "揮発性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63EE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "きはつせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87756> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%AE%E7%99%BA%E6%80%A7> ;
+    kg:jmdictEntry "1220170" ;
+    kg:japaneseLexeme wd:L1829040 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63EE#s87756-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#f87756> a ontolex:Form ;
+    ontolex:writtenRep "휘발성"@ko, "揮發性"@ko-Hani ;
+    ontolex:phoneticRep "휘발썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#s87756-1> a ontolex:LexicalSense ;
+    skos:definition "普通の温度で液体が気体に変化して散らばる性質。"@ja ;
+    kg:japaneseEquivalent "揮発性"@ja ;
+    kg:englishEquivalent "volatility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#w87757> a ontolex:Word ;
+    rdfs:label "휘발유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63EE#f87757> ;
+    kg:japaneseForm "揮発油"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63EE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CB9#kanji> ;
+    kg:japaneseReading "きはつゆ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87757> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%AE%E7%99%BA%E6%B2%B9> ;
+    kg:jmdictEntry "1220200" ;
+    kg:japaneseLexeme wd:L1348031 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63EE#s87757-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#f87757> a ontolex:Form ;
+    ontolex:writtenRep "휘발유"@ko, "揮發油"@ko-Hani ;
+    ontolex:phoneticRep "휘발류"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63EE#s87757-1> a ontolex:LexicalSense ;
+    skos:definition "石油から抽出した、自動車や飛行機などの燃料に使う液体。"@ja ;
+    kg:japaneseEquivalent "ガソリン"@ja ;
+    kg:englishEquivalent "gasoline"@en .

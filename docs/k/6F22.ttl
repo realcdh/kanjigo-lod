@@ -1,0 +1,256 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F22.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F22#kanji> a kg:Kanji ;
+    rdfs:label "漢"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54872914 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130250000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6F22#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "한"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w72461> a ontolex:Word ;
+    rdfs:label "한자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f72461> ;
+    kg:japaneseForm "漢字"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji> ;
+    kg:japaneseReading "かんじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72461> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%A2%E5%AD%97> ;
+    kg:jmdictEntry "1213170" ;
+    ontolex:denotes wd:Q8201 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565007> ;
+    kg:japaneseLexeme wd:L711390 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s72461-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f72461> a ontolex:Form ;
+    ontolex:writtenRep "한자"@ko, "漢字"@ko-Hani ;
+    ontolex:phoneticRep "한ː짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s72461-1> a ontolex:LexicalSense ;
+    skos:definition "中国で作られ、今日も用いられている中国固有の文字。"@ja ;
+    kg:japaneseEquivalent "漢字"@ja ;
+    kg:englishEquivalent "Chinese characters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w84891> a ontolex:Word ;
+    rdfs:label "한문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f84891> ;
+    kg:japaneseForm "漢文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "かんぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84891> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%A2%E6%96%87> ;
+    kg:jmdictEntry "1213220" ;
+    ontolex:denotes wd:Q37041 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564852> ;
+    kg:japaneseLexeme wd:L1548924 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s84891-1>, <https://realcdh.github.io/kanjigo-lod/k/6F22#s84891-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f84891> a ontolex:Form ;
+    ontolex:writtenRep "한문"@ko, "漢文"@ko-Hani ;
+    ontolex:phoneticRep "한ː문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s84891-1> a ontolex:LexicalSense ;
+    skos:definition "昔の中国の文章。"@ja ;
+    kg:japaneseEquivalent "漢文"@ja ;
+    kg:englishEquivalent "classical Chinese"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s84891-2> a ontolex:LexicalSense ;
+    skos:definition "漢字で書いてある文章。"@ja ;
+    kg:japaneseEquivalent "漢文"@ja ;
+    kg:englishEquivalent "Chinese text"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w84098> a ontolex:Word ;
+    rdfs:label "한과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f84098> ;
+    kg:japaneseForm "漢菓"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/83D3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84098> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s84098-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f84098> a ontolex:Form ;
+    ontolex:writtenRep "한과"@ko, "漢菓"@ko-Hani ;
+    ontolex:phoneticRep "한ː과"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s84098-1> a ontolex:LexicalSense ;
+    skos:definition "小麦粉に蜂蜜または砂糖を混まぜて練り、平たく切ったものを油で揚げ色付けをした韓国伝統菓子。"@ja ;
+    kg:japaneseEquivalent "韓菓"@ja ;
+    kg:englishEquivalent "hangwa"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w85584> a ontolex:Word ;
+    rdfs:label "한역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f85584> ;
+    kg:japaneseForm "漢訳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A33#kanji> ;
+    kg:japaneseReading "かんやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%A2%E8%A8%B3> ;
+    kg:jmdictEntry "1715090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s85584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f85584> a ontolex:Form ;
+    ontolex:writtenRep "한역"@ko, "漢譯"@ko-Hani ;
+    ontolex:phoneticRep "하ː녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s85584-1> a ontolex:LexicalSense ;
+    skos:definition "ある言葉や文章を漢文に翻訳すること。"@ja ;
+    kg:japaneseEquivalent "漢訳"@ja ;
+    kg:englishEquivalent "translation into Chinese"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w85562> a ontolex:Word ;
+    rdfs:label "한시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f85562> ;
+    kg:japaneseForm "漢詩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji> ;
+    kg:japaneseReading "かんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85562> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%A2%E8%A9%A9> ;
+    kg:jmdictEntry "1213160" ;
+    ontolex:denotes wd:Q1759242 ;
+    kg:japaneseLexeme wd:L1548797 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s85562-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f85562> a ontolex:Form ;
+    ontolex:writtenRep "한시"@ko, "漢詩"@ko-Hani ;
+    ontolex:phoneticRep "한ː시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s85562-1> a ontolex:LexicalSense ;
+    skos:definition "漢文でつづられた詩。"@ja ;
+    kg:japaneseEquivalent "漢詩"@ja ;
+    kg:englishEquivalent "Chinese poem; Chinese poetry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w93420> a ontolex:Word ;
+    rdfs:label "한자어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f93420> ;
+    kg:japaneseForm "漢字語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "かんじご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93420> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s93420-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f93420> a ontolex:Form ;
+    ontolex:writtenRep "한자어"@ko, "漢字語"@ko-Hani ;
+    ontolex:phoneticRep "한ː짜어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s93420-1> a ontolex:LexicalSense ;
+    skos:definition "漢字に基づいて作られた語。"@ja ;
+    kg:japaneseEquivalent "漢字語"@ja ;
+    kg:englishEquivalent "Sino-Korean word"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w88977> a ontolex:Word ;
+    rdfs:label "한자음"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f88977> ;
+    kg:japaneseForm "漢字音"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji> ;
+    kg:japaneseReading "かんじおん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88977> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%A2%E5%AD%97%E9%9F%B3> ;
+    kg:jmdictEntry "2086920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s88977-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f88977> a ontolex:Form ;
+    ontolex:writtenRep "한자음"@ko, "漢字音"@ko-Hani ;
+    ontolex:phoneticRep "한ː짜음"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s88977-1> a ontolex:LexicalSense ;
+    skos:definition "漢字の発音や読み方。"@ja ;
+    kg:japaneseEquivalent "漢字音"@ja ;
+    kg:englishEquivalent "sound of Chinese characters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w84892> a ontolex:Word ;
+    rdfs:label "한문학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f84892> ;
+    kg:japaneseForm "漢文学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "かんぶんがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84892> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%A2%E6%96%87%E5%AD%A6> ;
+    kg:jmdictEntry "1715020" ;
+    ontolex:denotes wd:Q24892462 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s84892-1>, <https://realcdh.github.io/kanjigo-lod/k/6F22#s84892-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f84892> a ontolex:Form ;
+    ontolex:writtenRep "한문학"@ko, "漢文學"@ko-Hani ;
+    ontolex:phoneticRep "한ː문학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s84892-1> a ontolex:LexicalSense ;
+    skos:definition "漢文を研究する学問。"@ja ;
+    kg:japaneseEquivalent "漢学"@ja ;
+    kg:englishEquivalent "studies in classical Chinese"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s84892-2> a ontolex:LexicalSense ;
+    skos:definition "漢文でつづられた文学作品。"@ja ;
+    kg:japaneseEquivalent "漢文学"@ja ;
+    kg:englishEquivalent "literature in classical Chinese"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w68717> a ontolex:Word ;
+    rdfs:label "한강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f68717> ;
+    kg:japaneseForm "漢江"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C5F#kanji> ;
+    kg:japaneseReading "はんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68717> ;
+    ontolex:denotes wd:Q55500 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s68717-1>, <https://realcdh.github.io/kanjigo-lod/k/6F22#s68717-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f68717> a ontolex:Form ;
+    ontolex:writtenRep "한강"@ko, "漢江"@ko-Hani ;
+    ontolex:phoneticRep "한ː강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s68717-1> a ontolex:LexicalSense ;
+    skos:definition "太白山脈に源を発して、韓国の中部地域を通って黄海に流れ込む川。京畿道で南漢江と北漢江が合流し、南韓で流量が一番多い。"@ja ;
+    kg:japaneseEquivalent "漢江"@ja ;
+    kg:englishEquivalent "Hangang River"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s68717-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)大雨が降ったり水が漏れたりして床などに水がたくさん溜まっていること。"@ja ;
+    kg:japaneseEquivalent "水浸し"@ja ;
+    kg:englishEquivalent "inundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#w85580> a ontolex:Word ;
+    rdfs:label "한양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F22#f85580> ;
+    kg:japaneseForm "漢陽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji> ;
+    kg:japaneseReading "はにゃん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85580> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F22#s85580-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#f85580> a ontolex:Form ;
+    ontolex:writtenRep "한양"@ko, "漢陽"@ko-Hani ;
+    ontolex:phoneticRep "하ː냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F22#s85580-1> a ontolex:LexicalSense ;
+    skos:definition "「ソウル」の旧称。"@ja ;
+    kg:japaneseEquivalent "漢陽"@ja ;
+    kg:englishEquivalent "Hanyang"@en .

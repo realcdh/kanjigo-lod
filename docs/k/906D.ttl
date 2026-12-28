@@ -1,0 +1,92 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/906D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/906D#kanji> a kg:Kanji ;
+    rdfs:label "遭"@ja ;
+    skos:exactMatch wd:Q55814908 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/906D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/906D#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "조"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/906D#w75396> a ontolex:Word ;
+    rdfs:label "조우"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/906D#f75396> ;
+    kg:japaneseForm "遭遇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/906D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9047#kanji> ;
+    kg:japaneseReading "そうぐう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75396> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%AD%E9%81%87> ;
+    kg:jmdictEntry "1402890" ;
+    kg:japaneseLexeme wd:L1032210 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/906D#s75396-1>, <https://realcdh.github.io/kanjigo-lod/k/906D#s75396-2> .
+<https://realcdh.github.io/kanjigo-lod/k/906D#f75396> a ontolex:Form ;
+    ontolex:writtenRep "조우"@ko, "遭遇"@ko-Hani ;
+    ontolex:phoneticRep "조우"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/906D#s75396-1> a ontolex:LexicalSense ;
+    skos:definition "臣下が意に添う君主に出会うこと。"@ja ;
+    kg:englishEquivalent "encounter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/906D#s75396-2> a ontolex:LexicalSense ;
+    skos:definition "偶然、巡り合うこと。"@ja ;
+    kg:japaneseEquivalent "遭遇"@ja ;
+    kg:englishEquivalent "encounter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/906D#w75591> a ontolex:Word ;
+    rdfs:label "조난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/906D#f75591> ;
+    kg:japaneseForm "遭難"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/906D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    kg:japaneseReading "そうなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75591> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%AD%E9%9B%A3> ;
+    kg:jmdictEntry "1402900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/906D#s75591-1> .
+<https://realcdh.github.io/kanjigo-lod/k/906D#f75591> a ontolex:Form ;
+    ontolex:writtenRep "조난"@ko, "遭難"@ko-Hani ;
+    ontolex:phoneticRep "조난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/906D#s75591-1> a ontolex:LexicalSense ;
+    skos:definition "航海や登山で災難に遭うこと。"@ja ;
+    kg:japaneseEquivalent "遭難"@ja ;
+    kg:englishEquivalent "shipwreck; accident"@en .
+<https://realcdh.github.io/kanjigo-lod/k/906D#w75592> a ontolex:Word ;
+    rdfs:label "조난자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/906D#f75592> ;
+    kg:japaneseForm "遭難者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/906D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "そうなんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75592> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%AD%E9%9B%A3%E8%80%85> ;
+    kg:jmdictEntry "1402910" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/906D#s75592-1> .
+<https://realcdh.github.io/kanjigo-lod/k/906D#f75592> a ontolex:Form ;
+    ontolex:writtenRep "조난자"@ko, "遭難者"@ko-Hani ;
+    ontolex:phoneticRep "조난자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/906D#s75592-1> a ontolex:LexicalSense ;
+    skos:definition "航海や登山で災難に遭った人。"@ja ;
+    kg:japaneseEquivalent "遭難者"@ja ;
+    kg:englishEquivalent "shipwrecked person; person being trapped"@en .

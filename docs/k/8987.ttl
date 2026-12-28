@@ -1,0 +1,93 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8987.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8987#kanji> a kg:Kanji ;
+    rdfs:label "覇"@ja ;
+    kg:koreanForm "霸"@ko-Hani ;
+    skos:exactMatch wd:Q55814863 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8987#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8987#r1> a kg:SoundPair ;
+    kg:onyomi "ハ"@ja-Kana ;
+    kg:hangul "패"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8987#w80877> a ontolex:Word ;
+    rdfs:label "패"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8987#f80877> ;
+    kg:japaneseForm "覇"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8987#kanji> ;
+    kg:japaneseReading "は"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80877> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%87> ;
+    kg:jmdictEntry "2750580" ;
+    kg:japaneseLexeme wd:L689095 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8987#s80877-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8987#f80877> a ontolex:Form ;
+    ontolex:writtenRep "패"@ko, "霸"@ko-Hani ;
+    ontolex:phoneticRep "패ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8987#s80877-1> a ontolex:LexicalSense ;
+    skos:definition "人を巧みに騙すためのはかりごと。"@ja ;
+    kg:japaneseEquivalent "手練手管"@ja ;
+    kg:englishEquivalent "wit; trick"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8987#w80887> a ontolex:Word ;
+    rdfs:label "패권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8987#f80887> ;
+    kg:japaneseForm "覇権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8987#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "はけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80887> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%87%E6%A8%A9> ;
+    kg:jmdictEntry "1470950" ;
+    ontolex:denotes wd:Q182034 ;
+    kg:japaneseLexeme wd:L1226812 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8987#s80887-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8987#f80887> a ontolex:Form ;
+    ontolex:writtenRep "패권"@ko, "霸權"@ko-Hani ;
+    ontolex:phoneticRep "패ː꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8987#s80887-1> a ontolex:LexicalSense ;
+    skos:definition "特定の分野で最高の座を占めることにより掌握する権利や力。"@ja ;
+    kg:japaneseEquivalent "覇権"@ja ;
+    kg:englishEquivalent "supreme power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8987#w80889> a ontolex:Word ;
+    rdfs:label "패기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8987#f80889> ;
+    kg:japaneseForm "覇気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8987#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "はき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80889> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%87%E6%B0%97> ;
+    kg:jmdictEntry "1470940" ;
+    kg:japaneseLexeme wd:L1036521 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8987#s80889-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8987#f80889> a ontolex:Form ;
+    ontolex:writtenRep "패기"@ko, "霸氣"@ko-Hani ;
+    ontolex:phoneticRep "패ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8987#s80889-1> a ontolex:LexicalSense ;
+    skos:definition "物事に積極的に取り込もうとする意気込み。"@ja ;
+    kg:japaneseEquivalent "覇気"@ja ;
+    kg:englishEquivalent "spirit; vigor"@en .

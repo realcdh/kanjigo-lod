@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60A9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60A9#kanji> a kg:Kanji ;
+    rdfs:label "悩"@ja ;
+    kg:koreanForm "惱"@ko-Hani ;
+    skos:exactMatch wd:Q55414307 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/60A9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/60A9#r1> a kg:SoundPair ;
+    kg:onyomi "ノウ"@ja-Kana ;
+    kg:hangul "뇌"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/60A9#w24460> a ontolex:Word ;
+    rdfs:label "뇌쇄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60A9#f24460> ;
+    kg:japaneseForm "悩殺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BBA#kanji> ;
+    kg:japaneseReading "のうさつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24460> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%82%A9%E6%AE%BA> ;
+    kg:jmdictEntry "1469880" ;
+    kg:japaneseLexeme wd:L1410774 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60A9#s24460-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60A9#f24460> a ontolex:Form ;
+    ontolex:writtenRep "뇌쇄"@ko, "惱殺"@ko-Hani ;
+    ontolex:phoneticRep "뇌쇄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60A9#s24460-1> a ontolex:LexicalSense ;
+    skos:definition "異性の心をかき乱し、夢中にさせること。"@ja ;
+    kg:japaneseEquivalent "悩殺"@ja, "色気"@ja ;
+    kg:englishEquivalent "fascinating; enchanting"@en .

@@ -1,0 +1,341 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EE5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji> a kg:Kanji ;
+    rdfs:label "以"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879215 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140030000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4EE5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#r1> a kg:SoundPair ;
+    kg:onyomi "イ"@ja-Kana ;
+    kg:hangul "이"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w70752> a ontolex:Word ;
+    rdfs:label "이전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f70752> ;
+    kg:japaneseForm "以前"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    kg:japaneseReading "いぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70752> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E5%89%8D> ;
+    kg:jmdictEntry "1155150" ;
+    kg:japaneseLexeme wd:L1320525 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s70752-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s70752-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f70752> a ontolex:Form ;
+    ontolex:writtenRep "이전"@ko, "以前"@ko-Hani ;
+    ontolex:phoneticRep "이ː전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s70752-1> a ontolex:LexicalSense ;
+    skos:definition "今より前の時点。"@ja ;
+    kg:japaneseEquivalent "以前"@ja, "已前"@ja ;
+    kg:englishEquivalent "previous time; before"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s70752-2> a ontolex:LexicalSense ;
+    skos:definition "基準になる時を含めて、その前。"@ja ;
+    kg:japaneseEquivalent "以前"@ja, "已前"@ja ;
+    kg:englishEquivalent "before"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w70757> a ontolex:Word ;
+    rdfs:label "이후"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f70757> ;
+    kg:japaneseForm "以後"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8C#kanji> ;
+    kg:japaneseReading "いご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70757> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E5%BE%8C> ;
+    kg:jmdictEntry "1155100" ;
+    kg:japaneseLexeme wd:L1319771 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s70757-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s70757-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f70757> a ontolex:Form ;
+    ontolex:writtenRep "이후"@ko, "以後"@ko-Hani ;
+    ontolex:phoneticRep "이ː후"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s70757-1> a ontolex:LexicalSense ;
+    skos:definition "これから先。"@ja ;
+    kg:japaneseEquivalent "以後"@ja, "已後"@ja, "今後"@ja ;
+    kg:englishEquivalent "later time; the future"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s70757-2> a ontolex:LexicalSense ;
+    skos:definition "基準になる時点を含めて、その後。"@ja ;
+    kg:japaneseEquivalent "以後"@ja, "已後"@ja, "以降"@ja, "已降"@ja ;
+    kg:englishEquivalent "since"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w66580> a ontolex:Word ;
+    rdfs:label "이상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f66580> ;
+    kg:japaneseForm "以上"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji> ;
+    kg:japaneseReading "いじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66580> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E4%B8%8A> ;
+    kg:jmdictEntry "1155120" ;
+    kg:japaneseLexeme wd:L1147984 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-2>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-3>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-4> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f66580> a ontolex:Form ;
+    ontolex:writtenRep "이상"@ko, "以上"@ko-Hani ;
+    ontolex:phoneticRep "이ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-1> a ontolex:LexicalSense ;
+    skos:definition "数量や程度が一定の基準を含んで、それを上回ること。"@ja ;
+    kg:japaneseEquivalent "以上"@ja, "已上"@ja ;
+    kg:englishEquivalent "or more; and over"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-2> a ontolex:LexicalSense ;
+    skos:definition "順番や位置が一定の基準より先だったり上だったりすること。"@ja ;
+    kg:japaneseEquivalent "以上"@ja, "已上"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-3> a ontolex:LexicalSense ;
+    skos:definition "すでにそうなったからには。"@ja ;
+    kg:japaneseEquivalent "以上"@ja, "已上"@ja ;
+    kg:englishEquivalent "now that; since"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s66580-4> a ontolex:LexicalSense ;
+    skos:definition "書類や講演などで、最後に用いて「終わり」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "以上"@ja, "已上"@ja ;
+    kg:englishEquivalent "the end"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w70755> a ontolex:Word ;
+    rdfs:label "이하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f70755> ;
+    kg:japaneseForm "以下"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji> ;
+    kg:japaneseReading "いか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70755> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E4%B8%8B> ;
+    kg:jmdictEntry "1155060" ;
+    kg:japaneseLexeme wd:L1371745 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s70755-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s70755-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f70755> a ontolex:Form ;
+    ontolex:writtenRep "이하"@ko, "以下"@ko-Hani ;
+    ontolex:phoneticRep "이ː하"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s70755-1> a ontolex:LexicalSense ;
+    skos:definition "数量や程度が一定の基準を含んで、それを下回ること。"@ja ;
+    kg:japaneseEquivalent "以下"@ja, "已下"@ja ;
+    kg:englishEquivalent "and below; and less"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s70755-2> a ontolex:LexicalSense ;
+    skos:definition "順番や位置が一定の基準より後だったり下だったりすること。"@ja ;
+    kg:japaneseEquivalent "以下"@ja, "已下"@ja ;
+    kg:englishEquivalent "below"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w24109> a ontolex:Word ;
+    rdfs:label "이내"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f24109> ;
+    kg:japaneseForm "以内"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji> ;
+    kg:japaneseReading "いない"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24109> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E5%86%85> ;
+    kg:jmdictEntry "1155180" ;
+    kg:japaneseLexeme wd:L1324003 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s24109-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f24109> a ontolex:Form ;
+    ontolex:writtenRep "이내"@ko, "以內"@ko-Hani ;
+    ontolex:phoneticRep "이ː내"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s24109-1> a ontolex:LexicalSense ;
+    skos:definition "一定の範囲内。"@ja ;
+    kg:japaneseEquivalent "以内"@ja ;
+    kg:englishEquivalent "within; less than; not more than"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w63605> a ontolex:Word ;
+    rdfs:label "이외"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f63605> ;
+    kg:japaneseForm "以外"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji> ;
+    kg:japaneseReading "いがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63605> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E5%A4%96> ;
+    kg:jmdictEntry "1155090" ;
+    kg:japaneseLexeme wd:L1319307 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s63605-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f63605> a ontolex:Form ;
+    ontolex:writtenRep "이외"@ko, "以外"@ko-Hani ;
+    ontolex:phoneticRep "이ː외"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s63605-1> a ontolex:LexicalSense ;
+    skos:definition "ある範囲の外側。"@ja ;
+    kg:japaneseEquivalent "以外"@ja ;
+    kg:englishEquivalent "the others; being other than"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w71988> a ontolex:Word ;
+    rdfs:label "이북"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f71988> ;
+    kg:japaneseForm "以北"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5317#kanji> ;
+    kg:japaneseReading "いほく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71988> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E5%8C%97> ;
+    kg:jmdictEntry "1155200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s71988-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s71988-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f71988> a ontolex:Form ;
+    ontolex:writtenRep "이북"@ko, "以北"@ko-Hani ;
+    ontolex:phoneticRep "이ː북"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s71988-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所を基準として、そこより北。"@ja ;
+    kg:japaneseEquivalent "以北"@ja ;
+    kg:englishEquivalent "north"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s71988-2> a ontolex:LexicalSense ;
+    skos:definition "南北に分断された大韓民国の休戦ライン北側の地域。"@ja ;
+    kg:japaneseEquivalent "北韓"@ja ;
+    kg:englishEquivalent "North Korea"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w71631> a ontolex:Word ;
+    rdfs:label "이남"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f71631> ;
+    kg:japaneseForm "以南"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5357#kanji> ;
+    kg:japaneseReading "いなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71631> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E5%8D%97> ;
+    kg:jmdictEntry "1155190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s71631-1>, <https://realcdh.github.io/kanjigo-lod/k/4EE5#s71631-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f71631> a ontolex:Form ;
+    ontolex:writtenRep "이남"@ko, "以南"@ko-Hani ;
+    ontolex:phoneticRep "이ː남"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s71631-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所を基準として、そこより南。"@ja ;
+    kg:japaneseEquivalent "以南"@ja ;
+    kg:englishEquivalent "south"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s71631-2> a ontolex:LexicalSense ;
+    skos:definition "南北に分断された大韓民国の休戦ライン南側の地域。"@ja ;
+    kg:japaneseEquivalent "韓国"@ja ;
+    kg:englishEquivalent "South Korea"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w71135> a ontolex:Word ;
+    rdfs:label "이래"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f71135> ;
+    kg:japaneseForm "以来"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji> ;
+    kg:japaneseReading "いらい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71135> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E6%9D%A5> ;
+    kg:jmdictEntry "1155210" ;
+    kg:japaneseLexeme wd:L1319773 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s71135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f71135> a ontolex:Form ;
+    ontolex:writtenRep "이래"@ko, "以來"@ko-Hani ;
+    ontolex:phoneticRep "이ː래"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s71135-1> a ontolex:LexicalSense ;
+    skos:definition "ある一定の時から今日に至るまでずっと。また、その後。"@ja ;
+    kg:japaneseEquivalent "以来"@ja ;
+    kg:englishEquivalent "since"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w89762> a ontolex:Word ;
+    rdfs:label "이전번"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f89762> ;
+    kg:japaneseForm "以前番"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89762> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s89762-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f89762> a ontolex:Form ;
+    ontolex:writtenRep "이전번"@ko, "以前番"@ko-Hani ;
+    ontolex:phoneticRep "이ː전뻔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s89762-1> a ontolex:LexicalSense ;
+    skos:definition "話している時より過去のある時や順番。"@ja ;
+    kg:japaneseEquivalent "この間"@ja, "先日"@ja, "先頃"@ja ;
+    kg:englishEquivalent "last time; the other day"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w74422> a ontolex:Word ;
+    rdfs:label "이실직고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f74422> ;
+    kg:japaneseForm "以実直告"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74422> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s74422-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f74422> a ontolex:Form ;
+    ontolex:writtenRep "이실직고"@ko, "以實直告"@ko-Hani ;
+    ontolex:phoneticRep "이ː실직꼬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s74422-1> a ontolex:LexicalSense ;
+    skos:definition "隠したり偽ったりせずに、事実をそのまま告げること。"@ja ;
+    kg:englishEquivalent "telling of the truth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w74424> a ontolex:Word ;
+    rdfs:label "이심전심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f74424> ;
+    kg:japaneseForm "以心伝心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji> ;
+    kg:japaneseReading "いしんでんしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74424> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%A5%E5%BF%83%E4%BC%9D%E5%BF%83> ;
+    kg:jmdictEntry "1155130" ;
+    kg:japaneseLexeme wd:L1320393 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s74424-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f74424> a ontolex:Form ;
+    ontolex:writtenRep "이심전심"@ko, "以心傳心"@ko-Hani ;
+    ontolex:phoneticRep "이ː심전심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s74424-1> a ontolex:LexicalSense ;
+    skos:definition "心が通じ合うこと。"@ja ;
+    kg:japaneseEquivalent "以心伝心"@ja ;
+    kg:englishEquivalent "mental communication; telepathy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#w75007> a ontolex:Word ;
+    rdfs:label "이열치열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4EE5#f75007> ;
+    kg:japaneseForm "以熱治熱"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4EE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75007> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4EE5#s75007-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#f75007> a ontolex:Form ;
+    ontolex:writtenRep "이열치열"@ko, "以熱治熱"@ko-Hani ;
+    ontolex:phoneticRep "이ː열치열"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4EE5#s75007-1> a ontolex:LexicalSense ;
+    skos:definition "熱を以って熱を制すること。"@ja ;
+    kg:englishEquivalent "fighting fire with fire"@en .

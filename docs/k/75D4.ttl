@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/75D4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/75D4#kanji> a kg:Kanji ;
+    rdfs:label "痔"@ja ;
+    skos:exactMatch wd:Q109754777 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/75D4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/75D4#r1> a kg:SoundPair ;
+    kg:onyomi "ジ"@ja-Kana ;
+    kg:hangul "치"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/75D4#w79590> a ontolex:Word ;
+    rdfs:label "치질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/75D4#f79590> ;
+    kg:japaneseForm "痔疾"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/75D4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75BE#kanji> ;
+    kg:japaneseReading "じしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79590> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%97%94%E7%96%BE> ;
+    kg:jmdictEntry "1770120" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574867> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/75D4#s79590-1> .
+<https://realcdh.github.io/kanjigo-lod/k/75D4#f79590> a ontolex:Form ;
+    ontolex:writtenRep "치질"@ko, "痔疾"@ko-Hani ;
+    ontolex:phoneticRep "치질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/75D4#s79590-1> a ontolex:LexicalSense ;
+    skos:definition "肛門の内部と外部に生じる病気。"@ja ;
+    kg:japaneseEquivalent "痔疾"@ja, "痔"@ja ;
+    kg:englishEquivalent "hemorrhoids; piles"@en .

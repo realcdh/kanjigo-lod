@@ -1,0 +1,1178 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/91CD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/91CD#kanji> a kg:Kanji ;
+    rdfs:label "重"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874420 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130860000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/91CD#r1>, <https://realcdh.github.io/kanjigo-lod/k/91CD#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#r1> a kg:SoundPair ;
+    kg:onyomi "ジュウ"@ja-Kana ;
+    kg:hangul "중"@ko ;
+    kg:wordCount 67 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#r2> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "중"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w91872> a ontolex:Word ;
+    rdfs:label "중요"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f91872> ;
+    kg:japaneseForm "重要"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji> ;
+    kg:japaneseReading "じゅうよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91872> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%A6%81> ;
+    kg:jmdictEntry "1336820" ;
+    kg:japaneseLexeme wd:L1520275 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s91872-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f91872> a ontolex:Form ;
+    ontolex:writtenRep "중요"@ko, "重要"@ko-Hani ;
+    ontolex:phoneticRep "중ː요"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s91872-1> a ontolex:LexicalSense ;
+    skos:definition "貴重で必ず必要なこと。"@ja ;
+    kg:japaneseEquivalent "重要"@ja ;
+    kg:englishEquivalent "importance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w91874> a ontolex:Word ;
+    rdfs:label "중요성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f91874> ;
+    kg:japaneseForm "重要性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "じゅうようせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91874> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%A6%81%E6%80%A7> ;
+    kg:jmdictEntry "1336850" ;
+    kg:japaneseLexeme wd:L1833480 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s91874-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f91874> a ontolex:Form ;
+    ontolex:writtenRep "중요성"@ko, "重要性"@ko-Hani ;
+    ontolex:phoneticRep "중ː요썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s91874-1> a ontolex:LexicalSense ;
+    skos:definition "貴重で必ず必要な要素や性質。"@ja ;
+    kg:japaneseEquivalent "重要性"@ja ;
+    kg:englishEquivalent "importance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77032> a ontolex:Word ;
+    rdfs:label "중임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77032> ;
+    kg:japaneseForm "重任"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "じゅうにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77032> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E4%BB%BB> ;
+    kg:jmdictEntry "1336630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77032-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77032> a ontolex:Form ;
+    ontolex:writtenRep "중임"@ko, "重任"@ko-Hani ;
+    ontolex:phoneticRep "중ː임"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77032-1> a ontolex:LexicalSense ;
+    skos:definition "任期中に組織が改編された時、または任期が終わった後で、今までその職位や役目を担当していた人をもう一度前と同じ職務に就けること。"@ja ;
+    kg:japaneseEquivalent "再任"@ja, "続投"@ja ;
+    kg:englishEquivalent "reappointment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76636> a ontolex:Word ;
+    rdfs:label "중수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76636> ;
+    kg:japaneseForm "重修"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FEE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76636> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76636-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76636> a ontolex:Form ;
+    ontolex:writtenRep "중수"@ko, "重修"@ko-Hani ;
+    ontolex:phoneticRep "중ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76636-1> a ontolex:LexicalSense ;
+    skos:definition "古くなった建造物の一部を新しく造り直すこと。"@ja ;
+    kg:japaneseEquivalent "修理"@ja, "補修"@ja, "改築"@ja, "リフォーム"@ja ;
+    kg:englishEquivalent "renovation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76624> a ontolex:Word ;
+    rdfs:label "중상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76624> ;
+    kg:japaneseForm "重傷"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50B7#kanji> ;
+    kg:japaneseReading "じゅうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76624> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%82%B7> ;
+    kg:jmdictEntry "1579960" ;
+    kg:japaneseLexeme wd:L1320600 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76624-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76624> a ontolex:Form ;
+    ontolex:writtenRep "중상"@ko, "重傷"@ko-Hani ;
+    ontolex:phoneticRep "중ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76624-1> a ontolex:LexicalSense ;
+    skos:definition "ひどい怪我をする。また、ひどい負傷。"@ja ;
+    kg:japaneseEquivalent "重傷"@ja, "深手"@ja, "深傷"@ja ;
+    kg:englishEquivalent "serious injury"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77235> a ontolex:Word ;
+    rdfs:label "중형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77235> ;
+    kg:japaneseForm "重刑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5211#kanji> ;
+    kg:japaneseReading "じゅうけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77235> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%88%91> ;
+    kg:jmdictEntry "1336160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77235-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77235> a ontolex:Form ;
+    ontolex:writtenRep "중형"@ko, "重刑"@ko-Hani ;
+    ontolex:phoneticRep "중ː형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77235-1> a ontolex:LexicalSense ;
+    skos:definition "とても重い刑罰。"@ja ;
+    kg:japaneseEquivalent "重刑"@ja, "重科"@ja ;
+    kg:englishEquivalent "heavy punishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76596> a ontolex:Word ;
+    rdfs:label "중력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76596> ;
+    kg:japaneseForm "重力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "じゅうりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76596> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%8A%9B> ;
+    kg:jmdictEntry "1336980" ;
+    ontolex:denotes wd:Q11412 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575134> ;
+    kg:japaneseLexeme wd:L1566517 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76596-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76596> a ontolex:Form ;
+    ontolex:writtenRep "중력"@ko, "重力"@ko-Hani ;
+    ontolex:phoneticRep "중ː녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76596-1> a ontolex:LexicalSense ;
+    skos:definition "地球から地球上の物体を引きつける力。"@ja ;
+    kg:japaneseEquivalent "重力"@ja ;
+    kg:englishEquivalent "gravity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77206> a ontolex:Word ;
+    rdfs:label "중창"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77206> ;
+    kg:japaneseForm "重唱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5531#kanji> ;
+    kg:japaneseReading "じゅうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77206> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%94%B1> ;
+    kg:jmdictEntry "1686300" ;
+    ontolex:denotes wd:Q11644723 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77206-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77206> a ontolex:Form ;
+    ontolex:writtenRep "중창"@ko, "重唱"@ko-Hani ;
+    ontolex:phoneticRep "중ː창"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77206-1> a ontolex:LexicalSense ;
+    skos:definition "2人以上がそれぞれ別のパートを担当して歌うこと。また、その歌。"@ja ;
+    kg:japaneseEquivalent "重唱"@ja ;
+    kg:englishEquivalent "chorus; singing in chorus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76656> a ontolex:Word ;
+    rdfs:label "중압"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76656> ;
+    kg:japaneseForm "重圧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5727#kanji> ;
+    kg:japaneseReading "じゅうあつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76656> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%9C%A7> ;
+    kg:jmdictEntry "1335970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76656-1>, <https://realcdh.github.io/kanjigo-lod/k/91CD#s76656-2> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76656> a ontolex:Form ;
+    ontolex:writtenRep "중압"@ko, "重壓"@ko-Hani ;
+    ontolex:phoneticRep "중ː압"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76656-1> a ontolex:LexicalSense ;
+    skos:definition "強い力で押さえつけること。また、その圧力。"@ja ;
+    kg:japaneseEquivalent "重圧"@ja ;
+    kg:englishEquivalent "heavy pressure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76656-2> a ontolex:LexicalSense ;
+    skos:definition "心理的に耐えがたくなるほど、負担をかけたり強く圧迫する力。"@ja ;
+    kg:japaneseEquivalent "重圧"@ja ;
+    kg:englishEquivalent "pressure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77292> a ontolex:Word ;
+    rdfs:label "중대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77292> ;
+    kg:japaneseForm "重大"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji> ;
+    kg:japaneseReading "じゅうだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77292> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%A4%A7> ;
+    kg:jmdictEntry "1336500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77292-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77292> a ontolex:Form ;
+    ontolex:writtenRep "중대"@ko, "重大"@ko-Hani ;
+    ontolex:phoneticRep "중ː대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77292-1> a ontolex:LexicalSense ;
+    skos:definition "とても重要で大きいこと。"@ja ;
+    kg:japaneseEquivalent "重大"@ja ;
+    kg:englishEquivalent "significant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77183> a ontolex:Word ;
+    rdfs:label "중건"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77183> ;
+    kg:japaneseForm "重建"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77183> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77183-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77183> a ontolex:Form ;
+    ontolex:writtenRep "중건"@ko, "重建"@ko-Hani ;
+    ontolex:phoneticRep "중ː건"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77183-1> a ontolex:LexicalSense ;
+    skos:definition "寺院や王宮などの建造物の一部を補修したり新しく造り直すこと。"@ja ;
+    kg:japaneseEquivalent "再建"@ja, "改築"@ja ;
+    kg:englishEquivalent "rebuilding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76670> a ontolex:Word ;
+    rdfs:label "중역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76670> ;
+    kg:japaneseForm "重役"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F79#kanji> ;
+    kg:japaneseReading "じゅうやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76670> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%BD%B9> ;
+    kg:jmdictEntry "1336770" ;
+    kg:japaneseLexeme wd:L1833473 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76670-1>, <https://realcdh.github.io/kanjigo-lod/k/91CD#s76670-2> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76670> a ontolex:Form ;
+    ontolex:writtenRep "중역"@ko, "重役"@ko-Hani ;
+    ontolex:phoneticRep "중ː역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76670-1> a ontolex:LexicalSense ;
+    skos:definition "責任の重い役割。"@ja ;
+    kg:japaneseEquivalent "重役"@ja, "大役"@ja ;
+    kg:englishEquivalent "important role"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76670-2> a ontolex:LexicalSense ;
+    skos:definition "会社で重要な役職を担当している役員。"@ja ;
+    kg:japaneseEquivalent "重役"@ja ;
+    kg:englishEquivalent "senior official"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76673> a ontolex:Word ;
+    rdfs:label "중환"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76673> ;
+    kg:japaneseForm "重患"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji> ;
+    kg:japaneseReading "じゅうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76673> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E6%82%A3> ;
+    kg:jmdictEntry "1336050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76673-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76673> a ontolex:Form ;
+    ontolex:writtenRep "중환"@ko, "重患"@ko-Hani ;
+    ontolex:phoneticRep "중ː환"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76673-1> a ontolex:LexicalSense ;
+    skos:definition "生命が危険になるほど症状が重い病気。"@ja ;
+    kg:japaneseEquivalent "重患"@ja, "重病"@ja ;
+    kg:englishEquivalent "serious illness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77226> a ontolex:Word ;
+    rdfs:label "중태"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77226> ;
+    kg:japaneseForm "重態"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji> ;
+    kg:japaneseReading "じゅうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77226> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E6%85%8B> ;
+    kg:jmdictEntry "1595360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77226-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77226> a ontolex:Form ;
+    ontolex:writtenRep "중태"@ko, "重態"@ko-Hani ;
+    ontolex:phoneticRep "중ː태"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77226-1> a ontolex:LexicalSense ;
+    skos:definition "病気の程度がひどく、危険な状態。"@ja ;
+    kg:japaneseEquivalent "重体"@ja, "重態"@ja ;
+    kg:englishEquivalent "critical condition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77224> a ontolex:Word ;
+    rdfs:label "중탕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77224> ;
+    kg:japaneseForm "重湯"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E6F#kanji> ;
+    kg:japaneseReading "おもゆ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77224> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E6%B9%AF> ;
+    kg:jmdictEntry "1336600" ;
+    kg:japaneseLexeme wd:L1080960 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77224-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77224> a ontolex:Form ;
+    ontolex:writtenRep "중탕"@ko, "重湯"@ko-Hani ;
+    ontolex:phoneticRep "중ː탕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77224-1> a ontolex:LexicalSense ;
+    skos:definition "食物を入れた容器を湯の中に入れて、容器中の食物を加熱すること。"@ja ;
+    kg:japaneseEquivalent "湯煎"@ja ;
+    kg:englishEquivalent "double boiling; double steaming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77189> a ontolex:Word ;
+    rdfs:label "중점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77189> ;
+    kg:japaneseForm "重点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "じゅうてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77189> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%82%B9> ;
+    kg:jmdictEntry "1336570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77189-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77189> a ontolex:Form ;
+    ontolex:writtenRep "중점"@ko, "重點"@ko-Hani ;
+    ontolex:phoneticRep "중ː쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77189-1> a ontolex:LexicalSense ;
+    skos:definition "最も大切に考えるべき点。"@ja ;
+    kg:japaneseEquivalent "重点"@ja ;
+    kg:englishEquivalent "focus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77213> a ontolex:Word ;
+    rdfs:label "중첩"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77213> ;
+    kg:japaneseForm "重畳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7573#kanji> ;
+    kg:japaneseReading "ちょうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77213> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%95%B3> ;
+    kg:jmdictEntry "1336340" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77213-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77213> a ontolex:Form ;
+    ontolex:writtenRep "중첩"@ko, "重疊"@ko-Hani ;
+    ontolex:phoneticRep "중ː첩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77213-1> a ontolex:LexicalSense ;
+    skos:definition "幾重にも重なること。"@ja ;
+    kg:japaneseEquivalent "重畳"@ja ;
+    kg:englishEquivalent "overlap; mounting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w93410> a ontolex:Word ;
+    rdfs:label "중병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f93410> ;
+    kg:japaneseForm "重病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "じゅうびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93410> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%97%85> ;
+    kg:jmdictEntry "1336690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s93410-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f93410> a ontolex:Form ;
+    ontolex:writtenRep "중병"@ko, "重病"@ko-Hani ;
+    ontolex:phoneticRep "중ː병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s93410-1> a ontolex:LexicalSense ;
+    skos:definition "命が危ないほど非常に重い病気。"@ja ;
+    kg:japaneseEquivalent "重病"@ja, "大病"@ja ;
+    kg:englishEquivalent "serious illness; severe illness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77195> a ontolex:Word ;
+    rdfs:label "중증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77195> ;
+    kg:japaneseForm "重症"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    kg:japaneseReading "じゅうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77195> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%97%87> ;
+    kg:jmdictEntry "1336310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77195-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77195> a ontolex:Form ;
+    ontolex:writtenRep "중증"@ko, "重症"@ko-Hani ;
+    ontolex:phoneticRep "중ː쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77195-1> a ontolex:LexicalSense ;
+    skos:definition "極めて危険で重い病気の症状。"@ja ;
+    kg:japaneseEquivalent "重症"@ja ;
+    kg:englishEquivalent "being serious; being acute"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77223> a ontolex:Word ;
+    rdfs:label "중축"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77223> ;
+    kg:japaneseForm "重築"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77223> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77223-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77223> a ontolex:Form ;
+    ontolex:writtenRep "중축"@ko, "重築"@ko-Hani ;
+    ontolex:phoneticRep "중ː축"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77223-1> a ontolex:LexicalSense ;
+    skos:definition "建物などが崩れたところに、同じ方式で付け加えて建築すること。"@ja ;
+    kg:japaneseEquivalent "増築"@ja, "建て増し"@ja ;
+    kg:englishEquivalent "rebuilding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77193> a ontolex:Word ;
+    rdfs:label "중죄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77193> ;
+    kg:japaneseForm "重罪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6A#kanji> ;
+    kg:japaneseReading "じゅうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77193> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%BD%AA> ;
+    kg:jmdictEntry "1336230" ;
+    kg:japaneseLexeme wd:L1833476 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77193-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77193> a ontolex:Form ;
+    ontolex:writtenRep "중죄"@ko, "重罪"@ko-Hani ;
+    ontolex:phoneticRep "중ː죄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77193-1> a ontolex:LexicalSense ;
+    skos:definition "重くて大きい罪。"@ja ;
+    kg:japaneseEquivalent "重罪"@ja, "重科"@ja ;
+    kg:englishEquivalent "felony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76615> a ontolex:Word ;
+    rdfs:label "중벌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76615> ;
+    kg:japaneseForm "重罰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F70#kanji> ;
+    kg:japaneseReading "じゅうばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76615> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%BD%B0> ;
+    kg:jmdictEntry "1336670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76615-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76615> a ontolex:Form ;
+    ontolex:writtenRep "중벌"@ko, "重罰"@ko-Hani ;
+    ontolex:phoneticRep "중ː벌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76615-1> a ontolex:LexicalSense ;
+    skos:definition "厳しく罰すること。また、重い罰。"@ja ;
+    kg:japaneseEquivalent "重罰"@ja, "厳罰"@ja, "重刑"@ja ;
+    kg:englishEquivalent "heavy penalty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76617> a ontolex:Word ;
+    rdfs:label "중복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76617> ;
+    kg:japaneseForm "重複"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8907#kanji> ;
+    kg:japaneseReading "ちょうふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76617> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%A4%87> ;
+    kg:jmdictEntry "1579980" ;
+    kg:japaneseLexeme wd:L1226012 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76617-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76617> a ontolex:Form ;
+    ontolex:writtenRep "중복"@ko, "重複"@ko-Hani ;
+    ontolex:phoneticRep "중ː복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76617-1> a ontolex:LexicalSense ;
+    skos:definition "同じ物事が繰り返して起こったり重なり合うこと。"@ja ;
+    kg:japaneseEquivalent "重複"@ja ;
+    kg:englishEquivalent "being duplicate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76639> a ontolex:Word ;
+    rdfs:label "중시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76639> ;
+    kg:japaneseForm "重視"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8996#kanji> ;
+    kg:japaneseReading "じゅうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76639> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%A6%96> ;
+    kg:jmdictEntry "1336260" ;
+    kg:japaneseLexeme wd:L1555462 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76639-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76639> a ontolex:Form ;
+    ontolex:writtenRep "중시"@ko, "重視"@ko-Hani ;
+    ontolex:phoneticRep "중ː시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76639-1> a ontolex:LexicalSense ;
+    skos:definition "とても大きくて重要なものとして考えること。"@ja ;
+    kg:japaneseEquivalent "重視"@ja ;
+    kg:englishEquivalent "valuing; appreciation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77210> a ontolex:Word ;
+    rdfs:label "중책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77210> ;
+    kg:japaneseForm "重責"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CAC#kanji> ;
+    kg:japaneseReading "じゅうせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77210> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%B2%AC> ;
+    kg:jmdictEntry "1336440" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77210-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77210> a ontolex:Form ;
+    ontolex:writtenRep "중책"@ko, "重責"@ko-Hani ;
+    ontolex:phoneticRep "중ː책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77210-1> a ontolex:LexicalSense ;
+    skos:definition "重要で大きい責任。"@ja ;
+    kg:japaneseEquivalent "重責"@ja ;
+    kg:englishEquivalent "important role"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77538> a ontolex:Word ;
+    rdfs:label "중량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77538> ;
+    kg:japaneseForm "重量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "じゅうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77538> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E9%87%8F> ;
+    kg:jmdictEntry "1336900" ;
+    kg:japaneseLexeme wd:L1749909 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77538-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77538> a ontolex:Form ;
+    ontolex:writtenRep "중량"@ko, "重量"@ko-Hani ;
+    ontolex:phoneticRep "중ː냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77538-1> a ontolex:LexicalSense ;
+    skos:definition "物の重い程度。"@ja ;
+    kg:japaneseEquivalent "重量"@ja ;
+    kg:englishEquivalent "weight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77201> a ontolex:Word ;
+    rdfs:label "중진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77201> ;
+    kg:japaneseForm "重鎮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/93AE#kanji> ;
+    kg:japaneseReading "じゅうちん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77201> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E9%8E%AE> ;
+    kg:jmdictEntry "1336560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77201-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77201> a ontolex:Form ;
+    ontolex:writtenRep "중진"@ko, "重鎭"@ko-Hani ;
+    ontolex:phoneticRep "중ː진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77201-1> a ontolex:LexicalSense ;
+    skos:definition "ある集団や分野の中で、重要な役割をしたり、その団体をリードするほどの影響力をもつ人。"@ja ;
+    kg:japaneseEquivalent "重鎮"@ja ;
+    kg:englishEquivalent "being prominent; being senior"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76626> a ontolex:Word ;
+    rdfs:label "중상자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76626> ;
+    kg:japaneseForm "重傷者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50B7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "じゅうしょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76626> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%82%B7%E8%80%85> ;
+    kg:jmdictEntry "1336290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76626-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76626> a ontolex:Form ;
+    ontolex:writtenRep "중상자"@ko, "重傷者"@ko-Hani ;
+    ontolex:phoneticRep "중ː상자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76626-1> a ontolex:LexicalSense ;
+    skos:definition "ひどい怪我をした人。"@ja ;
+    kg:japaneseEquivalent "重傷者"@ja ;
+    kg:englishEquivalent "seriously injured person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77290> a ontolex:Word ;
+    rdfs:label "중노동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77290> ;
+    kg:japaneseForm "重労働"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52B4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CD#kanji> ;
+    kg:japaneseReading "じゅうろうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77290> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%8A%B4%E5%83%8D> ;
+    kg:jmdictEntry "1336990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77290-1>, <https://realcdh.github.io/kanjigo-lod/k/91CD#s77290-2> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77290> a ontolex:Form ;
+    ontolex:writtenRep "중노동"@ko, "重勞動"@ko-Hani ;
+    ontolex:phoneticRep "중ː노동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77290-1> a ontolex:LexicalSense ;
+    skos:definition "身体を使って働くきつい肉体労働。"@ja ;
+    kg:japaneseEquivalent "重労働"@ja ;
+    kg:englishEquivalent "physically demanding job"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77290-2> a ontolex:LexicalSense ;
+    skos:definition "特定の集団で課する刑罰の一。"@ja ;
+    kg:japaneseEquivalent "重労働"@ja ;
+    kg:englishEquivalent "heavy labor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76671> a ontolex:Word ;
+    rdfs:label "중화학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76671> ;
+    kg:japaneseForm "重化学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "じゅうかがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76671> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76671> a ontolex:Form ;
+    ontolex:writtenRep "중화학"@ko, "重化學"@ko-Hani ;
+    ontolex:phoneticRep "중ː화학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76671-1> a ontolex:LexicalSense ;
+    skos:definition "金属や機械、化学など、かさに比べて重さがある製品を製造する工業。"@ja ;
+    kg:japaneseEquivalent "重化学工業"@ja, "重化学"@ja ;
+    kg:englishEquivalent "heavy and chemicals industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77208> a ontolex:Word ;
+    rdfs:label "중창단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77208> ;
+    kg:japaneseForm "重唱団"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5531#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    kg:japaneseReading "じゅうしょうだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77208> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77208-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77208> a ontolex:Form ;
+    ontolex:writtenRep "중창단"@ko, "重唱團"@ko-Hani ;
+    ontolex:phoneticRep "중ː창단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77208-1> a ontolex:LexicalSense ;
+    skos:definition "重唱をする人々の団体。"@ja ;
+    kg:japaneseEquivalent "重唱団"@ja, "ボーカルグループ"@ja ;
+    kg:englishEquivalent "chorus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76657> a ontolex:Word ;
+    rdfs:label "중압감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76657> ;
+    kg:japaneseForm "重圧感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5727#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "じゅうあつかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76657> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%9C%A7%E6%84%9F> ;
+    kg:jmdictEntry "1938000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76657-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76657> a ontolex:Form ;
+    ontolex:writtenRep "중압감"@ko, "重壓感"@ko-Hani ;
+    ontolex:phoneticRep "중ː압깜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76657-1> a ontolex:LexicalSense ;
+    skos:definition "無理に強要されたことに対する負担。"@ja ;
+    kg:japaneseEquivalent "重圧感"@ja, "圧迫感"@ja, "ストレス"@ja ;
+    kg:englishEquivalent "pressure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77293> a ontolex:Word ;
+    rdfs:label "중대사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77293> ;
+    kg:japaneseForm "重大事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "じゅうだいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77293> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%A4%A7%E4%BA%8B> ;
+    kg:jmdictEntry "2854986" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77293-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77293> a ontolex:Form ;
+    ontolex:writtenRep "중대사"@ko, "重大事"@ko-Hani ;
+    ontolex:phoneticRep "중ː대사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77293-1> a ontolex:LexicalSense ;
+    skos:definition "とても重要で大きい事件。"@ja ;
+    kg:japaneseEquivalent "重大事"@ja ;
+    kg:englishEquivalent "critical issue; significant issue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77295> a ontolex:Word ;
+    rdfs:label "중대성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77295> ;
+    kg:japaneseForm "重大性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "じゅうだいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77295> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%A4%A7%E6%80%A7> ;
+    kg:jmdictEntry "1336530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77295-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77295> a ontolex:Form ;
+    ontolex:writtenRep "중대성"@ko, "重大性"@ko-Hani ;
+    ontolex:phoneticRep "중ː대썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77295-1> a ontolex:LexicalSense ;
+    skos:definition "事柄の重要な特性。"@ja ;
+    kg:japaneseEquivalent "重大性"@ja ;
+    kg:englishEquivalent "importance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77278> a ontolex:Word ;
+    rdfs:label "중공업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77278> ;
+    kg:japaneseForm "重工業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "じゅうこうぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77278> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%B7%A5%E6%A5%AD> ;
+    kg:jmdictEntry "1336180" ;
+    ontolex:denotes wd:Q622662 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77278-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77278> a ontolex:Form ;
+    ontolex:writtenRep "중공업"@ko, "重工業"@ko-Hani ;
+    ontolex:phoneticRep "중ː공업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77278-1> a ontolex:LexicalSense ;
+    skos:definition "かさに比べて重さの大きい物を生産する工業。"@ja ;
+    kg:japaneseEquivalent "重工業"@ja ;
+    kg:englishEquivalent "heavy industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76674> a ontolex:Word ;
+    rdfs:label "중환자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76674> ;
+    kg:japaneseForm "重患者"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76674> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76674> a ontolex:Form ;
+    ontolex:writtenRep "중환자"@ko, "重患者"@ko-Hani ;
+    ontolex:phoneticRep "중ː환자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76674-1> a ontolex:LexicalSense ;
+    skos:definition "病気や負傷の程度が極めてひどい人。"@ja ;
+    kg:japaneseEquivalent "重患"@ja, "重病人"@ja ;
+    kg:englishEquivalent "critical patient"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77203> a ontolex:Word ;
+    rdfs:label "중징계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77203> ;
+    kg:japaneseForm "重懲戒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6212#kanji> ;
+    kg:japaneseReading "じゅうちょうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77203> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77203-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77203> a ontolex:Form ;
+    ontolex:writtenRep "중징계"@ko, "重懲戒"@ko-Hani ;
+    ontolex:phoneticRep "중ː징계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77203-1> a ontolex:LexicalSense ;
+    skos:definition "組織や団体で秩序や規則に違反し、過ちを犯した人に重い罰を与えること。また、その罰。"@ja ;
+    kg:japaneseEquivalent "重懲戒"@ja, "重処分"@ja ;
+    kg:englishEquivalent "heavy sanction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76612> a ontolex:Word ;
+    rdfs:label "중무장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76612> ;
+    kg:japaneseForm "重武装"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji> ;
+    kg:japaneseReading "じゅうぶそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E6%AD%A6%E8%A3%85> ;
+    kg:jmdictEntry "2847582" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76612-1>, <https://realcdh.github.io/kanjigo-lod/k/91CD#s76612-2> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76612> a ontolex:Form ;
+    ontolex:writtenRep "중무장"@ko, "重武裝"@ko-Hani ;
+    ontolex:phoneticRep "중ː무장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76612-1> a ontolex:LexicalSense ;
+    skos:definition "戦争に備えて強力な兵器でしっかり武装すること。"@ja ;
+    kg:japaneseEquivalent "重武装"@ja, "完全装備"@ja ;
+    kg:englishEquivalent "being heavily armed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76612-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある事態に備えるために徹底的に準備しておくこと。"@ja ;
+    kg:japaneseEquivalent "重武装"@ja, "完全装備"@ja ;
+    kg:englishEquivalent "being armed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77239> a ontolex:Word ;
+    rdfs:label "중화상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77239> ;
+    kg:japaneseForm "重火傷"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50B7#kanji> ;
+    kg:japaneseReading "じゅうかしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77239> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77239-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77239> a ontolex:Form ;
+    ontolex:writtenRep "중화상"@ko, "重火傷"@ko-Hani ;
+    ontolex:phoneticRep "중ː화상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77239-1> a ontolex:LexicalSense ;
+    skos:definition "ひどい火傷。"@ja ;
+    kg:japaneseEquivalent "重火傷"@ja, "重い火傷"@ja ;
+    kg:englishEquivalent "serious burn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77191> a ontolex:Word ;
+    rdfs:label "중점적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77191> ;
+    kg:japaneseForm "重点的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "じゅうてんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77191> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%82%B9%E7%9A%84> ;
+    kg:jmdictEntry "2632150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77191-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77191> a ontolex:Form ;
+    ontolex:writtenRep "중점적"@ko, "重點的"@ko-Hani ;
+    ontolex:phoneticRep "중ː쩜적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77191-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中で最も大切に考えること。"@ja ;
+    kg:japaneseEquivalent "重点的"@ja ;
+    kg:englishEquivalent "being focused"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77190> a ontolex:Word ;
+    rdfs:label "중점적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77190> ;
+    kg:japaneseForm "重点的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "じゅうてんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77190> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%82%B9%E7%9A%84> ;
+    kg:jmdictEntry "2632150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77190-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77190> a ontolex:Form ;
+    ontolex:writtenRep "중점적"@ko, "重點的"@ko-Hani ;
+    ontolex:phoneticRep "중ː쩜적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77190-1> a ontolex:LexicalSense ;
+    skos:definition "多くの中で最も大切に考えるさま。"@ja ;
+    kg:japaneseEquivalent "重点的"@ja ;
+    kg:englishEquivalent "focused"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77194> a ontolex:Word ;
+    rdfs:label "중죄인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77194> ;
+    kg:japaneseForm "重罪人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "じゅうざいのひと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77194> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E7%BD%AA%E4%BA%BA> ;
+    kg:jmdictEntry "2871441" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77194-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77194> a ontolex:Form ;
+    ontolex:writtenRep "중죄인"@ko, "重罪人"@ko-Hani ;
+    ontolex:phoneticRep "중ː죄인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77194-1> a ontolex:LexicalSense ;
+    skos:definition "重くて大きい罪を犯した人。"@ja ;
+    kg:japaneseEquivalent "重罪の人"@ja ;
+    kg:englishEquivalent "felon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77037> a ontolex:Word ;
+    rdfs:label "중장비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77037> ;
+    kg:japaneseForm "重装備"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5099#kanji> ;
+    kg:japaneseReading "じゅうそうび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77037> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%A3%85%E5%82%99> ;
+    kg:jmdictEntry "2772640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77037-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77037> a ontolex:Form ;
+    ontolex:writtenRep "중장비"@ko, "重裝備"@ko-Hani ;
+    ontolex:phoneticRep "중ː장비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77037-1> a ontolex:LexicalSense ;
+    skos:definition "土木・建築工事に用いられる、とても重い大型の機械や車両。"@ja ;
+    kg:japaneseEquivalent "重機"@ja, "建機"@ja ;
+    kg:englishEquivalent "heavy machinery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w601007> a ontolex:Word ;
+    rdfs:label "중요도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f601007> ;
+    kg:japaneseForm "重要度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "じゅうようど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601007> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%A6%81%E5%BA%A6> ;
+    kg:jmdictEntry "2363690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s601007-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f601007> a ontolex:Form ;
+    ontolex:writtenRep "중요도"@ko, "重要度"@ko-Hani ;
+    ontolex:phoneticRep "중ː요도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s601007-1> a ontolex:LexicalSense ;
+    skos:definition "重要に思う程度。"@ja ;
+    kg:japaneseEquivalent "重要度"@ja ;
+    kg:englishEquivalent "importance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77023> a ontolex:Word ;
+    rdfs:label "중요시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77023> ;
+    kg:japaneseForm "重要視"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8981#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8996#kanji> ;
+    kg:japaneseReading "じゅうようし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77023> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%A6%81%E8%A6%96> ;
+    kg:jmdictEntry "1336840" ;
+    kg:japaneseLexeme wd:L1520276 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77023-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77023> a ontolex:Form ;
+    ontolex:writtenRep "중요시"@ko, "重要視"@ko-Hani ;
+    ontolex:phoneticRep "중ː요시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77023-1> a ontolex:LexicalSense ;
+    skos:definition "重要なものとして考えること。"@ja ;
+    kg:japaneseEquivalent "重要視"@ja ;
+    kg:englishEquivalent "valuing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77199> a ontolex:Word ;
+    rdfs:label "중경상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77199> ;
+    kg:japaneseForm "重軽傷"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EFD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50B7#kanji> ;
+    kg:japaneseReading "じゅうけいしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77199> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E8%BB%BD%E5%82%B7> ;
+    kg:jmdictEntry "2011210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77199-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77199> a ontolex:Form ;
+    ontolex:writtenRep "중경상"@ko, "重輕傷"@ko-Hani ;
+    ontolex:phoneticRep "중ː경상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77199-1> a ontolex:LexicalSense ;
+    skos:definition "重傷と軽傷。"@ja ;
+    kg:japaneseEquivalent "重軽傷"@ja ;
+    kg:englishEquivalent "severe and light injuries"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77539> a ontolex:Word ;
+    rdfs:label "중량감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77539> ;
+    kg:japaneseForm "重量感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "じゅうりょうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77539> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E9%87%8F%E6%84%9F> ;
+    kg:jmdictEntry "1336910" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77539-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77539> a ontolex:Form ;
+    ontolex:writtenRep "중량감"@ko, "重量感"@ko-Hani ;
+    ontolex:phoneticRep "중ː냥감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77539-1> a ontolex:LexicalSense ;
+    skos:definition "重みのある感じ。"@ja ;
+    kg:japaneseEquivalent "重量感"@ja ;
+    kg:englishEquivalent "heaviness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77541> a ontolex:Word ;
+    rdfs:label "중량급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77541> ;
+    kg:japaneseForm "重量級"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D1A#kanji> ;
+    kg:japaneseReading "じゅうりょうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77541> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E9%87%8F%E7%B4%9A> ;
+    kg:jmdictEntry "1938040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77541-1>, <https://realcdh.github.io/kanjigo-lod/k/91CD#s77541-2> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77541> a ontolex:Form ;
+    ontolex:writtenRep "중량급"@ko, "重量級"@ko-Hani ;
+    ontolex:phoneticRep "중ː냥끕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77541-1> a ontolex:LexicalSense ;
+    skos:definition "体重別で試合を行う競技で、選手の体重が最も重い等級。"@ja ;
+    kg:japaneseEquivalent "重量級"@ja, "ヘビー級"@ja ;
+    kg:englishEquivalent "heavy weight class"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77541-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）重要で比重の高い地位。"@ja ;
+    kg:japaneseEquivalent "大物"@ja ;
+    kg:englishEquivalent "being heavyweight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w77284> a ontolex:Word ;
+    rdfs:label "중금속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f77284> ;
+    kg:japaneseForm "重金属"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C5E#kanji> ;
+    kg:japaneseReading "じゅうきんぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77284> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E9%87%91%E5%B1%9E> ;
+    kg:jmdictEntry "1336140" ;
+    ontolex:denotes wd:Q105789 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577083> ;
+    kg:japaneseLexeme wd:L1833484 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s77284-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f77284> a ontolex:Form ;
+    ontolex:writtenRep "중금속"@ko, "重金屬"@ko-Hani ;
+    ontolex:phoneticRep "중ː금속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s77284-1> a ontolex:LexicalSense ;
+    skos:definition "鉄・金・白金など、比重の大きい金属。"@ja ;
+    kg:japaneseEquivalent "重金属"@ja ;
+    kg:englishEquivalent "heavy metal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76675> a ontolex:Word ;
+    rdfs:label "중환자실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76675> ;
+    kg:japaneseForm "重患者室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "じゅうかんじゃしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76675> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76675-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76675> a ontolex:Form ;
+    ontolex:writtenRep "중환자실"@ko, "重患者室"@ko-Hani ;
+    ontolex:phoneticRep "중ː환자실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76675-1> a ontolex:LexicalSense ;
+    skos:definition "病気や負傷の程度が極めてひどい人を効果的に治療するための病室。"@ja ;
+    kg:japaneseEquivalent "重患者室"@ja, "集中治療室"@ja, "ICU"@ja ;
+    kg:englishEquivalent "intensive care unit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76664> a ontolex:Word ;
+    rdfs:label "중언부언"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76664> ;
+    kg:japaneseForm "重言復言"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76664> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76664-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76664> a ontolex:Form ;
+    ontolex:writtenRep "중언부언"@ko, "重言復言"@ko-Hani ;
+    ontolex:phoneticRep "중ː언부언"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76664-1> a ontolex:LexicalSense ;
+    skos:definition "同じことをくどくど繰り返すこと。また、その言葉。"@ja ;
+    kg:englishEquivalent "being redundant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#w76672> a ontolex:MultiwordExpression ;
+    rdfs:label "중화학 공업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/91CD#f76672> ;
+    kg:japaneseForm "重化学工業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "じゅうかがくこうぎょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76672> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%87%8D%E5%8C%96%E5%AD%A6%E5%B7%A5%E6%A5%AD> ;
+    kg:jmdictEntry "2833732" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/91CD#s76672-1> .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#f76672> a ontolex:Form ;
+    ontolex:writtenRep "중화학 공업"@ko, "重化學工業"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/91CD#s76672-1> a ontolex:LexicalSense ;
+    skos:definition "金属や機械、化学など、かさに比べて重さがある製品を製造する工業。"@ja ;
+    kg:japaneseEquivalent "重化学工業"@ja, "重化学"@ja ;
+    kg:englishEquivalent "heavy and chemicals industry"@en .

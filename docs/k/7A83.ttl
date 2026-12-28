@@ -1,0 +1,93 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A83.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A83#kanji> a kg:Kanji ;
+    rdfs:label "窃"@ja ;
+    kg:koreanForm "竊"@ko-Hani ;
+    skos:exactMatch wd:Q55766030 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7A83#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#r1> a kg:SoundPair ;
+    kg:onyomi "セツ"@ja-Kana ;
+    kg:hangul "절"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#w83405> a ontolex:Word ;
+    rdfs:label "절도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A83#f83405> ;
+    kg:japaneseForm "窃盗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A83#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76D7#kanji> ;
+    kg:japaneseReading "せっとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83405> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AA%83%E7%9B%97> ;
+    kg:jmdictEntry "1386110" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570844> ;
+    kg:japaneseLexeme wd:L1375706 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A83#s83405-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#f83405> a ontolex:Form ;
+    ontolex:writtenRep "절도"@ko, "竊盜"@ko-Hani ;
+    ontolex:phoneticRep "절또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#s83405-1> a ontolex:LexicalSense ;
+    skos:definition "他人の物をこっそり盗むこと。また、その人。"@ja ;
+    kg:japaneseEquivalent "窃盗"@ja ;
+    kg:englishEquivalent "theft"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#w83406> a ontolex:Word ;
+    rdfs:label "절도범"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A83#f83406> ;
+    kg:japaneseForm "窃盗犯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A83#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72AF#kanji> ;
+    kg:japaneseReading "せっとうはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83406> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AA%83%E7%9B%97%E7%8A%AF> ;
+    kg:jmdictEntry "1386130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A83#s83406-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#f83406> a ontolex:Form ;
+    ontolex:writtenRep "절도범"@ko, "竊盜犯"@ko-Hani ;
+    ontolex:phoneticRep "절또범"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#s83406-1> a ontolex:LexicalSense ;
+    skos:definition "他人の物をこっそり盗む罪を犯した人。"@ja ;
+    kg:japaneseEquivalent "窃盗犯"@ja ;
+    kg:englishEquivalent "thief"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#w83407> a ontolex:Word ;
+    rdfs:label "절도죄"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A83#f83407> ;
+    kg:japaneseForm "窃盗罪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A83#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6A#kanji> ;
+    kg:japaneseReading "せっとうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83407> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AA%83%E7%9B%97%E7%BD%AA> ;
+    kg:jmdictEntry "1386120" ;
+    ontolex:denotes wd:Q2485381 ;
+    kg:japaneseLexeme wd:L1831543 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A83#s83407-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#f83407> a ontolex:Form ;
+    ontolex:writtenRep "절도죄"@ko, "竊盜罪"@ko-Hani ;
+    ontolex:phoneticRep "절또쬐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A83#s83407-1> a ontolex:LexicalSense ;
+    skos:definition "法律で、他人の物をこっそり盗むことにより成り立つ犯罪。"@ja ;
+    kg:japaneseEquivalent "窃盗罪"@ja ;
+    kg:englishEquivalent "larceny"@en .

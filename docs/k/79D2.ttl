@@ -1,0 +1,115 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/79D2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/79D2#kanji> a kg:Kanji ;
+    rdfs:label "秒"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875181 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131630000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/79D2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#r1> a kg:SoundPair ;
+    kg:onyomi "ビョウ"@ja-Kana ;
+    kg:hangul "초"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#w72124> a ontolex:Word ;
+    rdfs:label "초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D2#f72124> ;
+    kg:japaneseForm "秒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D2#kanji> ;
+    kg:japaneseReading "びょう"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72124> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%92> ;
+    kg:jmdictEntry "1490430" ;
+    kg:japaneseLexeme wd:L1418426 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D2#s72124-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#f72124> a ontolex:Form ;
+    ontolex:writtenRep "초"@ko, "秒"@ko-Hani ;
+    ontolex:phoneticRep "초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#s72124-1> a ontolex:LexicalSense ;
+    skos:definition "時間で、1分の60分の1を表す単位。"@ja ;
+    kg:japaneseEquivalent "秒"@ja ;
+    kg:englishEquivalent "second"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#w79612> a ontolex:Word ;
+    rdfs:label "초시계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D2#f79612> ;
+    kg:japaneseForm "秒時計"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji> ;
+    kg:japaneseReading "びょうどけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%92%E6%99%82%E8%A8%88> ;
+    kg:jmdictEntry "1905360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D2#s79612-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#f79612> a ontolex:Form ;
+    ontolex:writtenRep "초시계"@ko, "秒時計"@ko-Hani ;
+    ontolex:phoneticRep "초시계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#s79612-1> a ontolex:LexicalSense ;
+    skos:definition "秒以下の時間まで正確に時間を計測するのに用いる時計。"@ja ;
+    kg:japaneseEquivalent "ストップウォッチ"@ja ;
+    kg:englishEquivalent "stopwatch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#w79609> a ontolex:Word ;
+    rdfs:label "초속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D2#f79609> ;
+    kg:japaneseForm "秒速"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901F#kanji> ;
+    kg:japaneseReading "びょうそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79609> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%92%E9%80%9F> ;
+    kg:jmdictEntry "1490450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D2#s79609-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#f79609> a ontolex:Form ;
+    ontolex:writtenRep "초속"@ko, "秒速"@ko-Hani ;
+    ontolex:phoneticRep "초속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#s79609-1> a ontolex:LexicalSense ;
+    skos:definition "1秒を単位として測定した速度。"@ja ;
+    kg:japaneseEquivalent "秒速"@ja ;
+    kg:englishEquivalent "speed per second"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#w79736> a ontolex:Word ;
+    rdfs:label "초침"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D2#f79736> ;
+    kg:japaneseForm "秒針"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91DD#kanji> ;
+    kg:japaneseReading "びょうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79736> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%92%E9%87%9D> ;
+    kg:jmdictEntry "1490440" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D2#s79736-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#f79736> a ontolex:Form ;
+    ontolex:writtenRep "초침"@ko, "秒針"@ko-Hani ;
+    ontolex:phoneticRep "초침"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D2#s79736-1> a ontolex:LexicalSense ;
+    skos:definition "時計で、秒を示す針。"@ja ;
+    kg:japaneseEquivalent "秒針"@ja ;
+    kg:englishEquivalent "second hand"@en .

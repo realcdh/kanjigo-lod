@@ -1,0 +1,325 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5831.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5831#kanji> a kg:Kanji ;
+    rdfs:label "報"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901666 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151770000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5831#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#r1> a kg:SoundPair ;
+    kg:onyomi "ホウ"@ja-Kana ;
+    kg:hangul "보"@ko ;
+    kg:wordCount 67 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w58655> a ontolex:Word ;
+    rdfs:label "보상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f58655> ;
+    kg:japaneseForm "報償"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/511F#kanji> ;
+    kg:japaneseReading "ほうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58655> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E5%84%9F> ;
+    kg:jmdictEntry "1515710" ;
+    kg:japaneseLexeme wd:L1522903 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s58655-1>, <https://realcdh.github.io/kanjigo-lod/k/5831#s58655-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f58655> a ontolex:Form ;
+    ontolex:writtenRep "보상"@ko, "報償"@ko-Hani ;
+    ontolex:phoneticRep "보ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58655-1> a ontolex:LexicalSense ;
+    skos:definition "借りた金銭やもらったものを返すこと。"@ja ;
+    kg:japaneseEquivalent "返済"@ja ;
+    kg:englishEquivalent "compensation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58655-2> a ontolex:LexicalSense ;
+    skos:definition "仕事や労力、または受けた恩に報いること。"@ja ;
+    kg:japaneseEquivalent "恩返し"@ja, "対価"@ja, "見返り"@ja ;
+    kg:englishEquivalent "compensation; reward"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w59392> a ontolex:Word ;
+    rdfs:label "보고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f59392> ;
+    kg:japaneseForm "報告"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji> ;
+    kg:japaneseReading "ほうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59392> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E5%91%8A> ;
+    kg:jmdictEntry "1515670" ;
+    kg:japaneseLexeme wd:L1520358 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s59392-1>, <https://realcdh.github.io/kanjigo-lod/k/5831#s59392-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f59392> a ontolex:Form ;
+    ontolex:writtenRep "보고"@ko, "報告"@ko-Hani ;
+    ontolex:phoneticRep "보ː고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s59392-1> a ontolex:LexicalSense ;
+    skos:definition "研究したり調査したりしたことの内容や結果を口頭や書面で知らせること。"@ja ;
+    kg:japaneseEquivalent "報告"@ja ;
+    kg:englishEquivalent "report"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s59392-2> a ontolex:LexicalSense ;
+    skos:definition "研究したり調査したりしたことの内容や結果を知らせる文書。"@ja ;
+    kg:japaneseEquivalent "報告"@ja ;
+    kg:englishEquivalent "report"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w14492> a ontolex:Word ;
+    rdfs:label "보도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f14492> ;
+    kg:japaneseForm "報道"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji> ;
+    kg:japaneseReading "ほうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14492> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E9%81%93> ;
+    kg:jmdictEntry "1515730" ;
+    kg:japaneseLexeme wd:L1523317 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s14492-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f14492> a ontolex:Form ;
+    ontolex:writtenRep "보도"@ko, "報道"@ko-Hani ;
+    ontolex:phoneticRep "보ː도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s14492-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や放送などの大衆媒体を通じて、複数の人に新しい消息を知らせること。また、その消息。"@ja ;
+    kg:japaneseEquivalent "報道"@ja ;
+    kg:englishEquivalent "news; report; reporting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w91829> a ontolex:Word ;
+    rdfs:label "보수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f91829> ;
+    kg:japaneseForm "報酬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/916C#kanji> ;
+    kg:japaneseReading "ほうしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91829> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E9%85%AC> ;
+    kg:jmdictEntry "1515700" ;
+    kg:japaneseLexeme wd:L1523886 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s91829-1>, <https://realcdh.github.io/kanjigo-lod/k/5831#s91829-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f91829> a ontolex:Form ;
+    ontolex:writtenRep "보수"@ko, "報酬"@ko-Hani ;
+    ontolex:phoneticRep "보ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s91829-1> a ontolex:LexicalSense ;
+    skos:definition "感謝する事に対し、返礼をすること。また、その返礼。"@ja ;
+    kg:japaneseEquivalent "報酬"@ja ;
+    kg:englishEquivalent "reward; repay"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s91829-2> a ontolex:LexicalSense ;
+    skos:definition "労務や努力の対価として受け取る金銭や物品。"@ja ;
+    kg:japaneseEquivalent "報酬"@ja ;
+    kg:englishEquivalent "pay; reward; compensation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w59656> a ontolex:Word ;
+    rdfs:label "보고서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f59656> ;
+    kg:japaneseForm "報告書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "ほうこくしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59656> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E5%91%8A%E6%9B%B8> ;
+    kg:jmdictEntry "1515690" ;
+    kg:japaneseLexeme wd:L1523086 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s59656-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f59656> a ontolex:Form ;
+    ontolex:writtenRep "보고서"@ko, "報告書"@ko-Hani ;
+    ontolex:phoneticRep "보ː고서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s59656-1> a ontolex:LexicalSense ;
+    skos:definition "研究したり調査した内容や結果をまとめた文書。"@ja ;
+    kg:japaneseEquivalent "報告書"@ja ;
+    kg:englishEquivalent "report"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w60045> a ontolex:Word ;
+    rdfs:label "보훈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f60045> ;
+    kg:japaneseForm "報勲"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52F2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60045> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s60045-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f60045> a ontolex:Form ;
+    ontolex:writtenRep "보훈"@ko, "報勳"@ko-Hani ;
+    ontolex:phoneticRep "보ː훈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s60045-1> a ontolex:LexicalSense ;
+    skos:definition "国のためにかけた多大な努力や献身に報いること。"@ja ;
+    kg:englishEquivalent "rewarding patriotism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w58553> a ontolex:Word ;
+    rdfs:label "보복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f58553> ;
+    kg:japaneseForm "報復"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji> ;
+    kg:japaneseReading "ほうふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58553> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E5%BE%A9> ;
+    kg:jmdictEntry "1515760" ;
+    kg:japaneseLexeme wd:L1522912 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s58553-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f58553> a ontolex:Form ;
+    ontolex:writtenRep "보복"@ko, "報復"@ko-Hani ;
+    ontolex:phoneticRep "보ː복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58553-1> a ontolex:LexicalSense ;
+    skos:definition "損害を被ったことに対する復讐で、相手にもそれだけの損害を与えること。"@ja ;
+    kg:japaneseEquivalent "報復"@ja, "仕返し"@ja ;
+    kg:englishEquivalent "revenge; retaliation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w59524> a ontolex:Word ;
+    rdfs:label "보은"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f59524> ;
+    kg:japaneseForm "報恩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6069#kanji> ;
+    kg:japaneseReading "ほうおん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59524> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E6%81%A9> ;
+    kg:jmdictEntry "1627420" ;
+    kg:japaneseLexeme wd:L1338310 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s59524-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f59524> a ontolex:Form ;
+    ontolex:writtenRep "보은"@ko, "報恩"@ko-Hani ;
+    ontolex:phoneticRep "보ː은"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s59524-1> a ontolex:LexicalSense ;
+    skos:definition "恩に報いること。"@ja ;
+    kg:japaneseEquivalent "報恩"@ja, "恩返し"@ja ;
+    kg:englishEquivalent "repayment of kindness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w58810> a ontolex:Word ;
+    rdfs:label "보답"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f58810> ;
+    kg:japaneseForm "報答"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58810> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s58810-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f58810> a ontolex:Form ;
+    ontolex:writtenRep "보답"@ko, "報答"@ko-Hani ;
+    ontolex:phoneticRep "보ː답"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58810-1> a ontolex:LexicalSense ;
+    skos:definition "人から受けた恩に報いること。"@ja ;
+    kg:japaneseEquivalent "恩返し"@ja, "報い"@ja ;
+    kg:englishEquivalent "requital; reward; return"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w58658> a ontolex:Word ;
+    rdfs:label "보상금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f58658> ;
+    kg:japaneseForm "報償金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/511F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ほうしょうきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58658> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E5%84%9F%E9%87%91> ;
+    kg:jmdictEntry "1828030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s58658-1>, <https://realcdh.github.io/kanjigo-lod/k/5831#s58658-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f58658> a ontolex:Form ;
+    ontolex:writtenRep "보상금"@ko, "報償金"@ko-Hani ;
+    ontolex:phoneticRep "보ː상금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58658-1> a ontolex:LexicalSense ;
+    skos:definition "ある事や労力に対して、またはお礼として与える金銭。"@ja ;
+    kg:japaneseEquivalent "報償金"@ja ;
+    kg:englishEquivalent "compensation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58658-2> a ontolex:LexicalSense ;
+    skos:definition "物を落とした人がそれを拾得した人に、お礼として出す金銭。"@ja ;
+    kg:japaneseEquivalent "報労金"@ja ;
+    kg:englishEquivalent "reward"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w59590> a ontolex:Word ;
+    rdfs:label "보장금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f59590> ;
+    kg:japaneseForm "報奨金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ほうしょうきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59590> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E5%A5%A8%E9%87%91> ;
+    kg:jmdictEntry "1828020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s59590-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f59590> a ontolex:Form ;
+    ontolex:writtenRep "보장금"@ko, "報奬金"@ko-Hani ;
+    ontolex:phoneticRep "보ː장금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s59590-1> a ontolex:LexicalSense ;
+    skos:definition "政府が国民にあることをするように励まし、その代価として与える金。"@ja ;
+    kg:japaneseEquivalent "報奨金"@ja ;
+    kg:englishEquivalent "incentive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w58364> a ontolex:Word ;
+    rdfs:label "보도국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f58364> ;
+    kg:japaneseForm "報道局"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    kg:japaneseReading "ほうどうきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58364> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E9%81%93%E5%B1%80> ;
+    kg:jmdictEntry "2558500" ;
+    ontolex:denotes wd:Q1446173 ;
+    kg:japaneseLexeme wd:L1827266 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s58364-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f58364> a ontolex:Form ;
+    ontolex:writtenRep "보도국"@ko, "報道局"@ko-Hani ;
+    ontolex:phoneticRep "보ː도국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58364-1> a ontolex:LexicalSense ;
+    skos:definition "放送局や新聞社などで新しい消息を知らせる仕事をする部署。"@ja ;
+    kg:japaneseEquivalent "報道局"@ja ;
+    kg:englishEquivalent "newsroom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5831#w58392> a ontolex:Word ;
+    rdfs:label "보도진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5831#f58392> ;
+    kg:japaneseForm "報道陣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5831#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9663#kanji> ;
+    kg:japaneseReading "ほうどうじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58392> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%B1%E9%81%93%E9%99%A3> ;
+    kg:jmdictEntry "1627110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5831#s58392-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5831#f58392> a ontolex:Form ;
+    ontolex:writtenRep "보도진"@ko, "報道陣"@ko-Hani ;
+    ontolex:phoneticRep "보ː도진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5831#s58392-1> a ontolex:LexicalSense ;
+    skos:definition "現場に出向いて新しい消息を伝える記者・カメラマンなどから構成された集団。"@ja ;
+    kg:japaneseEquivalent "報道陣"@ja ;
+    kg:englishEquivalent "press"@en .

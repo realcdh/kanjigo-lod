@@ -1,0 +1,304 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6B74.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6B74#kanji> a kg:Kanji ;
+    rdfs:label "歴"@ja ;
+    kg:koreanForm "歷"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54884675 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151930000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6B74#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#r1> a kg:SoundPair ;
+    kg:onyomi "レキ"@ja-Kana ;
+    kg:hangul "력"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" ;
+    kg:initialForm "역"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w62515> a ontolex:Word ;
+    rdfs:label "역사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f62515> ;
+    kg:japaneseForm "歴史"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji> ;
+    kg:japaneseReading "れきし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62515> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E5%8F%B2> ;
+    kg:jmdictEntry "1558050" ;
+    ontolex:denotes wd:Q309 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569368> ;
+    kg:japaneseLexeme wd:L1258438 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s62515-1>, <https://realcdh.github.io/kanjigo-lod/k/6B74#s62515-2>, <https://realcdh.github.io/kanjigo-lod/k/6B74#s62515-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f62515> a ontolex:Form ;
+    ontolex:writtenRep "역사"@ko, "歷史"@ko-Hani ;
+    ontolex:phoneticRep "역싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s62515-1> a ontolex:LexicalSense ;
+    skos:definition "人間社会が時間と共に興じたり滅びながら変化してきた過程。また、その記録。"@ja ;
+    kg:japaneseEquivalent "歴史"@ja ;
+    kg:englishEquivalent "history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s62515-2> a ontolex:LexicalSense ;
+    skos:definition "事物・事実・自然現象などが変化してきた過程。"@ja ;
+    kg:japaneseEquivalent "歴史"@ja ;
+    kg:englishEquivalent "history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s62515-3> a ontolex:LexicalSense ;
+    skos:definition "歴史を研究する学問。"@ja ;
+    kg:japaneseEquivalent "歴史学"@ja ;
+    kg:englishEquivalent "history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w15225> a ontolex:Word ;
+    rdfs:label "역사상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f15225> ;
+    kg:japaneseForm "歴史上"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji> ;
+    kg:japaneseReading "れきしじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15225> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E5%8F%B2%E4%B8%8A> ;
+    kg:jmdictEntry "1558130" ;
+    kg:japaneseLexeme wd:L1520277 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s15225-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f15225> a ontolex:Form ;
+    ontolex:writtenRep "역사상"@ko, "歷史上"@ko-Hani ;
+    ontolex:phoneticRep "역싸상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s15225-1> a ontolex:LexicalSense ;
+    skos:definition "これまでの歴史が続いてくる間。"@ja ;
+    kg:japaneseEquivalent "歴史上"@ja ;
+    kg:englishEquivalent "being in history; existing historically"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w70733> a ontolex:Word ;
+    rdfs:label "역사책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f70733> ;
+    kg:japaneseForm "歴史冊"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/518A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70733> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s70733-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f70733> a ontolex:Form ;
+    ontolex:writtenRep "역사책"@ko, "歷史冊"@ko-Hani ;
+    ontolex:phoneticRep "역싸책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s70733-1> a ontolex:LexicalSense ;
+    skos:definition "歴史を記述した書物。"@ja ;
+    kg:japaneseEquivalent "歴史書"@ja ;
+    kg:englishEquivalent "history book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w70732> a ontolex:Word ;
+    rdfs:label "역사가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f70732> ;
+    kg:japaneseForm "歴史家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "れきしか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70732> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E5%8F%B2%E5%AE%B6> ;
+    kg:jmdictEntry "1558070" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569372> ;
+    kg:japaneseLexeme wd:L1829802 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s70732-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f70732> a ontolex:Form ;
+    ontolex:writtenRep "역사가"@ko, "歷史家"@ko-Hani ;
+    ontolex:phoneticRep "역싸가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s70732-1> a ontolex:LexicalSense ;
+    skos:definition "歴史を専門に研究する人。"@ja ;
+    kg:japaneseEquivalent "歴史家"@ja, "史家"@ja ;
+    kg:englishEquivalent "historian"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w71147> a ontolex:Word ;
+    rdfs:label "역사적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f71147> ;
+    kg:japaneseForm "歴史的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "れきしてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71147> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E5%8F%B2%E7%9A%84> ;
+    kg:jmdictEntry "1558160" ;
+    kg:japaneseLexeme wd:L1291166 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s71147-1>, <https://realcdh.github.io/kanjigo-lod/k/6B74#s71147-2>, <https://realcdh.github.io/kanjigo-lod/k/6B74#s71147-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f71147> a ontolex:Form ;
+    ontolex:writtenRep "역사적"@ko, "歷史的"@ko-Hani ;
+    ontolex:phoneticRep "역싸적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s71147-1> a ontolex:LexicalSense ;
+    skos:definition "人間社会が時間の経過とともに移り変わってきた過程に関すること。また、その記録に関すること。"@ja ;
+    kg:japaneseEquivalent "歴史的"@ja ;
+    kg:englishEquivalent "being historical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s71147-2> a ontolex:LexicalSense ;
+    skos:definition "長い間伝わってくること。"@ja ;
+    kg:japaneseEquivalent "歴史的"@ja ;
+    kg:englishEquivalent "being historical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s71147-3> a ontolex:LexicalSense ;
+    skos:definition "長らく記憶されるほど重要なこと。"@ja ;
+    kg:japaneseEquivalent "歴史的"@ja ;
+    kg:englishEquivalent "being historic; being monumental; being epochal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w71146> a ontolex:Word ;
+    rdfs:label "역사적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f71146> ;
+    kg:japaneseForm "歴史的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "れきしてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71146> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E5%8F%B2%E7%9A%84> ;
+    kg:jmdictEntry "1558160" ;
+    kg:japaneseLexeme wd:L1291166 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s71146-1>, <https://realcdh.github.io/kanjigo-lod/k/6B74#s71146-2>, <https://realcdh.github.io/kanjigo-lod/k/6B74#s71146-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f71146> a ontolex:Form ;
+    ontolex:writtenRep "역사적"@ko, "歷史的"@ko-Hani ;
+    ontolex:phoneticRep "역싸적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s71146-1> a ontolex:LexicalSense ;
+    skos:definition "人間社会が時間の経過とともに栄えたり滅びたりして変わっていく過程に関するさま。また、その記録に関するさま。"@ja ;
+    kg:japaneseEquivalent "歴史的"@ja ;
+    kg:englishEquivalent "historic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s71146-2> a ontolex:LexicalSense ;
+    skos:definition "長い間伝えられるさま。"@ja ;
+    kg:japaneseEquivalent "歴史的"@ja ;
+    kg:englishEquivalent "historic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s71146-3> a ontolex:LexicalSense ;
+    skos:definition "長い間覚えられるほど大切なさま。"@ja ;
+    kg:japaneseEquivalent "歴史的"@ja ;
+    kg:englishEquivalent "historical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w91846> a ontolex:Word ;
+    rdfs:label "역대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f91846> ;
+    kg:japaneseForm "歴代"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji> ;
+    kg:japaneseReading "れきだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91846> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E4%BB%A3> ;
+    kg:jmdictEntry "1558220" ;
+    kg:japaneseLexeme wd:L1531116 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s91846-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f91846> a ontolex:Form ;
+    ontolex:writtenRep "역대"@ko, "歷代"@ko-Hani ;
+    ontolex:phoneticRep "역때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s91846-1> a ontolex:LexicalSense ;
+    skos:definition "以前から受け継がれてきた、それぞれの代。"@ja ;
+    kg:japaneseEquivalent "歴代"@ja, "歴世"@ja ;
+    kg:englishEquivalent "successive generations; many generations"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w22857> a ontolex:Word ;
+    rdfs:label "역임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f22857> ;
+    kg:japaneseForm "歴任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "れきにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E4%BB%BB> ;
+    kg:jmdictEntry "1558270" ;
+    kg:japaneseLexeme wd:L1531117 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s22857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f22857> a ontolex:Form ;
+    ontolex:writtenRep "역임"@ko, "歷任"@ko-Hani ;
+    ontolex:phoneticRep "여김"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s22857-1> a ontolex:LexicalSense ;
+    skos:definition "各種の職位に次々と任命されて勤めること。"@ja ;
+    kg:japaneseEquivalent "歴任"@ja ;
+    kg:englishEquivalent "serving in various posts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w13943> a ontolex:Word ;
+    rdfs:label "역사학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f13943> ;
+    kg:japaneseForm "歴史学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "れきしがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13943> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E5%8F%B2%E5%AD%A6> ;
+    kg:jmdictEntry "1558090" ;
+    ontolex:denotes wd:Q1066186 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569371> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s13943-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f13943> a ontolex:Form ;
+    ontolex:writtenRep "역사학"@ko, "歷史學"@ko-Hani ;
+    ontolex:phoneticRep "역싸학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s13943-1> a ontolex:LexicalSense ;
+    skos:definition "残された資料を通して過去の人々の生活様相を研究する学問。"@ja ;
+    kg:japaneseEquivalent "歴史学"@ja ;
+    kg:englishEquivalent "history; historical studies"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w22833> a ontolex:Word ;
+    rdfs:label "역사성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f22833> ;
+    kg:japaneseForm "歴史性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "れきしせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22833> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s22833-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f22833> a ontolex:Form ;
+    ontolex:writtenRep "역사성"@ko, "歷史性"@ko-Hani ;
+    ontolex:phoneticRep "역싸썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s22833-1> a ontolex:LexicalSense ;
+    skos:definition "歴史的な特性。"@ja ;
+    kg:japaneseEquivalent "歴史性"@ja ;
+    kg:englishEquivalent "historicalness; historic nature"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#w22831> a ontolex:Word ;
+    rdfs:label "역사관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B74#f22831> ;
+    kg:japaneseForm "歴史観"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji> ;
+    kg:japaneseReading "れきしかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22831> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%B4%E5%8F%B2%E8%A6%B3> ;
+    kg:jmdictEntry "1558110" ;
+    ontolex:denotes wd:Q1517761 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01168690> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B74#s22831-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#f22831> a ontolex:Form ;
+    ontolex:writtenRep "역사관"@ko, "歷史觀"@ko-Hani ;
+    ontolex:phoneticRep "역싸관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B74#s22831-1> a ontolex:LexicalSense ;
+    skos:definition "歴史を見る観点や歴史についての考え。"@ja ;
+    kg:japaneseEquivalent "歴史観"@ja, "史観"@ja ;
+    kg:englishEquivalent "view of history"@en .

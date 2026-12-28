@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/807E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/807E#kanji> a kg:Kanji ;
+    rdfs:label "聾"@ja ;
+    skos:exactMatch wd:Q109758089 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/807E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/807E#r1> a kg:SoundPair ;
+    kg:onyomi "ロウ"@ja-Kana ;
+    kg:hangul "롱"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "농"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/807E#w24431> a ontolex:Word ;
+    rdfs:label "농아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/807E#f24431> ;
+    kg:japaneseForm "聾啞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/807E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/555E#kanji> ;
+    kg:japaneseReading "ろうあ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24431> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%81%BE%E5%94%96> ;
+    kg:jmdictEntry "1561170" ;
+    kg:japaneseLexeme wd:L1037663 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/807E#s24431-1> .
+<https://realcdh.github.io/kanjigo-lod/k/807E#f24431> a ontolex:Form ;
+    ontolex:writtenRep "농아"@ko, "聾啞"@ko-Hani ;
+    ontolex:phoneticRep "농아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/807E#s24431-1> a ontolex:LexicalSense ;
+    skos:definition "聞こえなかったり話せない人。"@ja ;
+    kg:japaneseEquivalent "聾啞"@ja, "聾児"@ja ;
+    kg:englishEquivalent "the deaf; the hearing-impaired"@en .

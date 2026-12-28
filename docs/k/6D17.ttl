@@ -1,0 +1,605 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D17.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D17#kanji> a kg:Kanji ;
+    rdfs:label "洗"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911971 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161060000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6D17#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "세"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailN ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w63547> a ontolex:Word ;
+    rdfs:label "세수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f63547> ;
+    kg:japaneseForm "洗手"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63547> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s63547-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f63547> a ontolex:Form ;
+    ontolex:writtenRep "세수"@ko, "洗手"@ko-Hani ;
+    ontolex:phoneticRep "세ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s63547-1> a ontolex:LexicalSense ;
+    skos:definition "湯水で手や顔を洗うこと。"@ja ;
+    kg:japaneseEquivalent "洗面"@ja, "洗顔"@ja, "手洗い"@ja ;
+    kg:englishEquivalent "washing up"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w90335> a ontolex:Word ;
+    rdfs:label "세탁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f90335> ;
+    kg:japaneseForm "洗濯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6FEF#kanji> ;
+    kg:japaneseReading "せんたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90335> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E6%BF%AF> ;
+    kg:jmdictEntry "1390980" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570785> ;
+    kg:japaneseLexeme wd:L1233370 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s90335-1>, <https://realcdh.github.io/kanjigo-lod/k/6D17#s90335-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f90335> a ontolex:Form ;
+    ontolex:writtenRep "세탁"@ko, "洗濯"@ko-Hani ;
+    ontolex:phoneticRep "세ː탁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s90335-1> a ontolex:LexicalSense ;
+    skos:definition "汚れた衣服などを洗うこと。"@ja ;
+    kg:japaneseEquivalent "洗濯"@ja, "洗浄"@ja, "クリーニング"@ja ;
+    kg:englishEquivalent "washing; laundry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s90335-2> a ontolex:LexicalSense ;
+    skos:definition "資金の使用内訳や出所、人の経歴などを変えること。"@ja ;
+    kg:japaneseEquivalent "ロンダリング"@ja ;
+    kg:englishEquivalent "money laundering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w49228> a ontolex:Word ;
+    rdfs:label "세탁소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f49228> ;
+    kg:japaneseForm "洗濯所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6FEF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49228> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s49228-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f49228> a ontolex:Form ;
+    ontolex:writtenRep "세탁소"@ko, "洗濯所"@ko-Hani ;
+    ontolex:phoneticRep "세ː탁쏘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s49228-1> a ontolex:LexicalSense ;
+    skos:definition "洗濯やアイロンがけなどの営業をする店。"@ja ;
+    kg:japaneseEquivalent "クリーニング屋"@ja, "洗濯屋"@ja ;
+    kg:englishEquivalent "laundry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w77632> a ontolex:Word ;
+    rdfs:label "세탁기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f77632> ;
+    kg:japaneseForm "洗濯機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6FEF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "せんたくき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77632> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E6%BF%AF%E6%A9%9F> ;
+    kg:jmdictEntry "1390990" ;
+    ontolex:denotes wd:Q124441 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01178776> ;
+    kg:japaneseLexeme wd:L1234306 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s77632-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f77632> a ontolex:Form ;
+    ontolex:writtenRep "세탁기"@ko, "洗濯機"@ko-Hani ;
+    ontolex:phoneticRep "세ː탁끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77632-1> a ontolex:LexicalSense ;
+    skos:definition "洗濯に用いる機械。"@ja ;
+    kg:japaneseEquivalent "洗濯機"@ja ;
+    kg:englishEquivalent "washing machine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w49226> a ontolex:Word ;
+    rdfs:label "세제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f49226> ;
+    kg:japaneseForm "洗剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "せんざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49226> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E5%89%A4> ;
+    kg:jmdictEntry "1390950" ;
+    ontolex:denotes wd:Q334637 ;
+    kg:japaneseLexeme wd:L1830162 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s49226-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f49226> a ontolex:Form ;
+    ontolex:writtenRep "세제"@ko, "洗劑"@ko-Hani ;
+    ontolex:phoneticRep "세ː제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s49226-1> a ontolex:LexicalSense ;
+    skos:definition "洗濯や皿洗い、掃除などをする時に汚れを取り除くのに使う物質。"@ja ;
+    kg:japaneseEquivalent "洗剤"@ja, "洗浄剤"@ja ;
+    kg:englishEquivalent "detergent; cleanser"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w63576> a ontolex:Word ;
+    rdfs:label "세정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f63576> ;
+    kg:japaneseForm "洗浄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji> ;
+    kg:japaneseReading "せんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63576> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E6%B5%84> ;
+    kg:jmdictEntry "1390970" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01196145> ;
+    kg:japaneseLexeme wd:L1224742 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s63576-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f63576> a ontolex:Form ;
+    ontolex:writtenRep "세정"@ko, "洗淨"@ko-Hani ;
+    ontolex:phoneticRep "세ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s63576-1> a ontolex:LexicalSense ;
+    skos:definition "汚れをきれいに取り除いて洗うこと。"@ja ;
+    kg:japaneseEquivalent "洗浄"@ja ;
+    kg:englishEquivalent "washing; cleaning; cleansing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w77628> a ontolex:Word ;
+    rdfs:label "세척"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f77628> ;
+    kg:japaneseForm "洗浄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji> ;
+    kg:japaneseReading "せんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77628> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E6%BB%8C> ;
+    kg:jmdictEntry "1618940" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01196145> ;
+    kg:japaneseLexeme wd:L1224742 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s77628-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f77628> a ontolex:Form ;
+    ontolex:writtenRep "세척"@ko, "洗滌"@ko-Hani ;
+    ontolex:phoneticRep "세ː척"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77628-1> a ontolex:LexicalSense ;
+    skos:definition "きれいに洗うこと。"@ja ;
+    kg:japaneseEquivalent "洗浄"@ja ;
+    kg:englishEquivalent "cleaning; cleansing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w77625> a ontolex:Word ;
+    rdfs:label "세차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f77625> ;
+    kg:japaneseForm "洗車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "せんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77625> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E8%BB%8A> ;
+    kg:jmdictEntry "1390960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s77625-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f77625> a ontolex:Form ;
+    ontolex:writtenRep "세차"@ko, "洗車"@ko-Hani ;
+    ontolex:phoneticRep "세ː차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77625-1> a ontolex:LexicalSense ;
+    skos:definition "自動車の内部を掃除したり、外についたほこりや土などを洗浄すること。"@ja ;
+    kg:japaneseEquivalent "洗車"@ja ;
+    kg:englishEquivalent "car wash"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64499> a ontolex:Word ;
+    rdfs:label "세면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64499> ;
+    kg:japaneseForm "洗面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "せんめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64499> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E9%9D%A2> ;
+    kg:jmdictEntry "1391050" ;
+    ontolex:denotes wd:Q11555797 ;
+    kg:japaneseLexeme wd:L1313512 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64499-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64499> a ontolex:Form ;
+    ontolex:writtenRep "세면"@ko, "洗面"@ko-Hani ;
+    ontolex:phoneticRep "세ː면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64499-1> a ontolex:LexicalSense ;
+    skos:definition "水や湯で顔を洗うこと。"@ja ;
+    kg:japaneseEquivalent "洗面"@ja, "洗顔"@ja ;
+    kg:englishEquivalent "washing one's face"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w63563> a ontolex:Word ;
+    rdfs:label "세안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f63563> ;
+    kg:japaneseForm "洗顔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9854#kanji> ;
+    kg:japaneseReading "せんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63563> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E9%A1%94> ;
+    kg:jmdictEntry "1390940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s63563-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f63563> a ontolex:Form ;
+    ontolex:writtenRep "세안"@ko, "洗顔"@ko-Hani ;
+    ontolex:phoneticRep "세ː안"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s63563-1> a ontolex:LexicalSense ;
+    skos:definition "顔を洗うこと。"@ja ;
+    kg:japaneseEquivalent "洗顔"@ja, "洗面"@ja ;
+    kg:englishEquivalent "washing the face"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w77630> a ontolex:Word ;
+    rdfs:label "세척제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f77630> ;
+    kg:japaneseForm "洗浄剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "せんじょうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E6%B5%84%E5%89%A4> ;
+    kg:jmdictEntry "2149190" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570807> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s77630-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f77630> a ontolex:Form ;
+    ontolex:writtenRep "세척제"@ko, "洗滌劑"@ko-Hani ;
+    ontolex:phoneticRep "세ː척쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77630-1> a ontolex:LexicalSense ;
+    skos:definition "汚れを取り除くのに使う物質。"@ja ;
+    kg:japaneseEquivalent "洗浄剤"@ja, "洗剤"@ja ;
+    kg:englishEquivalent "cleaning product; detergent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w77629> a ontolex:Word ;
+    rdfs:label "세척력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f77629> ;
+    kg:japaneseForm "洗浄力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "せんじょうりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77629> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s77629-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f77629> a ontolex:Form ;
+    ontolex:writtenRep "세척력"@ko, "洗滌力"@ko-Hani ;
+    ontolex:phoneticRep "세ː청녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77629-1> a ontolex:LexicalSense ;
+    skos:definition "きれいに洗う力。"@ja ;
+    kg:japaneseEquivalent "洗浄力"@ja ;
+    kg:englishEquivalent "cleaning efficiency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w77633> a ontolex:Word ;
+    rdfs:label "세탁물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f77633> ;
+    kg:japaneseForm "洗濯物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6FEF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "せんたくもの"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77633> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E6%BF%AF%E7%89%A9> ;
+    kg:jmdictEntry "1391020" ;
+    kg:japaneseLexeme wd:L1555893 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s77633-1>, <https://realcdh.github.io/kanjigo-lod/k/6D17#s77633-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f77633> a ontolex:Form ;
+    ontolex:writtenRep "세탁물"@ko, "洗濯物"@ko-Hani ;
+    ontolex:phoneticRep "세ː탕물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77633-1> a ontolex:LexicalSense ;
+    skos:definition "洗濯する必要がある衣服や布団など。"@ja ;
+    kg:japaneseEquivalent "洗濯物"@ja, "洗い物"@ja ;
+    kg:englishEquivalent "laundry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77633-2> a ontolex:LexicalSense ;
+    skos:definition "洗濯した衣服や布団など。"@ja ;
+    kg:japaneseEquivalent "洗濯物"@ja ;
+    kg:englishEquivalent "laundry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w77626> a ontolex:Word ;
+    rdfs:label "세차장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f77626> ;
+    kg:japaneseForm "洗車場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "せんしゃじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77626> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E8%BB%8A%E5%A0%B4> ;
+    kg:jmdictEntry "1766510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s77626-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f77626> a ontolex:Form ;
+    ontolex:writtenRep "세차장"@ko, "洗車場"@ko-Hani ;
+    ontolex:phoneticRep "세ː차장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s77626-1> a ontolex:LexicalSense ;
+    skos:definition "自動車の洗車に必要な設備を揃えておいた所。"@ja ;
+    kg:japaneseEquivalent "洗車場"@ja ;
+    kg:englishEquivalent "car wash"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64502> a ontolex:Word ;
+    rdfs:label "세면대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64502> ;
+    kg:japaneseForm "洗面台"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    kg:japaneseReading "せんめんだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64502> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E9%9D%A2%E5%8F%B0> ;
+    kg:jmdictEntry "1766530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64502-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64502> a ontolex:Form ;
+    ontolex:writtenRep "세면대"@ko, "洗面臺"@ko-Hani ;
+    ontolex:phoneticRep "세ː면대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64502-1> a ontolex:LexicalSense ;
+    skos:definition "顔や手を洗えるように水栓と、湯水を入れる洗面器を取り付けた設備。"@ja ;
+    kg:japaneseEquivalent "洗面台"@ja ;
+    kg:englishEquivalent "sink; washbasin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64500> a ontolex:Word ;
+    rdfs:label "세면기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64500> ;
+    kg:japaneseForm "洗面器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "せんめんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64500> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E9%9D%A2%E5%99%A8> ;
+    kg:jmdictEntry "1391060" ;
+    ontolex:denotes wd:Q140565 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64500-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64500> a ontolex:Form ;
+    ontolex:writtenRep "세면기"@ko, "洗面器"@ko-Hani ;
+    ontolex:phoneticRep "세ː면기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64500-1> a ontolex:LexicalSense ;
+    skos:definition "顔を洗うために湯水を入れる器。"@ja ;
+    kg:japaneseEquivalent "洗面器"@ja ;
+    kg:englishEquivalent "washbowl; washbasin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64506> a ontolex:Word ;
+    rdfs:label "세면장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64506> ;
+    kg:japaneseForm "洗面場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "せんめんば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64506> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64506-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64506> a ontolex:Form ;
+    ontolex:writtenRep "세면장"@ko, "洗面場"@ko-Hani ;
+    ontolex:phoneticRep "세ː면장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64506-1> a ontolex:LexicalSense ;
+    skos:definition "顔を洗うのに必要な設備を取り付けておいた所。"@ja ;
+    kg:japaneseEquivalent "洗面場"@ja, "洗面所"@ja ;
+    kg:englishEquivalent "washroom; lavatory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64505> a ontolex:Word ;
+    rdfs:label "세면실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64505> ;
+    kg:japaneseForm "洗面室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "せんめんしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64505> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E9%9D%A2%E5%AE%A4> ;
+    kg:jmdictEntry "2835583" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64505-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64505> a ontolex:Form ;
+    ontolex:writtenRep "세면실"@ko, "洗面室"@ko-Hani ;
+    ontolex:phoneticRep "세ː면실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64505-1> a ontolex:LexicalSense ;
+    skos:definition "顔を洗うのに必要な設備を取り付けておいた部屋。"@ja ;
+    kg:japaneseEquivalent "洗面室"@ja ;
+    kg:englishEquivalent "washroom; restroom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64355> a ontolex:Word ;
+    rdfs:label "세례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64355> ;
+    kg:japaneseForm "洗礼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji> ;
+    kg:japaneseReading "せんれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64355> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E7%A4%BC> ;
+    kg:jmdictEntry "1391080" ;
+    ontolex:denotes wd:Q35856 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570737> ;
+    kg:japaneseLexeme wd:L1830168 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64355-1>, <https://realcdh.github.io/kanjigo-lod/k/6D17#s64355-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64355> a ontolex:Form ;
+    ontolex:writtenRep "세례"@ko, "洗禮"@ko-Hani ;
+    ontolex:phoneticRep "세ː례"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64355-1> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、教徒になる人を対象に、すべての罪を洗い清め、新しい人になるという証として行う儀式。"@ja ;
+    kg:japaneseEquivalent "洗礼"@ja ;
+    kg:englishEquivalent "baptism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64355-2> a ontolex:LexicalSense ;
+    skos:definition "耐え難いほど続く攻撃や影響。"@ja ;
+    kg:japaneseEquivalent "洗礼"@ja ;
+    kg:englishEquivalent "barrage; outpouring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64116> a ontolex:Word ;
+    rdfs:label "세뇌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64116> ;
+    kg:japaneseForm "洗脳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8133#kanji> ;
+    kg:japaneseReading "せんのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64116> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E8%84%B3> ;
+    kg:jmdictEntry "1391030" ;
+    ontolex:denotes wd:Q743263 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570712> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64116-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64116> a ontolex:Form ;
+    ontolex:writtenRep "세뇌"@ko, "洗腦"@ko-Hani ;
+    ontolex:phoneticRep "세ː뇌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64116-1> a ontolex:LexicalSense ;
+    skos:definition "その人が持っている思想を他のものに変えさせたり、特定の思想を植えつけること。"@ja ;
+    kg:japaneseEquivalent "洗脳"@ja ;
+    kg:englishEquivalent "brainwashing; indoctrination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64356> a ontolex:Word ;
+    rdfs:label "세례명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64356> ;
+    kg:japaneseForm "洗礼名"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    kg:japaneseReading "せんれいめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64356> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E7%A4%BC%E5%90%8D> ;
+    kg:jmdictEntry "1766470" ;
+    ontolex:denotes wd:Q2396897 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64356-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64356> a ontolex:Form ;
+    ontolex:writtenRep "세례명"@ko, "洗禮名"@ko-Hani ;
+    ontolex:phoneticRep "세ː례명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64356-1> a ontolex:LexicalSense ;
+    skos:definition "カトリックで、信者が洗礼を受ける時につけられる名前。"@ja ;
+    kg:japaneseEquivalent "洗礼名"@ja, "クリスチャンネーム"@ja ;
+    kg:englishEquivalent "baptismal name"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64357> a ontolex:Word ;
+    rdfs:label "세례식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64357> ;
+    kg:japaneseForm "洗礼式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "せんれいしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64357> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E7%A4%BC%E5%BC%8F> ;
+    kg:jmdictEntry "1766480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64357-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64357> a ontolex:Form ;
+    ontolex:writtenRep "세례식"@ko, "洗禮式"@ko-Hani ;
+    ontolex:phoneticRep "세ː례식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64357-1> a ontolex:LexicalSense ;
+    skos:definition "洗礼を行う儀式。"@ja ;
+    kg:japaneseEquivalent "洗礼式"@ja ;
+    kg:englishEquivalent "baptism; baptismal ceremony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64354> a ontolex:Word ;
+    rdfs:label "세련미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64354> ;
+    kg:japaneseForm "洗練味"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5473#kanji> ;
+    kg:japaneseReading "せんれんみ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64354> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64354-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64354> a ontolex:Form ;
+    ontolex:writtenRep "세련미"@ko, "洗練味"@ko-Hani ;
+    ontolex:phoneticRep "세ː련미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64354-1> a ontolex:LexicalSense ;
+    skos:definition "未熟な感じがなく立派で熟練していることから感じられる味わい。"@ja ;
+    kg:japaneseEquivalent "洗練味"@ja ;
+    kg:englishEquivalent "sophistication; refinement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w64504> a ontolex:Word ;
+    rdfs:label "세면도구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f64504> ;
+    kg:japaneseForm "洗面道具"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5177#kanji> ;
+    kg:japaneseReading "せんめんどうぐ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64504> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s64504-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f64504> a ontolex:Form ;
+    ontolex:writtenRep "세면도구"@ko, "洗面道具"@ko-Hani ;
+    ontolex:phoneticRep "세ː면도구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s64504-1> a ontolex:LexicalSense ;
+    skos:definition "顔・髪を洗ったり、ひげそりをするのに用いる石けん・歯ブラシ・手ぬぐいなどのような種々の用具。"@ja ;
+    kg:japaneseEquivalent "洗面道具"@ja, "洗面具"@ja ;
+    kg:englishEquivalent "toiletries; washing accessories"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w600452> a ontolex:Word ;
+    rdfs:label "세정제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f600452> ;
+    kg:japaneseForm "洗浄剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "せんじょうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600452> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%97%E6%B5%84%E5%89%A4> ;
+    kg:jmdictEntry "2149190" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570807> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s600452-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f600452> a ontolex:Form ;
+    ontolex:writtenRep "세정제"@ko, "洗淨劑"@ko-Hani ;
+    ontolex:phoneticRep "세ː정제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s600452-1> a ontolex:LexicalSense ;
+    skos:definition "きれいに洗ったり掃除したりするために使用する製品。"@ja ;
+    kg:japaneseEquivalent "洗浄剤"@ja, "洗剤"@ja ;
+    kg:englishEquivalent "detergent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#w600454> a ontolex:Word ;
+    rdfs:label "세탁실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D17#f600454> ;
+    kg:japaneseForm "洗濯室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6FEF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "せんたくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600454> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D17#s600454-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#f600454> a ontolex:Form ;
+    ontolex:writtenRep "세탁실"@ko, "洗濯室"@ko-Hani ;
+    ontolex:phoneticRep "세ː탁씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D17#s600454-1> a ontolex:LexicalSense ;
+    skos:definition "汚れた服や布団などを洗う部屋。"@ja ;
+    kg:japaneseEquivalent "洗濯室"@ja ;
+    kg:englishEquivalent "laundry room"@en .

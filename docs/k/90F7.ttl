@@ -1,0 +1,165 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90F7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/90F7#kanji> a kg:Kanji ;
+    rdfs:label "郷"@ja ;
+    kg:koreanForm "鄕"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911423 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160290000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/90F7#r1>, <https://realcdh.github.io/kanjigo-lod/k/90F7#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "향"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#r2> a kg:SoundPair ;
+    kg:onyomi "ゴウ"@ja-Kana ;
+    kg:hangul "향"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#w93422> a ontolex:Word ;
+    rdfs:label "향수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F7#f93422> ;
+    kg:japaneseForm "郷愁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6101#kanji> ;
+    kg:japaneseReading "きょうしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93422> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B7%E6%84%81> ;
+    kg:jmdictEntry "1238500" ;
+    kg:japaneseLexeme wd:L1556105 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F7#s93422-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#f93422> a ontolex:Form ;
+    ontolex:writtenRep "향수"@ko, "鄕愁"@ko-Hani ;
+    ontolex:phoneticRep "향수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#s93422-1> a ontolex:LexicalSense ;
+    skos:definition "故郷を懐かしむ気持ちやそれによる憂い。"@ja ;
+    kg:japaneseEquivalent "郷愁"@ja, "ノスタルジア"@ja, "里心"@ja, "ホームシック"@ja, "懐郷病"@ja ;
+    kg:englishEquivalent "homesickness; nostalgia"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#w85091> a ontolex:Word ;
+    rdfs:label "향수병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F7#f85091> ;
+    kg:japaneseForm "郷愁病"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6101#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85091> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F7#s85091-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#f85091> a ontolex:Form ;
+    ontolex:writtenRep "향수병"@ko, "鄕愁病"@ko-Hani ;
+    ontolex:phoneticRep "향수뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#s85091-1> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)故郷を懐かしむ気持ち。"@ja ;
+    kg:japaneseEquivalent "ホームシック"@ja, "懐郷病"@ja ;
+    kg:englishEquivalent "homesickness; nostalgia"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#w85101> a ontolex:Word ;
+    rdfs:label "향토"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F7#f85101> ;
+    kg:japaneseForm "郷土"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/571F#kanji> ;
+    kg:japaneseReading "きょうど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85101> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B7%E5%9C%9F> ;
+    kg:jmdictEntry "1238510" ;
+    kg:japaneseLexeme wd:L1369712 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F7#s85101-1>, <https://realcdh.github.io/kanjigo-lod/k/90F7#s85101-2> .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#f85101> a ontolex:Form ;
+    ontolex:writtenRep "향토"@ko, "鄕土"@ko-Hani ;
+    ontolex:phoneticRep "향토"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#s85101-1> a ontolex:LexicalSense ;
+    skos:definition "自分が生まれ育った土地。"@ja ;
+    kg:japaneseEquivalent "郷土"@ja, "故郷"@ja ;
+    kg:englishEquivalent "homeland; hometown"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#s85101-2> a ontolex:LexicalSense ;
+    skos:definition "田舎または地方。"@ja ;
+    kg:japaneseEquivalent "郷土"@ja ;
+    kg:englishEquivalent "rural area; countryside"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#w85099> a ontolex:Word ;
+    rdfs:label "향촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F7#f85099> ;
+    kg:japaneseForm "郷村"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    kg:japaneseReading "ごうそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85099> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B7%E6%9D%91> ;
+    kg:jmdictEntry "1877770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F7#s85099-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#f85099> a ontolex:Form ;
+    ontolex:writtenRep "향촌"@ko, "鄕村"@ko-Hani ;
+    ontolex:phoneticRep "향촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#s85099-1> a ontolex:LexicalSense ;
+    skos:definition "田舎にある村。"@ja ;
+    kg:japaneseEquivalent "郷村"@ja, "村里"@ja ;
+    kg:englishEquivalent "country town; rural village"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#w85103> a ontolex:Word ;
+    rdfs:label "향토색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F7#f85103> ;
+    kg:japaneseForm "郷土色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "きょうどしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85103> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%83%B7%E5%9C%9F%E8%89%B2> ;
+    kg:jmdictEntry "1820510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F7#s85103-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#f85103> a ontolex:Form ;
+    ontolex:writtenRep "향토색"@ko, "鄕土色"@ko-Hani ;
+    ontolex:phoneticRep "향토색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#s85103-1> a ontolex:LexicalSense ;
+    skos:definition "ある地方にみられる自然・風俗・情緒などの特色。"@ja ;
+    kg:japaneseEquivalent "郷土色"@ja ;
+    kg:englishEquivalent "local color; local flavor; local style"@en .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#w85818> a ontolex:Word ;
+    rdfs:label "향가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/90F7#f85818> ;
+    kg:japaneseForm "郷歌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/90F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    kg:japaneseReading "ひゃんが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85818> ;
+    ontolex:denotes wd:Q700361 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/90F7#s85818-1> .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#f85818> a ontolex:Form ;
+    ontolex:writtenRep "향가"@ko, "鄕歌"@ko-Hani ;
+    ontolex:phoneticRep "향가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/90F7#s85818-1> a ontolex:LexicalSense ;
+    skos:definition "新羅(シンラ)中期から高麗(コリョ)初期にわたって歌われていた韓国固有の詩歌。"@ja ;
+    kg:japaneseEquivalent "郷歌"@ja ;
+    kg:englishEquivalent "hyangga"@en .

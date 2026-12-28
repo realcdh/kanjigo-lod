@@ -1,0 +1,165 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80BA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80BA#kanji> a kg:Kanji ;
+    rdfs:label "肺"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918663 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161510000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/80BA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#r1> a kg:SoundPair ;
+    kg:onyomi "ハイ"@ja-Kana ;
+    kg:hangul "폐"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#w83084> a ontolex:Word ;
+    rdfs:label "폐"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80BA#f83084> ;
+    kg:japaneseForm "肺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji> ;
+    kg:japaneseReading "はい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83084> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%BA> ;
+    kg:jmdictEntry "1472870" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562831> ;
+    kg:japaneseLexeme wd:L1411356 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80BA#s83084-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#f83084> a ontolex:Form ;
+    ontolex:writtenRep "폐"@ko, "肺"@ko-Hani ;
+    ontolex:phoneticRep "폐ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#s83084-1> a ontolex:LexicalSense ;
+    skos:definition "動物や人間の胸部の左右にある呼吸器官。"@ja ;
+    kg:japaneseEquivalent "肺"@ja, "肺臓"@ja ;
+    kg:englishEquivalent "lungs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#w83089> a ontolex:Word ;
+    rdfs:label "폐병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80BA#f83089> ;
+    kg:japaneseForm "肺病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "はいびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83089> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%BA%E7%97%85> ;
+    kg:jmdictEntry "1472930" ;
+    kg:japaneseLexeme wd:L1531029 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80BA#s83089-1>, <https://realcdh.github.io/kanjigo-lod/k/80BA#s83089-2> .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#f83089> a ontolex:Form ;
+    ontolex:writtenRep "폐병"@ko, "肺病"@ko-Hani ;
+    ontolex:phoneticRep "폐ː뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#s83089-1> a ontolex:LexicalSense ;
+    skos:definition "肺の組織を破壊する菌が体内に入って起こる感染病。"@ja ;
+    kg:japaneseEquivalent "肺病"@ja, "肺結核"@ja ;
+    kg:englishEquivalent "tuberculosis; consumption"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#s83089-2> a ontolex:LexicalSense ;
+    skos:definition "肺の病気。"@ja ;
+    kg:japaneseEquivalent "肺病"@ja ;
+    kg:englishEquivalent "lung disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#w83186> a ontolex:Word ;
+    rdfs:label "폐암"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80BA#f83186> ;
+    kg:japaneseForm "肺癌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/764C#kanji> ;
+    kg:japaneseReading "はいがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83186> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%BA%E7%99%8C> ;
+    kg:jmdictEntry "1600590" ;
+    ontolex:denotes wd:Q47912 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562782> ;
+    kg:japaneseLexeme wd:L1832085 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80BA#s83186-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#f83186> a ontolex:Form ;
+    ontolex:writtenRep "폐암"@ko, "肺癌"@ko-Hani ;
+    ontolex:phoneticRep "폐ː암"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#s83186-1> a ontolex:LexicalSense ;
+    skos:definition "肺に発生する癌。"@ja ;
+    kg:japaneseEquivalent "肺癌"@ja ;
+    kg:englishEquivalent "lung cancer; pulmonary carcinoma"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#w83277> a ontolex:Word ;
+    rdfs:label "폐활량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80BA#f83277> ;
+    kg:japaneseForm "肺活量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "はいかつりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83277> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%BA%E6%B4%BB%E9%87%8F> ;
+    kg:jmdictEntry "1472890" ;
+    ontolex:denotes wd:Q660995 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80BA#s83277-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#f83277> a ontolex:Form ;
+    ontolex:writtenRep "폐활량"@ko, "肺活量"@ko-Hani ;
+    ontolex:phoneticRep "폐ː활량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#s83277-1> a ontolex:LexicalSense ;
+    skos:definition "肺に空気を深く吸い込んだ後、吐き出すことのできる空気の全量。"@ja ;
+    kg:japaneseEquivalent "肺活量"@ja ;
+    kg:englishEquivalent "lung capacity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#w83083> a ontolex:Word ;
+    rdfs:label "폐결핵"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80BA#f83083> ;
+    kg:japaneseForm "肺結核"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6838#kanji> ;
+    kg:japaneseReading "はいけっかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83083> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%BA%E7%B5%90%E6%A0%B8> ;
+    kg:jmdictEntry "1472910" ;
+    ontolex:denotes wd:Q13046587 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562801> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80BA#s83083-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#f83083> a ontolex:Form ;
+    ontolex:writtenRep "폐결핵"@ko, "肺結核"@ko-Hani ;
+    ontolex:phoneticRep "폐ː결핵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#s83083-1> a ontolex:LexicalSense ;
+    skos:definition "肺の組織を破壊する菌が体内に入って起こる感染病。"@ja ;
+    kg:japaneseEquivalent "肺結核"@ja ;
+    kg:englishEquivalent "tuberculosis; consumption"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#w92325> a ontolex:Word ;
+    rdfs:label "폐염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80BA#f92325> ;
+    kg:japaneseForm "肺炎"@ja ;
+    kg:matchType kg:NoEquivalent ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/708E#kanji> ;
+    kg:japaneseReading "はいえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92325> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%BA%E7%82%8E> ;
+    kg:jmdictEntry "1472880" ;
+    kg:japaneseLexeme wd:L1411357 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80BA#s92325-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#f92325> a ontolex:Form ;
+    ontolex:writtenRep "폐염"@ko, "肺炎"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/80BA#s92325-1> a ontolex:LexicalSense .

@@ -1,0 +1,31 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/54BD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/54BD#kanji> a kg:Kanji ;
+    rdfs:label "咽"@ja ;
+    skos:exactMatch wd:Q55851807 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/54BD#r1>, <https://realcdh.github.io/kanjigo-lod/k/54BD#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/54BD#r1> a kg:SoundPair ;
+    kg:onyomi "イン"@ja-Kana ;
+    kg:hangul "인"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/54BD#r2> a kg:SoundPair ;
+    kg:onyomi "エツ"@ja-Kana ;
+    kg:hangul "열"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .

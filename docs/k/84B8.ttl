@@ -1,0 +1,50 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/84B8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/84B8#kanji> a kg:Kanji ;
+    rdfs:label "蒸"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911948 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160930000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/84B8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/84B8#r1> a kg:SoundPair ;
+    kg:onyomi "ジョウ"@ja-Kana ;
+    kg:hangul "증"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/84B8#w77494> a ontolex:Word ;
+    rdfs:label "증류수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/84B8#f77494> ;
+    kg:japaneseForm "蒸留水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/84B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "じょうりゅうすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77494> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%92%B8%E7%95%99%E6%B0%B4> ;
+    kg:jmdictEntry "1356990" ;
+    ontolex:denotes wd:Q274959 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/84B8#s77494-1> .
+<https://realcdh.github.io/kanjigo-lod/k/84B8#f77494> a ontolex:Form ;
+    ontolex:writtenRep "증류수"@ko, "蒸溜水"@ko-Hani ;
+    ontolex:phoneticRep "증뉴수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/84B8#s77494-1> a ontolex:LexicalSense ;
+    skos:definition "水を加熱して発生した蒸気を冷やして液体にした後、精製して浄化した水。"@ja ;
+    kg:japaneseEquivalent "蒸留水"@ja ;
+    kg:englishEquivalent "distilled water"@en .

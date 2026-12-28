@@ -1,0 +1,75 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9913.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9913#kanji> a kg:Kanji ;
+    rdfs:label "餓"@ja ;
+    skos:exactMatch wd:Q55814800 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9913#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9913#r1> a kg:SoundPair ;
+    kg:onyomi "ガ"@ja-Kana ;
+    kg:hangul "아"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9913#w23107> a ontolex:Word ;
+    rdfs:label "아사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9913#f23107> ;
+    kg:japaneseForm "餓死"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9913#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B7B#kanji> ;
+    kg:japaneseReading "がし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23107> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A4%93%E6%AD%BB> ;
+    kg:jmdictEntry "1587980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9913#s23107-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9913#f23107> a ontolex:Form ;
+    ontolex:writtenRep "아사"@ko, "餓死"@ko-Hani ;
+    ontolex:phoneticRep "아ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9913#s23107-1> a ontolex:LexicalSense ;
+    skos:definition "飢えて死ぬこと。"@ja ;
+    kg:japaneseEquivalent "餓死"@ja, "飢え死に"@ja ;
+    kg:englishEquivalent "death by starvation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9913#w90524> a ontolex:Word ;
+    rdfs:label "아귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9913#f90524> ;
+    kg:japaneseForm "餓鬼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9913#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B3C#kanji> ;
+    kg:japaneseReading "がき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90524> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A4%93%E9%AC%BC> ;
+    kg:jmdictEntry "1197980" ;
+    kg:japaneseLexeme wd:L1089547 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9913#s90524-1>, <https://realcdh.github.io/kanjigo-lod/k/9913#s90524-2>, <https://realcdh.github.io/kanjigo-lod/k/9913#s90524-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9913#f90524> a ontolex:Form ;
+    ontolex:writtenRep "아귀"@ko, "餓鬼"@ko-Hani ;
+    ontolex:phoneticRep "아ː귀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9913#s90524-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で、戒を破ったり欲張ったりして地獄に落ちた亡者。"@ja ;
+    kg:japaneseEquivalent "餓鬼"@ja ;
+    kg:englishEquivalent "hungry ghost; starving demon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9913#s90524-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）食べ物を貪る人。"@ja ;
+    kg:japaneseEquivalent "餓鬼"@ja ;
+    kg:englishEquivalent "hungry ghost; starving demon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9913#s90524-3> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）気が荒くて貪欲な人。"@ja ;
+    kg:englishEquivalent "hungry ghost; starving demon"@en .

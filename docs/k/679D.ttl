@@ -1,0 +1,94 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/679D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/679D#kanji> a kg:Kanji ;
+    rdfs:label "枝"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901356 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150850000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/679D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/679D#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "지"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/679D#w76861> a ontolex:Word ;
+    rdfs:label "지엽"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/679D#f76861> ;
+    kg:japaneseForm "枝葉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/679D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8449#kanji> ;
+    kg:japaneseReading "しよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76861> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%9D%E8%91%89> ;
+    kg:jmdictEntry "1579520" ;
+    kg:japaneseLexeme wd:L1327392 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/679D#s76861-1>, <https://realcdh.github.io/kanjigo-lod/k/679D#s76861-2> .
+<https://realcdh.github.io/kanjigo-lod/k/679D#f76861> a ontolex:Form ;
+    ontolex:writtenRep "지엽"@ko, "枝葉"@ko-Hani ;
+    ontolex:phoneticRep "지엽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/679D#s76861-1> a ontolex:LexicalSense ;
+    skos:definition "植物の枝と葉。"@ja ;
+    kg:japaneseEquivalent "枝葉"@ja ;
+    kg:englishEquivalent "branches and leaves"@en .
+<https://realcdh.github.io/kanjigo-lod/k/679D#s76861-2> a ontolex:LexicalSense ;
+    skos:definition "物事の主となる部分についている、小さくて重要でない部分。"@ja ;
+    kg:japaneseEquivalent "枝葉"@ja ;
+    kg:englishEquivalent "minor detail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/679D#w76863> a ontolex:Word ;
+    rdfs:label "지엽적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/679D#f76863> ;
+    kg:japaneseForm "枝葉的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/679D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8449#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しようてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76863> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/679D#s76863-1> .
+<https://realcdh.github.io/kanjigo-lod/k/679D#f76863> a ontolex:Form ;
+    ontolex:writtenRep "지엽적"@ko, "枝葉的"@ko-Hani ;
+    ontolex:phoneticRep "지엽쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/679D#s76863-1> a ontolex:LexicalSense ;
+    skos:definition "物事の主となる部分についている、小さくて重要でない部分に関すること。"@ja ;
+    kg:japaneseEquivalent "枝葉的"@ja ;
+    kg:englishEquivalent "minor; secondary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/679D#w76862> a ontolex:Word ;
+    rdfs:label "지엽적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/679D#f76862> ;
+    kg:japaneseForm "枝葉的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/679D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8449#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しようてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76862> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/679D#s76862-1> .
+<https://realcdh.github.io/kanjigo-lod/k/679D#f76862> a ontolex:Form ;
+    ontolex:writtenRep "지엽적"@ko, "枝葉的"@ko-Hani ;
+    ontolex:phoneticRep "지엽쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/679D#s76862-1> a ontolex:LexicalSense ;
+    skos:definition "物事の主となる部分についている、小さくて重要でない部分に関するさま。"@ja ;
+    kg:japaneseEquivalent "枝葉的"@ja ;
+    kg:englishEquivalent "minor; petty"@en .

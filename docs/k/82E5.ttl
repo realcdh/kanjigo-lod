@@ -1,0 +1,71 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/82E5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/82E5#kanji> a kg:Kanji ;
+    rdfs:label "若"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911892 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160740000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/82E5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/82E5#r1> a kg:SoundPair ;
+    kg:onyomi "ジャク"@ja-Kana ;
+    kg:hangul "약"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/82E5#w90069> a ontolex:Word ;
+    rdfs:label "약간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/82E5#f90069> ;
+    kg:japaneseForm "若干"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/82E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E72#kanji> ;
+    kg:japaneseReading "じゃっかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90069> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8B%A5%E5%B9%B2> ;
+    kg:jmdictEntry "1324330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/82E5#s90069-1> .
+<https://realcdh.github.io/kanjigo-lod/k/82E5#f90069> a ontolex:Form ;
+    ontolex:writtenRep "약간"@ko, "若干"@ko-Hani ;
+    ontolex:phoneticRep "약깐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/82E5#s90069-1> a ontolex:LexicalSense ;
+    skos:definition "数量がそれほど多くないこと。"@ja ;
+    kg:japaneseEquivalent "若干"@ja, "幾らか"@ja, "多少"@ja ;
+    kg:englishEquivalent "little; bit; small"@en .
+<https://realcdh.github.io/kanjigo-lod/k/82E5#w90070> a ontolex:Word ;
+    rdfs:label "약간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/82E5#f90070> ;
+    kg:japaneseForm "若干"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/82E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E72#kanji> ;
+    kg:japaneseReading "じゃっかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90070> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8B%A5%E5%B9%B2> ;
+    kg:jmdictEntry "1324330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/82E5#s90070-1> .
+<https://realcdh.github.io/kanjigo-lod/k/82E5#f90070> a ontolex:Form ;
+    ontolex:writtenRep "약간"@ko, "若干"@ko-Hani ;
+    ontolex:phoneticRep "약깐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/82E5#s90070-1> a ontolex:LexicalSense ;
+    skos:definition "それほど多くない数量で。また、いくらか。"@ja ;
+    kg:japaneseEquivalent "若干"@ja, "多少"@ja, "少しばかり"@ja ;
+    kg:englishEquivalent "a little; a bit"@en .

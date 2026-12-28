@@ -1,0 +1,291 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CBB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji> a kg:Kanji ;
+    rdfs:label "治"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879793 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140880000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6CBB#r1>, <https://realcdh.github.io/kanjigo-lod/k/6CBB#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#r1> a kg:SoundPair ;
+    kg:onyomi "チ"@ja-Kana ;
+    kg:hangul "치"@ko ;
+    kg:wordCount 27 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#r2> a kg:SoundPair ;
+    kg:onyomi "ジ"@ja-Kana ;
+    kg:hangul "치"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w83170> a ontolex:Word ;
+    rdfs:label "치료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f83170> ;
+    kg:japaneseForm "治療"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji> ;
+    kg:japaneseReading "ちりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83170> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E7%99%82> ;
+    kg:jmdictEntry "1316890" ;
+    ontolex:denotes wd:Q179661 ;
+    kg:japaneseLexeme wd:L1531041 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s83170-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f83170> a ontolex:Form ;
+    ontolex:writtenRep "치료"@ko, "治療"@ko-Hani ;
+    ontolex:phoneticRep "치료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s83170-1> a ontolex:LexicalSense ;
+    skos:definition "病気やけがなどを治すこと。"@ja ;
+    kg:japaneseEquivalent "治療"@ja, "療治"@ja ;
+    kg:englishEquivalent "cure; treatment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79363> a ontolex:Word ;
+    rdfs:label "치료제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79363> ;
+    kg:japaneseForm "治療剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "ちりょうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79363> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79363-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79363> a ontolex:Form ;
+    ontolex:writtenRep "치료제"@ko, "治療劑"@ko-Hani ;
+    ontolex:phoneticRep "치료제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79363-1> a ontolex:LexicalSense ;
+    skos:definition "病気やけがなどを治療するために使う薬剤。"@ja ;
+    kg:japaneseEquivalent "治療剤"@ja ;
+    kg:englishEquivalent "medicine; cure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79359> a ontolex:Word ;
+    rdfs:label "치료실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79359> ;
+    kg:japaneseForm "治療室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "ちりょうしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79359> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79359-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79359> a ontolex:Form ;
+    ontolex:writtenRep "치료실"@ko, "治療室"@ko-Hani ;
+    ontolex:phoneticRep "치료실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79359-1> a ontolex:LexicalSense ;
+    skos:definition "病院などの施設で、患者の病気やけがなどを治す所。"@ja ;
+    kg:japaneseEquivalent "治療室"@ja ;
+    kg:englishEquivalent "treatment room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w28123> a ontolex:Word ;
+    rdfs:label "치료법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f28123> ;
+    kg:japaneseForm "治療法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "ちりょうほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28123> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E7%99%82%E6%B3%95> ;
+    kg:jmdictEntry "1733130" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573077> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s28123-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f28123> a ontolex:Form ;
+    ontolex:writtenRep "치료법"@ko, "治療法"@ko-Hani ;
+    ontolex:phoneticRep "치료뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s28123-1> a ontolex:LexicalSense ;
+    skos:definition "病気やけがを治す方法。"@ja ;
+    kg:japaneseEquivalent "治療法"@ja, "療法"@ja, "療治法"@ja ;
+    kg:englishEquivalent "cure; treatment; remedy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79352> a ontolex:Word ;
+    rdfs:label "치료비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79352> ;
+    kg:japaneseForm "治療費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "ちりょうひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79352> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E7%99%82%E8%B2%BB> ;
+    kg:jmdictEntry "1936850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79352-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79352> a ontolex:Form ;
+    ontolex:writtenRep "치료비"@ko, "治療費"@ko-Hani ;
+    ontolex:phoneticRep "치료비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79352-1> a ontolex:LexicalSense ;
+    skos:definition "病気やけがなどを治すのにかかる費用。"@ja ;
+    kg:japaneseEquivalent "治療費"@ja, "療治費"@ja ;
+    kg:englishEquivalent "treatment expense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w80602> a ontolex:Word ;
+    rdfs:label "치하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f80602> ;
+    kg:japaneseForm "治下"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji> ;
+    kg:japaneseReading "ちか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80602> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E4%B8%8B> ;
+    kg:jmdictEntry "1620330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s80602-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f80602> a ontolex:Form ;
+    ontolex:writtenRep "치하"@ko, "治下"@ko-Hani ;
+    ontolex:phoneticRep "치하"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s80602-1> a ontolex:LexicalSense ;
+    skos:definition "ある国や人の支配のもとにある状況。"@ja ;
+    kg:japaneseEquivalent "治下"@ja, "統治下"@ja ;
+    kg:englishEquivalent "being under the rule of"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79383> a ontolex:Word ;
+    rdfs:label "치안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79383> ;
+    kg:japaneseForm "治安"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B89#kanji> ;
+    kg:japaneseReading "ちあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79383> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E5%AE%89> ;
+    kg:jmdictEntry "1316840" ;
+    ontolex:denotes wd:Q294240 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572953> ;
+    kg:japaneseLexeme wd:L1036177 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79383-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79383> a ontolex:Form ;
+    ontolex:writtenRep "치안"@ko, "治安"@ko-Hani ;
+    ontolex:phoneticRep "치안"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79383-1> a ontolex:LexicalSense ;
+    skos:definition "社会の安全と秩序を維持すること。"@ja ;
+    kg:japaneseEquivalent "治安"@ja ;
+    kg:englishEquivalent "public order; security"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79381> a ontolex:Word ;
+    rdfs:label "치수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79381> ;
+    kg:japaneseForm "治水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "ちすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79381> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E6%B0%B4> ;
+    kg:jmdictEntry "1316870" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573105> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79381-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79381> a ontolex:Form ;
+    ontolex:writtenRep "치수"@ko, "治水"@ko-Hani ;
+    ontolex:phoneticRep "치수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79381-1> a ontolex:LexicalSense ;
+    skos:definition "水を管理する施設を整備して洪水や干ばつなどの被害を防ぐこと。また、それを目的とする仕事。"@ja ;
+    kg:japaneseEquivalent "治水"@ja ;
+    kg:englishEquivalent "water control"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79576> a ontolex:Word ;
+    rdfs:label "치유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79576> ;
+    kg:japaneseForm "治癒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7652#kanji> ;
+    kg:japaneseReading "ちゆ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79576> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E7%99%92> ;
+    kg:jmdictEntry "1316880" ;
+    kg:japaneseLexeme wd:L1319282 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79576-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79576> a ontolex:Form ;
+    ontolex:writtenRep "치유"@ko, "治癒"@ko-Hani ;
+    ontolex:phoneticRep "치유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79576-1> a ontolex:LexicalSense ;
+    skos:definition "治療して病気を治すこと。"@ja ;
+    kg:japaneseEquivalent "治癒"@ja ;
+    kg:englishEquivalent "treatment; cure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79581> a ontolex:Word ;
+    rdfs:label "치장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79581> ;
+    kg:japaneseForm "治粧"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CA7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79581> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79581-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79581> a ontolex:Form ;
+    ontolex:writtenRep "치장"@ko, "治粧"@ko-Hani ;
+    ontolex:phoneticRep "치장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79581-1> a ontolex:LexicalSense ;
+    skos:definition "念入りに手入れしてきれいに装うこと。"@ja ;
+    kg:japaneseEquivalent "装飾"@ja, "お粧し"@ja, "装い"@ja, "お洒落"@ja ;
+    kg:englishEquivalent "decoration; grooming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79584> a ontolex:Word ;
+    rdfs:label "치적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79584> ;
+    kg:japaneseForm "治績"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E3E#kanji> ;
+    kg:japaneseReading "ちせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E7%B8%BE> ;
+    kg:jmdictEntry "1733140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79584> a ontolex:Form ;
+    ontolex:writtenRep "치적"@ko, "治績"@ko-Hani ;
+    ontolex:phoneticRep "치적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79584-1> a ontolex:LexicalSense ;
+    skos:definition "立派に治めたり政治的な能力を発揮して積んだ業績。"@ja ;
+    kg:japaneseEquivalent "治績"@ja ;
+    kg:englishEquivalent "administrative achievement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#w79391> a ontolex:MultiwordExpression ;
+    rdfs:label "치외 법권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CBB#f79391> ;
+    kg:japaneseForm "治外法権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "ちがいほうけん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79391> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B2%BB%E5%A4%96%E6%B3%95%E6%A8%A9> ;
+    kg:jmdictEntry "1733070" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572965> ;
+    kg:japaneseLexeme wd:L1036184 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CBB#s79391-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#f79391> a ontolex:Form ;
+    ontolex:writtenRep "치외 법권"@ko, "治外法權"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6CBB#s79391-1> a ontolex:LexicalSense ;
+    skos:definition "ある国に滞在していながらその国の国内法に従わなくてよい権利。"@ja ;
+    kg:japaneseEquivalent "治外法権"@ja ;
+    kg:englishEquivalent "extraterritoriality"@en .

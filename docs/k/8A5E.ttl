@@ -1,0 +1,27 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A5E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> a kg:Kanji ;
+    rdfs:label "詞"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911870 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160680000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A5E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A5E#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "사"@ko ;
+    kg:wordCount 54 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .

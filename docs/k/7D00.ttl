@@ -1,0 +1,227 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D00.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D00#kanji> a kg:Kanji ;
+    rdfs:label "紀"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54879252 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150290000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7D00#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 16 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w23776> a ontolex:Word ;
+    rdfs:label "기원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f23776> ;
+    kg:japaneseForm "紀元"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5143#kanji> ;
+    kg:japaneseReading "きげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23776> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%80%E5%85%83> ;
+    kg:jmdictEntry "1222910" ;
+    kg:japaneseLexeme wd:L1343797 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s23776-1>, <https://realcdh.github.io/kanjigo-lod/k/7D00#s23776-2>, <https://realcdh.github.io/kanjigo-lod/k/7D00#s23776-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f23776> a ontolex:Form ;
+    ontolex:writtenRep "기원"@ko, "紀元"@ko-Hani ;
+    ontolex:phoneticRep "기원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s23776-1> a ontolex:LexicalSense ;
+    skos:definition "歴史で年代を数える基準となる最初の年。"@ja ;
+    kg:japaneseEquivalent "紀元"@ja ;
+    kg:englishEquivalent "origin; beginning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s23776-2> a ontolex:LexicalSense ;
+    skos:definition "新しい事や事件の出発点となる時代・時期。"@ja ;
+    kg:japaneseEquivalent "紀元"@ja ;
+    kg:englishEquivalent "origin; beginning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s23776-3> a ontolex:LexicalSense ;
+    skos:definition "初めて国が建てられたり、宗教ができた年。"@ja ;
+    kg:japaneseEquivalent "紀元"@ja ;
+    kg:englishEquivalent "year of foundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w37826> a ontolex:Word ;
+    rdfs:label "기념사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f37826> ;
+    kg:japaneseForm "紀念辞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37826> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s37826-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f37826> a ontolex:Form ;
+    ontolex:writtenRep "기념사"@ko, "紀念辭"@ko-Hani ;
+    ontolex:phoneticRep "기념사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s37826-1> a ontolex:LexicalSense ;
+    skos:definition "記念の意を表す文章や演説。"@ja ;
+    kg:japaneseEquivalent "記念式辞"@ja ;
+    kg:englishEquivalent "commemorative address"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w40175> a ontolex:Word ;
+    rdfs:label "기강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f40175> ;
+    kg:japaneseForm "紀綱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB1#kanji> ;
+    kg:japaneseReading "きこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40175> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s40175-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f40175> a ontolex:Form ;
+    ontolex:writtenRep "기강"@ko, "紀綱"@ko-Hani ;
+    ontolex:phoneticRep "기강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s40175-1> a ontolex:LexicalSense ;
+    skos:definition "ある集団や社会の規律と秩序。"@ja ;
+    kg:japaneseEquivalent "紀綱"@ja, "綱紀"@ja ;
+    kg:englishEquivalent "public order; law and order"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w38494> a ontolex:Word ;
+    rdfs:label "기행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f38494> ;
+    kg:japaneseForm "紀行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "きこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38494> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%80%E8%A1%8C> ;
+    kg:jmdictEntry "1222940" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565787> ;
+    kg:japaneseLexeme wd:L1343833 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s38494-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f38494> a ontolex:Form ;
+    ontolex:writtenRep "기행"@ko, "紀行"@ko-Hani ;
+    ontolex:phoneticRep "기행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s38494-1> a ontolex:LexicalSense ;
+    skos:definition "旅行をしながら、見て聞いて感じて経験したことを書くこと。また、その文章。"@ja ;
+    kg:japaneseEquivalent "紀行"@ja, "紀行文"@ja, "旅行記"@ja ;
+    kg:englishEquivalent "traveler's account"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w32524> a ontolex:Word ;
+    rdfs:label "기원전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f32524> ;
+    kg:japaneseForm "紀元前"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    kg:japaneseReading "きげんぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32524> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%80%E5%85%83%E5%89%8D> ;
+    kg:jmdictEntry "1222930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s32524-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f32524> a ontolex:Form ;
+    ontolex:writtenRep "기원전"@ko, "紀元前"@ko-Hani ;
+    ontolex:phoneticRep "기원전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s32524-1> a ontolex:LexicalSense ;
+    skos:definition "キリストが生まれた年を基準とした暦で、基準年度より以前。"@ja ;
+    kg:japaneseEquivalent "紀元前"@ja ;
+    kg:englishEquivalent "B.C."@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w23785> a ontolex:Word ;
+    rdfs:label "기원후"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f23785> ;
+    kg:japaneseForm "紀元後"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5143#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8C#kanji> ;
+    kg:japaneseReading "きげんご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23785> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%80%E5%85%83%E5%BE%8C> ;
+    kg:jmdictEntry "1222920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s23785-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f23785> a ontolex:Form ;
+    ontolex:writtenRep "기원후"@ko, "紀元後"@ko-Hani ;
+    ontolex:phoneticRep "기원후"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s23785-1> a ontolex:LexicalSense ;
+    skos:definition "キリストが生まれた年を基準とした暦で、基準年度より以後。"@ja ;
+    kg:japaneseEquivalent "紀元後"@ja ;
+    kg:englishEquivalent "A.D."@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w37831> a ontolex:Word ;
+    rdfs:label "기념탑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f37831> ;
+    kg:japaneseForm "紀念塔"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5854#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37831> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s37831-1>, <https://realcdh.github.io/kanjigo-lod/k/7D00#s37831-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f37831> a ontolex:Form ;
+    ontolex:writtenRep "기념탑"@ko, "紀念塔"@ko-Hani ;
+    ontolex:phoneticRep "기념탑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s37831-1> a ontolex:LexicalSense ;
+    skos:definition "ある出来事を記念するために建てた塔。"@ja ;
+    kg:japaneseEquivalent "記念の塔"@ja ;
+    kg:englishEquivalent "monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s37831-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)人々が末長く忘れずに伝えるべき事実や人物、またはその業績。"@ja ;
+    kg:japaneseEquivalent "記念の塔"@ja ;
+    kg:englishEquivalent "monument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w38496> a ontolex:Word ;
+    rdfs:label "기행문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f38496> ;
+    kg:japaneseForm "紀行文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "きこうぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38496> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%80%E8%A1%8C%E6%96%87> ;
+    kg:jmdictEntry "1222950" ;
+    kg:japaneseLexeme wd:L1232219 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s38496-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f38496> a ontolex:Form ;
+    ontolex:writtenRep "기행문"@ko, "紀行文"@ko-Hani ;
+    ontolex:phoneticRep "기행문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s38496-1> a ontolex:LexicalSense ;
+    skos:definition "旅行をしながら、見て聞いて感じて経験したことを書いた文章。"@ja ;
+    kg:japaneseEquivalent "紀行文"@ja, "紀行"@ja, "旅行記"@ja ;
+    kg:englishEquivalent "travel essay"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#w37830> a ontolex:Word ;
+    rdfs:label "기념주화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D00#f37830> ;
+    kg:japaneseForm "紀念鋳貨"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/92F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA8#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37830> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D00#s37830-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#f37830> a ontolex:Form ;
+    ontolex:writtenRep "기념주화"@ko, "紀念鑄貨"@ko-Hani ;
+    ontolex:phoneticRep "기념주화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D00#s37830-1> a ontolex:LexicalSense ;
+    skos:definition "国家的に大きな行事を記念するために特別に作った硬貨。"@ja ;
+    kg:japaneseEquivalent "記念硬貨"@ja, "記念コイン"@ja ;
+    kg:englishEquivalent "commemorative coin"@en .

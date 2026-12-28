@@ -1,0 +1,1515 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/901A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/901A#kanji> a kg:Kanji ;
+    rdfs:label "通"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553258 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121130000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/901A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#r1> a kg:SoundPair ;
+    kg:onyomi "ツウ"@ja-Kana ;
+    kg:hangul "통"@ko ;
+    kg:wordCount 119 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w71295> a ontolex:Word ;
+    rdfs:label "통장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f71295> ;
+    kg:japaneseForm "通帳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E33#kanji> ;
+    kg:japaneseReading "つうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71295> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%B8%B3> ;
+    kg:jmdictEntry "1433490" ;
+    kg:japaneseLexeme wd:L1412816 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s71295-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f71295> a ontolex:Form ;
+    ontolex:writtenRep "통장"@ko, "通帳"@ko-Hani ;
+    ontolex:phoneticRep "통장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s71295-1> a ontolex:LexicalSense ;
+    skos:definition "金融機関が預金をした人に発行し、預け入れや引き出しの内訳を記入する帳面。"@ja ;
+    kg:japaneseEquivalent "通帳"@ja ;
+    kg:englishEquivalent "bank book; deposit passbook"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w82044> a ontolex:Word ;
+    rdfs:label "통화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f82044> ;
+    kg:japaneseForm "通話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "つうわ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82044> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A9%B1> ;
+    kg:jmdictEntry "1433610" ;
+    kg:japaneseLexeme wd:L1412815 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s82044-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s82044-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f82044> a ontolex:Form ;
+    ontolex:writtenRep "통화"@ko, "通話"@ko-Hani ;
+    ontolex:phoneticRep "통화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s82044-1> a ontolex:LexicalSense ;
+    skos:definition "電話で話をすること。"@ja ;
+    kg:japaneseEquivalent "通話"@ja ;
+    kg:englishEquivalent "talking over the telephone"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s82044-2> a ontolex:LexicalSense ;
+    skos:definition "電話で話をした回数を数えるのに用いる単位。"@ja ;
+    kg:japaneseEquivalent "通話"@ja ;
+    kg:englishEquivalent "calls"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w71294> a ontolex:Word ;
+    rdfs:label "통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f71294> ;
+    kg:japaneseForm "通"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji> ;
+    kg:japaneseReading "つう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71294> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A> ;
+    kg:jmdictEntry "1432840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s71294-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f71294> a ontolex:Form ;
+    ontolex:writtenRep "통"@ko, "通"@ko-Hani ;
+    ontolex:phoneticRep "통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s71294-1> a ontolex:LexicalSense ;
+    skos:definition "手紙や種類、または電話をかけたりもらったりした回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "通"@ja, "件"@ja, "本"@ja, "回"@ja ;
+    kg:englishEquivalent "number of letters; number of documents; number of calls"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w71479> a ontolex:Word ;
+    rdfs:label "통신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f71479> ;
+    kg:japaneseForm "通信"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji> ;
+    kg:japaneseReading "つうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71479> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%A1> ;
+    kg:jmdictEntry "1433330" ;
+    ontolex:denotes wd:Q1472062 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573538> ;
+    kg:japaneseLexeme wd:L1329695 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s71479-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s71479-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f71479> a ontolex:Form ;
+    ontolex:writtenRep "통신"@ko, "通信"@ko-Hani ;
+    ontolex:phoneticRep "통신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s71479-1> a ontolex:LexicalSense ;
+    skos:definition "郵便・電信・電話などで情報や便り・音沙汰などを伝えること。"@ja ;
+    kg:japaneseEquivalent "通信"@ja ;
+    kg:englishEquivalent "communication; correspondence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s71479-2> a ontolex:LexicalSense ;
+    skos:definition "新聞・雑誌などに載せる記事の資料を送ること。また、その資料。"@ja ;
+    kg:japaneseEquivalent "通信"@ja ;
+    kg:englishEquivalent "sending story material; sent story material"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85958> a ontolex:Word ;
+    rdfs:label "통근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85958> ;
+    kg:japaneseForm "通勤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E4#kanji> ;
+    kg:japaneseReading "つうきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85958> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%8B%A4> ;
+    kg:jmdictEntry "1433140" ;
+    ontolex:denotes wd:Q48442 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573512> ;
+    kg:japaneseLexeme wd:L1412824 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85958-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85958> a ontolex:Form ;
+    ontolex:writtenRep "통근"@ko, "通勤"@ko-Hani ;
+    ontolex:phoneticRep "통근"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85958-1> a ontolex:LexicalSense ;
+    skos:definition "勤め先へ通うこと。"@ja ;
+    kg:japaneseEquivalent "通勤"@ja ;
+    kg:englishEquivalent "commuting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81941> a ontolex:Word ;
+    rdfs:label "통행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81941> ;
+    kg:japaneseForm "通行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "つうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81941> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A1%8C> ;
+    kg:jmdictEntry "1433180" ;
+    kg:japaneseLexeme wd:L1531982 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81941-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81941> a ontolex:Form ;
+    ontolex:writtenRep "통행"@ko, "通行"@ko-Hani ;
+    ontolex:phoneticRep "통행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81941-1> a ontolex:LexicalSense ;
+    skos:definition "ある所を往来すること。"@ja ;
+    kg:japaneseEquivalent "通行"@ja ;
+    kg:englishEquivalent "passing; passage; travelling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86009> a ontolex:Word ;
+    rdfs:label "통역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86009> ;
+    kg:japaneseForm "通訳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A33#kanji> ;
+    kg:japaneseReading "つうやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86009> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A8%B3> ;
+    kg:jmdictEntry "1433560" ;
+    ontolex:denotes wd:Q210439 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573560> ;
+    kg:japaneseLexeme wd:L1412830 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86009-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s86009-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86009> a ontolex:Form ;
+    ontolex:writtenRep "통역"@ko, "通譯"@ko-Hani ;
+    ontolex:phoneticRep "통역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86009-1> a ontolex:LexicalSense ;
+    skos:definition "異なる言語を話す人の間に立って、互いの言葉が通じるように、双方の言語を相手方の言語へと変換して伝えること。"@ja ;
+    kg:japaneseEquivalent "通訳"@ja ;
+    kg:englishEquivalent "interpretation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86009-2> a ontolex:LexicalSense ;
+    skos:definition "異なる言語を話す人の間に立って、互いの言葉が通じるように、双方の言語を相手方の言語へと変換して伝える人。"@ja ;
+    kg:japaneseEquivalent "通訳"@ja, "通訳者"@ja, "インタープリター"@ja ;
+    kg:englishEquivalent "interpreter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w49304> a ontolex:Word ;
+    rdfs:label "통과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f49304> ;
+    kg:japaneseForm "通過"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904E#kanji> ;
+    kg:japaneseReading "つうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49304> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%81%8E> ;
+    kg:jmdictEntry "1433070" ;
+    kg:japaneseLexeme wd:L1412818 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s49304-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s49304-2>, <https://realcdh.github.io/kanjigo-lod/k/901A#s49304-3>, <https://realcdh.github.io/kanjigo-lod/k/901A#s49304-4>, <https://realcdh.github.io/kanjigo-lod/k/901A#s49304-5> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f49304> a ontolex:Form ;
+    ontolex:writtenRep "통과"@ko, "通過"@ko-Hani ;
+    ontolex:phoneticRep "통과"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s49304-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所や時点を通り過ぎること。"@ja ;
+    kg:japaneseEquivalent "通過"@ja ;
+    kg:englishEquivalent "pass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s49304-2> a ontolex:LexicalSense ;
+    skos:definition "止まる予定だった場所を通り過ぎること。"@ja ;
+    kg:japaneseEquivalent "通過"@ja ;
+    kg:englishEquivalent "skipping; pass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s49304-3> a ontolex:LexicalSense ;
+    skos:definition "検査・試験・審議などで一定基準や条件を満たして認定されたり合格すること。"@ja ;
+    kg:japaneseEquivalent "通過"@ja, "パス"@ja, "合格"@ja ;
+    kg:englishEquivalent "being approved"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s49304-4> a ontolex:LexicalSense ;
+    skos:definition "申込書や案件などが審査を経て承認されること。"@ja ;
+    kg:japaneseEquivalent "通過"@ja, "可決"@ja ;
+    kg:englishEquivalent "overcoming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s49304-5> a ontolex:LexicalSense ;
+    skos:definition "障害物や困難な状況などを切り抜けること。"@ja ;
+    kg:japaneseEquivalent "通過"@ja ;
+    kg:englishEquivalent "pass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81954> a ontolex:Word ;
+    rdfs:label "통행료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81954> ;
+    kg:japaneseForm "通行料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "つうこうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81954> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A1%8C%E6%96%99> ;
+    kg:jmdictEntry "2639740" ;
+    kg:japaneseLexeme wd:L1532033 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81954-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81954> a ontolex:Form ;
+    ontolex:writtenRep "통행료"@ko, "通行料"@ko-Hani ;
+    ontolex:phoneticRep "통행뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81954-1> a ontolex:LexicalSense ;
+    skos:definition "ある所を通るときに支払う料金。"@ja ;
+    kg:japaneseEquivalent "通行料"@ja, "通行料金"@ja ;
+    kg:englishEquivalent "toll; passage money"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86011> a ontolex:Word ;
+    rdfs:label "통역사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86011> ;
+    kg:japaneseForm "通訳士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A33#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "つうやくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86011> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A8%B3%E5%A3%AB> ;
+    kg:jmdictEntry "2842198" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86011-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86011> a ontolex:Form ;
+    ontolex:writtenRep "통역사"@ko, "通譯士"@ko-Hani ;
+    ontolex:phoneticRep "통역싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86011-1> a ontolex:LexicalSense ;
+    skos:definition "通訳の資格を持つ人。"@ja ;
+    kg:japaneseEquivalent "通訳士"@ja, "通訳者"@ja, "インタープリター"@ja ;
+    kg:englishEquivalent "interpreter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w82066> a ontolex:Word ;
+    rdfs:label "통화료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f82066> ;
+    kg:japaneseForm "通話料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "つうわりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82066> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A9%B1%E6%96%99> ;
+    kg:jmdictEntry "1687480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s82066-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f82066> a ontolex:Form ;
+    ontolex:writtenRep "통화료"@ko, "通話料"@ko-Hani ;
+    ontolex:phoneticRep "통화료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s82066-1> a ontolex:LexicalSense ;
+    skos:definition "電話を利用するによって負担する費用。"@ja ;
+    kg:japaneseEquivalent "通話料"@ja, "通話料金"@ja, "電話料金"@ja ;
+    kg:englishEquivalent "telephone service charge; call charge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w82061> a ontolex:Word ;
+    rdfs:label "통화량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f82061> ;
+    kg:japaneseForm "通話量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "つうわりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82061> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s82061-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f82061> a ontolex:Form ;
+    ontolex:writtenRep "통화량"@ko, "通話量"@ko-Hani ;
+    ontolex:phoneticRep "통화량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s82061-1> a ontolex:LexicalSense ;
+    skos:definition "電話を利用する量。"@ja ;
+    kg:japaneseEquivalent "通話量"@ja ;
+    kg:englishEquivalent "telephone traffic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85993> a ontolex:Word ;
+    rdfs:label "통속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85993> ;
+    kg:japaneseForm "通俗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji> ;
+    kg:japaneseReading "つうぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85993> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%97> ;
+    kg:jmdictEntry "1433440" ;
+    kg:japaneseLexeme wd:L1412814 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85993-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s85993-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85993> a ontolex:Form ;
+    ontolex:writtenRep "통속"@ko, "通俗"@ko-Hani ;
+    ontolex:phoneticRep "통속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85993-1> a ontolex:LexicalSense ;
+    skos:definition "世間一般に広く通じる風習。"@ja ;
+    kg:japaneseEquivalent "通俗"@ja ;
+    kg:englishEquivalent "conventionality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85993-2> a ontolex:LexicalSense ;
+    skos:definition "専門的でなく、その水準が高くないため、一般の人々にわかりやすく親しみやすいこと。"@ja ;
+    kg:japaneseEquivalent "通俗"@ja ;
+    kg:englishEquivalent "something general; something common"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85979> a ontolex:Word ;
+    rdfs:label "통분"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85979> ;
+    kg:japaneseForm "通分"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5206#kanji> ;
+    kg:japaneseReading "つうぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85979> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%88%86> ;
+    kg:jmdictEntry "1433520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85979-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85979> a ontolex:Form ;
+    ontolex:writtenRep "통분"@ko, "通分"@ko-Hani ;
+    ontolex:phoneticRep "통분"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85979-1> a ontolex:LexicalSense ;
+    skos:definition "分母が異なる二つ以上の分数や分数式で、それぞれ共通な分母の分数に直すこと。"@ja ;
+    kg:japaneseEquivalent "通分"@ja ;
+    kg:englishEquivalent "reduction to a common denominator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85981> a ontolex:Word ;
+    rdfs:label "통사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85981> ;
+    kg:japaneseForm "通史"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji> ;
+    kg:japaneseReading "つうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85981> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%8F%B2> ;
+    kg:jmdictEntry "1687090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85981-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85981> a ontolex:Form ;
+    ontolex:writtenRep "통사"@ko, "通史"@ko-Hani ;
+    ontolex:phoneticRep "통사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85981-1> a ontolex:LexicalSense ;
+    skos:definition "全時代・全地域を通して叙述する歴史記述法の一様式。また、そのように記述された歴史。"@ja ;
+    kg:japaneseEquivalent "通史"@ja ;
+    kg:englishEquivalent "complete history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85948> a ontolex:Word ;
+    rdfs:label "통고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85948> ;
+    kg:japaneseForm "通告"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji> ;
+    kg:japaneseReading "つうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85948> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%91%8A> ;
+    kg:jmdictEntry "1433220" ;
+    kg:japaneseLexeme wd:L1412808 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85948-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85948> a ontolex:Form ;
+    ontolex:writtenRep "통고"@ko, "通告"@ko-Hani ;
+    ontolex:phoneticRep "통고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85948-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄を文書や言葉で告げ知らせること。"@ja ;
+    kg:japaneseEquivalent "通告"@ja, "通知"@ja ;
+    kg:englishEquivalent "notification; notice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85984> a ontolex:Word ;
+    rdfs:label "통상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85984> ;
+    kg:japaneseForm "通商"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji> ;
+    kg:japaneseReading "つうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85984> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%95%86> ;
+    kg:jmdictEntry "1433240" ;
+    kg:japaneseLexeme wd:L1412819 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85984-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85984> a ontolex:Form ;
+    ontolex:writtenRep "통상"@ko, "通商"@ko-Hani ;
+    ontolex:phoneticRep "통상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85984-1> a ontolex:LexicalSense ;
+    skos:definition "国同士が商取引をすること。また、その関係。"@ja ;
+    kg:japaneseEquivalent "通商"@ja ;
+    kg:englishEquivalent "commerce; trade; commercial relations"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85976> a ontolex:Word ;
+    rdfs:label "통보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85976> ;
+    kg:japaneseForm "通報"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji> ;
+    kg:japaneseReading "つうほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85976> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%A0%B1> ;
+    kg:jmdictEntry "1433530" ;
+    kg:japaneseLexeme wd:L1412823 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85976-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85976> a ontolex:Form ;
+    ontolex:writtenRep "통보"@ko, "通報"@ko-Hani ;
+    ontolex:phoneticRep "통보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85976-1> a ontolex:LexicalSense ;
+    skos:definition "命令・お知らせなどを言葉や文章で告げ知らせること。"@ja ;
+    kg:japaneseEquivalent "通知"@ja, "通告"@ja, "通達"@ja ;
+    kg:englishEquivalent "notification; informing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81905> a ontolex:Word ;
+    rdfs:label "통학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81905> ;
+    kg:japaneseForm "通学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "つうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81905> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%AD%A6> ;
+    kg:jmdictEntry "1433090" ;
+    ontolex:denotes wd:Q121288959 ;
+    kg:japaneseLexeme wd:L1313889 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81905-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81905> a ontolex:Form ;
+    ontolex:writtenRep "통학"@ko, "通學"@ko-Hani ;
+    ontolex:phoneticRep "통학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81905-1> a ontolex:LexicalSense ;
+    skos:definition "学生・生徒・児童が学校に通うこと。"@ja ;
+    kg:japaneseEquivalent "通学"@ja ;
+    kg:englishEquivalent "going to school; coming home from school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85957> a ontolex:Word ;
+    rdfs:label "통권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85957> ;
+    kg:japaneseForm "通巻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DFB#kanji> ;
+    kg:japaneseReading "つうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85957> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%B7%BB> ;
+    kg:jmdictEntry "1652550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85957-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85957> a ontolex:Form ;
+    ontolex:writtenRep "통권"@ko, "通卷"@ko-Hani ;
+    ontolex:phoneticRep "통권"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85957-1> a ontolex:LexicalSense ;
+    skos:definition "雑誌・書物などで、第1巻から通して数えた巻数。"@ja ;
+    kg:japaneseEquivalent "通巻"@ja ;
+    kg:englishEquivalent "volume number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85986> a ontolex:Word ;
+    rdfs:label "통상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85986> ;
+    kg:japaneseForm "通常"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E38#kanji> ;
+    kg:japaneseReading "つうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85986> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%B8%B8> ;
+    kg:jmdictEntry "1433280" ;
+    kg:japaneseLexeme wd:L1402598 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85986> a ontolex:Form ;
+    ontolex:writtenRep "통상"@ko, "通常"@ko-Hani ;
+    ontolex:phoneticRep "통상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85986-1> a ontolex:LexicalSense ;
+    skos:definition "特別でなく、普通であること。"@ja ;
+    kg:japaneseEquivalent "通常"@ja, "普通"@ja ;
+    kg:englishEquivalent "being ordinary; being average"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85987> a ontolex:Word ;
+    rdfs:label "통상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85987> ;
+    kg:japaneseForm "通常"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E38#kanji> ;
+    kg:japaneseReading "つうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85987> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%B8%B8> ;
+    kg:jmdictEntry "1433280" ;
+    kg:japaneseLexeme wd:L1402598 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85987-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85987> a ontolex:Form ;
+    ontolex:writtenRep "통상"@ko, "通常"@ko-Hani ;
+    ontolex:phoneticRep "통상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85987-1> a ontolex:LexicalSense ;
+    skos:definition "日常的に、または一般的に。"@ja ;
+    kg:japaneseEquivalent "通常"@ja, "普通"@ja, "日常的に"@ja ;
+    kg:englishEquivalent "usually; in general"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85966> a ontolex:Word ;
+    rdfs:label "통념"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85966> ;
+    kg:japaneseForm "通念"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji> ;
+    kg:japaneseReading "つうねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85966> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%BF%B5> ;
+    kg:jmdictEntry "1433500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85966-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85966> a ontolex:Form ;
+    ontolex:writtenRep "통념"@ko, "通念"@ko-Hani ;
+    ontolex:phoneticRep "통념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85966-1> a ontolex:LexicalSense ;
+    skos:definition "世間一般に共通して認められている考え。"@ja ;
+    kg:japaneseEquivalent "通念"@ja ;
+    kg:englishEquivalent "common idea; social convention; conventional wisdom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81232> a ontolex:Word ;
+    rdfs:label "통정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81232> ;
+    kg:japaneseForm "通情"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60C5#kanji> ;
+    kg:japaneseReading "つうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81232> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81232-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s81232-2>, <https://realcdh.github.io/kanjigo-lod/k/901A#s81232-3>, <https://realcdh.github.io/kanjigo-lod/k/901A#s81232-4> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81232> a ontolex:Form ;
+    ontolex:writtenRep "통정"@ko, "通情"@ko-Hani ;
+    ontolex:phoneticRep "통정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81232-1> a ontolex:LexicalSense ;
+    skos:definition "互いに心が通い合うこと。"@ja ;
+    kg:englishEquivalent "being intimate with"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81232-2> a ontolex:LexicalSense ;
+    skos:definition "自分の考えを人に伝えること。"@ja ;
+    kg:japaneseEquivalent "意思表示"@ja, "連絡"@ja ;
+    kg:englishEquivalent "communication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81232-3> a ontolex:LexicalSense ;
+    skos:definition "男女が肉体関係を持つこと。"@ja ;
+    kg:japaneseEquivalent "情事"@ja, "内通"@ja, "私通"@ja, "密通"@ja ;
+    kg:englishEquivalent "having sex"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81232-4> a ontolex:LexicalSense ;
+    skos:definition "世間一般の事情、または人情。"@ja ;
+    kg:japaneseEquivalent "通情"@ja ;
+    kg:englishEquivalent "general perception"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85961> a ontolex:Word ;
+    rdfs:label "통기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85961> ;
+    kg:japaneseForm "通気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "つうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85961> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E6%B0%97> ;
+    kg:jmdictEntry "1433110" ;
+    kg:japaneseLexeme wd:L1833254 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85961-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85961> a ontolex:Form ;
+    ontolex:writtenRep "통기"@ko, "通氣"@ko-Hani ;
+    ontolex:phoneticRep "통기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85961-1> a ontolex:LexicalSense ;
+    skos:definition "空気が通ること。また、空気を通わせること。"@ja ;
+    kg:japaneseEquivalent "通気"@ja, "通風"@ja ;
+    kg:englishEquivalent "ventilation; airing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81348> a ontolex:Word ;
+    rdfs:label "통첩"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81348> ;
+    kg:japaneseForm "通牒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7252#kanji> ;
+    kg:japaneseReading "つうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81348> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E7%89%92> ;
+    kg:jmdictEntry "1652560" ;
+    kg:japaneseLexeme wd:L1036244 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81348-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81348> a ontolex:Form ;
+    ontolex:writtenRep "통첩"@ko, "通牒"@ko-Hani ;
+    ontolex:phoneticRep "통첩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81348-1> a ontolex:LexicalSense ;
+    skos:definition "書面で通知すること。また、その書面。"@ja ;
+    kg:japaneseEquivalent "通牒"@ja ;
+    kg:englishEquivalent "notification; notice; instruction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86013> a ontolex:Word ;
+    rdfs:label "통용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86013> ;
+    kg:japaneseForm "通用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "つうよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86013> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E7%94%A8> ;
+    kg:jmdictEntry "1433570" ;
+    kg:japaneseLexeme wd:L1412807 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86013-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s86013-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86013> a ontolex:Form ;
+    ontolex:writtenRep "통용"@ko, "通用"@ko-Hani ;
+    ontolex:phoneticRep "통용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86013-1> a ontolex:LexicalSense ;
+    skos:definition "一般的に広く用いること。"@ja ;
+    kg:japaneseEquivalent "通用"@ja ;
+    kg:englishEquivalent "general usage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86013-2> a ontolex:LexicalSense ;
+    skos:definition "複数のものをいっしょに用いること。"@ja ;
+    kg:japaneseEquivalent "併用"@ja ;
+    kg:englishEquivalent "interchangeable usage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81273> a ontolex:Word ;
+    rdfs:label "통지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81273> ;
+    kg:japaneseForm "通知"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77E5#kanji> ;
+    kg:japaneseReading "つうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81273> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E7%9F%A5> ;
+    kg:jmdictEntry "1433470" ;
+    kg:japaneseLexeme wd:L1412809 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81273-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81273> a ontolex:Form ;
+    ontolex:writtenRep "통지"@ko, "通知"@ko-Hani ;
+    ontolex:phoneticRep "통지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81273-1> a ontolex:LexicalSense ;
+    skos:definition "告げ知らせること。"@ja ;
+    kg:japaneseEquivalent "通知"@ja ;
+    kg:englishEquivalent "notification; informing; advising"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85960> a ontolex:Word ;
+    rdfs:label "통금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85960> ;
+    kg:japaneseForm "通禁"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7981#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85960> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85960-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s85960-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85960> a ontolex:Form ;
+    ontolex:writtenRep "통금"@ko, "通禁"@ko-Hani ;
+    ontolex:phoneticRep "통금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85960-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所を往来できないようにすること。"@ja ;
+    kg:japaneseEquivalent "通行禁止"@ja, "通行止め"@ja ;
+    kg:englishEquivalent "suspension of traffic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85960-2> a ontolex:LexicalSense ;
+    skos:definition "決まった時間の間、町を歩いたり、家から出ることを禁止していたこと。"@ja ;
+    kg:japaneseEquivalent "外出禁止"@ja ;
+    kg:englishEquivalent "curfew"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81815> a ontolex:Word ;
+    rdfs:label "통칭"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81815> ;
+    kg:japaneseForm "通称"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79F0#kanji> ;
+    kg:japaneseReading "つうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81815> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E7%A7%B0> ;
+    kg:jmdictEntry "1433270" ;
+    kg:japaneseLexeme wd:L1412828 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81815-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s81815-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81815> a ontolex:Form ;
+    ontolex:writtenRep "통칭"@ko, "通稱"@ko-Hani ;
+    ontolex:phoneticRep "통칭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81815-1> a ontolex:LexicalSense ;
+    skos:definition "世間一般で呼ばれていること。また、その名称や言葉。"@ja ;
+    kg:japaneseEquivalent "通称"@ja, "通り名"@ja, "俗称"@ja ;
+    kg:englishEquivalent "popular name"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81815-2> a ontolex:LexicalSense ;
+    skos:definition "特定の人の間で呼ばれていること。また、その名称。"@ja ;
+    kg:japaneseEquivalent "通称"@ja, "通り名"@ja, "俗称"@ja ;
+    kg:englishEquivalent "common name; alias"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85990> a ontolex:Word ;
+    rdfs:label "통설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85990> ;
+    kg:japaneseForm "通説"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji> ;
+    kg:japaneseReading "つうせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85990> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%AA%AC> ;
+    kg:jmdictEntry "1433420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85990-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85990> a ontolex:Form ;
+    ontolex:writtenRep "통설"@ko, "通說"@ko-Hani ;
+    ontolex:phoneticRep "통설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85990-1> a ontolex:LexicalSense ;
+    skos:definition "世間に広く知られていたり、一般的に認められている意見、または学説。"@ja ;
+    kg:japaneseEquivalent "通説"@ja ;
+    kg:englishEquivalent "common view; common opinion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85970> a ontolex:Word ;
+    rdfs:label "통독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85970> ;
+    kg:japaneseForm "通読"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji> ;
+    kg:japaneseReading "つうどく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85970> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%AA%AD> ;
+    kg:jmdictEntry "1619930" ;
+    kg:japaneseLexeme wd:L1412829 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85970-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85970> a ontolex:Form ;
+    ontolex:writtenRep "통독"@ko, "通讀"@ko-Hani ;
+    ontolex:phoneticRep "통독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85970-1> a ontolex:LexicalSense ;
+    skos:definition "初めから終わりまで読み通すこと。"@ja ;
+    kg:japaneseEquivalent "通読"@ja ;
+    kg:englishEquivalent "reading through; reading from cover to cover"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w82036> a ontolex:Word ;
+    rdfs:label "통화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f82036> ;
+    kg:japaneseForm "通貨"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA8#kanji> ;
+    kg:japaneseReading "つうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82036> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%B2%A8> ;
+    kg:jmdictEntry "1433050" ;
+    ontolex:denotes wd:Q8142 ;
+    kg:japaneseLexeme wd:L1412822 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s82036-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f82036> a ontolex:Form ;
+    ontolex:writtenRep "통화"@ko, "通貨"@ko-Hani ;
+    ontolex:phoneticRep "통화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s82036-1> a ontolex:LexicalSense ;
+    skos:definition "特定の社会で使用される貨幣。"@ja ;
+    kg:japaneseEquivalent "通貨"@ja ;
+    kg:englishEquivalent "currency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w90671> a ontolex:Word ;
+    rdfs:label "통판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f90671> ;
+    kg:japaneseForm "通販"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA9#kanji> ;
+    kg:japaneseReading "つうはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%B2%A9> ;
+    kg:jmdictEntry "1984130" ;
+    kg:japaneseLexeme wd:L1371952 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s90671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f90671> a ontolex:Form ;
+    ontolex:writtenRep "통판"@ko, "通販"@ko-Hani ;
+    ontolex:phoneticRep "통판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s90671-1> a ontolex:LexicalSense ;
+    skos:definition "「通信販売」の略。"@ja ;
+    kg:japaneseEquivalent "通販"@ja ;
+    kg:englishEquivalent "mail-order"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w49310> a ontolex:Word ;
+    rdfs:label "통로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f49310> ;
+    kg:japaneseForm "通路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "つうろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49310> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%B7%AF> ;
+    kg:jmdictEntry "1433600" ;
+    ontolex:denotes wd:Q939723 ;
+    kg:japaneseLexeme wd:L1412821 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s49310-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s49310-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f49310> a ontolex:Form ;
+    ontolex:writtenRep "통로"@ko, "通路"@ko-Hani ;
+    ontolex:phoneticRep "통노"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s49310-1> a ontolex:LexicalSense ;
+    skos:definition "通行するための道。"@ja ;
+    kg:japaneseEquivalent "通路"@ja, "通り道"@ja ;
+    kg:englishEquivalent "path; route; passage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s49310-2> a ontolex:LexicalSense ;
+    skos:definition "コミュニケーションや取引などが行われる方法や手段。"@ja ;
+    kg:japaneseEquivalent "みちすじ"@ja, "ルート"@ja, "経路"@ja ;
+    kg:englishEquivalent "channel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81130> a ontolex:Word ;
+    rdfs:label "통운"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81130> ;
+    kg:japaneseForm "通運"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904B#kanji> ;
+    kg:japaneseReading "つううん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81130> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%81%8B> ;
+    kg:jmdictEntry "1687430" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81130-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81130> a ontolex:Form ;
+    ontolex:writtenRep "통운"@ko, "通運"@ko-Hani ;
+    ontolex:phoneticRep "통운"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81130-1> a ontolex:LexicalSense ;
+    skos:definition "貨物を輸送すること。また、そのような仕事をする会社。"@ja ;
+    kg:japaneseEquivalent "通運"@ja, "通運会社"@ja ;
+    kg:englishEquivalent "transportation; forwarding; transporter; forwarder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85955> a ontolex:Word ;
+    rdfs:label "통관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85955> ;
+    kg:japaneseForm "通関"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji> ;
+    kg:japaneseReading "つうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85955> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%96%A2> ;
+    kg:jmdictEntry "1433100" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01157617> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85955-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85955> a ontolex:Form ;
+    ontolex:writtenRep "통관"@ko, "通關"@ko-Hani ;
+    ontolex:phoneticRep "통관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85955-1> a ontolex:LexicalSense ;
+    skos:definition "税関を通過すること。"@ja ;
+    kg:japaneseEquivalent "通関"@ja ;
+    kg:englishEquivalent "clearing customs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81143> a ontolex:Word ;
+    rdfs:label "통원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81143> ;
+    kg:japaneseForm "通院"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9662#kanji> ;
+    kg:japaneseReading "つういん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81143> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%99%A2> ;
+    kg:jmdictEntry "1433040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81143-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81143> a ontolex:Form ;
+    ontolex:writtenRep "통원"@ko, "通院"@ko-Hani ;
+    ontolex:phoneticRep "통원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81143-1> a ontolex:LexicalSense ;
+    skos:definition "病院へ治療を受けに通うこと。"@ja ;
+    kg:japaneseEquivalent "通院"@ja ;
+    kg:englishEquivalent "seeing a doctor; going to a hospital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81898> a ontolex:Word ;
+    rdfs:label "통풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81898> ;
+    kg:japaneseForm "通風"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    kg:japaneseReading "つうふう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81898> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%A2%A8> ;
+    kg:jmdictEntry "1433510" ;
+    kg:japaneseLexeme wd:L1412813 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81898-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81898> a ontolex:Form ;
+    ontolex:writtenRep "통풍"@ko, "通風"@ko-Hani ;
+    ontolex:phoneticRep "통풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81898-1> a ontolex:LexicalSense ;
+    skos:definition "風が通ること。また、風を通すこと。"@ja ;
+    kg:japaneseEquivalent "通風"@ja, "風通し"@ja ;
+    kg:englishEquivalent "ventilation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85982> a ontolex:Word ;
+    rdfs:label "통사정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85982> ;
+    kg:japaneseForm "通事情"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60C5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85982> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85982-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s85982-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85982> a ontolex:Form ;
+    ontolex:writtenRep "통사정"@ko, "通事情"@ko-Hani ;
+    ontolex:phoneticRep "통사정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85982-1> a ontolex:LexicalSense ;
+    skos:definition "自分の苦しい事情を人に打ち明けながら頼むこと。"@ja ;
+    kg:japaneseEquivalent "哀願"@ja, "懇願"@ja ;
+    kg:englishEquivalent "plead; beg; appeal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85982-2> a ontolex:LexicalSense ;
+    skos:definition "自分の考えを人に伝えること。"@ja ;
+    kg:japaneseEquivalent "意思表示"@ja, "連絡"@ja ;
+    kg:englishEquivalent "have a frank talk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85996> a ontolex:Word ;
+    rdfs:label "통속극"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85996> ;
+    kg:japaneseForm "通俗劇"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5287#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85996> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85996-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85996> a ontolex:Form ;
+    ontolex:writtenRep "통속극"@ko, "通俗劇"@ko-Hani ;
+    ontolex:phoneticRep "통속끅"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85996-1> a ontolex:LexicalSense ;
+    skos:definition "通俗的な内容の演劇・テレビドラマ。"@ja ;
+    kg:japaneseEquivalent "メロドラマ"@ja ;
+    kg:englishEquivalent "melodrama; soap opera"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85997> a ontolex:Word ;
+    rdfs:label "통속성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85997> ;
+    kg:japaneseForm "通俗性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "つうぞくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85997> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85997> a ontolex:Form ;
+    ontolex:writtenRep "통속성"@ko, "通俗性"@ko-Hani ;
+    ontolex:phoneticRep "통속썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85997-1> a ontolex:LexicalSense ;
+    skos:definition "通俗的な性質。"@ja ;
+    kg:japaneseEquivalent "通俗性"@ja ;
+    kg:englishEquivalent "being common; being popular"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85995> a ontolex:Word ;
+    rdfs:label "통속적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85995> ;
+    kg:japaneseForm "通俗的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "つうぞくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85995> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%97%E7%9A%84> ;
+    kg:jmdictEntry "1610380" ;
+    kg:japaneseLexeme wd:L1263363 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85995-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s85995-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85995> a ontolex:Form ;
+    ontolex:writtenRep "통속적"@ko, "通俗的"@ko-Hani ;
+    ontolex:phoneticRep "통속쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85995-1> a ontolex:LexicalSense ;
+    skos:definition "世間一般に広く通じること。"@ja ;
+    kg:japaneseEquivalent "通俗的"@ja ;
+    kg:englishEquivalent "being conventional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85995-2> a ontolex:LexicalSense ;
+    skos:definition "専門的でなく、その水準が高くないため、一般の人々にわかりやすく親しみやすいこと。"@ja ;
+    kg:japaneseEquivalent "通俗的"@ja ;
+    kg:englishEquivalent "being general; being common"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85994> a ontolex:Word ;
+    rdfs:label "통속적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85994> ;
+    kg:japaneseForm "通俗的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "つうぞくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85994> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%97%E7%9A%84> ;
+    kg:jmdictEntry "1610380" ;
+    kg:japaneseLexeme wd:L1263363 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85994-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s85994-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85994> a ontolex:Form ;
+    ontolex:writtenRep "통속적"@ko, "通俗的"@ko-Hani ;
+    ontolex:phoneticRep "통속쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85994-1> a ontolex:LexicalSense ;
+    skos:definition "世間一般に広く通じるさま。"@ja ;
+    kg:japaneseEquivalent "通俗的"@ja ;
+    kg:englishEquivalent "conventional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85994-2> a ontolex:LexicalSense ;
+    skos:definition "専門的でなく、その水準が高くないため、一般の人々にわかりやすく親しみやすいさま。"@ja ;
+    kg:japaneseEquivalent "通俗的"@ja ;
+    kg:englishEquivalent "general; common"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86003> a ontolex:Word ;
+    rdfs:label "통신병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86003> ;
+    kg:japaneseForm "通信兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "つうしんへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86003> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86003-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86003> a ontolex:Form ;
+    ontolex:writtenRep "통신병"@ko, "通信兵"@ko-Hani ;
+    ontolex:phoneticRep "통신병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86003-1> a ontolex:LexicalSense ;
+    skos:definition "通信を担当する兵士。"@ja ;
+    kg:japaneseEquivalent "通信兵"@ja ;
+    kg:englishEquivalent "signal corpsman; signalman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86005> a ontolex:Word ;
+    rdfs:label "통신원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86005> ;
+    kg:japaneseForm "通信員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "つうしんいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86005> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%A1%E5%93%A1> ;
+    kg:jmdictEntry "1433350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86005-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86005> a ontolex:Form ;
+    ontolex:writtenRep "통신원"@ko, "通信員"@ko-Hani ;
+    ontolex:phoneticRep "통시눤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86005-1> a ontolex:LexicalSense ;
+    skos:definition "新聞社・放送局などから地方、または外国に派遣されて、その地域の情報を本社へ知らせる人。"@ja ;
+    kg:japaneseEquivalent "通信員"@ja ;
+    kg:englishEquivalent "correspondent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86002> a ontolex:Word ;
+    rdfs:label "통신망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86002> ;
+    kg:japaneseForm "通信網"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB2#kanji> ;
+    kg:japaneseReading "つうしんもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86002> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%A1%E7%B6%B2> ;
+    kg:jmdictEntry "1433410" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573547> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86002-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s86002-2>, <https://realcdh.github.io/kanjigo-lod/k/901A#s86002-3> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86002> a ontolex:Form ;
+    ontolex:writtenRep "통신망"@ko, "通信網"@ko-Hani ;
+    ontolex:phoneticRep "통신망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86002-1> a ontolex:LexicalSense ;
+    skos:definition "通信社・新聞社などが、各地に人を送り、本社と連絡できるように構築した連絡体系。"@ja ;
+    kg:japaneseEquivalent "通信網"@ja ;
+    kg:englishEquivalent "news-gathering network"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86002-2> a ontolex:LexicalSense ;
+    skos:definition "通信設備を数箇所に設置しておき、有無線電話を利用して言葉や情報をやりとりする連絡体系。"@ja ;
+    kg:japaneseEquivalent "社内ネットワーク"@ja ;
+    kg:englishEquivalent "information network"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86002-3> a ontolex:LexicalSense ;
+    skos:definition "通信設備のあるコンピューターを利用して互いにつながった組織や体系。"@ja ;
+    kg:japaneseEquivalent "通信網"@ja, "ネットワーク"@ja ;
+    kg:englishEquivalent "network"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86004> a ontolex:Word ;
+    rdfs:label "통신비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86004> ;
+    kg:japaneseForm "通信費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "つうしんひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86004> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%A1%E8%B2%BB> ;
+    kg:jmdictEntry "1687240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86004-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86004> a ontolex:Form ;
+    ontolex:writtenRep "통신비"@ko, "通信費"@ko-Hani ;
+    ontolex:phoneticRep "통신비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86004-1> a ontolex:LexicalSense ;
+    skos:definition "電話やインターネットを利用するのにかかる料金。"@ja ;
+    kg:japaneseEquivalent "通信費"@ja ;
+    kg:englishEquivalent "communications services charge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85991> a ontolex:Word ;
+    rdfs:label "통성명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85991> ;
+    kg:japaneseForm "通姓名"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85991> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85991-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85991> a ontolex:Form ;
+    ontolex:writtenRep "통성명"@ko, "通姓名"@ko-Hani ;
+    ontolex:phoneticRep "통성명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85991-1> a ontolex:LexicalSense ;
+    skos:definition "初めて会って挨拶をするとき、相手に自分の名前を教え合うこと。"@ja ;
+    kg:japaneseEquivalent "挨拶"@ja, "名乗り合うこと"@ja ;
+    kg:englishEquivalent "mutual introduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81908> a ontolex:Word ;
+    rdfs:label "통학생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81908> ;
+    kg:japaneseForm "通学生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "つうがくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81908> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E5%AD%A6%E7%94%9F> ;
+    kg:jmdictEntry "1687180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81908-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81908> a ontolex:Form ;
+    ontolex:writtenRep "통학생"@ko, "通學生"@ko-Hani ;
+    ontolex:phoneticRep "통학쌩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81908-1> a ontolex:LexicalSense ;
+    skos:definition "学校に通う学生・生徒・児童。"@ja ;
+    kg:japaneseEquivalent "通学生"@ja ;
+    kg:englishEquivalent "day student; extern"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85989> a ontolex:Word ;
+    rdfs:label "통상적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85989> ;
+    kg:japaneseForm "通常的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85989> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85989> a ontolex:Form ;
+    ontolex:writtenRep "통상적"@ko, "通常的"@ko-Hani ;
+    ontolex:phoneticRep "통상적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85989-1> a ontolex:LexicalSense ;
+    skos:definition "特別でなく、普通であること。"@ja ;
+    kg:japaneseEquivalent "通常"@ja ;
+    kg:englishEquivalent "being usual; being general"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85988> a ontolex:Word ;
+    rdfs:label "통상적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85988> ;
+    kg:japaneseForm "通常的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E38#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85988> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85988-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85988> a ontolex:Form ;
+    ontolex:writtenRep "통상적"@ko, "通常的"@ko-Hani ;
+    ontolex:phoneticRep "통상적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85988-1> a ontolex:LexicalSense ;
+    skos:definition "特別でなく、普通であるさま。"@ja ;
+    kg:japaneseEquivalent "通常"@ja ;
+    kg:englishEquivalent "usual; general"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85962> a ontolex:Word ;
+    rdfs:label "통기성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85962> ;
+    kg:japaneseForm "通気性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "つうきせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85962> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E6%B0%97%E6%80%A7> ;
+    kg:jmdictEntry "2271170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85962-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85962> a ontolex:Form ;
+    ontolex:writtenRep "통기성"@ko, "通氣性"@ko-Hani ;
+    ontolex:phoneticRep "통기썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85962-1> a ontolex:LexicalSense ;
+    skos:definition "空気を通す性質や程度。"@ja ;
+    kg:japaneseEquivalent "通気性"@ja ;
+    kg:englishEquivalent "air permeability"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86016> a ontolex:Word ;
+    rdfs:label "통용어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86016> ;
+    kg:japaneseForm "通用語"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86016> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86016-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86016> a ontolex:Form ;
+    ontolex:writtenRep "통용어"@ko, "通用語"@ko-Hani ;
+    ontolex:phoneticRep "통용어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86016-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人が使う言語。"@ja ;
+    kg:japaneseEquivalent "共通語"@ja, "リンガフランカ"@ja, "公用語"@ja ;
+    kg:englishEquivalent "language in current use"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81287> a ontolex:Word ;
+    rdfs:label "통지서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81287> ;
+    kg:japaneseForm "通知書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "つうちしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81287> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E7%9F%A5%E6%9B%B8> ;
+    kg:jmdictEntry "2158460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81287-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81287> a ontolex:Form ;
+    ontolex:writtenRep "통지서"@ko, "通知書"@ko-Hani ;
+    ontolex:phoneticRep "통지서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81287-1> a ontolex:LexicalSense ;
+    skos:definition "ある物事を通知する書面。"@ja ;
+    kg:japaneseEquivalent "通知書"@ja ;
+    kg:englishEquivalent "notice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81292> a ontolex:Word ;
+    rdfs:label "통지표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81292> ;
+    kg:japaneseForm "通知表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77E5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "つうちひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81292> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E7%9F%A5%E8%A1%A8> ;
+    kg:jmdictEntry "1687200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81292-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s81292-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81292> a ontolex:Form ;
+    ontolex:writtenRep "통지표"@ko, "通知表"@ko-Hani ;
+    ontolex:phoneticRep "통지표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81292-1> a ontolex:LexicalSense ;
+    skos:definition "学校における児童・生徒の生活態度・成績・出席状況などを記入し、家庭に通知する書類。"@ja ;
+    kg:japaneseEquivalent "通信簿"@ja, "通知簿"@ja, "通知表"@ja ;
+    kg:englishEquivalent "report card"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81292-2> a ontolex:LexicalSense ;
+    skos:definition "ある物事を通知する表。"@ja ;
+    kg:japaneseEquivalent "通知表"@ja ;
+    kg:englishEquivalent "report slip"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86010> a ontolex:Word ;
+    rdfs:label "통역관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86010> ;
+    kg:japaneseForm "通訳官"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A33#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji> ;
+    kg:japaneseReading "つうやくかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86010> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A8%B3%E5%AE%98> ;
+    kg:jmdictEntry "1943010" ;
+    kg:japaneseLexeme wd:L1833255 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86010-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86010> a ontolex:Form ;
+    ontolex:writtenRep "통역관"@ko, "通譯官"@ko-Hani ;
+    ontolex:phoneticRep "통역꽌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86010-1> a ontolex:LexicalSense ;
+    skos:definition "通訳に従事する官吏。"@ja ;
+    kg:japaneseEquivalent "通訳官"@ja ;
+    kg:englishEquivalent "official interpreter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w82057> a ontolex:Word ;
+    rdfs:label "통화량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f82057> ;
+    kg:japaneseForm "通貨量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "つうかりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82057> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s82057-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f82057> a ontolex:Form ;
+    ontolex:writtenRep "통화량"@ko, "通貨量"@ko-Hani ;
+    ontolex:phoneticRep "통화량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s82057-1> a ontolex:LexicalSense ;
+    skos:definition "国内で実際に出回っている通貨の量。"@ja ;
+    kg:japaneseEquivalent "通貨量"@ja, "マネーサプライ"@ja ;
+    kg:englishEquivalent "amount of currency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81902> a ontolex:Word ;
+    rdfs:label "통풍구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81902> ;
+    kg:japaneseForm "通風口"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E3#kanji> ;
+    kg:japaneseReading "つうふうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81902> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%A2%A8%E5%8F%A3> ;
+    kg:jmdictEntry "1687300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81902-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81902> a ontolex:Form ;
+    ontolex:writtenRep "통풍구"@ko, "通風口"@ko-Hani ;
+    ontolex:phoneticRep "통풍구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81902-1> a ontolex:LexicalSense ;
+    skos:definition "風が通るようにつくられた穴。"@ja ;
+    kg:japaneseEquivalent "通風口"@ja ;
+    kg:englishEquivalent "vent; air vent; ventilation ducts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86006> a ontolex:MultiwordExpression ;
+    rdfs:label "통신 위성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86006> ;
+    kg:japaneseForm "通信衛星"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/885B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/661F#kanji> ;
+    kg:japaneseReading "つうしんえいせい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86006> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%A1%E8%A1%9B%E6%98%9F> ;
+    kg:jmdictEntry "1433360" ;
+    ontolex:denotes wd:Q149918 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573540> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86006-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86006> a ontolex:Form ;
+    ontolex:writtenRep "통신 위성"@ko, "通信衛星"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86006-1> a ontolex:LexicalSense ;
+    skos:definition "非常に遠くに離れた場所との通信を可能にするために、地球から送られてきた電波を反射させたり、その電波を増幅して再び地球に送信する人工衛星。"@ja ;
+    kg:japaneseEquivalent "通信衛星"@ja, "コミュニケーションサテライト"@ja ;
+    kg:englishEquivalent "communications satellite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w86007> a ontolex:MultiwordExpression ;
+    rdfs:label "통신 판매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f86007> ;
+    kg:japaneseForm "通信販売"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji> ;
+    kg:japaneseReading "つうしんはんばい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86007> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E4%BF%A1%E8%B2%A9%E5%A3%B2> ;
+    kg:jmdictEntry "1433400" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573542> ;
+    kg:japaneseLexeme wd:L1371949 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s86007-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f86007> a ontolex:Form ;
+    ontolex:writtenRep "통신 판매"@ko, "通信販賣"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s86007-1> a ontolex:LexicalSense ;
+    skos:definition "郵便・電話・インターネットなどの通信手段を利用して注文を受け、商品を販売すること。"@ja ;
+    kg:japaneseEquivalent "通信販売"@ja, "通販"@ja ;
+    kg:englishEquivalent "mail order"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81942> a ontolex:Word ;
+    rdfs:label "통행금지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81942> ;
+    kg:japaneseForm "通行禁止"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7981#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B62#kanji> ;
+    kg:japaneseReading "つうこうきんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81942> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E8%A1%8C%E7%A6%81%E6%AD%A2> ;
+    kg:jmdictEntry "2106910" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81942-1>, <https://realcdh.github.io/kanjigo-lod/k/901A#s81942-2> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81942> a ontolex:Form ;
+    ontolex:writtenRep "통행금지"@ko, "通行禁止"@ko-Hani ;
+    ontolex:phoneticRep "통행금지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81942-1> a ontolex:LexicalSense ;
+    skos:definition "ある所を往来できないようにすること。"@ja ;
+    kg:japaneseEquivalent "通行止め"@ja, "通行禁止"@ja ;
+    kg:englishEquivalent "suspension of traffic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81942-2> a ontolex:LexicalSense ;
+    skos:definition "決まっている時間の間に外出を禁止していたこと。"@ja ;
+    kg:japaneseEquivalent "外出禁止"@ja ;
+    kg:englishEquivalent "curfew"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w81139> a ontolex:MultiwordExpression ;
+    rdfs:label "통운 회사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f81139> ;
+    kg:japaneseForm "通運会社"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "つううんがいしゃ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81139> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%81%8B%E4%BC%9A%E7%A4%BE> ;
+    kg:jmdictEntry "2857823" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s81139-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f81139> a ontolex:Form ;
+    ontolex:writtenRep "통운 회사"@ko, "通運會社"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s81139-1> a ontolex:LexicalSense ;
+    skos:definition "運賃を取って貨物を輸送する会社。"@ja ;
+    kg:japaneseEquivalent "通運会社"@ja ;
+    kg:englishEquivalent "transport company; forwarding agency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/901A#w85954> a ontolex:MultiwordExpression ;
+    rdfs:label "통과 의례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/901A#f85954> ;
+    kg:japaneseForm "通過儀礼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5100#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji> ;
+    kg:japaneseReading "つうかぎれい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85954> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%9A%E9%81%8E%E5%84%80%E7%A4%BC> ;
+    kg:jmdictEntry "1687450" ;
+    ontolex:denotes wd:Q1131696 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573501> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/901A#s85954-1> .
+<https://realcdh.github.io/kanjigo-lod/k/901A#f85954> a ontolex:Form ;
+    ontolex:writtenRep "통과 의례"@ko, "通過儀禮"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/901A#s85954-1> a ontolex:LexicalSense ;
+    skos:definition "誕生・成年・結婚・死亡など、人生の中で重要な節目にあたって行われる儀礼。"@ja ;
+    kg:japaneseEquivalent "通過儀礼"@ja ;
+    kg:englishEquivalent "rite of passage"@en .

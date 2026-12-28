@@ -1,0 +1,35 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/95BB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/95BB#kanji> a kg:Kanji ;
+    rdfs:label "閻"@ja ;
+    skos:exactMatch wd:Q109765800 .
+<https://realcdh.github.io/kanjigo-lod/k/95BB#w67616> a ontolex:Word ;
+    rdfs:label "염라대왕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/95BB#f67616> ;
+    kg:japaneseForm "閻羅大王"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/95BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/738B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67616> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/95BB#s67616-1> .
+<https://realcdh.github.io/kanjigo-lod/k/95BB#f67616> a ontolex:Form ;
+    ontolex:writtenRep "염라대왕"@ko, "閻羅大王"@ko-Hani ;
+    ontolex:phoneticRep "염나대왕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/95BB#s67616-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で、人間の死後に、その人が生きている間に行った善悪を裁く冥界の王。"@ja ;
+    kg:japaneseEquivalent "閻魔大王"@ja, "閻魔王"@ja, "閻羅"@ja, "閻王"@ja ;
+    kg:englishEquivalent "Yama"@en .

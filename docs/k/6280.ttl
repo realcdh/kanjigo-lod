@@ -1,0 +1,435 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6280.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6280#kanji> a kg:Kanji ;
+    rdfs:label "技"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901259 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150340000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6280#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#r1> a kg:SoundPair ;
+    kg:onyomi "ギ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 39 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38269> a ontolex:Word ;
+    rdfs:label "기사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38269> ;
+    kg:japaneseForm "技士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "ぎし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38269> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E5%A3%AB> ;
+    kg:jmdictEntry "2871330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38269-1>, <https://realcdh.github.io/kanjigo-lod/k/6280#s38269-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38269> a ontolex:Form ;
+    ontolex:writtenRep "기사"@ko, "技士"@ko-Hani ;
+    ontolex:phoneticRep "기사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38269-1> a ontolex:LexicalSense ;
+    skos:definition "職業として自動車や機械などを運転する人。"@ja ;
+    kg:japaneseEquivalent "運転手"@ja ;
+    kg:englishEquivalent "driver"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38269-2> a ontolex:LexicalSense ;
+    skos:definition "国や団体が認める技術資格証を持つ技術者。"@ja ;
+    kg:japaneseEquivalent "技士"@ja ;
+    kg:englishEquivalent "engineer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w73355> a ontolex:Word ;
+    rdfs:label "기술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f73355> ;
+    kg:japaneseForm "技術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "ぎじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73355> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%A1%93> ;
+    kg:jmdictEntry "1225130" ;
+    ontolex:denotes wd:Q2695280 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562503> ;
+    kg:japaneseLexeme wd:L1324817 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s73355-1>, <https://realcdh.github.io/kanjigo-lod/k/6280#s73355-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f73355> a ontolex:Form ;
+    ontolex:writtenRep "기술"@ko, "技術"@ko-Hani ;
+    ontolex:phoneticRep "기술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s73355-1> a ontolex:LexicalSense ;
+    skos:definition "科学理論を実際に適用し、人間の生活に役立たせる手段。"@ja ;
+    kg:japaneseEquivalent "技術"@ja ;
+    kg:englishEquivalent "technology"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s73355-2> a ontolex:LexicalSense ;
+    skos:definition "物事を巧みに取り扱ったり使用を可能にする方法や能力。"@ja ;
+    kg:japaneseEquivalent "技術"@ja ;
+    kg:englishEquivalent "skill; technique"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w32511> a ontolex:Word ;
+    rdfs:label "기술자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f32511> ;
+    kg:japaneseForm "技術者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "ぎじゅつしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32511> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%A1%93%E8%80%85> ;
+    kg:jmdictEntry "1225170" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562515> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s32511-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f32511> a ontolex:Form ;
+    ontolex:writtenRep "기술자"@ko, "技術者"@ko-Hani ;
+    ontolex:phoneticRep "기술짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s32511-1> a ontolex:LexicalSense ;
+    skos:definition "ある分野で専門的な技術を持った人。"@ja ;
+    kg:japaneseEquivalent "技術者"@ja, "技術屋"@ja, "エンジニア"@ja, "技能者"@ja ;
+    kg:englishEquivalent "engineer; technician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38752> a ontolex:Word ;
+    rdfs:label "기공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38752> ;
+    kg:japaneseForm "技工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "ぎこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38752> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E5%B7%A5> ;
+    kg:jmdictEntry "1801110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38752-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38752> a ontolex:Form ;
+    ontolex:writtenRep "기공"@ko, "技工"@ko-Hani ;
+    ontolex:phoneticRep "기공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38752-1> a ontolex:LexicalSense ;
+    skos:definition "技術を持って機械などを修理したり製作する労働者。技術工。"@ja ;
+    kg:japaneseEquivalent "技工"@ja, "技術者"@ja, "技能工"@ja ;
+    kg:englishEquivalent "technician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38764> a ontolex:Word ;
+    rdfs:label "기교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38764> ;
+    kg:japaneseForm "技巧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE7#kanji> ;
+    kg:japaneseReading "ぎこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38764> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E5%B7%A7> ;
+    kg:jmdictEntry "1225100" ;
+    kg:japaneseLexeme wd:L1232218 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38764-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38764> a ontolex:Form ;
+    ontolex:writtenRep "기교"@ko, "技巧"@ko-Hani ;
+    ontolex:phoneticRep "기교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38764-1> a ontolex:LexicalSense ;
+    skos:definition "飾ったり表現する腕前がとても素晴らしいこと。また、大変素晴らしい才能。"@ja ;
+    kg:japaneseEquivalent "技巧"@ja, "技量"@ja, "テクニック"@ja ;
+    kg:englishEquivalent "technique"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w32504> a ontolex:Word ;
+    rdfs:label "기법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f32504> ;
+    kg:japaneseForm "技法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "ぎほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32504> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E6%B3%95> ;
+    kg:jmdictEntry "1225240" ;
+    kg:japaneseLexeme wd:L1587583 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s32504-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f32504> a ontolex:Form ;
+    ontolex:writtenRep "기법"@ko, "技法"@ko-Hani ;
+    ontolex:phoneticRep "기뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s32504-1> a ontolex:LexicalSense ;
+    skos:definition "技と方法。"@ja ;
+    kg:japaneseEquivalent "技法"@ja, "手法"@ja, "技術"@ja ;
+    kg:englishEquivalent "technique"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w32490> a ontolex:Word ;
+    rdfs:label "기능"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f32490> ;
+    kg:japaneseForm "技能"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji> ;
+    kg:japaneseReading "ぎのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32490> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%83%BD> ;
+    kg:jmdictEntry "1225230" ;
+    kg:japaneseLexeme wd:L1347951 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s32490-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f32490> a ontolex:Form ;
+    ontolex:writtenRep "기능"@ko, "技能"@ko-Hani ;
+    ontolex:phoneticRep "기능"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s32490-1> a ontolex:LexicalSense ;
+    skos:definition "作業を正確かつ容易にしてくれる技術的な才能や能力。"@ja ;
+    kg:japaneseEquivalent "技能"@ja, "腕前"@ja, "技量"@ja, "手腕"@ja ;
+    kg:englishEquivalent "skill; ability; capacity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w23762> a ontolex:Word ;
+    rdfs:label "기예"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f23762> ;
+    kg:japaneseForm "技芸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji> ;
+    kg:japaneseReading "ぎげい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23762> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%8A%B8> ;
+    kg:jmdictEntry "1592040" ;
+    kg:japaneseLexeme wd:L1343531 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s23762-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f23762> a ontolex:Form ;
+    ontolex:writtenRep "기예"@ko, "技藝"@ko-Hani ;
+    ontolex:phoneticRep "기예"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s23762-1> a ontolex:LexicalSense ;
+    skos:definition "武術や芸術などでの優れた才能と技術。"@ja ;
+    kg:japaneseEquivalent "技芸"@ja, "技"@ja ;
+    kg:englishEquivalent "artistic skill"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38766> a ontolex:Word ;
+    rdfs:label "기교적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38766> ;
+    kg:japaneseForm "技巧的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ぎこうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38766> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E5%B7%A7%E7%9A%84> ;
+    kg:jmdictEntry "1801120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38766-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38766> a ontolex:Form ;
+    ontolex:writtenRep "기교적"@ko, "技巧的"@ko-Hani ;
+    ontolex:phoneticRep "기교적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38766-1> a ontolex:LexicalSense ;
+    skos:definition "飾ったり表現する腕前がとても素晴らしいこと。"@ja ;
+    kg:japaneseEquivalent "技巧的"@ja ;
+    kg:englishEquivalent "sophistication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38765> a ontolex:Word ;
+    rdfs:label "기교적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38765> ;
+    kg:japaneseForm "技巧的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ぎこうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38765> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E5%B7%A7%E7%9A%84> ;
+    kg:jmdictEntry "1801120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38765-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38765> a ontolex:Form ;
+    ontolex:writtenRep "기교적"@ko, "技巧的"@ko-Hani ;
+    ontolex:phoneticRep "기교적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38765-1> a ontolex:LexicalSense ;
+    skos:definition "飾ったり表現する腕前がとても素晴らしいさま。"@ja ;
+    kg:japaneseEquivalent "技巧的"@ja ;
+    kg:englishEquivalent "sophisticated"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w37836> a ontolex:Word ;
+    rdfs:label "기능공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f37836> ;
+    kg:japaneseForm "技能工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "ぎのうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37836> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s37836-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f37836> a ontolex:Form ;
+    ontolex:writtenRep "기능공"@ko, "技能工"@ko-Hani ;
+    ontolex:phoneticRep "기능공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s37836-1> a ontolex:LexicalSense ;
+    skos:definition "専門的技術をもった熟練労働者。"@ja ;
+    kg:japaneseEquivalent "技能工"@ja, "技術者"@ja, "技工"@ja ;
+    kg:englishEquivalent "technician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w37845> a ontolex:Word ;
+    rdfs:label "기능직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f37845> ;
+    kg:japaneseForm "技能職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "ぎのうしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37845> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s37845-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f37845> a ontolex:Form ;
+    ontolex:writtenRep "기능직"@ko, "技能職"@ko-Hani ;
+    ontolex:phoneticRep "기능직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s37845-1> a ontolex:LexicalSense ;
+    skos:definition "特定の技術を必要とする職業や仕事。"@ja ;
+    kg:japaneseEquivalent "技能職"@ja, "熟練工"@ja, "職人"@ja ;
+    kg:englishEquivalent "technical post"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38341> a ontolex:Word ;
+    rdfs:label "기술력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38341> ;
+    kg:japaneseForm "技術力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "ぎじゅつりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38341> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%A1%93%E5%8A%9B> ;
+    kg:jmdictEntry "1225220" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38341-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38341> a ontolex:Form ;
+    ontolex:writtenRep "기술력"@ko, "技術力"@ko-Hani ;
+    ontolex:phoneticRep "기술력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38341-1> a ontolex:LexicalSense ;
+    skos:definition "人間に有用なものを開発したり、処理して問題を解決する能力。"@ja ;
+    kg:japaneseEquivalent "技術力"@ja, "技量"@ja ;
+    kg:englishEquivalent "technical skills"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w23691> a ontolex:Word ;
+    rdfs:label "기술공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f23691> ;
+    kg:japaneseForm "技術工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "ぎじゅつこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23691> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s23691-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f23691> a ontolex:Form ;
+    ontolex:writtenRep "기술공"@ko, "技術工"@ko-Hani ;
+    ontolex:phoneticRep "기술공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s23691-1> a ontolex:LexicalSense ;
+    skos:definition "特定の技術を利用して機械や器具などを作ったり修理する仕事をする人。"@ja ;
+    kg:japaneseEquivalent "技術工"@ja, "技工"@ja, "技術者"@ja ;
+    kg:englishEquivalent "technician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38359> a ontolex:Word ;
+    rdfs:label "기술적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38359> ;
+    kg:japaneseForm "技術的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ぎじゅつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38359> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%A1%93%E7%9A%84> ;
+    kg:jmdictEntry "1225200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38359-1>, <https://realcdh.github.io/kanjigo-lod/k/6280#s38359-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38359> a ontolex:Form ;
+    ontolex:writtenRep "기술적"@ko, "技術的"@ko-Hani ;
+    ontolex:phoneticRep "기술쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38359-1> a ontolex:LexicalSense ;
+    skos:definition "技術にかかわりがあったり、技術によるもの。"@ja ;
+    kg:japaneseEquivalent "技術的"@ja ;
+    kg:englishEquivalent "being technical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38359-2> a ontolex:LexicalSense ;
+    skos:definition "物事を要領よく、上手にやること。"@ja ;
+    kg:japaneseEquivalent "技術的"@ja ;
+    kg:englishEquivalent "being skillful"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38354> a ontolex:Word ;
+    rdfs:label "기술적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38354> ;
+    kg:japaneseForm "技術的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ぎじゅつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38354> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%A1%93%E7%9A%84> ;
+    kg:jmdictEntry "1225200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38354-1>, <https://realcdh.github.io/kanjigo-lod/k/6280#s38354-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38354> a ontolex:Form ;
+    ontolex:writtenRep "기술적"@ko, "技術的"@ko-Hani ;
+    ontolex:phoneticRep "기술쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38354-1> a ontolex:LexicalSense ;
+    skos:definition "技術にかかわりがあったり、技術によるさま。"@ja ;
+    kg:japaneseEquivalent "技術的"@ja ;
+    kg:englishEquivalent "technical; technological"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38354-2> a ontolex:LexicalSense ;
+    skos:definition "物事を要領よく、上手にやるさま。"@ja ;
+    kg:japaneseEquivalent "技術的"@ja ;
+    kg:englishEquivalent "skillful; clever"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w38355> a ontolex:Word ;
+    rdfs:label "기술직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f38355> ;
+    kg:japaneseForm "技術職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "ぎじゅつしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38355> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s38355-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f38355> a ontolex:Form ;
+    ontolex:writtenRep "기술직"@ko, "技術職"@ko-Hani ;
+    ontolex:phoneticRep "기술직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s38355-1> a ontolex:LexicalSense ;
+    skos:definition "技術分野の職業や仕事。"@ja ;
+    kg:japaneseEquivalent "技術職"@ja ;
+    kg:englishEquivalent "technical post"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6280#w23695> a ontolex:Word ;
+    rdfs:label "기술진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6280#f23695> ;
+    kg:japaneseForm "技術陣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9663#kanji> ;
+    kg:japaneseReading "ぎじゅつじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23695> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%80%E8%A1%93%E9%99%A3> ;
+    kg:jmdictEntry "2665260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6280#s23695-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6280#f23695> a ontolex:Form ;
+    ontolex:writtenRep "기술진"@ko, "技術陣"@ko-Hani ;
+    ontolex:phoneticRep "기술찐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6280#s23695-1> a ontolex:LexicalSense ;
+    skos:definition "あることをするために、それに必要な技術を持った人からなる組織。"@ja ;
+    kg:japaneseEquivalent "技術陣"@ja ;
+    kg:englishEquivalent "technical team"@en .

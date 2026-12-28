@@ -1,0 +1,52 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/541D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/541D#kanji> a kg:Kanji ;
+    rdfs:label "吝"@ja ;
+    skos:exactMatch wd:Q109738797 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/541D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/541D#r1> a kg:SoundPair ;
+    kg:onyomi "リン"@ja-Kana ;
+    kg:hangul "린"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" ;
+    kg:initialForm "인"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/541D#w72977> a ontolex:Word ;
+    rdfs:label "인색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/541D#f72977> ;
+    kg:japaneseForm "吝嗇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/541D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/55C7#kanji> ;
+    kg:japaneseReading "りんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72977> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%90%9D%E5%97%87> ;
+    kg:jmdictEntry "1585670" ;
+    kg:japaneseLexeme wd:L1231168 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/541D#s72977-1>, <https://realcdh.github.io/kanjigo-lod/k/541D#s72977-2> .
+<https://realcdh.github.io/kanjigo-lod/k/541D#f72977> a ontolex:Form ;
+    ontolex:writtenRep "인색"@ko, "吝嗇"@ko-Hani ;
+    ontolex:phoneticRep "인색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/541D#s72977-1> a ontolex:LexicalSense ;
+    skos:definition "むやみに金品を惜しむこと。"@ja ;
+    kg:japaneseEquivalent "吝嗇"@ja ;
+    kg:englishEquivalent "parsimony; stinginess; niggardliness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/541D#s72977-2> a ontolex:LexicalSense ;
+    skos:definition "何かをするのに、非常にきつくて心が狭いこと。"@ja ;
+    kg:japaneseEquivalent "吝嗇"@ja ;
+    kg:englishEquivalent "meanness; unkindness"@en .

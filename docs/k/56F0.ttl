@@ -1,0 +1,112 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56F0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56F0#kanji> a kg:Kanji ;
+    rdfs:label "困"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911591 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160560000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/56F0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#r1> a kg:SoundPair ;
+    kg:onyomi "コン"@ja-Kana ;
+    kg:hangul "곤"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#w27645> a ontolex:Word ;
+    rdfs:label "곤경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F0#f27645> ;
+    kg:japaneseForm "困境"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27645> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F0#s27645-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#f27645> a ontolex:Form ;
+    ontolex:writtenRep "곤경"@ko, "困境"@ko-Hani ;
+    ontolex:phoneticRep "곤ː경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#s27645-1> a ontolex:LexicalSense ;
+    skos:definition "苦しい立場や境遇。"@ja ;
+    kg:japaneseEquivalent "苦境"@ja, "逆境"@ja ;
+    kg:englishEquivalent "trouble"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#w27694> a ontolex:Word ;
+    rdfs:label "곤혹"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F0#f27694> ;
+    kg:japaneseForm "困惑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60D1#kanji> ;
+    kg:japaneseReading "こんわく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27694> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B0%E6%83%91> ;
+    kg:jmdictEntry "1289630" ;
+    kg:japaneseLexeme wd:L1827085 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F0#s27694-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#f27694> a ontolex:Form ;
+    ontolex:writtenRep "곤혹"@ko, "困惑"@ko-Hani ;
+    ontolex:phoneticRep "곤ː혹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#s27694-1> a ontolex:LexicalSense ;
+    skos:definition "困った状況になり、どうしたら良いか判断がつかず迷うこと。"@ja ;
+    kg:japaneseEquivalent "困惑"@ja ;
+    kg:englishEquivalent "embarassment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#w27649> a ontolex:Word ;
+    rdfs:label "곤궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F0#f27649> ;
+    kg:japaneseForm "困窮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AAE#kanji> ;
+    kg:japaneseReading "こんきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27649> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B0%E7%AA%AE> ;
+    kg:jmdictEntry "1289600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F0#s27649-1>, <https://realcdh.github.io/kanjigo-lod/k/56F0#s27649-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#f27649> a ontolex:Form ;
+    ontolex:writtenRep "곤궁"@ko, "困窮"@ko-Hani ;
+    ontolex:phoneticRep "곤ː궁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#s27649-1> a ontolex:LexicalSense ;
+    skos:definition "貧乏なため、困り苦しむこと。"@ja ;
+    kg:japaneseEquivalent "困窮"@ja ;
+    kg:englishEquivalent "poverty; destitution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#s27649-2> a ontolex:LexicalSense ;
+    skos:definition "困っていて気の毒な身の上。"@ja ;
+    kg:japaneseEquivalent "困窮"@ja ;
+    kg:englishEquivalent "distress; hardship; difficulty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#w27674> a ontolex:Word ;
+    rdfs:label "곤욕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F0#f27674> ;
+    kg:japaneseForm "困辱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FB1#kanji> ;
+    kg:japaneseReading "こんじょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27674> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F0#s27674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#f27674> a ontolex:Form ;
+    ontolex:writtenRep "곤욕"@ko, "困辱"@ko-Hani ;
+    ontolex:phoneticRep "고ː뇩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F0#s27674-1> a ontolex:LexicalSense ;
+    skos:definition "ひどい侮辱や耐え難いこと。"@ja ;
+    kg:japaneseEquivalent "困辱"@ja, "侮辱"@ja, "ひどい目"@ja ;
+    kg:englishEquivalent "trouble; insult"@en .

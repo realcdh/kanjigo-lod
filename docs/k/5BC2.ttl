@@ -1,0 +1,101 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BC2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#kanji> a kg:Kanji ;
+    rdfs:label "寂"@ja ;
+    skos:exactMatch wd:Q55408470 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BC2#r1>, <https://realcdh.github.io/kanjigo-lod/k/5BC2#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#r1> a kg:SoundPair ;
+    kg:onyomi "セキ"@ja-Kana ;
+    kg:hangul "적"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#r2> a kg:SoundPair ;
+    kg:onyomi "ジャク"@ja-Kana ;
+    kg:hangul "적"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#w74590> a ontolex:Word ;
+    rdfs:label "적막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BC2#f74590> ;
+    kg:japaneseForm "寂寞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BC2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDE#kanji> ;
+    kg:japaneseReading "せきばく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74590> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%82%E5%AF%9E> ;
+    kg:jmdictEntry "1733850" ;
+    kg:japaneseLexeme wd:L1224723 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BC2#s74590-1>, <https://realcdh.github.io/kanjigo-lod/k/5BC2#s74590-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#f74590> a ontolex:Form ;
+    ontolex:writtenRep "적막"@ko, "寂寞"@ko-Hani ;
+    ontolex:phoneticRep "정막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#s74590-1> a ontolex:LexicalSense ;
+    skos:definition "ひっそりとして寂しいこと。"@ja ;
+    kg:japaneseEquivalent "寂寞"@ja ;
+    kg:englishEquivalent "quietness; silence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#s74590-2> a ontolex:LexicalSense ;
+    skos:definition "頼りなく寂しいこと。"@ja ;
+    kg:japaneseEquivalent "寂寞"@ja ;
+    kg:englishEquivalent "forlornness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#w74591> a ontolex:Word ;
+    rdfs:label "적막감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BC2#f74591> ;
+    kg:japaneseForm "寂寞感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BC2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "せきばくかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74591> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BC2#s74591-1>, <https://realcdh.github.io/kanjigo-lod/k/5BC2#s74591-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#f74591> a ontolex:Form ;
+    ontolex:writtenRep "적막감"@ko, "寂寞感"@ko-Hani ;
+    ontolex:phoneticRep "정막깜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#s74591-1> a ontolex:LexicalSense ;
+    skos:definition "ひっそりとして寂しい気持ちや心。"@ja ;
+    kg:japaneseEquivalent "寂寞感"@ja ;
+    kg:englishEquivalent "loneliness; quietness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#s74591-2> a ontolex:LexicalSense ;
+    skos:definition "頼りなく寂しい気持ちや心。"@ja ;
+    kg:japaneseEquivalent "寂寞感"@ja ;
+    kg:englishEquivalent "forlornness; loneliness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#w74592> a ontolex:Word ;
+    rdfs:label "적막강산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BC2#f74592> ;
+    kg:japaneseForm "寂寞江山"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BC2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74592> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BC2#s74592-1>, <https://realcdh.github.io/kanjigo-lod/k/5BC2#s74592-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#f74592> a ontolex:Form ;
+    ontolex:writtenRep "적막강산"@ko, "寂寞江山"@ko-Hani ;
+    ontolex:phoneticRep "정막깡산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#s74592-1> a ontolex:LexicalSense ;
+    skos:definition "非常に静かで寂しい風景。"@ja ;
+    kg:englishEquivalent "dead quietness; desolateness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BC2#s74592-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)先の見えない状態で希望がなく、どうしてよいか分からない状況や気持ち。"@ja ;
+    kg:japaneseEquivalent "真っ暗だ"@ja ;
+    kg:englishEquivalent "hopelessness"@en .

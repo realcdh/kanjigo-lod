@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/813E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/813E#kanji> a kg:Kanji ;
+    rdfs:label "脾"@ja ;
+    skos:exactMatch wd:Q109758749 .
+<https://realcdh.github.io/kanjigo-lod/k/813E#w60797> a ontolex:Word ;
+    rdfs:label "비위"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/813E#f60797> ;
+    kg:japaneseForm "脾胃"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/813E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80C3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60797> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/813E#s60797-1>, <https://realcdh.github.io/kanjigo-lod/k/813E#s60797-2>, <https://realcdh.github.io/kanjigo-lod/k/813E#s60797-3>, <https://realcdh.github.io/kanjigo-lod/k/813E#s60797-4> .
+<https://realcdh.github.io/kanjigo-lod/k/813E#f60797> a ontolex:Form ;
+    ontolex:writtenRep "비위"@ko, "脾胃"@ko-Hani ;
+    ontolex:phoneticRep "비ː위"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/813E#s60797-1> a ontolex:LexicalSense ;
+    skos:definition "食物を食べたがる気持ち。"@ja ;
+    kg:japaneseEquivalent "食欲"@ja ;
+    kg:englishEquivalent "appetite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/813E#s60797-2> a ontolex:LexicalSense ;
+    skos:definition "ある事をやりたがる気持ち。"@ja ;
+    kg:japaneseEquivalent "機嫌"@ja ;
+    kg:englishEquivalent "nerves"@en .
+<https://realcdh.github.io/kanjigo-lod/k/813E#s60797-3> a ontolex:LexicalSense ;
+    skos:definition "飲食物をよく消化する能力。"@ja ;
+    kg:japaneseEquivalent "消化"@ja ;
+    kg:englishEquivalent "palate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/813E#s60797-4> a ontolex:LexicalSense ;
+    skos:definition "やりたくない事や嫌な事に耐える心。"@ja ;
+    kg:japaneseEquivalent "堪忍"@ja ;
+    kg:englishEquivalent "patience"@en .

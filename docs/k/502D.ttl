@@ -1,0 +1,90 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/502D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/502D#kanji> a kg:Kanji ;
+    rdfs:label "倭"@ja ;
+    skos:exactMatch wd:Q12174430 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/502D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/502D#r1> a kg:SoundPair ;
+    kg:onyomi "ワ"@ja-Kana ;
+    kg:hangul "왜"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/502D#w68036> a ontolex:Word ;
+    rdfs:label "왜색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/502D#f68036> ;
+    kg:japaneseForm "倭色"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/502D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "うぇせく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68036> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%AD%E8%89%B2> ;
+    kg:jmdictEntry "2842606" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/502D#s68036-1> .
+<https://realcdh.github.io/kanjigo-lod/k/502D#f68036> a ontolex:Form ;
+    ontolex:writtenRep "왜색"@ko, "倭色"@ko-Hani ;
+    ontolex:phoneticRep "왜색"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/502D#s68036-1> a ontolex:LexicalSense ;
+    skos:definition "日本から受け入れた文化や生活様式を卑しめていう語。"@ja ;
+    kg:japaneseEquivalent "日本式"@ja, "日本風"@ja ;
+    kg:englishEquivalent "Japanese style"@en .
+<https://realcdh.github.io/kanjigo-lod/k/502D#w68027> a ontolex:Word ;
+    rdfs:label "왜"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/502D#f68027> ;
+    kg:japaneseForm "倭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/502D#kanji> ;
+    kg:japaneseReading "わ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68027> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%AD> ;
+    kg:jmdictEntry "1561920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/502D#s68027-1>, <https://realcdh.github.io/kanjigo-lod/k/502D#s68027-2> .
+<https://realcdh.github.io/kanjigo-lod/k/502D#f68027> a ontolex:Form ;
+    ontolex:writtenRep "왜"@ko, "倭"@ko-Hani ;
+    ontolex:phoneticRep "왜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/502D#s68027-1> a ontolex:LexicalSense ;
+    skos:definition "日本を卑しめていう語。"@ja ;
+    kg:japaneseEquivalent "倭"@ja ;
+    kg:englishEquivalent "Japan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/502D#s68027-2> a ontolex:LexicalSense ;
+    skos:definition "「日本風の」、「日本の」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "和"@ja ;
+    kg:englishEquivalent "Japanese style; being Japanese"@en .
+<https://realcdh.github.io/kanjigo-lod/k/502D#w68035> a ontolex:Word ;
+    rdfs:label "왜란"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/502D#f68035> ;
+    kg:japaneseForm "倭乱"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/502D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E71#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68035> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/502D#s68035-1>, <https://realcdh.github.io/kanjigo-lod/k/502D#s68035-2> .
+<https://realcdh.github.io/kanjigo-lod/k/502D#f68035> a ontolex:Form ;
+    ontolex:writtenRep "왜란"@ko, "倭亂"@ko-Hani ;
+    ontolex:phoneticRep "왜란"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/502D#s68035-1> a ontolex:LexicalSense ;
+    skos:definition "日本人の侵略による戦争。"@ja ;
+    kg:englishEquivalent "Japanese invasion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/502D#s68035-2> a ontolex:LexicalSense ;
+    skos:definition "1592年から1598年まで二回にかけて日本が朝鮮を侵略した戦争。文禄・慶長の役。"@ja ;
+    kg:japaneseEquivalent "壬辰倭乱"@ja ;
+    kg:englishEquivalent "Japanese invasion"@en .

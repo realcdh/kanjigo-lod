@@ -1,0 +1,233 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5144.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5144#kanji> a kg:Kanji ;
+    rdfs:label "兄"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552828 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120340000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5144#r1>, <https://realcdh.github.io/kanjigo-lod/k/5144#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "형"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5144#r2> a kg:SoundPair ;
+    kg:onyomi "ケイ"@ja-Kana ;
+    kg:hangul "형"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w20286> a ontolex:Word ;
+    rdfs:label "형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f20286> ;
+    kg:japaneseForm "兄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji> ;
+    kg:japaneseReading "あに"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20286> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%84> ;
+    kg:jmdictEntry "1249900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s20286-1>, <https://realcdh.github.io/kanjigo-lod/k/5144#s20286-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f20286> a ontolex:Form ;
+    ontolex:writtenRep "형"@ko, "兄"@ko-Hani ;
+    ontolex:phoneticRep "형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s20286-1> a ontolex:LexicalSense ;
+    skos:definition "男の人がきょうだいや親戚のきょうだいのうち、自分より年上の男の人を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "兄"@ja, "兄貴"@ja ;
+    kg:englishEquivalent "older brother"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s20286-2> a ontolex:LexicalSense ;
+    skos:definition "男の人が自分より年上の男の人を親しみをこめて指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "兄"@ja, "兄貴"@ja ;
+    kg:englishEquivalent "big brother"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w73223> a ontolex:Word ;
+    rdfs:label "형제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f73223> ;
+    kg:japaneseForm "兄弟"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji> ;
+    kg:japaneseReading "きょうだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73223> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%84%E5%BC%9F> ;
+    kg:jmdictEntry "1249960" ;
+    ontolex:denotes wd:Q10861465 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561568> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s73223-1>, <https://realcdh.github.io/kanjigo-lod/k/5144#s73223-2>, <https://realcdh.github.io/kanjigo-lod/k/5144#s73223-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f73223> a ontolex:Form ;
+    ontolex:writtenRep "형제"@ko, "兄弟"@ko-Hani ;
+    ontolex:phoneticRep "형제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s73223-1> a ontolex:LexicalSense ;
+    skos:definition "兄と弟。"@ja ;
+    kg:japaneseEquivalent "兄弟"@ja ;
+    kg:englishEquivalent "brothers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s73223-2> a ontolex:LexicalSense ;
+    skos:definition "同じ親から生まれたり、育てられた子供。"@ja ;
+    kg:japaneseEquivalent "兄弟"@ja ;
+    kg:englishEquivalent "siblings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s73223-3> a ontolex:LexicalSense ;
+    skos:definition "キリスト教徒同士で、互いを指す言葉。"@ja ;
+    kg:englishEquivalent "brother"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w86378> a ontolex:Word ;
+    rdfs:label "형제자매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f86378> ;
+    kg:japaneseForm "兄弟姉妹"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59C9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59B9#kanji> ;
+    kg:japaneseReading "きょうだいしまい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86378> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%84%E5%BC%9F%E5%A7%89%E5%A6%B9> ;
+    kg:jmdictEntry "2116630" ;
+    ontolex:denotes wd:Q31184 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s86378-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f86378> a ontolex:Form ;
+    ontolex:writtenRep "형제자매"@ko, "兄弟姊妹"@ko-Hani ;
+    ontolex:phoneticRep "형제자매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s86378-1> a ontolex:LexicalSense ;
+    skos:definition "兄弟と姉妹。"@ja ;
+    kg:japaneseEquivalent "兄弟姉妹"@ja ;
+    kg:englishEquivalent "sibling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w90015> a ontolex:Word ;
+    rdfs:label "형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f90015> ;
+    kg:japaneseForm "兄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji> ;
+    kg:japaneseReading "あに"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90015> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%84> ;
+    kg:jmdictEntry "1249900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s90015-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f90015> a ontolex:Form ;
+    ontolex:writtenRep "형"@ko, "兄"@ko-Hani ;
+    ontolex:phoneticRep "형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s90015-1> a ontolex:LexicalSense ;
+    skos:definition "男同士で、同じ年頃や年下の人の名字の後ろにつけて相手を少し高めて言ったり、呼んだりする言葉。"@ja ;
+    kg:japaneseEquivalent "兄"@ja ;
+    kg:englishEquivalent "older brother"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w73222> a ontolex:Word ;
+    rdfs:label "형부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f73222> ;
+    kg:japaneseForm "兄夫"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73222> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s73222-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f73222> a ontolex:Form ;
+    ontolex:writtenRep "형부"@ko, "兄夫"@ko-Hani ;
+    ontolex:phoneticRep "형부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s73222-1> a ontolex:LexicalSense ;
+    skos:definition "妹から見た姉の夫。また、その人を呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "義兄"@ja ;
+    kg:englishEquivalent "brother-in-law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w85906> a ontolex:Word ;
+    rdfs:label "형수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f85906> ;
+    kg:japaneseForm "兄嫂"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5AC2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85906> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s85906-1>, <https://realcdh.github.io/kanjigo-lod/k/5144#s85906-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f85906> a ontolex:Form ;
+    ontolex:writtenRep "형수"@ko, "兄嫂"@ko-Hani ;
+    ontolex:phoneticRep "형수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s85906-1> a ontolex:LexicalSense ;
+    skos:definition "家族や親戚の間で、男の人が兄(または年上のいとこ)の妻を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "兄嫁"@ja ;
+    kg:englishEquivalent "one's sister-in-law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s85906-2> a ontolex:LexicalSense ;
+    skos:definition "血のつながっていない男同士の間で、兄貴分の妻を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "姉御"@ja, "姉さん"@ja ;
+    kg:englishEquivalent "sister-in-law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w89217> a ontolex:Word ;
+    rdfs:label "형씨"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f89217> ;
+    kg:japaneseForm "兄氏"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C0F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:pronoun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89217> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s89217-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f89217> a ontolex:Form ;
+    ontolex:writtenRep "형씨"@ko, "兄氏"@ko-Hani ;
+    ontolex:phoneticRep "형씨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s89217-1> a ontolex:LexicalSense ;
+    skos:definition "よく知らない人同士の間で、相手のことを軽い敬意をこめていう語。"@ja ;
+    kg:englishEquivalent "hyeongssi"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w86377> a ontolex:Word ;
+    rdfs:label "형제애"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f86377> ;
+    kg:japaneseForm "兄弟愛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611B#kanji> ;
+    kg:japaneseReading "きょうだいあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86377> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%84%E5%BC%9F%E6%84%9B> ;
+    kg:jmdictEntry "1249970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s86377-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f86377> a ontolex:Form ;
+    ontolex:writtenRep "형제애"@ko, "兄弟愛"@ko-Hani ;
+    ontolex:phoneticRep "형제애"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s86377-1> a ontolex:LexicalSense ;
+    skos:definition "兄弟間の愛。"@ja ;
+    kg:japaneseEquivalent "兄弟愛"@ja ;
+    kg:englishEquivalent "brotherhood; sisterhood; fraternal affection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5144#w86379> a ontolex:Word ;
+    rdfs:label "형제지간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5144#f86379> ;
+    kg:japaneseForm "兄弟之間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5144#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86379> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5144#s86379-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5144#f86379> a ontolex:Form ;
+    ontolex:writtenRep "형제지간"@ko, "兄弟之間"@ko-Hani ;
+    ontolex:phoneticRep "형제지간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5144#s86379-1> a ontolex:LexicalSense ;
+    skos:definition "兄と弟の関係。"@ja ;
+    kg:japaneseEquivalent "兄弟の間"@ja ;
+    kg:englishEquivalent "sibling relationship"@en .

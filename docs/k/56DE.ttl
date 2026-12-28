@@ -1,0 +1,628 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56DE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56DE#kanji> a kg:Kanji ;
+    rdfs:label "回"@ja ;
+    kg:koreanForm "廻"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552705 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120120000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/56DE#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "회"@ko ;
+    kg:wordCount 37 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" ;
+    kg:linkingForm "횟"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w73241> a ontolex:Word ;
+    rdfs:label "회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f73241> ;
+    kg:japaneseForm "回"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji> ;
+    kg:japaneseReading "かい"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73241> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E> ;
+    kg:jmdictEntry "1199330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s73241-1>, <https://realcdh.github.io/kanjigo-lod/k/56DE#s73241-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f73241> a ontolex:Form ;
+    ontolex:writtenRep "회"@ko, "回"@ko-Hani ;
+    ontolex:phoneticRep "회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s73241-1> a ontolex:LexicalSense ;
+    skos:definition "回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "回"@ja ;
+    kg:englishEquivalent "hoe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s73241-2> a ontolex:LexicalSense ;
+    skos:definition "回る順番を表す語。"@ja ;
+    kg:japaneseEquivalent "回"@ja ;
+    kg:englishEquivalent "turn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w89373> a ontolex:Word ;
+    rdfs:label "횟수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f89373> ;
+    kg:japaneseForm "回数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "かいすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89373> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E6%95%B0> ;
+    kg:jmdictEntry "1199510" ;
+    kg:japaneseLexeme wd:L1398319 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s89373-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f89373> a ontolex:Form ;
+    ontolex:writtenRep "횟수"@ko, "回數"@ko-Hani ;
+    ontolex:phoneticRep "회쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s89373-1> a ontolex:LexicalSense ;
+    skos:definition "繰り返し起こる数。"@ja ;
+    kg:japaneseEquivalent "回数"@ja ;
+    kg:englishEquivalent "number of times; frequency"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w600804> a ontolex:Word ;
+    rdfs:label "회전문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f600804> ;
+    kg:japaneseForm "回転門"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9580#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600804> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s600804-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f600804> a ontolex:Form ;
+    ontolex:writtenRep "회전문"@ko, "回轉門"@ko-Hani ;
+    ontolex:phoneticRep "회전문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s600804-1> a ontolex:LexicalSense ;
+    skos:definition "中央にある軸を中心に、ぐるぐる回るように作られた門。"@ja ;
+    kg:japaneseEquivalent "回転ドア"@ja, "回転扉"@ja ;
+    kg:englishEquivalent "revolving door"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88130> a ontolex:Word ;
+    rdfs:label "회부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88130> ;
+    kg:japaneseForm "回付"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED8#kanji> ;
+    kg:japaneseReading "かいふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88130> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E4%BB%98> ;
+    kg:jmdictEntry "1199710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88130-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88130> a ontolex:Form ;
+    ontolex:writtenRep "회부"@ko, "回附"@ko-Hani ;
+    ontolex:phoneticRep "회부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88130-1> a ontolex:LexicalSense ;
+    skos:definition "ある問題や書類、事件などを関係機関や会議、裁判などに送付したり、送り渡したりすること。"@ja ;
+    kg:japaneseEquivalent "回付"@ja ;
+    kg:englishEquivalent "sending; referral; submission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88145> a ontolex:Word ;
+    rdfs:label "회신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88145> ;
+    kg:japaneseForm "回信"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji> ;
+    kg:japaneseReading "かいしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88145> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88145-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88145> a ontolex:Form ;
+    ontolex:writtenRep "회신"@ko, "回信"@ko-Hani ;
+    ontolex:phoneticRep "회신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88145-1> a ontolex:LexicalSense ;
+    skos:definition "質問や手紙などに対して手紙や電話などで答えること。"@ja ;
+    kg:japaneseEquivalent "回信"@ja, "返信"@ja ;
+    kg:englishEquivalent "reply; answer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88141> a ontolex:Word ;
+    rdfs:label "회수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88141> ;
+    kg:japaneseForm "回収"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji> ;
+    kg:japaneseReading "かいしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E5%8F%8E> ;
+    kg:jmdictEntry "1199470" ;
+    kg:japaneseLexeme wd:L1397579 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88141-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88141> a ontolex:Form ;
+    ontolex:writtenRep "회수"@ko, "回收"@ko-Hani ;
+    ontolex:phoneticRep "회수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88141-1> a ontolex:LexicalSense ;
+    skos:definition "手元を離れたり貸したものを再び取り戻すこと。"@ja ;
+    kg:japaneseEquivalent "回収"@ja ;
+    kg:englishEquivalent "retrieval; recovery; collection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88118> a ontolex:Word ;
+    rdfs:label "회귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88118> ;
+    kg:japaneseForm "回帰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E30#kanji> ;
+    kg:japaneseReading "かいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88118> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E5%B8%B0> ;
+    kg:jmdictEntry "1199400" ;
+    kg:japaneseLexeme wd:L1344609 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88118-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88118> a ontolex:Form ;
+    ontolex:writtenRep "회귀"@ko, "回歸"@ko-Hani ;
+    ontolex:phoneticRep "회귀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88118-1> a ontolex:LexicalSense ;
+    skos:definition "一回りして元の位置や状態に戻ったり、それを繰り返したりすること。"@ja ;
+    kg:japaneseEquivalent "回帰"@ja ;
+    kg:englishEquivalent "return; regression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88135> a ontolex:Word ;
+    rdfs:label "회상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88135> ;
+    kg:japaneseForm "回想"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60F3#kanji> ;
+    kg:japaneseReading "かいそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88135> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E6%83%B3> ;
+    kg:jmdictEntry "1199590" ;
+    kg:japaneseLexeme wd:L1398334 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88135> a ontolex:Form ;
+    ontolex:writtenRep "회상"@ko, "回想"@ko-Hani ;
+    ontolex:phoneticRep "회상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88135-1> a ontolex:LexicalSense ;
+    skos:definition "過去のことを振り返って思い出すこと。また、その思い出。"@ja ;
+    kg:japaneseEquivalent "回想"@ja ;
+    kg:englishEquivalent "reflection; recollection; retrospection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88115> a ontolex:Word ;
+    rdfs:label "회교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88115> ;
+    kg:japaneseForm "回教"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji> ;
+    kg:japaneseReading "かいきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88115> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E6%95%99> ;
+    kg:jmdictEntry "1199430" ;
+    ontolex:denotes wd:Q11420204 ;
+    kg:japaneseLexeme wd:L1344615 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88115-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88115> a ontolex:Form ;
+    ontolex:writtenRep "회교"@ko, "回敎"@ko-Hani ;
+    ontolex:phoneticRep "회교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88115-1> a ontolex:LexicalSense ;
+    skos:definition "7世紀初めにアラビアの預言者マホメットが創始し、唯一神アッラーを祭ってコーランを経典とする世界三大宗教の一つ。"@ja ;
+    kg:japaneseEquivalent "回教"@ja ;
+    kg:englishEquivalent "Islam"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w86932> a ontolex:Word ;
+    rdfs:label "회생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f86932> ;
+    kg:japaneseForm "回生"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "かいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86932> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E7%94%9F> ;
+    kg:jmdictEntry "1199530" ;
+    kg:japaneseLexeme wd:L1398320 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s86932-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f86932> a ontolex:Form ;
+    ontolex:writtenRep "회생"@ko, "回生"@ko-Hani ;
+    ontolex:phoneticRep "회생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86932-1> a ontolex:LexicalSense ;
+    skos:definition "生き返ること。"@ja ;
+    kg:japaneseEquivalent "蘇生"@ja, "蘇り"@ja ;
+    kg:englishEquivalent "revival; recovery; survival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w87811> a ontolex:Word ;
+    rdfs:label "회갑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f87811> ;
+    kg:japaneseForm "回甲"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7532#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87811> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s87811-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f87811> a ontolex:Form ;
+    ontolex:writtenRep "회갑"@ko, "回甲"@ko-Hani ;
+    ontolex:phoneticRep "회갑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s87811-1> a ontolex:LexicalSense ;
+    skos:definition "人が生まれて満六十歳になる、六十回目の誕生日。"@ja ;
+    kg:japaneseEquivalent "還暦"@ja, "本卦還り"@ja ;
+    kg:englishEquivalent "one's sixtieth birthday; the age of sixty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88124> a ontolex:Word ;
+    rdfs:label "회답"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88124> ;
+    kg:japaneseForm "回答"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji> ;
+    kg:japaneseReading "かいとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88124> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E7%AD%94> ;
+    kg:jmdictEntry "1199680" ;
+    kg:japaneseLexeme wd:L673669 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88124-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88124> a ontolex:Form ;
+    ontolex:writtenRep "회답"@ko, "回答"@ko-Hani ;
+    ontolex:phoneticRep "회답"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88124-1> a ontolex:LexicalSense ;
+    skos:definition "質問や手紙などに対して答えること。また、その答え。"@ja ;
+    kg:japaneseEquivalent "回答"@ja ;
+    kg:englishEquivalent "reply; answer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88140> a ontolex:Word ;
+    rdfs:label "회선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88140> ;
+    kg:japaneseForm "回線"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji> ;
+    kg:japaneseReading "かいせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88140> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E7%B7%9A> ;
+    kg:jmdictEntry "1199570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88140-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88140> a ontolex:Form ;
+    ontolex:writtenRep "회선"@ko, "回線"@ko-Hani ;
+    ontolex:phoneticRep "회선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88140-1> a ontolex:LexicalSense ;
+    skos:definition "通信ができるように設置された線。"@ja ;
+    kg:japaneseEquivalent "回線"@ja ;
+    kg:englishEquivalent "line; circuit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w90076> a ontolex:Word ;
+    rdfs:label "회진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f90076> ;
+    kg:japaneseForm "回診"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji> ;
+    kg:japaneseReading "かいしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90076> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E8%A8%BA> ;
+    kg:jmdictEntry "1199500" ;
+    kg:japaneseLexeme wd:L1397620 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s90076-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f90076> a ontolex:Form ;
+    ontolex:writtenRep "회진"@ko, "回診"@ko-Hani ;
+    ontolex:phoneticRep "회진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s90076-1> a ontolex:LexicalSense ;
+    skos:definition "医師が病室を巡回しながら、患者を診察すること。"@ja ;
+    kg:japaneseEquivalent "回診"@ja ;
+    kg:englishEquivalent "rounds"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w600801> a ontolex:Word ;
+    rdfs:label "회로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f600801> ;
+    kg:japaneseForm "回路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "かいろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600801> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E8%B7%AF> ;
+    kg:jmdictEntry "1199830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s600801-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f600801> a ontolex:Form ;
+    ontolex:writtenRep "회로"@ko, "回路"@ko-Hani ;
+    ontolex:phoneticRep "회로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s600801-1> a ontolex:LexicalSense ;
+    skos:definition "電流が流れる通路。"@ja ;
+    kg:japaneseEquivalent "回路"@ja ;
+    kg:englishEquivalent "circuit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88116> a ontolex:Word ;
+    rdfs:label "회군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88116> ;
+    kg:japaneseForm "回軍"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88116> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88116-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88116> a ontolex:Form ;
+    ontolex:writtenRep "회군"@ko, "回軍"@ko-Hani ;
+    ontolex:phoneticRep "회군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88116-1> a ontolex:LexicalSense ;
+    skos:definition "軍事の向きを変えて戻らせたり、戻ってくること。"@ja ;
+    kg:englishEquivalent "withdrawal; retreat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w90084> a ontolex:Word ;
+    rdfs:label "회피"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f90084> ;
+    kg:japaneseForm "回避"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/907F#kanji> ;
+    kg:japaneseReading "かいひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90084> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E9%81%BF> ;
+    kg:jmdictEntry "1199700" ;
+    kg:japaneseLexeme wd:L1400082 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s90084-1>, <https://realcdh.github.io/kanjigo-lod/k/56DE#s90084-2>, <https://realcdh.github.io/kanjigo-lod/k/56DE#s90084-3> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f90084> a ontolex:Form ;
+    ontolex:writtenRep "회피"@ko, "回避"@ko-Hani ;
+    ontolex:phoneticRep "회피"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s90084-1> a ontolex:LexicalSense ;
+    skos:definition "会わないように避けること。"@ja ;
+    kg:japaneseEquivalent "回避"@ja ;
+    kg:englishEquivalent "avoidance; evasion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s90084-2> a ontolex:LexicalSense ;
+    skos:definition "責任を負わずに避けること。"@ja ;
+    kg:japaneseEquivalent "回避"@ja ;
+    kg:englishEquivalent "avoidance; evasion; buck-passing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s90084-3> a ontolex:LexicalSense ;
+    skos:definition "危険や面倒などを避けること。"@ja ;
+    kg:japaneseEquivalent "回避"@ja ;
+    kg:englishEquivalent "avoidance; evasion; dodging"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88158> a ontolex:Word ;
+    rdfs:label "회고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88158> ;
+    kg:japaneseForm "回顧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9867#kanji> ;
+    kg:japaneseReading "かいこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88158> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E9%A1%A7> ;
+    kg:jmdictEntry "1199440" ;
+    ontolex:denotes wd:Q1399118 ;
+    kg:japaneseLexeme wd:L1021028 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88158-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88158> a ontolex:Form ;
+    ontolex:writtenRep "회고"@ko, "回顧"@ko-Hani ;
+    ontolex:phoneticRep "회고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88158-1> a ontolex:LexicalSense ;
+    skos:definition "過ぎ去った出来事を振り返って思い起こすこと。"@ja ;
+    kg:japaneseEquivalent "回顧"@ja ;
+    kg:englishEquivalent "retrospection; reminiscence; recollection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w86930> a ontolex:Word ;
+    rdfs:label "회복세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f86930> ;
+    kg:japaneseForm "回復勢"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86930> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s86930-1>, <https://realcdh.github.io/kanjigo-lod/k/56DE#s86930-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f86930> a ontolex:Form ;
+    ontolex:writtenRep "회복세"@ko, "回復勢"@ko-Hani ;
+    ontolex:phoneticRep "회복쎄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86930-1> a ontolex:LexicalSense ;
+    skos:definition "健康などが少しずつ治っていく状態。"@ja ;
+    kg:japaneseEquivalent "回復傾向"@ja ;
+    kg:englishEquivalent "recovery; turn for the better"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86930-2> a ontolex:LexicalSense ;
+    skos:definition "経済活動の状態が少しずつ良くなっていく状態。"@ja ;
+    kg:japaneseEquivalent "回復傾向"@ja ;
+    kg:englishEquivalent "recovery; turn for the better"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w86931> a ontolex:Word ;
+    rdfs:label "회복실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f86931> ;
+    kg:japaneseForm "回復室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "かいふくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86931> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E5%BE%A9%E5%AE%A4> ;
+    kg:jmdictEntry "2863560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s86931-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f86931> a ontolex:Form ;
+    ontolex:writtenRep "회복실"@ko, "回復室"@ko-Hani ;
+    ontolex:phoneticRep "회복씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86931-1> a ontolex:LexicalSense ;
+    skos:definition "手術直後に一定期間、看護を受けたり麻酔状態から覚めるために、手術を受けた患者が安静をとる病室。"@ja ;
+    kg:japaneseEquivalent "回復室"@ja ;
+    kg:englishEquivalent "recovery room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w86928> a ontolex:Word ;
+    rdfs:label "회복기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f86928> ;
+    kg:japaneseForm "回復期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "かいふくき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86928> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E5%BE%A9%E6%9C%9F> ;
+    kg:jmdictEntry "1668620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s86928-1>, <https://realcdh.github.io/kanjigo-lod/k/56DE#s86928-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f86928> a ontolex:Form ;
+    ontolex:writtenRep "회복기"@ko, "回復期"@ko-Hani ;
+    ontolex:phoneticRep "회복끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86928-1> a ontolex:LexicalSense ;
+    skos:definition "健康などが元の状態に少しずつ治っていく時期。"@ja ;
+    kg:japaneseEquivalent "回復期"@ja ;
+    kg:englishEquivalent "convalescence; recuperation; recovery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86928-2> a ontolex:LexicalSense ;
+    skos:definition "経済活動の状態が少しずつ良くなっていく時期。"@ja ;
+    kg:japaneseEquivalent "回復期"@ja ;
+    kg:englishEquivalent "recovery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88163> a ontolex:Word ;
+    rdfs:label "회수권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88163> ;
+    kg:japaneseForm "回数券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "かいすうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88163> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E6%95%B0%E5%88%B8> ;
+    kg:jmdictEntry "1199520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88163-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88163> a ontolex:Form ;
+    ontolex:writtenRep "회수권"@ko, "回數券"@ko-Hani ;
+    ontolex:phoneticRep "회수꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88163-1> a ontolex:LexicalSense ;
+    skos:definition "一回に一枚ずつ使う切符を数枚セットにして売る切符。"@ja ;
+    kg:japaneseEquivalent "回数券"@ja ;
+    kg:englishEquivalent "book of commuter tickets"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w87812> a ontolex:Word ;
+    rdfs:label "회갑연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f87812> ;
+    kg:japaneseForm "回甲宴"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7532#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB4#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87812> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s87812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f87812> a ontolex:Form ;
+    ontolex:writtenRep "회갑연"@ko, "回甲宴"@ko-Hani ;
+    ontolex:phoneticRep "회가변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s87812-1> a ontolex:LexicalSense ;
+    skos:definition "人が生まれて満六十歳になる、六十回目の誕生日に行う宴会。"@ja ;
+    kg:japaneseEquivalent "還暦の祝い"@ja ;
+    kg:englishEquivalent "one's sixtieth birthday party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88162> a ontolex:Word ;
+    rdfs:label "회고담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88162> ;
+    kg:japaneseForm "回顧談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9867#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "かいこだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88162> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E9%A1%A7%E8%AB%87> ;
+    kg:jmdictEntry "2408500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88162-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88162> a ontolex:Form ;
+    ontolex:writtenRep "회고담"@ko, "回顧談"@ko-Hani ;
+    ontolex:phoneticRep "회고담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88162-1> a ontolex:LexicalSense ;
+    skos:definition "過ぎ去った出来事を思い出しながらする話。"@ja ;
+    kg:japaneseEquivalent "回顧談"@ja ;
+    kg:englishEquivalent "reminiscences; talk about old days"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w88161> a ontolex:Word ;
+    rdfs:label "회고록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f88161> ;
+    kg:japaneseForm "回顧録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9867#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "かいころく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88161> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E9%A1%A7%E9%8C%B2> ;
+    kg:jmdictEntry "1199450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s88161-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f88161> a ontolex:Form ;
+    ontolex:writtenRep "회고록"@ko, "回顧錄"@ko-Hani ;
+    ontolex:phoneticRep "회고록"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s88161-1> a ontolex:LexicalSense ;
+    skos:definition "過ぎ去った出来事を振り返って思い起こしながら書いた記録。"@ja ;
+    kg:japaneseEquivalent "回顧録"@ja ;
+    kg:englishEquivalent "reminiscences; memoir"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w86971> a ontolex:Word ;
+    rdfs:label "회전목마"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f86971> ;
+    kg:japaneseForm "回転木馬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99AC#kanji> ;
+    kg:japaneseReading "かいてんもくば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86971> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E8%BB%A2%E6%9C%A8%E9%A6%AC> ;
+    kg:jmdictEntry "1668570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s86971-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f86971> a ontolex:Form ;
+    ontolex:writtenRep "회전목마"@ko, "回轉木馬"@ko-Hani ;
+    ontolex:phoneticRep "회전몽마"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86971-1> a ontolex:LexicalSense ;
+    skos:definition "木馬に乗ってぐるぐる回る遊具。"@ja ;
+    kg:japaneseEquivalent "メリーゴーラウンド"@ja, "回転木馬"@ja ;
+    kg:englishEquivalent "merry-go-round"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#w86972> a ontolex:Word ;
+    rdfs:label "회전의자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56DE#f86972> ;
+    kg:japaneseForm "回転椅子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56DE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6905#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "かいてんいす"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86972> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9E%E8%BB%A2%E6%A4%85%E5%AD%90> ;
+    kg:jmdictEntry "1668590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56DE#s86972-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#f86972> a ontolex:Form ;
+    ontolex:writtenRep "회전의자"@ko, "回轉椅子"@ko-Hani ;
+    ontolex:phoneticRep "회저늬자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56DE#s86972-1> a ontolex:LexicalSense ;
+    skos:definition "座る部分が回る椅子。"@ja ;
+    kg:japaneseEquivalent "回転椅子"@ja ;
+    kg:englishEquivalent "swivel chair"@en .

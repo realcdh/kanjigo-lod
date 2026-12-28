@@ -1,0 +1,90 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5EAD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#kanji> a kg:Kanji ;
+    rdfs:label "庭"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874992 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131320000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5EAD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#r1> a kg:SoundPair ;
+    kg:onyomi "テイ"@ja-Kana ;
+    kg:hangul "정"@ko ;
+    kg:wordCount 19 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#w70889> a ontolex:Word ;
+    rdfs:label "정원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EAD#f70889> ;
+    kg:japaneseForm "庭園"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji> ;
+    kg:japaneseReading "ていえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70889> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%AD%E5%9C%92> ;
+    kg:jmdictEntry "1436140" ;
+    ontolex:denotes wd:Q1107656 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572757> ;
+    kg:japaneseLexeme wd:L1327810 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EAD#s70889-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#f70889> a ontolex:Form ;
+    ontolex:writtenRep "정원"@ko, "庭園"@ko-Hani ;
+    ontolex:phoneticRep "정원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#s70889-1> a ontolex:LexicalSense ;
+    skos:definition "家の中に草や木などを植えて設けた庭や花畑。"@ja ;
+    kg:japaneseEquivalent "庭園"@ja ;
+    kg:englishEquivalent "garden"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#w75672> a ontolex:Word ;
+    rdfs:label "정원사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EAD#f75672> ;
+    kg:japaneseForm "庭園師"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75672> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EAD#s75672-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#f75672> a ontolex:Form ;
+    ontolex:writtenRep "정원사"@ko, "庭園師"@ko-Hani ;
+    ontolex:phoneticRep "정원사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#s75672-1> a ontolex:LexicalSense ;
+    skos:definition "庭園の手入れを業とする人。"@ja ;
+    kg:japaneseEquivalent "庭師"@ja, "園丁"@ja ;
+    kg:englishEquivalent "gardener"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#w75673> a ontolex:Word ;
+    rdfs:label "정원수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EAD#f75673> ;
+    kg:japaneseForm "庭園樹"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A39#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75673> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EAD#s75673-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#f75673> a ontolex:Form ;
+    ontolex:writtenRep "정원수"@ko, "庭園樹"@ko-Hani ;
+    ontolex:phoneticRep "정원수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EAD#s75673-1> a ontolex:LexicalSense ;
+    skos:definition "庭に植える樹木。"@ja ;
+    kg:japaneseEquivalent "庭木"@ja ;
+    kg:englishEquivalent "garden tree"@en .

@@ -1,0 +1,184 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6B6F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji> a kg:Kanji ;
+    rdfs:label "歯"@ja ;
+    kg:koreanForm "齒"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874256 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130660000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6B6F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "치"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#w72153> a ontolex:Word ;
+    rdfs:label "치과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B6F#f72153> ;
+    kg:japaneseForm "歯科"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> ;
+    kg:japaneseReading "しか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72153> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%AF%E7%A7%91> ;
+    kg:jmdictEntry "1313110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B6F#s72153-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#f72153> a ontolex:Form ;
+    ontolex:writtenRep "치과"@ko, "齒科"@ko-Hani ;
+    ontolex:phoneticRep "치꽈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#s72153-1> a ontolex:LexicalSense ;
+    skos:definition "歯や歯茎などの支持組織、口腔などの病気を治療する医学分野。また、その分野の病医院。"@ja ;
+    kg:japaneseEquivalent "歯科"@ja ;
+    kg:englishEquivalent "dental surgery; dentistry; dentist’s office; dental clinic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#w26903> a ontolex:Word ;
+    rdfs:label "치약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B6F#f26903> ;
+    kg:japaneseForm "歯薬"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85AC#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26903> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B6F#s26903-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#f26903> a ontolex:Form ;
+    ontolex:writtenRep "치약"@ko, "齒藥"@ko-Hani ;
+    ontolex:phoneticRep "치약"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#s26903-1> a ontolex:LexicalSense ;
+    skos:definition "歯を磨く時に使うもの。"@ja ;
+    kg:japaneseEquivalent "歯磨き"@ja, "歯磨粉"@ja ;
+    kg:englishEquivalent "toothpaste"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#w86853> a ontolex:Word ;
+    rdfs:label "치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B6F#f86853> ;
+    kg:japaneseForm "歯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji> ;
+    kg:japaneseReading "は"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%AF> ;
+    kg:jmdictEntry "1313000" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562741> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B6F#s86853-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#f86853> a ontolex:Form ;
+    ontolex:writtenRep "치"@ko, "齒"@ko-Hani ;
+    ontolex:phoneticRep "치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#s86853-1> a ontolex:LexicalSense ;
+    skos:definition "人や動物の歯牙。"@ja ;
+    kg:japaneseEquivalent "歯"@ja ;
+    kg:englishEquivalent "teeth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#w79386> a ontolex:Word ;
+    rdfs:label "치열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B6F#f79386> ;
+    kg:japaneseForm "歯列"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5217#kanji> ;
+    kg:japaneseReading "しれつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79386> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%AF%E5%88%97> ;
+    kg:jmdictEntry "1313520" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B6F#s79386-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#f79386> a ontolex:Form ;
+    ontolex:writtenRep "치열"@ko, "齒列"@ko-Hani ;
+    ontolex:phoneticRep "치열"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#s79386-1> a ontolex:LexicalSense ;
+    skos:definition "歯が並んで生えている模様。"@ja ;
+    kg:japaneseEquivalent "歯列"@ja, "歯並"@ja, "歯並び"@ja ;
+    kg:englishEquivalent "tooth arrangement; row of teeth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#w28122> a ontolex:Word ;
+    rdfs:label "치아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B6F#f28122> ;
+    kg:japaneseForm "歯牙"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7259#kanji> ;
+    kg:japaneseReading "しが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28122> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%AF%E7%89%99> ;
+    kg:jmdictEntry "1313190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B6F#s28122-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#f28122> a ontolex:Form ;
+    ontolex:writtenRep "치아"@ko, "齒牙"@ko-Hani ;
+    ontolex:phoneticRep "치아"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#s28122-1> a ontolex:LexicalSense ;
+    skos:definition "「人や動物の口の中にあり、何かを噛んだり食物のかみ切りやかみ砕きをする器官」の上品な言い方。"@ja ;
+    kg:japaneseEquivalent "歯"@ja ;
+    kg:englishEquivalent "tooth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#w80600> a ontolex:Word ;
+    rdfs:label "치통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B6F#f80600> ;
+    kg:japaneseForm "歯痛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75DB#kanji> ;
+    kg:japaneseReading "しつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80600> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%AF%E7%97%9B> ;
+    kg:jmdictEntry "1579560" ;
+    ontolex:denotes wd:Q143925 ;
+    kg:japaneseLexeme wd:L1829773 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B6F#s80600-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#f80600> a ontolex:Form ;
+    ontolex:writtenRep "치통"@ko, "齒痛"@ko-Hani ;
+    ontolex:phoneticRep "치통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#s80600-1> a ontolex:LexicalSense ;
+    skos:definition "歯がずきずきうずいたりとても痛い症状。"@ja ;
+    kg:japaneseEquivalent "歯痛"@ja ;
+    kg:englishEquivalent "toothache"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#w79378> a ontolex:Word ;
+    rdfs:label "치석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6B6F#f79378> ;
+    kg:japaneseForm "歯石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6B6F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "しせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79378> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%AF%E7%9F%B3> ;
+    kg:jmdictEntry "1313390" ;
+    ontolex:denotes wd:Q144037 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575651> ;
+    kg:japaneseLexeme wd:L1829775 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6B6F#s79378-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#f79378> a ontolex:Form ;
+    ontolex:writtenRep "치석"@ko, "齒石"@ko-Hani ;
+    ontolex:phoneticRep "치석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6B6F#s79378-1> a ontolex:LexicalSense ;
+    skos:definition "歯の表面に付着して固まった物質。"@ja ;
+    kg:japaneseEquivalent "歯石"@ja ;
+    kg:englishEquivalent "tartar; scale; plaque"@en .

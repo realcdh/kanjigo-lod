@@ -1,0 +1,114 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F06.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F06#kanji> a kg:Kanji ;
+    rdfs:label "漆"@ja ;
+    skos:exactMatch wd:Q55765912 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6F06#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#r1> a kg:SoundPair ;
+    kg:onyomi "シツ"@ja-Kana ;
+    kg:hangul "칠"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#w18796> a ontolex:Word ;
+    rdfs:label "칠판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F06#f18796> ;
+    kg:japaneseForm "漆板"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18796> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F06#s18796-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#f18796> a ontolex:Form ;
+    ontolex:writtenRep "칠판"@ko, "漆板"@ko-Hani ;
+    ontolex:phoneticRep "칠판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#s18796-1> a ontolex:LexicalSense ;
+    skos:definition "白墨で字を書き示すのに用いる、濃い緑色または黒色の板。"@ja ;
+    kg:japaneseEquivalent "黒板"@ja ;
+    kg:englishEquivalent "blackboard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#w90770> a ontolex:Word ;
+    rdfs:label "칠"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F06#f90770> ;
+    kg:japaneseForm "漆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F06#kanji> ;
+    kg:japaneseReading "うるし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90770> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%86> ;
+    kg:jmdictEntry "1320520" ;
+    kg:japaneseLexeme wd:L1324984 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F06#s90770-1>, <https://realcdh.github.io/kanjigo-lod/k/6F06#s90770-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#f90770> a ontolex:Form ;
+    ontolex:writtenRep "칠"@ko, "漆"@ko-Hani ;
+    ontolex:phoneticRep "칠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#s90770-1> a ontolex:LexicalSense ;
+    skos:definition "家具や木製の器などに光沢を出すために漆を塗ること。"@ja ;
+    kg:japaneseEquivalent "漆"@ja, "漆塗り"@ja, "漆細工"@ja ;
+    kg:englishEquivalent "lacquering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#s90770-2> a ontolex:LexicalSense ;
+    skos:definition "物の表面に、油・液体・絵の具などを塗ること。また、その材料。"@ja ;
+    kg:japaneseEquivalent "塗り"@ja, "塗料"@ja, "塗装"@ja, "ペンキ"@ja ;
+    kg:englishEquivalent "painting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#w80657> a ontolex:Word ;
+    rdfs:label "칠기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F06#f80657> ;
+    kg:japaneseForm "漆器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "しっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80657> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%86%E5%99%A8> ;
+    kg:jmdictEntry "1320530" ;
+    ontolex:denotes wd:Q368972 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570967> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F06#s80657-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#f80657> a ontolex:Form ;
+    ontolex:writtenRep "칠기"@ko, "漆器"@ko-Hani ;
+    ontolex:phoneticRep "칠기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#s80657-1> a ontolex:LexicalSense ;
+    skos:definition "漆の木から得た黒赤い樹液を塗って光沢を出した器や品物。"@ja ;
+    kg:japaneseEquivalent "漆器"@ja, "塗り物"@ja ;
+    kg:englishEquivalent "wooden lacquerware; lacquered ware"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#w80723> a ontolex:Word ;
+    rdfs:label "칠흑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F06#f80723> ;
+    kg:japaneseForm "漆黒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F06#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji> ;
+    kg:japaneseReading "しっこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80723> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%86%E9%BB%92> ;
+    kg:jmdictEntry "1320540" ;
+    kg:japaneseLexeme wd:L1559447 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F06#s80723-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#f80723> a ontolex:Form ;
+    ontolex:writtenRep "칠흑"@ko, "漆黑"@ko-Hani ;
+    ontolex:phoneticRep "칠흑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F06#s80723-1> a ontolex:LexicalSense ;
+    skos:definition "黒漆塗りをしたように黒くて光沢があること。また、そのような黒色。"@ja ;
+    kg:japaneseEquivalent "漆黒"@ja ;
+    kg:englishEquivalent "pitch darkness; jet-black"@en .

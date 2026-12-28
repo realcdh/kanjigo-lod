@@ -1,0 +1,79 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51A4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51A4#kanji> a kg:Kanji ;
+    rdfs:label "冤"@ja ;
+    skos:exactMatch wd:Q109738021 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/51A4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#r1> a kg:SoundPair ;
+    kg:onyomi "エン"@ja-Kana ;
+    kg:hangul "원"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#w69560> a ontolex:Word ;
+    rdfs:label "원통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A4#f69560> ;
+    kg:japaneseForm "冤痛"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75DB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69560> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A4#s69560-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#f69560> a ontolex:Form ;
+    ontolex:writtenRep "원통"@ko, "冤痛"@ko-Hani ;
+    ontolex:phoneticRep "원통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#s69560-1> a ontolex:LexicalSense ;
+    skos:definition "悔しいこと。"@ja ;
+    kg:japaneseEquivalent "無念"@ja ;
+    kg:englishEquivalent "chagrin; mortification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#w69836> a ontolex:Word ;
+    rdfs:label "원귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A4#f69836> ;
+    kg:japaneseForm "冤鬼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B3C#kanji> ;
+    kg:japaneseReading "えんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69836> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A4#s69836-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#f69836> a ontolex:Form ;
+    ontolex:writtenRep "원귀"@ko, "冤鬼"@ko-Hani ;
+    ontolex:phoneticRep "원ː귀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#s69836-1> a ontolex:LexicalSense ;
+    skos:definition "無実の罪で処刑された人の恨みのこもった霊魂。"@ja ;
+    kg:japaneseEquivalent "冤鬼"@ja, "寃鬼"@ja ;
+    kg:englishEquivalent "revengeful ghost; vindictive ghost"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#w69584> a ontolex:Word ;
+    rdfs:label "원혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A4#f69584> ;
+    kg:japaneseForm "冤魂"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B42#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69584> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A4#s69584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#f69584> a ontolex:Form ;
+    ontolex:writtenRep "원혼"@ko, "冤魂"@ko-Hani ;
+    ontolex:phoneticRep "원ː혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A4#s69584-1> a ontolex:LexicalSense ;
+    skos:definition "無実の罪で死んだ人の魂。"@ja ;
+    kg:englishEquivalent "revengeful spirit; vindictive spirit"@en .

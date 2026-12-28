@@ -1,0 +1,163 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/54F2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/54F2#kanji> a kg:Kanji ;
+    rdfs:label "哲"@ja ;
+    skos:exactMatch wd:Q55408166 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/54F2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#r1> a kg:SoundPair ;
+    kg:onyomi "テツ"@ja-Kana ;
+    kg:hangul "철"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#w81913> a ontolex:Word ;
+    rdfs:label "철인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/54F2#f81913> ;
+    kg:japaneseForm "哲人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/54F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "てつじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81913> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%93%B2%E4%BA%BA> ;
+    kg:jmdictEntry "1437640" ;
+    kg:japaneseLexeme wd:L1413820 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/54F2#s81913-1>, <https://realcdh.github.io/kanjigo-lod/k/54F2#s81913-2> .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#f81913> a ontolex:Form ;
+    ontolex:writtenRep "철인"@ko, "哲人"@ko-Hani ;
+    ontolex:phoneticRep "처린"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s81913-1> a ontolex:LexicalSense ;
+    skos:definition "道理に通じていて人格が優れた人。"@ja ;
+    kg:japaneseEquivalent "哲人"@ja ;
+    kg:englishEquivalent "sage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s81913-2> a ontolex:LexicalSense ;
+    skos:definition "哲学を研究する人。"@ja ;
+    kg:japaneseEquivalent "哲人"@ja, "哲学者"@ja ;
+    kg:englishEquivalent "philosopher"@en .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#w25329> a ontolex:Word ;
+    rdfs:label "철학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/54F2#f25329> ;
+    kg:japaneseForm "哲学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/54F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "てつがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25329> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%93%B2%E5%AD%A6> ;
+    kg:jmdictEntry "1437610" ;
+    ontolex:denotes wd:Q5891 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572945> ;
+    kg:japaneseLexeme wd:L1117742 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/54F2#s25329-1>, <https://realcdh.github.io/kanjigo-lod/k/54F2#s25329-2> .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#f25329> a ontolex:Form ;
+    ontolex:writtenRep "철학"@ko, "哲學"@ko-Hani ;
+    ontolex:phoneticRep "철학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s25329-1> a ontolex:LexicalSense ;
+    skos:definition "世界や人間などの根本原理を探求する学問。"@ja ;
+    kg:japaneseEquivalent "哲学"@ja ;
+    kg:englishEquivalent "philosophy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s25329-2> a ontolex:LexicalSense ;
+    skos:definition "経験や学習を通して得られた、世界・人間などの根本原理に対する意見や考え。"@ja ;
+    kg:japaneseEquivalent "哲学"@ja ;
+    kg:englishEquivalent "philosophy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#w77360> a ontolex:Word ;
+    rdfs:label "철학가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/54F2#f77360> ;
+    kg:japaneseForm "哲学家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/54F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "てつがくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77360> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/54F2#s77360-1> .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#f77360> a ontolex:Form ;
+    ontolex:writtenRep "철학가"@ko, "哲學家"@ko-Hani ;
+    ontolex:phoneticRep "철학까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s77360-1> a ontolex:LexicalSense ;
+    skos:definition "哲学を研究する人。"@ja ;
+    kg:japaneseEquivalent "哲学家"@ja ;
+    kg:englishEquivalent "philosopher"@en .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#w25340> a ontolex:Word ;
+    rdfs:label "철학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/54F2#f25340> ;
+    kg:japaneseForm "哲学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/54F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "てつがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25340> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%93%B2%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "1437630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/54F2#s25340-1> .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#f25340> a ontolex:Form ;
+    ontolex:writtenRep "철학적"@ko, "哲學的"@ko-Hani ;
+    ontolex:phoneticRep "철학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s25340-1> a ontolex:LexicalSense ;
+    skos:definition "哲学に基づいていたり、哲学に関すること。"@ja ;
+    kg:japaneseEquivalent "哲学的"@ja ;
+    kg:englishEquivalent "being philosophical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#w25338> a ontolex:Word ;
+    rdfs:label "철학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/54F2#f25338> ;
+    kg:japaneseForm "哲学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/54F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "てつがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25338> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%93%B2%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "1437630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/54F2#s25338-1> .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#f25338> a ontolex:Form ;
+    ontolex:writtenRep "철학적"@ko, "哲學的"@ko-Hani ;
+    ontolex:phoneticRep "철학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s25338-1> a ontolex:LexicalSense ;
+    skos:definition "哲学に基づいていたり、哲学に関するさま。"@ja ;
+    kg:japaneseEquivalent "哲学的"@ja ;
+    kg:englishEquivalent "philosophical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#w25334> a ontolex:Word ;
+    rdfs:label "철학자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/54F2#f25334> ;
+    kg:japaneseForm "哲学者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/54F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "てつがくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25334> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%93%B2%E5%AD%A6%E8%80%85> ;
+    kg:jmdictEntry "1437620" ;
+    ontolex:denotes wd:Q4964182 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572947> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/54F2#s25334-1> .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#f25334> a ontolex:Form ;
+    ontolex:writtenRep "철학자"@ko, "哲學者"@ko-Hani ;
+    ontolex:phoneticRep "철학짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/54F2#s25334-1> a ontolex:LexicalSense ;
+    skos:definition "哲学を専門的に研究する人。"@ja ;
+    kg:japaneseEquivalent "哲学者"@ja ;
+    kg:englishEquivalent "philosopher"@en .

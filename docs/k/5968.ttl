@@ -1,0 +1,159 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5968.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5968#kanji> a kg:Kanji ;
+    rdfs:label "奨"@ja ;
+    kg:koreanForm "奬"@ko-Hani ;
+    skos:exactMatch wd:Q55408408 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5968#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5968#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "장"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5968#w71210> a ontolex:Word ;
+    rdfs:label "장학금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5968#f71210> ;
+    kg:japaneseForm "奨学金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "しょうがくきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71210> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%A8%E5%AD%A6%E9%87%91> ;
+    kg:jmdictEntry "1347530" ;
+    ontolex:denotes wd:Q188823 ;
+    kg:japaneseLexeme wd:L1827561 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5968#s71210-1>, <https://realcdh.github.io/kanjigo-lod/k/5968#s71210-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5968#f71210> a ontolex:Form ;
+    ontolex:writtenRep "장학금"@ko, "奬學金"@ko-Hani ;
+    ontolex:phoneticRep "장ː학끔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5968#s71210-1> a ontolex:LexicalSense ;
+    skos:definition "成績は良いが貧しくて学業に制限を受けている生徒・学生に与える金。"@ja ;
+    kg:japaneseEquivalent "奨学金"@ja ;
+    kg:englishEquivalent "scholarship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5968#s71210-2> a ontolex:LexicalSense ;
+    skos:definition "学問の研究のために研究者に与える金。"@ja ;
+    kg:japaneseEquivalent "奨学金"@ja ;
+    kg:englishEquivalent "scholarship; grant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5968#w73388> a ontolex:Word ;
+    rdfs:label "장려"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5968#f73388> ;
+    kg:japaneseForm "奨励"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52B1#kanji> ;
+    kg:japaneseReading "しょうれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73388> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%A8%E5%8A%B1> ;
+    kg:jmdictEntry "1347550" ;
+    kg:japaneseLexeme wd:L1827560 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5968#s73388-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5968#f73388> a ontolex:Form ;
+    ontolex:writtenRep "장려"@ko, "奬勵"@ko-Hani ;
+    ontolex:phoneticRep "장ː녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5968#s73388-1> a ontolex:LexicalSense ;
+    skos:definition "良いことをするようにすすめはげますこと。"@ja ;
+    kg:japaneseEquivalent "奨励"@ja ;
+    kg:englishEquivalent "encouragement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5968#w81743> a ontolex:Word ;
+    rdfs:label "장학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5968#f81743> ;
+    kg:japaneseForm "奨学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "しょうがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81743> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%A8%E5%AD%A6> ;
+    kg:jmdictEntry "1799060" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5968#s81743-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5968#f81743> a ontolex:Form ;
+    ontolex:writtenRep "장학"@ko, "奬學"@ko-Hani ;
+    ontolex:phoneticRep "장ː학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5968#s81743-1> a ontolex:LexicalSense ;
+    skos:definition "学問を奨励すること。"@ja ;
+    kg:japaneseEquivalent "奨学"@ja ;
+    kg:englishEquivalent "scholarship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5968#w73390> a ontolex:Word ;
+    rdfs:label "장려상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5968#f73390> ;
+    kg:japaneseForm "奨励賞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji> ;
+    kg:japaneseReading "しょうれいしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73390> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%A8%E5%8A%B1%E8%B3%9E> ;
+    kg:jmdictEntry "2017870" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5968#s73390-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5968#f73390> a ontolex:Form ;
+    ontolex:writtenRep "장려상"@ko, "奬勵賞"@ko-Hani ;
+    ontolex:phoneticRep "장ː녀상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5968#s73390-1> a ontolex:LexicalSense ;
+    skos:definition "主要賞ではないが、大会に参加した人の中で見込みのある人に激励の意味で与える賞。"@ja ;
+    kg:japaneseEquivalent "奨励賞"@ja ;
+    kg:englishEquivalent "participation prize"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5968#w73389> a ontolex:Word ;
+    rdfs:label "장려금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5968#f73389> ;
+    kg:japaneseForm "奨励金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "しょうれいきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73389> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%A8%E5%8A%B1%E9%87%91> ;
+    kg:jmdictEntry "1347560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5968#s73389-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5968#f73389> a ontolex:Form ;
+    ontolex:writtenRep "장려금"@ko, "奬勵金"@ko-Hani ;
+    ontolex:phoneticRep "장ː녀금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5968#s73389-1> a ontolex:LexicalSense ;
+    skos:definition "あることをするようにすすめるために交付する金銭。"@ja ;
+    kg:japaneseEquivalent "奨励金"@ja ;
+    kg:englishEquivalent "subsidy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5968#w81748> a ontolex:Word ;
+    rdfs:label "장학생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5968#f81748> ;
+    kg:japaneseForm "奨学生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5968#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "しょうがくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81748> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%A8%E5%AD%A6%E7%94%9F> ;
+    kg:jmdictEntry "1347540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5968#s81748-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5968#f81748> a ontolex:Form ;
+    ontolex:writtenRep "장학생"@ko, "奬學生"@ko-Hani ;
+    ontolex:phoneticRep "장ː학쌩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5968#s81748-1> a ontolex:LexicalSense ;
+    skos:definition "奨学金をもらう生徒・学生。"@ja ;
+    kg:japaneseEquivalent "奨学生"@ja ;
+    kg:englishEquivalent "scholarship student; scholarship recipient"@en .

@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81BE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81BE#kanji> a kg:Kanji ;
+    rdfs:label "膾"@ja ;
+    skos:exactMatch wd:Q8084127 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/81BE#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/81BE#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "회"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/81BE#w87810> a ontolex:Word ;
+    rdfs:label "회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/81BE#f87810> ;
+    kg:japaneseForm "膾"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/81BE#kanji> ;
+    kg:japaneseReading "なます"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87810> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%86%BE> ;
+    kg:jmdictEntry "1957170" ;
+    kg:japaneseLexeme wd:L1531670 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/81BE#s87810-1> .
+<https://realcdh.github.io/kanjigo-lod/k/81BE#f87810> a ontolex:Form ;
+    ontolex:writtenRep "회"@ko, "膾"@ko-Hani ;
+    ontolex:phoneticRep "회ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/81BE#s87810-1> a ontolex:LexicalSense ;
+    skos:definition "肉や魚などを生のまま薄く切って食べる料理。"@ja ;
+    kg:japaneseEquivalent "刺身"@ja ;
+    kg:englishEquivalent "hoe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/81BE#w90099> a ontolex:Word ;
+    rdfs:label "회자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/81BE#f90099> ;
+    kg:japaneseForm "膾炙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/81BE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7099#kanji> ;
+    kg:japaneseReading "かいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90099> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%86%BE%E7%82%99> ;
+    kg:jmdictEntry "1571140" ;
+    kg:japaneseLexeme wd:L1220474 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/81BE#s90099-1> .
+<https://realcdh.github.io/kanjigo-lod/k/81BE#f90099> a ontolex:Form ;
+    ontolex:writtenRep "회자"@ko, "膾炙"@ko-Hani ;
+    ontolex:phoneticRep "회ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/81BE#s90099-1> a ontolex:LexicalSense ;
+    skos:definition "世の中で評判になってよく話題にのぼること。"@ja ;
+    kg:japaneseEquivalent "膾炙"@ja ;
+    kg:englishEquivalent "being on everyone's lips; being talked about"@en .

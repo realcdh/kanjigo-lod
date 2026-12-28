@@ -1,0 +1,165 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/592B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/592B#kanji> a kg:Kanji ;
+    rdfs:label "夫"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884333 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141640000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/592B#r1>, <https://realcdh.github.io/kanjigo-lod/k/592B#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/592B#r1> a kg:SoundPair ;
+    kg:onyomi "フ"@ja-Kana ;
+    kg:hangul "부"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/592B#r2> a kg:SoundPair ;
+    kg:onyomi "フウ"@ja-Kana ;
+    kg:hangul "부"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/592B#w62505> a ontolex:Word ;
+    rdfs:label "부인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592B#f62505> ;
+    kg:japaneseForm "夫人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ふじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62505> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AB%E4%BA%BA> ;
+    kg:jmdictEntry "1496540" ;
+    kg:japaneseLexeme wd:L1419849 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592B#s62505-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592B#f62505> a ontolex:Form ;
+    ontolex:writtenRep "부인"@ko, "夫人"@ko-Hani ;
+    ontolex:phoneticRep "부인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592B#s62505-1> a ontolex:LexicalSense ;
+    skos:definition "他人の妻を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "夫人"@ja ;
+    kg:englishEquivalent "wife"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592B#w32206> a ontolex:Word ;
+    rdfs:label "부부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592B#f32206> ;
+    kg:japaneseForm "夫婦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji> ;
+    kg:japaneseReading "ふうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32206> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AB%E5%A9%A6> ;
+    kg:jmdictEntry "1583640" ;
+    ontolex:denotes wd:Q3046146 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563599> ;
+    kg:japaneseLexeme wd:L1419901 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592B#s32206-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592B#f32206> a ontolex:Form ;
+    ontolex:writtenRep "부부"@ko, "夫婦"@ko-Hani ;
+    ontolex:phoneticRep "부부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592B#s32206-1> a ontolex:LexicalSense ;
+    skos:definition "夫と妻。"@ja ;
+    kg:japaneseEquivalent "夫婦"@ja, "夫妻"@ja ;
+    kg:englishEquivalent "couple; married couple"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592B#w60113> a ontolex:Word ;
+    rdfs:label "부군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592B#f60113> ;
+    kg:japaneseForm "夫君"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/541B#kanji> ;
+    kg:japaneseReading "ふくん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60113> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AB%E5%90%9B> ;
+    kg:jmdictEntry "1496500" ;
+    kg:japaneseLexeme wd:L1419902 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592B#s60113-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592B#f60113> a ontolex:Form ;
+    ontolex:writtenRep "부군"@ko, "夫君"@ko-Hani ;
+    ontolex:phoneticRep "부군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592B#s60113-1> a ontolex:LexicalSense ;
+    skos:definition "人の夫を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "夫君"@ja ;
+    kg:englishEquivalent "husband"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592B#w59222> a ontolex:Word ;
+    rdfs:label "부부애"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592B#f59222> ;
+    kg:japaneseForm "夫婦愛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611B#kanji> ;
+    kg:japaneseReading "ふうふあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59222> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AB%E5%A9%A6%E6%84%9B> ;
+    kg:jmdictEntry "2855437" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592B#s59222-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592B#f59222> a ontolex:Form ;
+    ontolex:writtenRep "부부애"@ko, "夫婦愛"@ko-Hani ;
+    ontolex:phoneticRep "부부애"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592B#s59222-1> a ontolex:LexicalSense ;
+    skos:definition "夫婦の間の愛情。"@ja ;
+    kg:japaneseEquivalent "夫婦愛"@ja ;
+    kg:englishEquivalent "conjugal love"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592B#w59221> a ontolex:Word ;
+    rdfs:label "부부간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592B#f59221> ;
+    kg:japaneseForm "夫婦間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "ふうふかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59221> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AB%E5%A9%A6%E9%96%93> ;
+    kg:jmdictEntry "2134800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592B#s59221-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592B#f59221> a ontolex:Form ;
+    ontolex:writtenRep "부부간"@ko, "夫婦間"@ko-Hani ;
+    ontolex:phoneticRep "부부간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592B#s59221-1> a ontolex:LexicalSense ;
+    skos:definition "夫と妻の間。"@ja ;
+    kg:japaneseEquivalent "夫婦間"@ja ;
+    kg:englishEquivalent "being conjugal; being marital"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592B#w90872> a ontolex:Word ;
+    rdfs:label "부부지간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592B#f90872> ;
+    kg:japaneseForm "夫婦之間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90872> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592B#s90872-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592B#f90872> a ontolex:Form ;
+    ontolex:writtenRep "부부지간"@ko, "夫婦之間"@ko-Hani ;
+    ontolex:phoneticRep "부부지간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592B#s90872-1> a ontolex:LexicalSense ;
+    skos:definition "夫婦の関係であること。"@ja ;
+    kg:englishEquivalent "husband and wife relationship"@en .

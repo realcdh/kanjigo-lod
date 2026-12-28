@@ -1,0 +1,234 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B58.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B58#kanji> a kg:Kanji ;
+    rdfs:label "存"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911996 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161180000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B58#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#r1> a kg:SoundPair ;
+    kg:onyomi "ソン"@ja-Kana ;
+    kg:hangul "존"@ko ;
+    kg:wordCount 33 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w24612> a ontolex:Word ;
+    rdfs:label "존재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f24612> ;
+    kg:japaneseForm "存在"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5728#kanji> ;
+    kg:japaneseReading "そんざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%98%E5%9C%A8> ;
+    kg:jmdictEntry "1406150" ;
+    kg:japaneseLexeme wd:L1522278 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s24612-1>, <https://realcdh.github.io/kanjigo-lod/k/5B58#s24612-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f24612> a ontolex:Form ;
+    ontolex:writtenRep "존재"@ko, "存在"@ko-Hani ;
+    ontolex:phoneticRep "존재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s24612-1> a ontolex:LexicalSense ;
+    skos:definition "実際に存在すること。また、その対象。"@ja ;
+    kg:japaneseEquivalent "存在"@ja ;
+    kg:englishEquivalent "existence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s24612-2> a ontolex:LexicalSense ;
+    skos:definition "他人の目を引くほど目立つ対象。"@ja ;
+    kg:japaneseEquivalent "存在"@ja ;
+    kg:englishEquivalent "presence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76225> a ontolex:Word ;
+    rdfs:label "존망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76225> ;
+    kg:japaneseForm "存亡"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EA1#kanji> ;
+    kg:japaneseReading "そんぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76225> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%98%E4%BA%A1> ;
+    kg:jmdictEntry "1648660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76225-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76225> a ontolex:Form ;
+    ontolex:writtenRep "존망"@ko, "存亡"@ko-Hani ;
+    ontolex:phoneticRep "존망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76225-1> a ontolex:LexicalSense ;
+    skos:definition "存続するか、ほろびてしまうかということ。また、生き残るか、死んでしまうかということ。"@ja ;
+    kg:japaneseEquivalent "存亡"@ja ;
+    kg:englishEquivalent "survival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76019> a ontolex:Word ;
+    rdfs:label "존폐"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76019> ;
+    kg:japaneseForm "存廃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC3#kanji> ;
+    kg:japaneseReading "そんぱい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76019> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%98%E5%BB%83> ;
+    kg:jmdictEntry "1700580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76019-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76019> a ontolex:Form ;
+    ontolex:writtenRep "존폐"@ko, "存廢"@ko-Hani ;
+    ontolex:phoneticRep "존폐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76019-1> a ontolex:LexicalSense ;
+    skos:definition "そのまま残しておくか、やめたり無くしたりするかということ。"@ja ;
+    kg:japaneseEquivalent "存廃"@ja ;
+    kg:englishEquivalent "make or break"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76223> a ontolex:Word ;
+    rdfs:label "존립"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76223> ;
+    kg:japaneseForm "存立"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> ;
+    kg:japaneseReading "そんりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76223> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%98%E7%AB%8B> ;
+    kg:jmdictEntry "1653810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76223-1>, <https://realcdh.github.io/kanjigo-lod/k/5B58#s76223-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76223> a ontolex:Form ;
+    ontolex:writtenRep "존립"@ko, "存立"@ko-Hani ;
+    ontolex:phoneticRep "졸립"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76223-1> a ontolex:LexicalSense ;
+    skos:definition "生存して、他人に頼らず、自立すること。"@ja ;
+    kg:japaneseEquivalent "存立"@ja ;
+    kg:englishEquivalent "survival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76223-2> a ontolex:LexicalSense ;
+    skos:definition "国家、制度、団体、学説などが本来の位置を守って存在すること。"@ja ;
+    kg:japaneseEquivalent "存立"@ja ;
+    kg:englishEquivalent "survival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76226> a ontolex:Word ;
+    rdfs:label "존속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76226> ;
+    kg:japaneseForm "存続"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D9A#kanji> ;
+    kg:japaneseReading "そんぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76226> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%98%E7%B6%9A> ;
+    kg:jmdictEntry "1406190" ;
+    kg:japaneseLexeme wd:L1553816 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76226-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76226> a ontolex:Form ;
+    ontolex:writtenRep "존속"@ko, "存續"@ko-Hani ;
+    ontolex:phoneticRep "존속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76226-1> a ontolex:LexicalSense ;
+    skos:definition "ある対象がそのまま存在したり、ある現象が続いたりすること。"@ja ;
+    kg:japaneseEquivalent "存続"@ja ;
+    kg:englishEquivalent "continuation; survival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76011> a ontolex:Word ;
+    rdfs:label "존재성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76011> ;
+    kg:japaneseForm "存在性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "そんざいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76011> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76011-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76011> a ontolex:Form ;
+    ontolex:writtenRep "존재성"@ko, "存在性"@ko-Hani ;
+    ontolex:phoneticRep "존재썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76011-1> a ontolex:LexicalSense ;
+    skos:definition "哲学で、実在する特性。"@ja ;
+    kg:japaneseEquivalent "存在性"@ja ;
+    kg:englishEquivalent "existence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76008> a ontolex:Word ;
+    rdfs:label "존재감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76008> ;
+    kg:japaneseForm "存在感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "そんざいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76008> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%98%E5%9C%A8%E6%84%9F> ;
+    kg:jmdictEntry "2084050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76008-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76008> a ontolex:Form ;
+    ontolex:writtenRep "존재감"@ko, "存在感"@ko-Hani ;
+    ontolex:phoneticRep "존재감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76008-1> a ontolex:LexicalSense ;
+    skos:definition "人や物などがそこに確かに存在しているという実感。"@ja ;
+    kg:japaneseEquivalent "存在感"@ja ;
+    kg:englishEquivalent "presence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76010> a ontolex:Word ;
+    rdfs:label "존재물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76010> ;
+    kg:japaneseForm "存在物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "そんざいぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76010> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76010-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76010> a ontolex:Form ;
+    ontolex:writtenRep "존재물"@ko, "存在物"@ko-Hani ;
+    ontolex:phoneticRep "존재물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76010-1> a ontolex:LexicalSense ;
+    skos:definition "実在する対象。"@ja ;
+    kg:japaneseEquivalent "存在物"@ja ;
+    kg:englishEquivalent "being"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#w76009> a ontolex:Word ;
+    rdfs:label "존재론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B58#f76009> ;
+    kg:japaneseForm "存在論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "そんざいろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76009> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%98%E5%9C%A8%E8%AB%96> ;
+    kg:jmdictEntry "1406180" ;
+    ontolex:denotes wd:Q44325 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571421> ;
+    kg:koreanLexeme wd:L1582275 ;
+    kg:japaneseLexeme wd:L1582276 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B58#s76009-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#f76009> a ontolex:Form ;
+    ontolex:writtenRep "존재론"@ko, "存在論"@ko-Hani ;
+    ontolex:phoneticRep "존재론"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B58#s76009-1> a ontolex:LexicalSense ;
+    skos:definition "存在、または存在の根本的で普遍的なすべての規定を研究する学問。"@ja ;
+    kg:japaneseEquivalent "存在論"@ja ;
+    kg:englishEquivalent "ontology"@en .

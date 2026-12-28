@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/675F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/675F#kanji> a kg:Kanji ;
+    rdfs:label "束"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881871 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141250000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/675F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/675F#r1> a kg:SoundPair ;
+    kg:onyomi "ソク"@ja-Kana ;
+    kg:hangul "속"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/675F#w64247> a ontolex:Word ;
+    rdfs:label "속박"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/675F#f64247> ;
+    kg:japaneseForm "束縛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/675F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E1B#kanji> ;
+    kg:japaneseReading "そくばく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64247> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%9F%E7%B8%9B> ;
+    kg:jmdictEntry "1404510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/675F#s64247-1> .
+<https://realcdh.github.io/kanjigo-lod/k/675F#f64247> a ontolex:Form ;
+    ontolex:writtenRep "속박"@ko, "束縛"@ko-Hani ;
+    ontolex:phoneticRep "속빡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/675F#s64247-1> a ontolex:LexicalSense ;
+    skos:definition "ある行動や権利の行使に制限を加えて自由を奪うこと。"@ja ;
+    kg:japaneseEquivalent "束縛"@ja ;
+    kg:englishEquivalent "restriction; restraint"@en .
+<https://realcdh.github.io/kanjigo-lod/k/675F#w64278> a ontolex:Word ;
+    rdfs:label "속수무책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/675F#f64278> ;
+    kg:japaneseForm "束手無策"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/675F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7121#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64278> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/675F#s64278-1> .
+<https://realcdh.github.io/kanjigo-lod/k/675F#f64278> a ontolex:Form ;
+    ontolex:writtenRep "속수무책"@ko, "束手無策"@ko-Hani ;
+    ontolex:phoneticRep "속쑤무책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/675F#s64278-1> a ontolex:LexicalSense ;
+    skos:definition "どうにもしようがなくて途方に暮れること。"@ja ;
+    kg:japaneseEquivalent "御手上げ"@ja ;
+    kg:englishEquivalent "helplessness"@en .

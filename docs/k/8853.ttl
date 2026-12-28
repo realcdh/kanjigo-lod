@@ -1,0 +1,71 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8853.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8853#kanji> a kg:Kanji ;
+    rdfs:label "術"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901438 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150980000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8853#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8853#r1> a kg:SoundPair ;
+    kg:onyomi "ジュツ"@ja-Kana ;
+    kg:hangul "술"@ko ;
+    kg:wordCount 81 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/8853#w65370> a ontolex:Word ;
+    rdfs:label "술수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8853#f65370> ;
+    kg:japaneseForm "術数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "じゅっすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65370> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%93%E6%95%B0> ;
+    kg:jmdictEntry "1736640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8853#s65370-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8853#f65370> a ontolex:Form ;
+    ontolex:writtenRep "술수"@ko, "術數"@ko-Hani ;
+    ontolex:phoneticRep "술쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8853#s65370-1> a ontolex:LexicalSense ;
+    skos:definition "ある事をくわだてる悪知恵や方法。"@ja ;
+    kg:japaneseEquivalent "術数"@ja ;
+    kg:englishEquivalent "trick; artifice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8853#w65381> a ontolex:Word ;
+    rdfs:label "술책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8853#f65381> ;
+    kg:japaneseForm "術策"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji> ;
+    kg:japaneseReading "じゅっさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65381> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%93%E7%AD%96> ;
+    kg:jmdictEntry "1340810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8853#s65381-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8853#f65381> a ontolex:Form ;
+    ontolex:writtenRep "술책"@ko, "術策"@ko-Hani ;
+    ontolex:phoneticRep "술책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8853#s65381-1> a ontolex:LexicalSense ;
+    skos:definition "ある事をくわだてる悪知恵や方法。"@ja ;
+    kg:japaneseEquivalent "術策"@ja ;
+    kg:englishEquivalent "trick; artifice"@en .

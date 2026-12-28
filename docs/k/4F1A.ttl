@@ -1,0 +1,723 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F1A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> a kg:Kanji ;
+    rdfs:label "会"@ja ;
+    kg:koreanForm "會"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552708 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120130000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4F1A#r1>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "회"@ko ;
+    kg:wordCount 202 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#r2> a kg:SoundPair ;
+    kg:onyomi "エ"@ja-Kana ;
+    kg:hangul "회"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w73243> a ontolex:Word ;
+    rdfs:label "회원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f73243> ;
+    kg:japaneseForm "会員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "かいいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73243> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%93%A1> ;
+    kg:jmdictEntry "1198230" ;
+    kg:japaneseLexeme wd:L1333885 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s73243-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f73243> a ontolex:Form ;
+    ontolex:writtenRep "회원"@ko, "會員"@ko-Hani ;
+    ontolex:phoneticRep "회ː원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s73243-1> a ontolex:LexicalSense ;
+    skos:definition "ある会の構成員。"@ja ;
+    kg:japaneseEquivalent "会員"@ja ;
+    kg:englishEquivalent "member"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w31668> a ontolex:Word ;
+    rdfs:label "회사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f31668> ;
+    kg:japaneseForm "会社"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "かいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31668> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E7%A4%BE> ;
+    kg:jmdictEntry "1198550" ;
+    ontolex:denotes wd:Q783794 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564636> ;
+    kg:japaneseLexeme wd:L309319 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s31668-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f31668> a ontolex:Form ;
+    ontolex:writtenRep "회사"@ko, "會社"@ko-Hani ;
+    ontolex:phoneticRep "회ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s31668-1> a ontolex:LexicalSense ;
+    skos:definition "商行為などを通した営利を目的に多数の人が集まって設立した社団法人。"@ja ;
+    kg:japaneseEquivalent "会社"@ja ;
+    kg:englishEquivalent "company; corporation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w73244> a ontolex:Word ;
+    rdfs:label "회의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f73244> ;
+    kg:japaneseForm "会議"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji> ;
+    kg:japaneseReading "かいぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73244> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%AD%B0> ;
+    kg:jmdictEntry "1198360" ;
+    ontolex:denotes wd:Q2761147 ;
+    kg:japaneseLexeme wd:L740321 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s73244-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f73244> a ontolex:Form ;
+    ontolex:writtenRep "회의"@ko, "會議"@ko-Hani ;
+    ontolex:phoneticRep "회ː의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s73244-1> a ontolex:LexicalSense ;
+    skos:definition "何人ものの人が集まって議論すること。また、その会合。"@ja ;
+    kg:japaneseEquivalent "会議"@ja ;
+    kg:englishEquivalent "meeting; conference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88134> a ontolex:Word ;
+    rdfs:label "회사원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88134> ;
+    kg:japaneseForm "会社員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "かいしゃいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88134> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E7%A4%BE%E5%93%A1> ;
+    kg:jmdictEntry "1198560" ;
+    kg:japaneseLexeme wd:L749983 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88134-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88134> a ontolex:Form ;
+    ontolex:writtenRep "회사원"@ko, "會社員"@ko-Hani ;
+    ontolex:phoneticRep "회ː사원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88134-1> a ontolex:LexicalSense ;
+    skos:definition "会社に属して働く人。"@ja ;
+    kg:japaneseEquivalent "会社員"@ja ;
+    kg:englishEquivalent "employee; office worker; staff"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90605> a ontolex:Word ;
+    rdfs:label "회화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90605> ;
+    kg:japaneseForm "会話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "かいわ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90605> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%A9%B1> ;
+    kg:jmdictEntry "1198880" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564668> ;
+    kg:japaneseLexeme wd:L1401186 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90605-1>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90605-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90605> a ontolex:Form ;
+    ontolex:writtenRep "회화"@ko, "會話"@ko-Hani ;
+    ontolex:phoneticRep "회ː화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90605-1> a ontolex:LexicalSense ;
+    skos:definition "向かいあって話し合うこと。また、その話しのやりとり。"@ja ;
+    kg:japaneseEquivalent "会話"@ja ;
+    kg:englishEquivalent "talk; dialogue; conversation; chat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90605-2> a ontolex:LexicalSense ;
+    skos:definition "外国語で話し合うこと。また、その話し。"@ja ;
+    kg:japaneseEquivalent "会話"@ja ;
+    kg:englishEquivalent "conversation; speaking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88122> a ontolex:Word ;
+    rdfs:label "회담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88122> ;
+    kg:japaneseForm "会談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "かいだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88122> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%AB%87> ;
+    kg:jmdictEntry "1198760" ;
+    kg:japaneseLexeme wd:L1399222 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88122-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88122> a ontolex:Form ;
+    ontolex:writtenRep "회담"@ko, "會談"@ko-Hani ;
+    ontolex:phoneticRep "회ː담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88122-1> a ontolex:LexicalSense ;
+    skos:definition "ある問題に対してそれに関する人たちが集まって話し合うこと。また、その話し合い。"@ja ;
+    kg:japaneseEquivalent "会談"@ja ;
+    kg:englishEquivalent "talk; meeting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88133> a ontolex:Word ;
+    rdfs:label "회비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88133> ;
+    kg:japaneseForm "会費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "かいひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88133> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%B2%BB> ;
+    kg:jmdictEntry "1198860" ;
+    kg:japaneseLexeme wd:L1400083 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88133-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88133> a ontolex:Form ;
+    ontolex:writtenRep "회비"@ko, "會費"@ko-Hani ;
+    ontolex:phoneticRep "회ː비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88133-1> a ontolex:LexicalSense ;
+    skos:definition "会などで使用するためにその会の会員が出す金。"@ja ;
+    kg:japaneseEquivalent "会費"@ja ;
+    kg:englishEquivalent "membership fee; dues"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w62408> a ontolex:Word ;
+    rdfs:label "회장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f62408> ;
+    kg:japaneseForm "会長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "かいちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62408> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E9%95%B7> ;
+    kg:jmdictEntry "1198770" ;
+    ontolex:denotes wd:Q140686 ;
+    kg:japaneseLexeme wd:L1399226 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s62408-1>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#s62408-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f62408> a ontolex:Form ;
+    ontolex:writtenRep "회장"@ko, "會長"@ko-Hani ;
+    ontolex:phoneticRep "회ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s62408-1> a ontolex:LexicalSense ;
+    skos:definition "会を代表し、会の仕事に責任を持つ人。"@ja ;
+    kg:japaneseEquivalent "会長"@ja ;
+    kg:englishEquivalent "president"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s62408-2> a ontolex:LexicalSense ;
+    skos:definition "会社を代表して責任を持つ、最も高い役職。また、その役職にいる人。"@ja ;
+    kg:japaneseEquivalent "会長"@ja ;
+    kg:englishEquivalent "president; chairman; chief executive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88144> a ontolex:Word ;
+    rdfs:label "회식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88144> ;
+    kg:japaneseForm "会食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "かいしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88144> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E9%A3%9F> ;
+    kg:jmdictEntry "1198670" ;
+    kg:japaneseLexeme wd:L1397619 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88144-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88144> a ontolex:Form ;
+    ontolex:writtenRep "회식"@ko, "會食"@ko-Hani ;
+    ontolex:phoneticRep "회ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88144-1> a ontolex:LexicalSense ;
+    skos:definition "会や団体に属した人が集まって一緒に食事をすること。また、その会。"@ja ;
+    kg:japaneseEquivalent "会食"@ja ;
+    kg:englishEquivalent "dining together; group dinner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88152> a ontolex:Word ;
+    rdfs:label "회원권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88152> ;
+    kg:japaneseForm "会員券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "かいいんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88152> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%93%A1%E5%88%B8> ;
+    kg:jmdictEntry "1198250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88152-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88152> a ontolex:Form ;
+    ontolex:writtenRep "회원권"@ko, "會員券"@ko-Hani ;
+    ontolex:phoneticRep "회ː원꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88152-1> a ontolex:LexicalSense ;
+    skos:definition "ある会の会員であることを証明する券。また、会員だけが参加できる会や公演などの入場券。"@ja ;
+    kg:japaneseEquivalent "会員券"@ja ;
+    kg:englishEquivalent "membership"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88157> a ontolex:Word ;
+    rdfs:label "회계사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88157> ;
+    kg:japaneseForm "会計士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "かいけいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88157> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%A8%88%E5%A3%AB> ;
+    kg:jmdictEntry "1198480" ;
+    ontolex:denotes wd:Q326653 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564574> ;
+    kg:japaneseLexeme wd:L1825664 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88157-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88157> a ontolex:Form ;
+    ontolex:writtenRep "회계사"@ko, "會計士"@ko-Hani ;
+    ontolex:phoneticRep "회ː계사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88157-1> a ontolex:LexicalSense ;
+    skos:definition "金銭の収支に関する経理を専門的に処理する、法的資格を持つ人。"@ja ;
+    kg:japaneseEquivalent "会計士"@ja ;
+    kg:englishEquivalent "accountant; CPA"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90093> a ontolex:Word ;
+    rdfs:label "회의장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90093> ;
+    kg:japaneseForm "会議場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "かいぎじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90093> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%AD%B0%E5%A0%B4> ;
+    kg:jmdictEntry "1198400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90093-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90093> a ontolex:Form ;
+    ontolex:writtenRep "회의장"@ko, "會議場"@ko-Hani ;
+    ontolex:phoneticRep "회ː의장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90093-1> a ontolex:LexicalSense ;
+    skos:definition "何人もの人が集まって議論する場所。"@ja ;
+    kg:japaneseEquivalent "会議場"@ja ;
+    kg:englishEquivalent "meeting hall; conference center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90092> a ontolex:Word ;
+    rdfs:label "회의실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90092> ;
+    kg:japaneseForm "会議室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "かいぎしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90092> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%AD%B0%E5%AE%A4> ;
+    kg:jmdictEntry "1198380" ;
+    ontolex:denotes wd:Q1207465 ;
+    kg:japaneseLexeme wd:L1234095 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90092-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90092> a ontolex:Form ;
+    ontolex:writtenRep "회의실"@ko, "會議室"@ko-Hani ;
+    ontolex:phoneticRep "회ː의실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90092-1> a ontolex:LexicalSense ;
+    skos:definition "何人もの人が集まって議論するときに使う部屋。"@ja ;
+    kg:japaneseEquivalent "会議室"@ja ;
+    kg:englishEquivalent "meeting room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90080> a ontolex:Word ;
+    rdfs:label "회칙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90080> ;
+    kg:japaneseForm "会則"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5247#kanji> ;
+    kg:japaneseReading "かいそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90080> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%89%87> ;
+    kg:jmdictEntry "1198750" ;
+    kg:japaneseLexeme wd:L1344565 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90080-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90080> a ontolex:Form ;
+    ontolex:writtenRep "회칙"@ko, "會則"@ko-Hani ;
+    ontolex:phoneticRep "회ː칙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90080-1> a ontolex:LexicalSense ;
+    skos:definition "会の規則。"@ja ;
+    kg:japaneseEquivalent "会則"@ja ;
+    kg:englishEquivalent "rule; law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90088> a ontolex:Word ;
+    rdfs:label "회합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90088> ;
+    kg:japaneseForm "会合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "かいごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90088> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%90%88> ;
+    kg:jmdictEntry "1198530" ;
+    kg:japaneseLexeme wd:L1397530 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90088-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90088> a ontolex:Form ;
+    ontolex:writtenRep "회합"@ko, "會合"@ko-Hani ;
+    ontolex:phoneticRep "회ː합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90088-1> a ontolex:LexicalSense ;
+    skos:definition "意見を交わすために人が寄り集まること。また、その集まり。"@ja ;
+    kg:japaneseEquivalent "会合"@ja ;
+    kg:englishEquivalent "meeting; gathering; convention"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88127> a ontolex:Word ;
+    rdfs:label "회동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88127> ;
+    kg:japaneseForm "会同"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540C#kanji> ;
+    kg:japaneseReading "かいどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88127> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%90%8C> ;
+    kg:jmdictEntry "1198800" ;
+    ontolex:denotes wd:Q10885436 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88127-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88127> a ontolex:Form ;
+    ontolex:writtenRep "회동"@ko, "會同"@ko-Hani ;
+    ontolex:phoneticRep "회ː동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88127-1> a ontolex:LexicalSense ;
+    skos:definition "多数の人がある目的を持って一か所に集まること。"@ja ;
+    kg:japaneseEquivalent "会同"@ja ;
+    kg:englishEquivalent "meeting; gathering; assembly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88129> a ontolex:Word ;
+    rdfs:label "회보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88129> ;
+    kg:japaneseForm "会報"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji> ;
+    kg:japaneseReading "かいほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88129> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%A0%B1> ;
+    kg:jmdictEntry "1198870" ;
+    kg:japaneseLexeme wd:L1399644 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88129-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88129> a ontolex:Form ;
+    ontolex:writtenRep "회보"@ko, "會報"@ko-Hani ;
+    ontolex:phoneticRep "회ː보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88129-1> a ontolex:LexicalSense ;
+    skos:definition "会に関することを会員に知らせる報告。また、その刊行物。"@ja ;
+    kg:japaneseEquivalent "会報"@ja ;
+    kg:englishEquivalent "newsletter; newssheet; bulletin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90103> a ontolex:Word ;
+    rdfs:label "회장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90103> ;
+    kg:japaneseForm "会場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "かいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90103> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%A0%B4> ;
+    kg:jmdictEntry "1198660" ;
+    kg:japaneseLexeme wd:L1397616 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90103-1>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90103-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90103> a ontolex:Form ;
+    ontolex:writtenRep "회장"@ko, "會場"@ko-Hani ;
+    ontolex:phoneticRep "회ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90103-1> a ontolex:LexicalSense ;
+    skos:definition "集まりを催す場所。"@ja ;
+    kg:japaneseEquivalent "会場"@ja ;
+    kg:englishEquivalent "hall; venue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90103-2> a ontolex:LexicalSense ;
+    skos:definition "何人もの人が集まって議論する場所。"@ja ;
+    kg:japaneseEquivalent "会場"@ja ;
+    kg:englishEquivalent "meeting hall; conference center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88147> a ontolex:Word ;
+    rdfs:label "회심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88147> ;
+    kg:japaneseForm "会心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "かいしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88147> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%BF%83> ;
+    kg:jmdictEntry "1198680" ;
+    kg:japaneseLexeme wd:L1220473 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88147-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88147> a ontolex:Form ;
+    ontolex:writtenRep "회심"@ko, "會心"@ko-Hani ;
+    ontolex:phoneticRep "회ː심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88147-1> a ontolex:LexicalSense ;
+    skos:definition "思い通り、心にかなうこと。また、うまくいった状態の気持ち。"@ja ;
+    kg:japaneseEquivalent "会心"@ja ;
+    kg:englishEquivalent "satisfaction; content"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88121> a ontolex:Word ;
+    rdfs:label "회기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88121> ;
+    kg:japaneseForm "会期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "かいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88121> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E6%9C%9F> ;
+    kg:jmdictEntry "1198330" ;
+    kg:japaneseLexeme wd:L1344566 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88121-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88121> a ontolex:Form ;
+    ontolex:writtenRep "회기"@ko, "會期"@ko-Hani ;
+    ontolex:phoneticRep "회ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88121-1> a ontolex:LexicalSense ;
+    skos:definition "会議を始めて終わらせるまでの期間。"@ja ;
+    kg:japaneseEquivalent "会期"@ja ;
+    kg:englishEquivalent "session"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90105> a ontolex:Word ;
+    rdfs:label "회중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90105> ;
+    kg:japaneseForm "会衆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8846#kanji> ;
+    kg:japaneseReading "かいしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90105> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%A1%86> ;
+    kg:jmdictEntry "1198620" ;
+    kg:japaneseLexeme wd:L1397584 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90105-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90105> a ontolex:Form ;
+    ontolex:writtenRep "회중"@ko, "會衆"@ko-Hani ;
+    ontolex:phoneticRep "회ː중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90105-1> a ontolex:LexicalSense ;
+    skos:definition "一堂に会した多くの人々。"@ja ;
+    kg:japaneseEquivalent "会衆"@ja ;
+    kg:englishEquivalent "congregation; audience; assembly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88153> a ontolex:Word ;
+    rdfs:label "회견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88153> ;
+    kg:japaneseForm "会見"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/898B#kanji> ;
+    kg:japaneseReading "かいけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88153> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%A6%8B> ;
+    kg:jmdictEntry "1198500" ;
+    kg:japaneseLexeme wd:L1397510 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88153-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88153> a ontolex:Form ;
+    ontolex:writtenRep "회견"@ko, "會見"@ko-Hani ;
+    ontolex:phoneticRep "회ː견"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88153-1> a ontolex:LexicalSense ;
+    skos:definition "一定の手続きを踏んで集まり、互いの意見や考えなどを明らかにすること。また、その集まり。"@ja ;
+    kg:japaneseEquivalent "会見"@ja ;
+    kg:englishEquivalent "interview; conference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88155> a ontolex:Word ;
+    rdfs:label "회계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88155> ;
+    kg:japaneseForm "会計"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji> ;
+    kg:japaneseReading "かいけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88155> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%A8%88> ;
+    kg:jmdictEntry "1198430" ;
+    ontolex:denotes wd:Q4116214 ;
+    kg:japaneseLexeme wd:L1397500 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-1>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-2>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-3>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-4> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88155> a ontolex:Form ;
+    ontolex:writtenRep "회계"@ko, "會計"@ko-Hani ;
+    ontolex:phoneticRep "회ː계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-1> a ontolex:LexicalSense ;
+    skos:definition "金銭の収支を管理して計算すること。"@ja ;
+    kg:japaneseEquivalent "会計"@ja ;
+    kg:englishEquivalent "accounting; bookkeeping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-2> a ontolex:LexicalSense ;
+    skos:definition "借金を返したり、代金や月給などを払うこと。"@ja ;
+    kg:japaneseEquivalent "会計"@ja, "勘定"@ja ;
+    kg:englishEquivalent "settlement; payment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-3> a ontolex:LexicalSense ;
+    skos:definition "個人や企業などの経済活動の状況を計算して記録すること。"@ja ;
+    kg:japaneseEquivalent "会計"@ja ;
+    kg:englishEquivalent "accounting; bookkeeping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88155-4> a ontolex:LexicalSense ;
+    skos:definition "金銭の収支を計算する仕事に携わる人。"@ja ;
+    kg:japaneseEquivalent "会計"@ja ;
+    kg:englishEquivalent "accountant; bookkeeper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88114> a ontolex:Word ;
+    rdfs:label "회관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88114> ;
+    kg:japaneseForm "会館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "かいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88114> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E9%A4%A8> ;
+    kg:jmdictEntry "1589660" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564565> ;
+    kg:japaneseLexeme wd:L1344545 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88114-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88114> a ontolex:Form ;
+    ontolex:writtenRep "회관"@ko, "會館"@ko-Hani ;
+    ontolex:phoneticRep "회ː관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88114-1> a ontolex:LexicalSense ;
+    skos:definition "集会や会議などの目的に建てた建物。"@ja ;
+    kg:japaneseEquivalent "会館"@ja ;
+    kg:englishEquivalent "hall; center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w600803> a ontolex:Word ;
+    rdfs:label "회원제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f600803> ;
+    kg:japaneseForm "会員制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "かいいんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600803> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E5%93%A1%E5%88%B6> ;
+    kg:jmdictEntry "1198270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s600803-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f600803> a ontolex:Form ;
+    ontolex:writtenRep "회원제"@ko, "會員制"@ko-Hani ;
+    ontolex:phoneticRep "회ː원제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s600803-1> a ontolex:LexicalSense ;
+    skos:definition "会員を対象に会を運営したり、サービスを提供する制度。"@ja ;
+    kg:japaneseEquivalent "会員制"@ja, "メンバーシップ"@ja ;
+    kg:englishEquivalent "membership system"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w88151> a ontolex:Word ;
+    rdfs:label "회원국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f88151> ;
+    kg:japaneseForm "会員国"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88151> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s88151-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f88151> a ontolex:Form ;
+    ontolex:writtenRep "회원국"@ko, "會員國"@ko-Hani ;
+    ontolex:phoneticRep "회ː원국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s88151-1> a ontolex:LexicalSense ;
+    skos:definition "国際機関や国際的な組織に参加している国。"@ja ;
+    kg:japaneseEquivalent "加盟国"@ja ;
+    kg:englishEquivalent "member country; member state"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90091> a ontolex:Word ;
+    rdfs:label "회의록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90091> ;
+    kg:japaneseForm "会議録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "かいぎろく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90091> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%AD%B0%E9%8C%B2> ;
+    kg:jmdictEntry "1198420" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564548> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90091-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90091> a ontolex:Form ;
+    ontolex:writtenRep "회의록"@ko, "會議錄"@ko-Hani ;
+    ontolex:phoneticRep "회ː의록"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90091-1> a ontolex:LexicalSense ;
+    skos:definition "何人もの人が集まって議論した内容や進行過程、結果などを書いた記録。"@ja ;
+    kg:japaneseEquivalent "会議録"@ja ;
+    kg:englishEquivalent "minutes; proceedings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90104> a ontolex:Word ;
+    rdfs:label "회장단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90104> ;
+    kg:japaneseForm "会長団"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji> ;
+    kg:japaneseReading "かいちょうだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90104> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90104-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90104> a ontolex:Form ;
+    ontolex:writtenRep "회장단"@ko, "會長團"@ko-Hani ;
+    ontolex:phoneticRep "회ː장단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90104-1> a ontolex:LexicalSense ;
+    skos:definition "会長や副会長で構成される集まり。"@ja ;
+    kg:japaneseEquivalent "会長団"@ja ;
+    kg:englishEquivalent "senior leadership; senior management"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#w90102> a ontolex:Word ;
+    rdfs:label "회자정리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F1A#f90102> ;
+    kg:japaneseForm "会者定離"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E2#kanji> ;
+    kg:japaneseReading "えしゃじょうり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90102> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%9A%E8%80%85%E5%AE%9A%E9%9B%A2> ;
+    kg:jmdictEntry "2030210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F1A#s90102-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#f90102> a ontolex:Form ;
+    ontolex:writtenRep "회자정리"@ko, "會者定離"@ko-Hani ;
+    ontolex:phoneticRep "회ː자정니"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F1A#s90102-1> a ontolex:LexicalSense ;
+    skos:definition "会う者は必ず別れるという意味で、世の中の全てのものが無常であることを表す語。"@ja ;
+    kg:japaneseEquivalent "会者定離"@ja ;
+    kg:englishEquivalent "meeting inevitably being followed by parting"@en .

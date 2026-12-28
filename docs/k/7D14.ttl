@@ -1,0 +1,439 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D14.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7D14#kanji> a kg:Kanji ;
+    rdfs:label "純"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911929 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160840000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7D14#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#r1> a kg:SoundPair ;
+    kg:onyomi "ジュン"@ja-Kana ;
+    kg:hangul "순"@ko ;
+    kg:wordCount 23 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64878> a ontolex:Word ;
+    rdfs:label "순"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64878> ;
+    kg:japaneseForm "純"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji> ;
+    kg:japaneseReading "じゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64878> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94> ;
+    kg:jmdictEntry "1615490" ;
+    kg:japaneseLexeme wd:L1315157 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64878-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64878> a ontolex:Form ;
+    ontolex:writtenRep "순"@ko, "純"@ko-Hani ;
+    ontolex:phoneticRep "순"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64878-1> a ontolex:LexicalSense ;
+    skos:definition "混じり気のない純粋なさま。"@ja ;
+    kg:japaneseEquivalent "純"@ja ;
+    kg:englishEquivalent "pure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w65127> a ontolex:Word ;
+    rdfs:label "순진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f65127> ;
+    kg:japaneseForm "純真"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/771F#kanji> ;
+    kg:japaneseReading "じゅんしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65127> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E7%9C%9F> ;
+    kg:jmdictEntry "1341920" ;
+    kg:japaneseLexeme wd:L1555490 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s65127-1>, <https://realcdh.github.io/kanjigo-lod/k/7D14#s65127-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f65127> a ontolex:Form ;
+    ontolex:writtenRep "순진"@ko, "純眞"@ko-Hani ;
+    ontolex:phoneticRep "순진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s65127-1> a ontolex:LexicalSense ;
+    skos:definition "心に飾りがなく真実であること。"@ja ;
+    kg:japaneseEquivalent "純真"@ja, "ナイーブ"@ja, "純粋"@ja ;
+    kg:englishEquivalent "innocence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s65127-2> a ontolex:LexicalSense ;
+    skos:definition "世の中の事柄に関する知識に欠け、お人好しな性格。"@ja ;
+    kg:japaneseEquivalent "純真"@ja, "ナイーブ"@ja, "純粋"@ja ;
+    kg:englishEquivalent "naivety"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64900> a ontolex:Word ;
+    rdfs:label "순백색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64900> ;
+    kg:japaneseForm "純白色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "じゅんぱくしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64900> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E7%99%BD%E8%89%B2> ;
+    kg:jmdictEntry "2783030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64900-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64900> a ontolex:Form ;
+    ontolex:writtenRep "순백색"@ko, "純白色"@ko-Hani ;
+    ontolex:phoneticRep "순백쌕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64900-1> a ontolex:LexicalSense ;
+    skos:definition "混じり気のない白色。"@ja ;
+    kg:japaneseEquivalent "純白色"@ja ;
+    kg:englishEquivalent "pure white"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w65143> a ontolex:Word ;
+    rdfs:label "순화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f65143> ;
+    kg:japaneseForm "純化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "じゅんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65143> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E5%8C%96> ;
+    kg:jmdictEntry "1341870" ;
+    kg:japaneseLexeme wd:L1234023 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s65143-1>, <https://realcdh.github.io/kanjigo-lod/k/7D14#s65143-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f65143> a ontolex:Form ;
+    ontolex:writtenRep "순화"@ko, "純化"@ko-Hani ;
+    ontolex:phoneticRep "순화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s65143-1> a ontolex:LexicalSense ;
+    skos:definition "不純な部分を除いて純粋にすること。"@ja ;
+    kg:japaneseEquivalent "純化"@ja, "醇化"@ja ;
+    kg:englishEquivalent "purification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s65143-2> a ontolex:LexicalSense ;
+    skos:definition "複雑なものを単純にすること。"@ja ;
+    kg:japaneseEquivalent "純化"@ja, "単純化"@ja, "シンプリファイ"@ja ;
+    kg:englishEquivalent "simplification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64871> a ontolex:Word ;
+    rdfs:label "순도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64871> ;
+    kg:japaneseForm "純度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "じゅんど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64871> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E5%BA%A6> ;
+    kg:jmdictEntry "1341980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64871-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64871> a ontolex:Form ;
+    ontolex:writtenRep "순도"@ko, "純度"@ko-Hani ;
+    ontolex:phoneticRep "순도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64871-1> a ontolex:LexicalSense ;
+    skos:definition "ある物質の中で、その主成分である純物質が占める割合。"@ja ;
+    kg:japaneseEquivalent "純度"@ja ;
+    kg:englishEquivalent "purity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64588> a ontolex:Word ;
+    rdfs:label "순정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64588> ;
+    kg:japaneseForm "純情"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60C5#kanji> ;
+    kg:japaneseReading "じゅんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64588> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E6%83%85> ;
+    kg:jmdictEntry "1341910" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64588-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64588> a ontolex:Form ;
+    ontolex:writtenRep "순정"@ko, "純情"@ko-Hani ;
+    ontolex:phoneticRep "순정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64588-1> a ontolex:LexicalSense ;
+    skos:definition "欲張りや悪い考えが混じっていない純粋な感情や愛情。"@ja ;
+    kg:japaneseEquivalent "純情"@ja ;
+    kg:englishEquivalent "pure love"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64833> a ontolex:Word ;
+    rdfs:label "순결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64833> ;
+    kg:japaneseForm "純潔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F54#kanji> ;
+    kg:japaneseReading "じゅんけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64833> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E6%BD%94> ;
+    kg:jmdictEntry "1341890" ;
+    ontolex:denotes wd:Q207894 ;
+    kg:japaneseLexeme wd:L1831711 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64833-1>, <https://realcdh.github.io/kanjigo-lod/k/7D14#s64833-2>, <https://realcdh.github.io/kanjigo-lod/k/7D14#s64833-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64833> a ontolex:Form ;
+    ontolex:writtenRep "순결"@ko, "純潔"@ko-Hani ;
+    ontolex:phoneticRep "순결"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64833-1> a ontolex:LexicalSense ;
+    skos:definition "清らかで汚れてないこと。"@ja ;
+    kg:japaneseEquivalent "純潔"@ja ;
+    kg:englishEquivalent "purity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64833-2> a ontolex:LexicalSense ;
+    skos:definition "心に悪い感情や考えがなく清らかであること。"@ja ;
+    kg:japaneseEquivalent "純潔"@ja ;
+    kg:englishEquivalent "purity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64833-3> a ontolex:LexicalSense ;
+    skos:definition "異性と性的な交わりがないこと。また、その状態。"@ja ;
+    kg:japaneseEquivalent "純潔"@ja ;
+    kg:englishEquivalent "virginity; chastity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64585> a ontolex:Word ;
+    rdfs:label "순익"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64585> ;
+    kg:japaneseForm "純益"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji> ;
+    kg:japaneseReading "じゅんえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64585> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E7%9B%8A> ;
+    kg:jmdictEntry "1341860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64585-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64585> a ontolex:Form ;
+    ontolex:writtenRep "순익"@ko, "純益"@ko-Hani ;
+    ontolex:phoneticRep "수닉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64585-1> a ontolex:LexicalSense ;
+    skos:definition "全体の利益から必要な費用を引いて残った純粋な利益。"@ja ;
+    kg:japaneseEquivalent "純益"@ja ;
+    kg:englishEquivalent "net profit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64591> a ontolex:Word ;
+    rdfs:label "순종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64591> ;
+    kg:japaneseForm "純種"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    kg:japaneseReading "じゅんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64591> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E7%A8%AE> ;
+    kg:jmdictEntry "1713210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64591-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64591> a ontolex:Form ;
+    ontolex:writtenRep "순종"@ko, "純種"@ko-Hani ;
+    ontolex:phoneticRep "순종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64591-1> a ontolex:LexicalSense ;
+    skos:definition "動植物で、他の系統と混ざらず遺伝的に純粋な系統。また、その品種。"@ja ;
+    kg:japaneseEquivalent "純血"@ja ;
+    kg:englishEquivalent "thoroughbred"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w15795> a ontolex:Word ;
+    rdfs:label "순수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f15795> ;
+    kg:japaneseForm "純粋"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C8B#kanji> ;
+    kg:japaneseReading "じゅんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15795> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E7%B2%8B> ;
+    kg:jmdictEntry "1341930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s15795-1>, <https://realcdh.github.io/kanjigo-lod/k/7D14#s15795-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f15795> a ontolex:Form ;
+    ontolex:writtenRep "순수"@ko, "純粹"@ko-Hani ;
+    ontolex:phoneticRep "순수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s15795-1> a ontolex:LexicalSense ;
+    skos:definition "他のものが全く混じっていないこと。"@ja ;
+    kg:japaneseEquivalent "純粋"@ja ;
+    kg:englishEquivalent "purity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s15795-2> a ontolex:LexicalSense ;
+    skos:definition "個人的な欲や邪念がないこと。"@ja ;
+    kg:japaneseEquivalent "純粋"@ja ;
+    kg:englishEquivalent "purity; innocence; guilelessness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64842> a ontolex:Word ;
+    rdfs:label "순금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64842> ;
+    kg:japaneseForm "純金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "じゅんきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64842> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E9%87%91> ;
+    kg:jmdictEntry "1341880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64842-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64842> a ontolex:Form ;
+    ontolex:writtenRep "순금"@ko, "純金"@ko-Hani ;
+    ontolex:phoneticRep "순금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64842-1> a ontolex:LexicalSense ;
+    skos:definition "まじり物のない純粋な金。"@ja ;
+    kg:japaneseEquivalent "純金"@ja, "金無垢"@ja ;
+    kg:englishEquivalent "solid gold; pure gold"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64580> a ontolex:Word ;
+    rdfs:label "순은"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64580> ;
+    kg:japaneseForm "純銀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9280#kanji> ;
+    kg:japaneseReading "じゅんぎん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64580> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E9%8A%80> ;
+    kg:jmdictEntry "1635780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64580-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64580> a ontolex:Form ;
+    ontolex:writtenRep "순은"@ko, "純銀"@ko-Hani ;
+    ontolex:phoneticRep "수는"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64580-1> a ontolex:LexicalSense ;
+    skos:definition "他の物が混ざっていない純粋な銀。"@ja ;
+    kg:japaneseEquivalent "純銀"@ja ;
+    kg:englishEquivalent "fine silver"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64584> a ontolex:Word ;
+    rdfs:label "순이익"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64584> ;
+    kg:japaneseForm "純利益"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji> ;
+    kg:japaneseReading "じゅんりえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E5%88%A9%E7%9B%8A> ;
+    kg:jmdictEntry "1995130" ;
+    ontolex:denotes wd:Q570938 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64584> a ontolex:Form ;
+    ontolex:writtenRep "순이익"@ko, "純利益"@ko-Hani ;
+    ontolex:phoneticRep "순니익"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64584-1> a ontolex:LexicalSense ;
+    skos:definition "全体の利益から必要な費用を引いて残った純粋な利益。"@ja ;
+    kg:japaneseEquivalent "純利益"@ja ;
+    kg:englishEquivalent "net profit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64566> a ontolex:Word ;
+    rdfs:label "순수입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64566> ;
+    kg:japaneseForm "純収入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "じゅんしゅうにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64566> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E5%8F%8E%E5%85%A5> ;
+    kg:jmdictEntry "1885700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64566-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64566> a ontolex:Form ;
+    ontolex:writtenRep "순수입"@ko, "純收入"@ko-Hani ;
+    ontolex:phoneticRep "순수입"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64566-1> a ontolex:LexicalSense ;
+    skos:definition "全体の収入からかかった費用を引いて残った純粋な収入。"@ja ;
+    kg:japaneseEquivalent "純収入"@ja ;
+    kg:englishEquivalent "net income; net earnings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w64565> a ontolex:Word ;
+    rdfs:label "순수익"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f64565> ;
+    kg:japaneseForm "純収益"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji> ;
+    kg:japaneseReading "じゅんしゅうえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64565> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B4%94%E5%8F%8E%E7%9B%8A> ;
+    kg:jmdictEntry "2807950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s64565-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f64565> a ontolex:Form ;
+    ontolex:writtenRep "순수익"@ko, "純收益"@ko-Hani ;
+    ontolex:phoneticRep "순수익"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s64565-1> a ontolex:LexicalSense ;
+    skos:definition "全体の利益から必要な費用を引いて残った純粋な利益。"@ja ;
+    kg:japaneseEquivalent "純収益"@ja ;
+    kg:englishEquivalent "net gain; net revenue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w600658> a ontolex:Word ;
+    rdfs:label "순종적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f600658> ;
+    kg:japaneseForm "純種的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600658> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s600658-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f600658> a ontolex:Form ;
+    ontolex:writtenRep "순종적"@ko, "純種的"@ko-Hani ;
+    ontolex:phoneticRep "순ː종적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s600658-1> a ontolex:LexicalSense ;
+    skos:definition "運命や他人の言葉などに素直に従うこと。"@ja ;
+    kg:japaneseEquivalent "従順的"@ja ;
+    kg:englishEquivalent "being obedient"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w600659> a ontolex:Word ;
+    rdfs:label "순종적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f600659> ;
+    kg:japaneseForm "純種的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600659> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s600659-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f600659> a ontolex:Form ;
+    ontolex:writtenRep "순종적"@ko, "純種的"@ko-Hani ;
+    ontolex:phoneticRep "순ː종적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s600659-1> a ontolex:LexicalSense ;
+    skos:definition "運命や他人の言葉などに素直に従うさま。"@ja ;
+    kg:japaneseEquivalent "従順的"@ja ;
+    kg:englishEquivalent "obedient"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#w93378> a ontolex:Word ;
+    rdfs:label "순수성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7D14#f93378> ;
+    kg:japaneseForm "純粋性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "じゅんすいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93378> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7D14#s93378-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#f93378> a ontolex:Form ;
+    ontolex:writtenRep "순수성"@ko, "純粹性"@ko-Hani ;
+    ontolex:phoneticRep "순수썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7D14#s93378-1> a ontolex:LexicalSense ;
+    skos:definition "純粋な性質。"@ja ;
+    kg:japaneseEquivalent "純粋性"@ja ;
+    kg:englishEquivalent "purity"@en .

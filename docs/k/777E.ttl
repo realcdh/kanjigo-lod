@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/777E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/777E#kanji> a kg:Kanji ;
+    rdfs:label "睾"@ja ;
+    skos:exactMatch wd:Q109755232 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/777E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/777E#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "고"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/777E#w16327> a ontolex:Word ;
+    rdfs:label "고환"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/777E#f16327> ;
+    kg:japaneseForm "睾丸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/777E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E38#kanji> ;
+    kg:japaneseReading "こうがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16327> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9D%BE%E4%B8%B8> ;
+    kg:jmdictEntry "1569900" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566150> ;
+    kg:japaneseLexeme wd:L1084087 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/777E#s16327-1> .
+<https://realcdh.github.io/kanjigo-lod/k/777E#f16327> a ontolex:Form ;
+    ontolex:writtenRep "고환"@ko, "睾丸"@ko-Hani ;
+    ontolex:phoneticRep "고환"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/777E#s16327-1> a ontolex:LexicalSense ;
+    skos:definition "二つの袋の形で左右にあり、精子をつくり、男性ホルモンを分泌する、哺乳類の雄の生殖器官。"@ja ;
+    kg:japaneseEquivalent "睾丸"@ja, "きんたま"@ja ;
+    kg:englishEquivalent "testicle"@en .

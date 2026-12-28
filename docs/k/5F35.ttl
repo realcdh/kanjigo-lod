@@ -1,0 +1,90 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F35.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F35#kanji> a kg:Kanji ;
+    rdfs:label "張"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901591 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151400000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5F35#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#r1> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "장"@ko ;
+    kg:wordCount 14 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#w29607> a ontolex:Word ;
+    rdfs:label "장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F35#f29607> ;
+    kg:japaneseForm "張"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F35#kanji> ;
+    kg:japaneseReading "ちょう"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29607> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%B5> ;
+    kg:jmdictEntry "2247920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F35#s29607-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#f29607> a ontolex:Form ;
+    ontolex:writtenRep "장"@ko, "張"@ko-Hani ;
+    ontolex:phoneticRep "장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#s29607-1> a ontolex:LexicalSense ;
+    skos:definition "紙やガラスなど、薄く平たいものを数える単位。"@ja ;
+    kg:japaneseEquivalent "枚"@ja, "張"@ja ;
+    kg:englishEquivalent "piece; sheet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#w91130> a ontolex:Word ;
+    rdfs:label "장수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F35#f91130> ;
+    kg:japaneseForm "張数"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F35#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91130> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F35#s91130-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#f91130> a ontolex:Form ;
+    ontolex:writtenRep "장수"@ko, "張數"@ko-Hani ;
+    ontolex:phoneticRep "장쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#s91130-1> a ontolex:LexicalSense ;
+    skos:definition "紙やガラスなどの数。"@ja ;
+    kg:japaneseEquivalent "枚数"@ja ;
+    kg:englishEquivalent "quantity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#w73761> a ontolex:Word ;
+    rdfs:label "장본인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F35#f73761> ;
+    kg:japaneseForm "張本人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F35#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ちょうほんにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73761> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%B5%E6%9C%AC%E4%BA%BA> ;
+    kg:jmdictEntry "1610350" ;
+    kg:japaneseLexeme wd:L1412304 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F35#s73761-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#f73761> a ontolex:Form ;
+    ontolex:writtenRep "장본인"@ko, "張本人"@ko-Hani ;
+    ontolex:phoneticRep "장보닌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F35#s73761-1> a ontolex:LexicalSense ;
+    skos:definition "ある事を起こしたその人。"@ja ;
+    kg:japaneseEquivalent "張本人"@ja ;
+    kg:englishEquivalent "the one; culprit"@en .

@@ -1,0 +1,213 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/885D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/885D#kanji> a kg:Kanji ;
+    rdfs:label "衝"@ja ;
+    skos:exactMatch wd:Q55814609 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/885D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "충"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w66310> a ontolex:Word ;
+    rdfs:label "충격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f66310> ;
+    kg:japaneseForm "衝撃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6483#kanji> ;
+    kg:japaneseReading "しょうげき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66310> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%9D%E6%92%83> ;
+    kg:jmdictEntry "1351510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572013> ;
+    kg:japaneseLexeme wd:L1832587 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s66310-1>, <https://realcdh.github.io/kanjigo-lod/k/885D#s66310-2> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f66310> a ontolex:Form ;
+    ontolex:writtenRep "충격"@ko, "衝擊"@ko-Hani ;
+    ontolex:phoneticRep "충격"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s66310-1> a ontolex:LexicalSense ;
+    skos:definition "物に急激に加えられる力。"@ja ;
+    kg:japaneseEquivalent "衝撃"@ja ;
+    kg:englishEquivalent "impact"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s66310-2> a ontolex:LexicalSense ;
+    skos:definition "悲しい事や意外な出来事などによって受けた心的な刺激や影響。"@ja ;
+    kg:japaneseEquivalent "衝撃"@ja, "ショック"@ja ;
+    kg:englishEquivalent "shock; trauma"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w27853> a ontolex:Word ;
+    rdfs:label "충돌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f27853> ;
+    kg:japaneseForm "衝突"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A81#kanji> ;
+    kg:japaneseReading "しょうとつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%9D%E7%AA%81> ;
+    kg:jmdictEntry "1351560" ;
+    ontolex:denotes wd:Q238053 ;
+    kg:japaneseLexeme wd:L1562044 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s27853-1> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f27853> a ontolex:Form ;
+    ontolex:writtenRep "충돌"@ko, "衝突"@ko-Hani ;
+    ontolex:phoneticRep "충돌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s27853-1> a ontolex:LexicalSense ;
+    skos:definition "激しくぶつかり合ったり対抗したりすること。"@ja ;
+    kg:japaneseEquivalent "衝突"@ja, "ぶつかり合い"@ja ;
+    kg:englishEquivalent "collision; clash"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w79110> a ontolex:Word ;
+    rdfs:label "충동적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f79110> ;
+    kg:japaneseForm "衝動的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しょうどうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79110> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%9D%E5%8B%95%E7%9A%84> ;
+    kg:jmdictEntry "1686680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s79110-1>, <https://realcdh.github.io/kanjigo-lod/k/885D#s79110-2> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f79110> a ontolex:Form ;
+    ontolex:writtenRep "충동적"@ko, "衝動的"@ko-Hani ;
+    ontolex:phoneticRep "충동적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s79110-1> a ontolex:LexicalSense ;
+    skos:definition "ある行動をしたいと思う気持ちが急に起こること。"@ja ;
+    kg:japaneseEquivalent "衝動的"@ja ;
+    kg:englishEquivalent "being impulsive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s79110-2> a ontolex:LexicalSense ;
+    skos:definition "ある行為をしたいと思う気持ちを起こすこと。"@ja ;
+    kg:japaneseEquivalent "衝動的"@ja ;
+    kg:englishEquivalent "being tempting; being inviting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w79109> a ontolex:Word ;
+    rdfs:label "충동적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f79109> ;
+    kg:japaneseForm "衝動的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しょうどうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79109> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%9D%E5%8B%95%E7%9A%84> ;
+    kg:jmdictEntry "1686680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s79109-1>, <https://realcdh.github.io/kanjigo-lod/k/885D#s79109-2> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f79109> a ontolex:Form ;
+    ontolex:writtenRep "충동적"@ko, "衝動的"@ko-Hani ;
+    ontolex:phoneticRep "충동적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s79109-1> a ontolex:LexicalSense ;
+    skos:definition "ある行動をしたいと思う気持ちが急に起こるさま。"@ja ;
+    kg:japaneseEquivalent "衝動的"@ja ;
+    kg:englishEquivalent "impulsive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s79109-2> a ontolex:LexicalSense ;
+    skos:definition "ある行為をしたいと思う気持ちを起こすさま。"@ja ;
+    kg:japaneseEquivalent "衝動的"@ja ;
+    kg:englishEquivalent "tempting; inviting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w27836> a ontolex:Word ;
+    rdfs:label "충격적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f27836> ;
+    kg:japaneseForm "衝撃的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6483#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しょうげきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27836> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%9D%E6%92%83%E7%9A%84> ;
+    kg:jmdictEntry "2664460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s27836-1> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f27836> a ontolex:Form ;
+    ontolex:writtenRep "충격적"@ko, "衝擊的"@ko-Hani ;
+    ontolex:phoneticRep "충격쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s27836-1> a ontolex:LexicalSense ;
+    skos:definition "精神的に衝撃を受けるほどのもの。"@ja ;
+    kg:japaneseEquivalent "衝撃的"@ja ;
+    kg:englishEquivalent "being shocking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w27837> a ontolex:Word ;
+    rdfs:label "충격적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f27837> ;
+    kg:japaneseForm "衝撃的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6483#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しょうげきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27837> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%9D%E6%92%83%E7%9A%84> ;
+    kg:jmdictEntry "2664460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s27837-1> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f27837> a ontolex:Form ;
+    ontolex:writtenRep "충격적"@ko, "衝擊的"@ko-Hani ;
+    ontolex:phoneticRep "충격쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s27837-1> a ontolex:LexicalSense ;
+    skos:definition "精神的に衝撃を受けるほどであるさま。"@ja ;
+    kg:japaneseEquivalent "衝撃的"@ja ;
+    kg:englishEquivalent "shocking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w79108> a ontolex:Word ;
+    rdfs:label "충동구매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f79108> ;
+    kg:japaneseForm "衝動購買"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CFC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB7#kanji> ;
+    kg:japaneseReading "しょうどうこうばい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79108> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s79108-1> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f79108> a ontolex:Form ;
+    ontolex:writtenRep "충동구매"@ko, "衝動購買"@ko-Hani ;
+    ontolex:phoneticRep "충동구매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s79108-1> a ontolex:LexicalSense ;
+    skos:definition "物を買う予定や計画がなかったのに、商品やその広告を見ているうちに、急にほしくなって買ってしまう行為。"@ja ;
+    kg:japaneseEquivalent "衝動買い"@ja, "衝動購買"@ja ;
+    kg:englishEquivalent "impulsive buying; impulse shopping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#w79107> a ontolex:Word ;
+    rdfs:label "충동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/885D#f79107> ;
+    kg:japaneseForm "衝動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/885D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "しょうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79107> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A1%9D%E5%8B%95> ;
+    kg:jmdictEntry "1351530" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572002> ;
+    kg:japaneseLexeme wd:L1234028 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/885D#s79107-1>, <https://realcdh.github.io/kanjigo-lod/k/885D#s79107-2> .
+<https://realcdh.github.io/kanjigo-lod/k/885D#f79107> a ontolex:Form ;
+    ontolex:writtenRep "충동"@ko, "衝動"@ko-Hani ;
+    ontolex:phoneticRep "충동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s79107-1> a ontolex:LexicalSense ;
+    skos:definition "瞬間的にある行動をしたいと思う気持ち。"@ja ;
+    kg:japaneseEquivalent "衝動"@ja ;
+    kg:englishEquivalent "impulse; urge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/885D#s79107-2> a ontolex:LexicalSense ;
+    skos:definition "ある行為を起こすよう人をあおること。"@ja ;
+    kg:japaneseEquivalent "唆し"@ja, "教唆"@ja, "嗾け"@ja, "煽り立て"@ja, "誘い"@ja ;
+    kg:englishEquivalent "instigation; abetment; incitement; stirring up"@en .

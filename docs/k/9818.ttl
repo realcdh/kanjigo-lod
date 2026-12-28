@@ -1,0 +1,264 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9818.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9818#kanji> a kg:Kanji ;
+    rdfs:label "領"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901692 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151920000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9818#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#r1> a kg:SoundPair ;
+    kg:onyomi "リョウ"@ja-Kana ;
+    kg:hangul "령"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "영"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w68406> a ontolex:Word ;
+    rdfs:label "영수증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f68406> ;
+    kg:japaneseForm "領収証"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji> ;
+    kg:japaneseReading "りょうしゅうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68406> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E5%8F%8E%E8%A8%BC> ;
+    kg:jmdictEntry "1554770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s68406-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f68406> a ontolex:Form ;
+    ontolex:writtenRep "영수증"@ko, "領收證"@ko-Hani ;
+    ontolex:phoneticRep "영수증"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s68406-1> a ontolex:LexicalSense ;
+    skos:definition "金銭や物品を受け渡した事実が書き付けられている紙。"@ja ;
+    kg:japaneseEquivalent "領収書"@ja, "領収証"@ja, "受領証"@ja, "受取"@ja, "レシート"@ja ;
+    kg:englishEquivalent "receipt"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w14089> a ontolex:Word ;
+    rdfs:label "영역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f14089> ;
+    kg:japaneseForm "領域"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57DF#kanji> ;
+    kg:japaneseReading "りょういき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14089> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E5%9F%9F> ;
+    kg:jmdictEntry "1554720" ;
+    kg:japaneseLexeme wd:L346505 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s14089-1>, <https://realcdh.github.io/kanjigo-lod/k/9818#s14089-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f14089> a ontolex:Form ;
+    ontolex:writtenRep "영역"@ko, "領域"@ko-Hani ;
+    ontolex:phoneticRep "영역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s14089-1> a ontolex:LexicalSense ;
+    skos:definition "領土、領海、領空など、一国の主権の及ぶ範囲。"@ja ;
+    kg:japaneseEquivalent "領域"@ja ;
+    kg:englishEquivalent "territory; domain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s14089-2> a ontolex:LexicalSense ;
+    skos:definition "力、考え、活動などが影響を及ぼす分野や範囲。"@ja ;
+    kg:japaneseEquivalent "領域"@ja ;
+    kg:englishEquivalent "domain; sphere; scope"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w68398> a ontolex:Word ;
+    rdfs:label "영사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f68398> ;
+    kg:japaneseForm "領事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "りょうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68398> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E4%BA%8B> ;
+    kg:jmdictEntry "1554730" ;
+    ontolex:denotes wd:Q207978 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569873> ;
+    kg:japaneseLexeme wd:L1833932 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s68398-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f68398> a ontolex:Form ;
+    ontolex:writtenRep "영사"@ko, "領事"@ko-Hani ;
+    ontolex:phoneticRep "영사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s68398-1> a ontolex:LexicalSense ;
+    skos:definition "外国に駐在し、自国の通商関連のことや自国民の保護などの業務を行う国家公務員。"@ja ;
+    kg:japaneseEquivalent "領事"@ja, "領事官"@ja ;
+    kg:englishEquivalent "consul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w68464> a ontolex:Word ;
+    rdfs:label "영토"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f68464> ;
+    kg:japaneseForm "領土"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/571F#kanji> ;
+    kg:japaneseReading "りょうど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68464> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E5%9C%9F> ;
+    kg:jmdictEntry "1554790" ;
+    ontolex:denotes wd:Q183366 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569834> ;
+    kg:japaneseLexeme wd:L1506277 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s68464-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f68464> a ontolex:Form ;
+    ontolex:writtenRep "영토"@ko, "領土"@ko-Hani ;
+    ontolex:phoneticRep "영토"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s68464-1> a ontolex:LexicalSense ;
+    skos:definition "国家が領有している土地。"@ja ;
+    kg:japaneseEquivalent "領土"@ja, "領地"@ja ;
+    kg:englishEquivalent "territory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w21995> a ontolex:Word ;
+    rdfs:label "영지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f21995> ;
+    kg:japaneseForm "領地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "りょうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21995> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E5%9C%B0> ;
+    kg:jmdictEntry "1554780" ;
+    kg:japaneseLexeme wd:L1506346 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s21995-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f21995> a ontolex:Form ;
+    ontolex:writtenRep "영지"@ko, "領地"@ko-Hani ;
+    ontolex:phoneticRep "영지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s21995-1> a ontolex:LexicalSense ;
+    skos:definition "中世ヨーロッパの封建制社会において、領主が支配権を有して影響力を行使できた地域。"@ja ;
+    kg:japaneseEquivalent "領地"@ja ;
+    kg:englishEquivalent "fief"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w21869> a ontolex:Word ;
+    rdfs:label "영세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f21869> ;
+    kg:japaneseForm "領洗"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D17#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21869> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s21869-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f21869> a ontolex:Form ;
+    ontolex:writtenRep "영세"@ko, "領洗"@ko-Hani ;
+    ontolex:phoneticRep "영세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s21869-1> a ontolex:LexicalSense ;
+    skos:definition "カトリックで、キリスト教徒として生まれ変わることを象徴し、教会の正式な構成員になることを表す儀式。"@ja ;
+    kg:japaneseEquivalent "洗礼"@ja ;
+    kg:englishEquivalent "Catholic baptism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w22005> a ontolex:Word ;
+    rdfs:label "영해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f22005> ;
+    kg:japaneseForm "領海"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji> ;
+    kg:japaneseReading "りょうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22005> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E6%B5%B7> ;
+    kg:jmdictEntry "1612270" ;
+    ontolex:denotes wd:Q213204 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569839> ;
+    kg:japaneseLexeme wd:L1506350 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s22005-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f22005> a ontolex:Form ;
+    ontolex:writtenRep "영해"@ko, "領海"@ko-Hani ;
+    ontolex:phoneticRep "영해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s22005-1> a ontolex:LexicalSense ;
+    skos:definition "国家の主権が及ぶ海上の領域。"@ja ;
+    kg:japaneseEquivalent "領海"@ja ;
+    kg:englishEquivalent "territorial waters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w91700> a ontolex:Word ;
+    rdfs:label "영공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f91700> ;
+    kg:japaneseForm "領空"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji> ;
+    kg:japaneseReading "りょうくう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91700> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E7%A9%BA> ;
+    kg:jmdictEntry "1612280" ;
+    ontolex:denotes wd:Q272730 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569848> ;
+    kg:japaneseLexeme wd:L1833933 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s91700-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f91700> a ontolex:Form ;
+    ontolex:writtenRep "영공"@ko, "領空"@ko-Hani ;
+    ontolex:phoneticRep "영공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s91700-1> a ontolex:LexicalSense ;
+    skos:definition "一国の主権が及ぶ上空の領域。"@ja ;
+    kg:japaneseEquivalent "領空"@ja ;
+    kg:englishEquivalent "airspace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w21949> a ontolex:Word ;
+    rdfs:label "영사관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f21949> ;
+    kg:japaneseForm "領事館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "りょうじかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21949> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%98%E4%BA%8B%E9%A4%A8> ;
+    kg:jmdictEntry "1554740" ;
+    ontolex:denotes wd:Q7843791 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569874> ;
+    kg:japaneseLexeme wd:L1506356 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s21949-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f21949> a ontolex:Form ;
+    ontolex:writtenRep "영사관"@ko, "領事館"@ko-Hani ;
+    ontolex:phoneticRep "영사관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s21949-1> a ontolex:LexicalSense ;
+    skos:definition "外国における自国の通商関連や自国民の保護などの業務のために、政府が領事の駐在国に設けた機関。"@ja ;
+    kg:japaneseEquivalent "領事館"@ja ;
+    kg:englishEquivalent "consulate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9818#w68428> a ontolex:Word ;
+    rdfs:label "영의정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9818#f68428> ;
+    kg:japaneseForm "領議政"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9818#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/653F#kanji> ;
+    kg:japaneseReading "よんいじょん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68428> ;
+    ontolex:denotes wd:Q716348 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9818#s68428-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9818#f68428> a ontolex:Form ;
+    ontolex:writtenRep "영의정"@ko, "領議政"@ko-Hani ;
+    ontolex:phoneticRep "영의정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9818#s68428-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代に、国家の政策を決定し、行政を執行していた議政府の最上位の品階。"@ja ;
+    kg:japaneseEquivalent "領議政"@ja ;
+    kg:englishEquivalent "Yeong-uijeong"@en .

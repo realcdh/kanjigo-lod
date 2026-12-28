@@ -1,0 +1,523 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/660E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/660E#kanji> a kg:Kanji ;
+    rdfs:label "明"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553330 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121480000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/660E#r1>, <https://realcdh.github.io/kanjigo-lod/k/660E#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#r1> a kg:SoundPair ;
+    kg:onyomi "メイ"@ja-Kana ;
+    kg:hangul "명"@ko ;
+    kg:wordCount 70 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/660E#r2> a kg:SoundPair ;
+    kg:onyomi "ミョウ"@ja-Kana ;
+    kg:hangul "명"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55269> a ontolex:Word ;
+    rdfs:label "명란"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55269> ;
+    kg:japaneseForm "明卵"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5375#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55269> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55269-1>, <https://realcdh.github.io/kanjigo-lod/k/660E#s55269-2> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55269> a ontolex:Form ;
+    ontolex:writtenRep "명란"@ko, "明卵"@ko-Hani ;
+    ontolex:phoneticRep "명난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55269-1> a ontolex:LexicalSense ;
+    skos:definition "明太の卵。"@ja ;
+    kg:japaneseEquivalent "たら子"@ja ;
+    kg:englishEquivalent "pollack roe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55269-2> a ontolex:LexicalSense ;
+    skos:definition "明太の卵を塩漬けした後、発行させて作った食べ物。"@ja ;
+    kg:japaneseEquivalent "たら子"@ja ;
+    kg:englishEquivalent "salted pollack roe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55462> a ontolex:Word ;
+    rdfs:label "명태"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55462> ;
+    kg:japaneseForm "明太"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592A#kanji> ;
+    kg:japaneseReading "めんたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55462> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E5%A4%AA> ;
+    kg:jmdictEntry "2154000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55462-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55462> a ontolex:Form ;
+    ontolex:writtenRep "명태"@ko, "明太"@ko-Hani ;
+    ontolex:phoneticRep "명태"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55462-1> a ontolex:LexicalSense ;
+    skos:definition "前腕ほどの大きさに口と目が大きく、背中は青がかった褐色で腹部は銀白色であり、干すと干し明太(干しダラ)になる海水魚。"@ja ;
+    kg:japaneseEquivalent "スケトウダラ"@ja, "スケソウダラ"@ja, "明太"@ja ;
+    kg:englishEquivalent "pollack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w54433> a ontolex:Word ;
+    rdfs:label "명세서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f54433> ;
+    kg:japaneseForm "明細書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D30#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "めいさいしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54433> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E7%B4%B0%E6%9B%B8> ;
+    kg:jmdictEntry "1532450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s54433-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f54433> a ontolex:Form ;
+    ontolex:writtenRep "명세서"@ko, "明細書"@ko-Hani ;
+    ontolex:phoneticRep "명세서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s54433-1> a ontolex:LexicalSense ;
+    skos:definition "主に物品や金額の内容や項目、数量などを詳しく具体的に書いた文書。"@ja ;
+    kg:japaneseEquivalent "明細書"@ja ;
+    kg:englishEquivalent "statement; specification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55267> a ontolex:Word ;
+    rdfs:label "명당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55267> ;
+    kg:japaneseForm "明堂"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5802#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55267> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55267-1>, <https://realcdh.github.io/kanjigo-lod/k/660E#s55267-2> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55267> a ontolex:Form ;
+    ontolex:writtenRep "명당"@ko, "明堂"@ko-Hani ;
+    ontolex:phoneticRep "명당"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55267-1> a ontolex:LexicalSense ;
+    skos:definition "風水説で、子孫に将来良い事がたくさん起こるというお墓や家の場所。"@ja ;
+    kg:englishEquivalent "myeongdang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55267-2> a ontolex:LexicalSense ;
+    skos:definition "物事をやる上で非常に良いところ。"@ja ;
+    kg:englishEquivalent "perfect site; ideal place"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55266> a ontolex:Word ;
+    rdfs:label "명년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55266> ;
+    kg:japaneseForm "明年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "みょうねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55266> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E5%B9%B4> ;
+    kg:jmdictEntry "1611840" ;
+    kg:japaneseLexeme wd:L1219592 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55266-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55266> a ontolex:Form ;
+    ontolex:writtenRep "명년"@ko, "明年"@ko-Hani ;
+    ontolex:phoneticRep "명년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55266-1> a ontolex:LexicalSense ;
+    skos:definition "今年のすぐ次の年。"@ja ;
+    kg:japaneseEquivalent "明年"@ja, "来年"@ja ;
+    kg:englishEquivalent "next year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55268> a ontolex:Word ;
+    rdfs:label "명도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55268> ;
+    kg:japaneseForm "明度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "めいど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55268> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E5%BA%A6> ;
+    kg:jmdictEntry "1532550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55268-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55268> a ontolex:Form ;
+    ontolex:writtenRep "명도"@ko, "明度"@ko-Hani ;
+    ontolex:phoneticRep "명도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55268-1> a ontolex:LexicalSense ;
+    skos:definition "色の明るさの度合い。"@ja ;
+    kg:japaneseEquivalent "明度"@ja ;
+    kg:englishEquivalent "brightness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55359> a ontolex:Word ;
+    rdfs:label "명일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55359> ;
+    kg:japaneseForm "明日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "みょうにち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55359> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E6%97%A5> ;
+    kg:jmdictEntry "1584660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55359-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55359> a ontolex:Form ;
+    ontolex:writtenRep "명일"@ko, "明日"@ko-Hani ;
+    ontolex:phoneticRep "명일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55359-1> a ontolex:LexicalSense ;
+    skos:definition "今日の次の日。"@ja ;
+    kg:japaneseEquivalent "明日"@ja ;
+    kg:englishEquivalent "tomorrow"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55483> a ontolex:Word ;
+    rdfs:label "명암"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55483> ;
+    kg:japaneseForm "明暗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6697#kanji> ;
+    kg:japaneseReading "めいあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55483> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E6%9A%97> ;
+    kg:jmdictEntry "1532380" ;
+    kg:japaneseLexeme wd:L1291023 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55483-1>, <https://realcdh.github.io/kanjigo-lod/k/660E#s55483-2>, <https://realcdh.github.io/kanjigo-lod/k/660E#s55483-3> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55483> a ontolex:Form ;
+    ontolex:writtenRep "명암"@ko, "明暗"@ko-Hani ;
+    ontolex:phoneticRep "명암"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55483-1> a ontolex:LexicalSense ;
+    skos:definition "明るいことと暗いこと。"@ja ;
+    kg:japaneseEquivalent "明暗"@ja ;
+    kg:englishEquivalent "light and shade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55483-2> a ontolex:LexicalSense ;
+    skos:definition "喜ばしいことと悲しいこと。または、幸と不幸。"@ja ;
+    kg:japaneseEquivalent "明暗"@ja ;
+    kg:englishEquivalent "light and shade; happiness and sadness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55483-3> a ontolex:LexicalSense ;
+    skos:definition "絵・写真などで、色の濃淡や明るさの度合い。"@ja ;
+    kg:japaneseEquivalent "明暗"@ja ;
+    kg:englishEquivalent "brightness; darkeness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55362> a ontolex:Word ;
+    rdfs:label "명월"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55362> ;
+    kg:japaneseForm "明月"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6708#kanji> ;
+    kg:japaneseReading "めいげつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55362> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E6%9C%88> ;
+    kg:jmdictEntry "1611960" ;
+    kg:japaneseLexeme wd:L1420527 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55362-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55362> a ontolex:Form ;
+    ontolex:writtenRep "명월"@ko, "明月"@ko-Hani ;
+    ontolex:phoneticRep "명월"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55362-1> a ontolex:LexicalSense ;
+    skos:definition "明るい月。"@ja ;
+    kg:japaneseEquivalent "明月"@ja ;
+    kg:englishEquivalent "bright moon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55271> a ontolex:Word ;
+    rdfs:label "명랑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55271> ;
+    kg:japaneseForm "明朗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6717#kanji> ;
+    kg:japaneseReading "めいろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55271> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E6%9C%97> ;
+    kg:jmdictEntry "1532640" ;
+    kg:japaneseLexeme wd:L1037498 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55271-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55271> a ontolex:Form ;
+    ontolex:writtenRep "명랑"@ko, "明朗"@ko-Hani ;
+    ontolex:phoneticRep "명낭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55271-1> a ontolex:LexicalSense ;
+    skos:definition "明るくて朗らかなこと。"@ja ;
+    kg:japaneseEquivalent "明朗"@ja ;
+    kg:englishEquivalent "brightness; cheerfulness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55285> a ontolex:Word ;
+    rdfs:label "명멸"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55285> ;
+    kg:japaneseForm "明滅"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6EC5#kanji> ;
+    kg:japaneseReading "めいめつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55285> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E6%BB%85> ;
+    kg:jmdictEntry "1618330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55285-1>, <https://realcdh.github.io/kanjigo-lod/k/660E#s55285-2> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55285> a ontolex:Form ;
+    ontolex:writtenRep "명멸"@ko, "明滅"@ko-Hani ;
+    ontolex:phoneticRep "명멸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55285-1> a ontolex:LexicalSense ;
+    skos:definition "明かりがついたり消えたりすること。また、明るくなったり暗くなったりすること。"@ja ;
+    kg:japaneseEquivalent "明滅"@ja ;
+    kg:englishEquivalent "glimmering; flickering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55285-2> a ontolex:LexicalSense ;
+    skos:definition "見えたり隠れたりすること。"@ja ;
+    kg:japaneseEquivalent "見え隠れ"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55436> a ontolex:Word ;
+    rdfs:label "명주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55436> ;
+    kg:japaneseForm "明紬"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D2C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55436> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55436-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55436> a ontolex:Form ;
+    ontolex:writtenRep "명주"@ko, "明紬"@ko-Hani ;
+    ontolex:phoneticRep "명주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55436-1> a ontolex:LexicalSense ;
+    skos:definition "絹糸で、模様を入れずに織った織物。"@ja ;
+    kg:japaneseEquivalent "シルク"@ja, "絹"@ja, "絹織物"@ja ;
+    kg:englishEquivalent "silk cloth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w54432> a ontolex:Word ;
+    rdfs:label "명세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f54432> ;
+    kg:japaneseForm "明細"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D30#kanji> ;
+    kg:japaneseReading "めいさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=54432> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E7%B4%B0> ;
+    kg:jmdictEntry "1532440" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s54432-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f54432> a ontolex:Form ;
+    ontolex:writtenRep "명세"@ko, "明細"@ko-Hani ;
+    ontolex:phoneticRep "명세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s54432-1> a ontolex:LexicalSense ;
+    skos:definition "ある出来事に関した詳しい内容や具体的な項目。"@ja ;
+    kg:japaneseEquivalent "明細"@ja ;
+    kg:englishEquivalent "item; description"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55263> a ontolex:Word ;
+    rdfs:label "명기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55263> ;
+    kg:japaneseForm "明記"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A18#kanji> ;
+    kg:japaneseReading "めいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55263> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E8%A8%98> ;
+    kg:jmdictEntry "1532420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55263-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55263> a ontolex:Form ;
+    ontolex:writtenRep "명기"@ko, "明記"@ko-Hani ;
+    ontolex:phoneticRep "명기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55263-1> a ontolex:LexicalSense ;
+    skos:definition "はっきりと書き記すこと。"@ja ;
+    kg:japaneseEquivalent "明記"@ja ;
+    kg:englishEquivalent "specifying"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55448> a ontolex:Word ;
+    rdfs:label "명증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55448> ;
+    kg:japaneseForm "明証"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji> ;
+    kg:japaneseReading "めいしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55448> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E8%A8%BC> ;
+    kg:jmdictEntry "2514140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55448-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55448> a ontolex:Form ;
+    ontolex:writtenRep "명증"@ko, "明證"@ko-Hani ;
+    ontolex:phoneticRep "명증"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55448-1> a ontolex:LexicalSense ;
+    skos:definition "明白に証明すること。または、明白な証拠。"@ja ;
+    kg:japaneseEquivalent "明証"@ja ;
+    kg:englishEquivalent "clear evidence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55278> a ontolex:Word ;
+    rdfs:label "명료성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55278> ;
+    kg:japaneseForm "明瞭性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "めいりょうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55278> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55278-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55278> a ontolex:Form ;
+    ontolex:writtenRep "명료성"@ko, "明瞭性"@ko-Hani ;
+    ontolex:phoneticRep "명뇨썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55278-1> a ontolex:LexicalSense ;
+    skos:definition "はっきりしていて確実な性質。"@ja ;
+    kg:japaneseEquivalent "明瞭性"@ja ;
+    kg:englishEquivalent "clarity; lucidity; certainty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55473> a ontolex:Word ;
+    rdfs:label "명확성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55473> ;
+    kg:japaneseForm "明確性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/78BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "めいかくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55473> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55473-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55473> a ontolex:Form ;
+    ontolex:writtenRep "명확성"@ko, "明確性"@ko-Hani ;
+    ontolex:phoneticRep "명확썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55473-1> a ontolex:LexicalSense ;
+    skos:definition "はっきりしていて確実な性質。"@ja ;
+    kg:japaneseEquivalent "明確性"@ja ;
+    kg:englishEquivalent "clarity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55347> a ontolex:Word ;
+    rdfs:label "명시적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55347> ;
+    kg:japaneseForm "明示的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "めいじてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55347> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E7%A4%BA%E7%9A%84> ;
+    kg:jmdictEntry "1584650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55347-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55347> a ontolex:Form ;
+    ontolex:writtenRep "명시적"@ko, "明示的"@ko-Hani ;
+    ontolex:phoneticRep "명시적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55347-1> a ontolex:LexicalSense ;
+    skos:definition "内容や意味などをはっきり示すこと。"@ja ;
+    kg:japaneseEquivalent "明示的"@ja ;
+    kg:englishEquivalent "being stated clearly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55348> a ontolex:Word ;
+    rdfs:label "명시적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55348> ;
+    kg:japaneseForm "明示的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "めいじてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55348> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E7%A4%BA%E7%9A%84> ;
+    kg:jmdictEntry "1584650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55348-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55348> a ontolex:Form ;
+    ontolex:writtenRep "명시적"@ko, "明示的"@ko-Hani ;
+    ontolex:phoneticRep "명시적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55348-1> a ontolex:LexicalSense ;
+    skos:definition "内容や意味などをはっきり示すさま。"@ja ;
+    kg:japaneseEquivalent "明示的"@ja ;
+    kg:englishEquivalent "explicit; clear"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55258> a ontolex:Word ;
+    rdfs:label "명경지수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55258> ;
+    kg:japaneseForm "明鏡止水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/93E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "めいきょうしすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55258> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E9%8F%A1%E6%AD%A2%E6%B0%B4> ;
+    kg:jmdictEntry "1674700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55258-1>, <https://realcdh.github.io/kanjigo-lod/k/660E#s55258-2> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55258> a ontolex:Form ;
+    ontolex:writtenRep "명경지수"@ko, "明鏡止水"@ko-Hani ;
+    ontolex:phoneticRep "명경지수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55258-1> a ontolex:LexicalSense ;
+    skos:definition "曇りのない鏡と静やかな水。"@ja ;
+    kg:japaneseEquivalent "明鏡止水"@ja ;
+    kg:englishEquivalent "crystal-clear mirror and calm water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55258-2> a ontolex:LexicalSense ;
+    skos:definition "飾り気や欲張りのない澄み切ってきれいな心。"@ja ;
+    kg:japaneseEquivalent "明鏡止水"@ja ;
+    kg:englishEquivalent "pure mind; serene mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w601654> a ontolex:Word ;
+    rdfs:label "명동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f601654> ;
+    kg:japaneseForm "明洞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D1E#kanji> ;
+    kg:japaneseReading "みょんどん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601654> ;
+    ontolex:denotes wd:Q484407 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s601654-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f601654> a ontolex:Form ;
+    ontolex:writtenRep "명동"@ko, "明洞"@ko-Hani ;
+    ontolex:phoneticRep "명동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s601654-1> a ontolex:LexicalSense ;
+    skos:definition "ソウル特別市中区にある洞。デパート、飲食店、劇場などサービス施設が多く、観光客が多く訪れるソウルの名所である。"@ja ;
+    kg:japaneseEquivalent "明洞"@ja ;
+    kg:englishEquivalent "Myeongdong"@en .
+<https://realcdh.github.io/kanjigo-lod/k/660E#w55257> a ontolex:Word ;
+    rdfs:label "명경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/660E#f55257> ;
+    kg:japaneseForm "明鏡"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/93E1#kanji> ;
+    kg:japaneseReading "めいきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55257> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%8E%E9%8F%A1> ;
+    kg:jmdictEntry "1674690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/660E#s55257-1> .
+<https://realcdh.github.io/kanjigo-lod/k/660E#f55257> a ontolex:Form ;
+    ontolex:writtenRep "명경"@ko, "明鏡"@ko-Hani ;
+    ontolex:phoneticRep "명경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/660E#s55257-1> a ontolex:LexicalSense ;
+    skos:definition "曇りのない鏡。"@ja ;
+    kg:japaneseEquivalent "明鏡"@ja ;
+    kg:englishEquivalent "clear mirror"@en .

@@ -1,0 +1,336 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DD1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji> a kg:Kanji ;
+    rdfs:label "緑"@ja ;
+    kg:koreanForm "綠"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875328 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131950000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7DD1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#r1> a kg:SoundPair ;
+    kg:onyomi "リョク"@ja-Kana ;
+    kg:hangul "록"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" ;
+    kg:initialForm "녹"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w40697> a ontolex:Word ;
+    rdfs:label "녹색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f40697> ;
+    kg:japaneseForm "緑色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "みどりいろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40697> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E8%89%B2> ;
+    kg:jmdictEntry "1555320" ;
+    kg:japaneseLexeme wd:L1831889 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s40697-1>, <https://realcdh.github.io/kanjigo-lod/k/7DD1#s40697-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f40697> a ontolex:Form ;
+    ontolex:writtenRep "녹색"@ko, "綠色"@ko-Hani ;
+    ontolex:phoneticRep "녹쌕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s40697-1> a ontolex:LexicalSense ;
+    skos:definition "黄色と青の中間色で、濃い草のような色。"@ja ;
+    kg:japaneseEquivalent "緑色"@ja ;
+    kg:englishEquivalent "green"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s40697-2> a ontolex:LexicalSense ;
+    skos:definition "自然環境をきれいに飾り、守る上で役立つもの。"@ja ;
+    kg:japaneseEquivalent "緑色"@ja ;
+    kg:englishEquivalent "being green"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w24239> a ontolex:Word ;
+    rdfs:label "녹색등"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f24239> ;
+    kg:japaneseForm "緑色灯"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24239> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s24239-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f24239> a ontolex:Form ;
+    ontolex:writtenRep "녹색등"@ko, "綠色燈"@ko-Hani ;
+    ontolex:phoneticRep "녹쌕뜽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s24239-1> a ontolex:LexicalSense ;
+    skos:definition "人や車両の通行、または飛行機の着陸を許可する緑色の明かり。"@ja ;
+    kg:japaneseEquivalent "緑色の信号灯"@ja ;
+    kg:englishEquivalent "green light"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w42966> a ontolex:Word ;
+    rdfs:label "녹"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f42966> ;
+    kg:japaneseForm "緑"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji> ;
+    kg:japaneseReading "みどり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42966> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91> ;
+    kg:jmdictEntry "1555300" ;
+    kg:japaneseLexeme wd:L307237 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s42966-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f42966> a ontolex:Form ;
+    ontolex:writtenRep "녹"@ko, "綠"@ko-Hani ;
+    ontolex:phoneticRep "녹"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s42966-1> a ontolex:LexicalSense ;
+    skos:definition "酸化作用のため金属の表面にできる赤みや黒み、青みがかった物質。"@ja ;
+    kg:japaneseEquivalent "錆"@ja ;
+    kg:englishEquivalent "rust"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w42962> a ontolex:Word ;
+    rdfs:label "녹말"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f42962> ;
+    kg:japaneseForm "緑末"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42962> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s42962-1>, <https://realcdh.github.io/kanjigo-lod/k/7DD1#s42962-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f42962> a ontolex:Form ;
+    ontolex:writtenRep "녹말"@ko, "綠末"@ko-Hani ;
+    ontolex:phoneticRep "농말"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s42962-1> a ontolex:LexicalSense ;
+    skos:definition "ジャガイモ、サツマイモ、水にふやかした緑豆などを擦り砕いて沈ませたおりを乾かした粉。"@ja ;
+    kg:englishEquivalent "starch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s42962-2> a ontolex:LexicalSense ;
+    skos:definition "緑色植物の光合成作用によって作られて根、茎、種などに貯蔵される炭水化物。"@ja ;
+    kg:japaneseEquivalent "澱粉"@ja ;
+    kg:englishEquivalent "starch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w42959> a ontolex:Word ;
+    rdfs:label "녹두"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f42959> ;
+    kg:japaneseForm "緑豆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8C46#kanji> ;
+    kg:japaneseReading "りょくとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42959> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E8%B1%86> ;
+    kg:jmdictEntry "1820130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s42959-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f42959> a ontolex:Form ;
+    ontolex:writtenRep "녹두"@ko, "綠豆"@ko-Hani ;
+    ontolex:phoneticRep "녹뚜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s42959-1> a ontolex:LexicalSense ;
+    skos:definition "ムク、八重なりのモヤシ、ピンデトクなどの材料になる緑色の小さくて丸い豆。"@ja ;
+    kg:japaneseEquivalent "緑豆"@ja ;
+    kg:englishEquivalent "mung beans; green gram"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w24305> a ontolex:Word ;
+    rdfs:label "녹화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f24305> ;
+    kg:japaneseForm "緑化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "りょっか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24305> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E5%8C%96> ;
+    kg:jmdictEntry "1644860" ;
+    kg:japaneseLexeme wd:L1831886 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s24305-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f24305> a ontolex:Form ;
+    ontolex:writtenRep "녹화"@ko, "綠化"@ko-Hani ;
+    ontolex:phoneticRep "노콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s24305-1> a ontolex:LexicalSense ;
+    skos:definition "山や野原に木と草を植え、青くすること。"@ja ;
+    kg:japaneseEquivalent "緑化"@ja ;
+    kg:englishEquivalent "afforestation; forestation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w24299> a ontolex:Word ;
+    rdfs:label "녹지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f24299> ;
+    kg:japaneseForm "緑地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "りょくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24299> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E5%9C%B0> ;
+    kg:jmdictEntry "1555370" ;
+    ontolex:denotes wd:Q22652 ;
+    kg:japaneseLexeme wd:L1188095 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s24299-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f24299> a ontolex:Form ;
+    ontolex:writtenRep "녹지"@ko, "綠地"@ko-Hani ;
+    ontolex:phoneticRep "녹찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s24299-1> a ontolex:LexicalSense ;
+    skos:definition "自然的に草や木が多く茂っていたり、計画的に草や木を多く植えた場所。"@ja ;
+    kg:japaneseEquivalent "緑地"@ja ;
+    kg:englishEquivalent "green tract of land"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w24247> a ontolex:Word ;
+    rdfs:label "녹즙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f24247> ;
+    kg:japaneseForm "緑汁"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C41#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24247> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s24247-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f24247> a ontolex:Form ;
+    ontolex:writtenRep "녹즙"@ko, "綠汁"@ko-Hani ;
+    ontolex:phoneticRep "녹쯥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s24247-1> a ontolex:LexicalSense ;
+    skos:definition "野菜をすり下ろしたり、搾ってつくった汁。"@ja ;
+    kg:japaneseEquivalent "青汁"@ja, "グリーンジュース"@ja ;
+    kg:englishEquivalent "green vegetable juice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w600568> a ontolex:Word ;
+    rdfs:label "녹조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f600568> ;
+    kg:japaneseForm "緑藻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85FB#kanji> ;
+    kg:japaneseReading "りょくそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600568> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E8%97%BB> ;
+    kg:jmdictEntry "1555350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s600568-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f600568> a ontolex:Form ;
+    ontolex:writtenRep "녹조"@ko, "綠藻"@ko-Hani ;
+    ontolex:phoneticRep "녹쪼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s600568-1> a ontolex:LexicalSense ;
+    skos:definition "葉緑素が多くて緑色を帯び、水中に生きる藻類。"@ja ;
+    kg:japaneseEquivalent "緑藻"@ja ;
+    kg:englishEquivalent "green algae"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w24244> a ontolex:Word ;
+    rdfs:label "녹음"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f24244> ;
+    kg:japaneseForm "緑陰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9670#kanji> ;
+    kg:japaneseReading "りょくいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24244> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E9%99%B0> ;
+    kg:jmdictEntry "1644900" ;
+    kg:japaneseLexeme wd:L1506387 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s24244-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f24244> a ontolex:Form ;
+    ontolex:writtenRep "녹음"@ko, "綠陰"@ko-Hani ;
+    ontolex:phoneticRep "노금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s24244-1> a ontolex:LexicalSense ;
+    skos:definition "青葉の茂った林。また、その林の緑色。"@ja ;
+    kg:japaneseEquivalent "緑陰"@ja, "緑蔭"@ja, "緑"@ja ;
+    kg:englishEquivalent "shade of trees; leafy shade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w42968> a ontolex:Word ;
+    rdfs:label "녹내장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f42968> ;
+    kg:japaneseForm "緑内障"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/969C#kanji> ;
+    kg:japaneseReading "りょくないしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42968> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E5%86%85%E9%9A%9C> ;
+    kg:jmdictEntry "1820090" ;
+    ontolex:denotes wd:Q159701 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569850> ;
+    kg:japaneseLexeme wd:L1831885 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s42968-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f42968> a ontolex:Form ;
+    ontolex:writtenRep "녹내장"@ko, "綠內障"@ko-Hani ;
+    ontolex:phoneticRep "농내장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s42968-1> a ontolex:LexicalSense ;
+    skos:definition "眼球の中の圧力が高くなって、目が痛くなったり、視力が落ちて失明する病気。"@ja ;
+    kg:japaneseEquivalent "緑内障"@ja, "青そこひ"@ja ;
+    kg:englishEquivalent "glaucoma"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w40714> a ontolex:Word ;
+    rdfs:label "녹지대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f40714> ;
+    kg:japaneseForm "緑地帯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2F#kanji> ;
+    kg:japaneseReading "りょくちたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40714> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E5%9C%B0%E5%B8%AF> ;
+    kg:jmdictEntry "1644880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s40714-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f40714> a ontolex:Form ;
+    ontolex:writtenRep "녹지대"@ko, "綠地帶"@ko-Hani ;
+    ontolex:phoneticRep "녹찌대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s40714-1> a ontolex:LexicalSense ;
+    skos:definition "自然環境を保護し公害を防ぐために都市の中やその周辺に草や木を植えた場所。"@ja ;
+    kg:japaneseEquivalent "緑地帯"@ja, "グリーンベルト"@ja ;
+    kg:englishEquivalent "greenbelt; green zone"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w24250> a ontolex:Word ;
+    rdfs:label "녹즙기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f24250> ;
+    kg:japaneseForm "緑汁機"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C41#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24250> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s24250-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f24250> a ontolex:Form ;
+    ontolex:writtenRep "녹즙기"@ko, "綠汁機"@ko-Hani ;
+    ontolex:phoneticRep "녹쯥끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s24250-1> a ontolex:LexicalSense ;
+    skos:definition "野菜を搾りしぼり汁を出せるように作った器具。"@ja ;
+    kg:japaneseEquivalent "スロージューサー"@ja, "青汁器"@ja ;
+    kg:englishEquivalent "juicer for green vegetable juice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#w40711> a ontolex:Word ;
+    rdfs:label "녹조류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DD1#f40711> ;
+    kg:japaneseForm "緑藻類"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/985E#kanji> ;
+    kg:japaneseReading "りょくそうるい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40711> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%91%E8%97%BB%E9%A1%9E> ;
+    kg:jmdictEntry "1820260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DD1#s40711-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#f40711> a ontolex:Form ;
+    ontolex:writtenRep "녹조류"@ko, "綠藻類"@ko-Hani ;
+    ontolex:phoneticRep "녹쪼류"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DD1#s40711-1> a ontolex:LexicalSense ;
+    skos:definition "葉緑素が多くて緑色を帯び、水中に生息する藻類。"@ja ;
+    kg:japaneseEquivalent "緑藻類"@ja, "緑藻植物"@ja ;
+    kg:englishEquivalent "green algae"@en .

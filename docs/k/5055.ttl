@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5055.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5055#kanji> a kg:Kanji ;
+    rdfs:label "偕"@ja ;
+    skos:exactMatch wd:Q109737627 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5055#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5055#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "해"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5055#w85167> a ontolex:Word ;
+    rdfs:label "해로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5055#f85167> ;
+    kg:japaneseForm "偕老"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5055#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8001#kanji> ;
+    kg:japaneseReading "かいろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85167> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%81%95%E8%80%81> ;
+    kg:jmdictEntry "1563770" ;
+    kg:japaneseLexeme wd:L1400745 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5055#s85167-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5055#f85167> a ontolex:Form ;
+    ontolex:writtenRep "해로"@ko, "偕老"@ko-Hani ;
+    ontolex:phoneticRep "해로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5055#s85167-1> a ontolex:LexicalSense ;
+    skos:definition "夫婦が年をとるまで仲良く一緒に暮らすこと。"@ja ;
+    kg:japaneseEquivalent "偕老"@ja, "共白髪"@ja ;
+    kg:englishEquivalent "married couple growing old together"@en .

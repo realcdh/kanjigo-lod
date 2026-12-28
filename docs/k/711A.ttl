@@ -1,0 +1,99 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/711A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/711A#kanji> a kg:Kanji ;
+    rdfs:label "焚"@ja ;
+    skos:exactMatch wd:Q109753394 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/711A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/711A#r1> a kg:SoundPair ;
+    kg:onyomi "フン"@ja-Kana ;
+    kg:hangul "분"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/711A#w60225> a ontolex:Word ;
+    rdfs:label "분신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/711A#f60225> ;
+    kg:japaneseForm "焚身"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/711A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji> ;
+    kg:japaneseReading "ふんしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60225> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/711A#s60225-1> .
+<https://realcdh.github.io/kanjigo-lod/k/711A#f60225> a ontolex:Form ;
+    ontolex:writtenRep "분신"@ko, "焚身"@ko-Hani ;
+    ontolex:phoneticRep "분신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/711A#s60225-1> a ontolex:LexicalSense ;
+    skos:definition "自分の身体に自ら火をつけること。"@ja ;
+    kg:japaneseEquivalent "焼身"@ja, "焚身"@ja ;
+    kg:englishEquivalent "self immolation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/711A#w60272> a ontolex:Word ;
+    rdfs:label "분향"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/711A#f60272> ;
+    kg:japaneseForm "焚香"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/711A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9999#kanji> ;
+    kg:japaneseReading "ふんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60272> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/711A#s60272-1> .
+<https://realcdh.github.io/kanjigo-lod/k/711A#f60272> a ontolex:Form ;
+    ontolex:writtenRep "분향"@ko, "焚香"@ko-Hani ;
+    ontolex:phoneticRep "분향"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/711A#s60272-1> a ontolex:LexicalSense ;
+    skos:definition "祭事・葬式などで、香炉に香を焚くこと。"@ja ;
+    kg:japaneseEquivalent "焼香"@ja, "焚香"@ja ;
+    kg:englishEquivalent "burning incense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/711A#w601611> a ontolex:Word ;
+    rdfs:label "분향소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/711A#f601611> ;
+    kg:japaneseForm "焚香所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/711A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9999#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601611> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/711A#s601611-1> .
+<https://realcdh.github.io/kanjigo-lod/k/711A#f601611> a ontolex:Form ;
+    ontolex:writtenRep "분향소"@ko, "焚香所"@ko-Hani ;
+    ontolex:phoneticRep "분향소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/711A#s601611-1> a ontolex:LexicalSense ;
+    skos:definition "香煙を焚きながら、祭祀や礼拝の儀式などを行う場所。"@ja ;
+    kg:japaneseEquivalent "焼香所"@ja ;
+    kg:englishEquivalent "memorial altar"@en .
+<https://realcdh.github.io/kanjigo-lod/k/711A#w60226> a ontolex:Word ;
+    rdfs:label "분신자살"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/711A#f60226> ;
+    kg:japaneseForm "焚身自殺"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/711A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60226> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/711A#s60226-1> .
+<https://realcdh.github.io/kanjigo-lod/k/711A#f60226> a ontolex:Form ;
+    ontolex:writtenRep "분신자살"@ko, "焚身自殺"@ko-Hani ;
+    ontolex:phoneticRep "분신자살"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/711A#s60226-1> a ontolex:LexicalSense ;
+    skos:definition "自分の身体に自ら火をつけて命を絶つこと。"@ja ;
+    kg:japaneseEquivalent "焼身自殺"@ja ;
+    kg:englishEquivalent "self immolation"@en .

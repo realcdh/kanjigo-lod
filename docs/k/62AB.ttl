@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62AB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62AB#kanji> a kg:Kanji ;
+    rdfs:label "披"@ja ;
+    skos:exactMatch wd:Q55414507 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/62AB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/62AB#r1> a kg:SoundPair ;
+    kg:onyomi "ヒ"@ja-Kana ;
+    kg:hangul "피"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/62AB#w83970> a ontolex:Word ;
+    rdfs:label "피력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62AB#f83970> ;
+    kg:japaneseForm "披瀝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62AB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/701D#kanji> ;
+    kg:japaneseReading "ひれき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83970> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%AB%E7%80%9D> ;
+    kg:jmdictEntry "1483480" ;
+    kg:japaneseLexeme wd:L1036832 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62AB#s83970-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62AB#f83970> a ontolex:Form ;
+    ontolex:writtenRep "피력"@ko, "披瀝"@ko-Hani ;
+    ontolex:phoneticRep "피력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62AB#s83970-1> a ontolex:LexicalSense ;
+    skos:definition "考えていることを包み隠さずに打ち明けること。"@ja ;
+    kg:japaneseEquivalent "披瀝"@ja ;
+    kg:englishEquivalent "frank speech"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62AB#w83974> a ontolex:Word ;
+    rdfs:label "피로연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62AB#f83974> ;
+    kg:japaneseForm "披露宴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62AB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9732#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB4#kanji> ;
+    kg:japaneseReading "ひろうえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83974> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%AB%E9%9C%B2%E5%AE%B4> ;
+    kg:jmdictEntry "1483500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62AB#s83974-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62AB#f83974> a ontolex:Form ;
+    ontolex:writtenRep "피로연"@ko, "披露宴"@ko-Hani ;
+    ontolex:phoneticRep "피로연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62AB#s83974-1> a ontolex:LexicalSense ;
+    skos:definition "結婚・出産など、めでたい事柄を発表するために多くの人を招いてする宴会。"@ja ;
+    kg:japaneseEquivalent "披露宴"@ja ;
+    kg:englishEquivalent "banquet; reception"@en .

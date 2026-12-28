@@ -1,0 +1,46 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/85A6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/85A6#kanji> a kg:Kanji ;
+    rdfs:label "薦"@ja ;
+    skos:exactMatch wd:Q55814593 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/85A6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/85A6#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "천"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/85A6#w78091> a ontolex:Word ;
+    rdfs:label "천거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/85A6#f78091> ;
+    kg:japaneseForm "薦挙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/85A6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji> ;
+    kg:japaneseReading "せんきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78091> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%96%A6%E6%8C%99> ;
+    kg:jmdictEntry "1888700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/85A6#s78091-1> .
+<https://realcdh.github.io/kanjigo-lod/k/85A6#f78091> a ontolex:Form ;
+    ontolex:writtenRep "천거"@ko, "薦擧"@ko-Hani ;
+    ontolex:phoneticRep "천ː거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/85A6#s78091-1> a ontolex:LexicalSense ;
+    skos:definition "人を紹介したり推薦すること。"@ja ;
+    kg:japaneseEquivalent "薦挙"@ja, "推挙"@ja, "推薦"@ja ;
+    kg:englishEquivalent "recommendation"@en .

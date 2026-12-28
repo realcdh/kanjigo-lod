@@ -1,0 +1,62 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/758F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/758F#kanji> a kg:Kanji ;
+    rdfs:label "疏"@ja ;
+    skos:exactMatch wd:Q109754705 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/758F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/758F#r1> a kg:SoundPair ;
+    kg:onyomi "ソ"@ja-Kana ;
+    kg:hangul "소"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/758F#w64083> a ontolex:Word ;
+    rdfs:label "소홀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/758F#f64083> ;
+    kg:japaneseForm "疏忽"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/758F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FFD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64083> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/758F#s64083-1> .
+<https://realcdh.github.io/kanjigo-lod/k/758F#f64083> a ontolex:Form ;
+    ontolex:writtenRep "소홀"@ko, "疏忽"@ko-Hani ;
+    ontolex:phoneticRep "소홀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/758F#s64083-1> a ontolex:LexicalSense ;
+    skos:definition "重要に考えず注意と誠意が足りないこと。"@ja ;
+    kg:japaneseEquivalent "疎か"@ja, "疎略"@ja, "軽視"@ja, "等閑"@ja ;
+    kg:englishEquivalent "carelessness; negligence; indifference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/758F#w63731> a ontolex:Word ;
+    rdfs:label "소박"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/758F#f63731> ;
+    kg:japaneseForm "疏薄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/758F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8584#kanji> ;
+    kg:japaneseReading "そはく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63731> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/758F#s63731-1> .
+<https://realcdh.github.io/kanjigo-lod/k/758F#f63731> a ontolex:Form ;
+    ontolex:writtenRep "소박"@ko, "疏薄"@ko-Hani ;
+    ontolex:phoneticRep "소박"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/758F#s63731-1> a ontolex:LexicalSense ;
+    skos:definition "妻や妾に対し、疎んじて粗末に待遇すること。"@ja ;
+    kg:japaneseEquivalent "疎薄"@ja, "疏薄"@ja, "冷遇"@ja ;
+    kg:englishEquivalent "mistreating one's wife"@en .

@@ -1,0 +1,244 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5211.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5211#kanji> a kg:Kanji ;
+    rdfs:label "刑"@ja ;
+    skos:exactMatch wd:Q55408052 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5211#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#r1> a kg:SoundPair ;
+    kg:onyomi "ケイ"@ja-Kana ;
+    kg:hangul "형"@ko ;
+    kg:wordCount 31 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w601812> a ontolex:Word ;
+    rdfs:label "형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f601812> ;
+    kg:japaneseForm "刑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji> ;
+    kg:japaneseReading "けい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601812> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91> ;
+    kg:jmdictEntry "1249610" ;
+    kg:japaneseLexeme wd:L1398933 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s601812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f601812> a ontolex:Form ;
+    ontolex:writtenRep "형"@ko, "刑"@ko-Hani ;
+    ontolex:phoneticRep "형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s601812-1> a ontolex:LexicalSense ;
+    skos:definition "法律に基づいて罪を犯した人に罰を科すること。また、その罰。"@ja ;
+    kg:japaneseEquivalent "刑"@ja, "刑罰"@ja ;
+    kg:englishEquivalent "punishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85791> a ontolex:Word ;
+    rdfs:label "형사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85791> ;
+    kg:japaneseForm "刑事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "けいじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85791> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E4%BA%8B> ;
+    kg:jmdictEntry "1249660" ;
+    kg:japaneseLexeme wd:L1403661 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85791-1>, <https://realcdh.github.io/kanjigo-lod/k/5211#s85791-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85791> a ontolex:Form ;
+    ontolex:writtenRep "형사"@ko, "刑事"@ko-Hani ;
+    ontolex:phoneticRep "형사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85791-1> a ontolex:LexicalSense ;
+    skos:definition "刑法の適用を受ける事件。"@ja ;
+    kg:japaneseEquivalent "刑事"@ja ;
+    kg:englishEquivalent "criminal case"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85791-2> a ontolex:LexicalSense ;
+    skos:definition "犯罪の捜査および犯人の逮捕などに携わる私服警察官。"@ja ;
+    kg:japaneseEquivalent "刑事"@ja ;
+    kg:englishEquivalent "detective; investigator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85710> a ontolex:Word ;
+    rdfs:label "형기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85710> ;
+    kg:japaneseForm "刑期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "けいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85710> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E6%9C%9F> ;
+    kg:jmdictEntry "1249620" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565347> ;
+    kg:japaneseLexeme wd:L1402321 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85710-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85710> a ontolex:Form ;
+    ontolex:writtenRep "형기"@ko, "刑期"@ko-Hani ;
+    ontolex:phoneticRep "형기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85710-1> a ontolex:LexicalSense ;
+    skos:definition "刑罰を受ける期間。"@ja ;
+    kg:japaneseEquivalent "刑期"@ja ;
+    kg:englishEquivalent "term in prison; jail term"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85790> a ontolex:Word ;
+    rdfs:label "형법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85790> ;
+    kg:japaneseForm "刑法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "けいほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85790> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E6%B3%95> ;
+    kg:jmdictEntry "1249790" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565337> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85790-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85790> a ontolex:Form ;
+    ontolex:writtenRep "형법"@ko, "刑法"@ko-Hani ;
+    ontolex:phoneticRep "형뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85790-1> a ontolex:LexicalSense ;
+    skos:definition "犯罪と刑罰の種類や程度などを定めた法律体系。"@ja ;
+    kg:japaneseEquivalent "刑法"@ja ;
+    kg:englishEquivalent "criminal law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85789> a ontolex:Word ;
+    rdfs:label "형벌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85789> ;
+    kg:japaneseForm "刑罰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F70#kanji> ;
+    kg:japaneseReading "けいばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85789> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E7%BD%B0> ;
+    kg:jmdictEntry "1249780" ;
+    ontolex:denotes wd:Q32098 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565300> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85789-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85789> a ontolex:Form ;
+    ontolex:writtenRep "형벌"@ko, "刑罰"@ko-Hani ;
+    ontolex:phoneticRep "형벌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85789-1> a ontolex:LexicalSense ;
+    skos:definition "法律に基づいて罪を犯した人に罰を科すること。また、その罰。"@ja ;
+    kg:japaneseEquivalent "刑罰"@ja ;
+    kg:englishEquivalent "punishment; penalty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85712> a ontolex:Word ;
+    rdfs:label "형량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85712> ;
+    kg:japaneseForm "刑量"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:reorderedForm "量刑"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85712> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85712-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85712> a ontolex:Form ;
+    ontolex:writtenRep "형량"@ko, "刑量"@ko-Hani ;
+    ontolex:phoneticRep "형냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85712-1> a ontolex:LexicalSense ;
+    skos:definition "罪人に科す刑罰の量や程度。"@ja ;
+    kg:japaneseEquivalent "量刑"@ja ;
+    kg:englishEquivalent "sentence; penalty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w91392> a ontolex:Word ;
+    rdfs:label "형무관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f91392> ;
+    kg:japaneseForm "刑務官"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B98#kanji> ;
+    kg:japaneseReading "けいむかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91392> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E5%8B%99%E5%AE%98> ;
+    kg:jmdictEntry "1249800" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564974> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s91392-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f91392> a ontolex:Form ;
+    ontolex:writtenRep "형무관"@ko, "刑務官"@ko-Hani ;
+    ontolex:phoneticRep "형무관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s91392-1> a ontolex:LexicalSense ;
+    skos:definition "「교도관(矯導官)」の前の用語。"@ja ;
+    kg:japaneseEquivalent "刑務官"@ja ;
+    kg:englishEquivalent "prison officer; prison guard; correctional officer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85788> a ontolex:Word ;
+    rdfs:label "형무소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85788> ;
+    kg:japaneseForm "刑務所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "けいむしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85788> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E5%8B%99%E6%89%80> ;
+    kg:jmdictEntry "1249820" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565362> ;
+    kg:japaneseLexeme wd:L1407529 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85788-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85788> a ontolex:Form ;
+    ontolex:writtenRep "형무소"@ko, "刑務所"@ko-Hani ;
+    ontolex:phoneticRep "형무소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85788-1> a ontolex:LexicalSense ;
+    skos:definition "「교도소(矯導所)」の前の用語。"@ja ;
+    kg:japaneseEquivalent "刑務所"@ja ;
+    kg:englishEquivalent "prison; jail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85832> a ontolex:MultiwordExpression ;
+    rdfs:label "형사 재판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85832> ;
+    kg:japaneseForm "刑事裁判"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88C1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5224#kanji> ;
+    kg:japaneseReading "けいじさいばん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85832> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E4%BA%8B%E8%A3%81%E5%88%A4> ;
+    kg:jmdictEntry "1249670" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565473> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85832-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85832> a ontolex:Form ;
+    ontolex:writtenRep "형사 재판"@ko, "刑事裁判"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85832-1> a ontolex:LexicalSense ;
+    skos:definition "刑法の適用を受ける事件に関する裁判。"@ja ;
+    kg:japaneseEquivalent "刑事裁判"@ja ;
+    kg:englishEquivalent "criminal trial"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5211#w85792> a ontolex:MultiwordExpression ;
+    rdfs:label "형사 소송"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5211#f85792> ;
+    kg:japaneseForm "刑事訴訟"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A34#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A1F#kanji> ;
+    kg:japaneseReading "けいじそしょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85792> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%91%E4%BA%8B%E8%A8%B4%E8%A8%9F> ;
+    kg:jmdictEntry "1249710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5211#s85792-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5211#f85792> a ontolex:Form ;
+    ontolex:writtenRep "형사 소송"@ko, "刑事訴訟"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5211#s85792-1> a ontolex:LexicalSense ;
+    skos:definition "刑法に反した人に刑罰を科すための裁判手続き。"@ja ;
+    kg:japaneseEquivalent "刑事訴訟"@ja ;
+    kg:englishEquivalent "criminal case"@en .

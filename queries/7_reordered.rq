@@ -1,0 +1,8 @@
+# 日本語とは漢字の順がちがう語
+PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?韓国語 ?韓国の順 ?日本の順 ?レベル WHERE {
+  ?w kg:reorderedForm ?日本の順 ; kg:japaneseForm ?韓国の順 ; rdfs:label ?韓国語 .
+  OPTIONAL { ?w kg:level ?レベル }
+} ORDER BY ?日本の順

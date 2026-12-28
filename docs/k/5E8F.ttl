@@ -1,0 +1,235 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E8F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji> a kg:Kanji ;
+    rdfs:label "序"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901442 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151000000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5E8F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#r1> a kg:SoundPair ;
+    kg:onyomi "ジョ"@ja-Kana ;
+    kg:hangul "서"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w62853> a ontolex:Word ;
+    rdfs:label "서열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f62853> ;
+    kg:japaneseForm "序列"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5217#kanji> ;
+    kg:japaneseReading "じょれつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8F%E5%88%97> ;
+    kg:jmdictEntry "1345550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62853-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f62853> a ontolex:Form ;
+    ontolex:writtenRep "서열"@ko, "序列"@ko-Hani ;
+    ontolex:phoneticRep "서ː열"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62853-1> a ontolex:LexicalSense ;
+    skos:definition "価値や地位の高低によって順に並ぶこと。また、その順序。"@ja ;
+    kg:japaneseEquivalent "序列"@ja ;
+    kg:englishEquivalent "rank; grade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w62882> a ontolex:Word ;
+    rdfs:label "서막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f62882> ;
+    kg:japaneseForm "序幕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E55#kanji> ;
+    kg:japaneseReading "じょまく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62882> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8F%E5%B9%95> ;
+    kg:jmdictEntry "1345540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62882-1>, <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62882-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f62882> a ontolex:Form ;
+    ontolex:writtenRep "서막"@ko, "序幕"@ko-Hani ;
+    ontolex:phoneticRep "서ː막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62882-1> a ontolex:LexicalSense ;
+    skos:definition "芝居などで、人物や事件などを紹介する内容となる、最初の幕。"@ja ;
+    kg:japaneseEquivalent "序幕"@ja ;
+    kg:englishEquivalent "opening act"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62882-2> a ontolex:LexicalSense ;
+    skos:definition "重要な事の始まりや発端。"@ja ;
+    kg:japaneseEquivalent "序幕"@ja, "幕開け"@ja ;
+    kg:englishEquivalent "prelude; prologue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w63088> a ontolex:Word ;
+    rdfs:label "서수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f63088> ;
+    kg:japaneseForm "序数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "じょすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63088> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8F%E6%95%B0> ;
+    kg:jmdictEntry "1711780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s63088-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f63088> a ontolex:Form ;
+    ontolex:writtenRep "서수"@ko, "序數"@ko-Hani ;
+    ontolex:phoneticRep "서ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s63088-1> a ontolex:LexicalSense ;
+    skos:definition "物の順序を表す数。"@ja ;
+    kg:japaneseEquivalent "序数"@ja, "順序数"@ja ;
+    kg:englishEquivalent "ordinal number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w62891> a ontolex:Word ;
+    rdfs:label "서문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f62891> ;
+    kg:japaneseForm "序文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "じょぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62891> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8F%E6%96%87> ;
+    kg:jmdictEntry "1345530" ;
+    kg:japaneseLexeme wd:L1828204 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62891-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f62891> a ontolex:Form ;
+    ontolex:writtenRep "서문"@ko, "序文"@ko-Hani ;
+    ontolex:phoneticRep "서ː문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62891-1> a ontolex:LexicalSense ;
+    skos:definition "書物などの初めに内容と目的などを簡略に書き記した文章。"@ja ;
+    kg:japaneseEquivalent "序文"@ja, "叙文"@ja, "端書"@ja, "序"@ja ;
+    kg:englishEquivalent "preface; foreword; introduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w62623> a ontolex:Word ;
+    rdfs:label "서곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f62623> ;
+    kg:japaneseForm "序曲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F2#kanji> ;
+    kg:japaneseReading "じょきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62623> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8F%E6%9B%B2> ;
+    kg:jmdictEntry "1345490" ;
+    ontolex:denotes wd:Q202287 ;
+    kg:japaneseLexeme wd:L1828315 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62623-1>, <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62623-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f62623> a ontolex:Form ;
+    ontolex:writtenRep "서곡"@ko, "序曲"@ko-Hani ;
+    ontolex:phoneticRep "서ː곡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62623-1> a ontolex:LexicalSense ;
+    skos:definition "オペラ・オラトリオなどの最初に演奏される曲。"@ja ;
+    kg:japaneseEquivalent "序曲"@ja, "オーバーチュア"@ja, "プレリュード"@ja ;
+    kg:englishEquivalent "prelude"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62623-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）物事の始まり。"@ja ;
+    kg:japaneseEquivalent "序曲"@ja ;
+    kg:englishEquivalent "prelude"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w63054> a ontolex:Word ;
+    rdfs:label "서설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f63054> ;
+    kg:japaneseForm "序説"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji> ;
+    kg:japaneseReading "じょせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63054> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8F%E8%AA%AC> ;
+    kg:jmdictEntry "1345510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s63054-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f63054> a ontolex:Form ;
+    ontolex:writtenRep "서설"@ko, "序說"@ko-Hani ;
+    ontolex:phoneticRep "서ː설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s63054-1> a ontolex:LexicalSense ;
+    skos:definition "本論に入る前の、前置きの解説。"@ja ;
+    kg:japaneseEquivalent "序説"@ja, "序論"@ja ;
+    kg:englishEquivalent "introduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w62674> a ontolex:Word ;
+    rdfs:label "서두"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f62674> ;
+    kg:japaneseForm "序頭"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62674> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62674-1>, <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62674-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f62674> a ontolex:Form ;
+    ontolex:writtenRep "서두"@ko, "序頭"@ko-Hani ;
+    ontolex:phoneticRep "서ː두"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62674-1> a ontolex:LexicalSense ;
+    skos:definition "事や談話のはじめの部分。"@ja ;
+    kg:japaneseEquivalent "冒頭"@ja, "前置き"@ja ;
+    kg:englishEquivalent "start; beginning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62674-2> a ontolex:LexicalSense ;
+    skos:definition "ある順番の一番先。"@ja ;
+    kg:japaneseEquivalent "最初"@ja, "真っ先"@ja ;
+    kg:englishEquivalent "start; beginning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w62854> a ontolex:Word ;
+    rdfs:label "서열화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f62854> ;
+    kg:japaneseForm "序列化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "じょれつか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62854> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s62854-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f62854> a ontolex:Form ;
+    ontolex:writtenRep "서열화"@ko, "序列化"@ko-Hani ;
+    ontolex:phoneticRep "서ː열화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s62854-1> a ontolex:LexicalSense ;
+    skos:definition "価値や地位の高低に従って順に並べること。"@ja ;
+    kg:japaneseEquivalent "序列化"@ja ;
+    kg:englishEquivalent "ranking; ordering; sequencing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#w63102> a ontolex:Word ;
+    rdfs:label "서수사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8F#f63102> ;
+    kg:japaneseForm "序数詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "じょすうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63102> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8F%E6%95%B0%E8%A9%9E> ;
+    kg:jmdictEntry "2833533" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8F#s63102-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#f63102> a ontolex:Form ;
+    ontolex:writtenRep "서수사"@ko, "序數詞"@ko-Hani ;
+    ontolex:phoneticRep "서ː수사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8F#s63102-1> a ontolex:LexicalSense ;
+    skos:definition "物の順序を表す言葉。"@ja ;
+    kg:japaneseEquivalent "序数詞"@ja ;
+    kg:englishEquivalent "ordinal numeral"@en .

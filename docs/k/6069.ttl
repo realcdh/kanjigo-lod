@@ -1,0 +1,192 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6069.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6069#kanji> a kg:Kanji ;
+    rdfs:label "恩"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54901216 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160090000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6069#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#r1> a kg:SoundPair ;
+    kg:onyomi "オン"@ja-Kana ;
+    kg:hangul "은"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6069#w71818> a ontolex:Word ;
+    rdfs:label "은혜"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6069#f71818> ;
+    kg:japaneseForm "恩恵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6069#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6075#kanji> ;
+    kg:japaneseReading "おんけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71818> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%81%A9%E6%81%B5> ;
+    kg:jmdictEntry "1183140" ;
+    kg:japaneseLexeme wd:L1338316 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6069#s71818-1>, <https://realcdh.github.io/kanjigo-lod/k/6069#s71818-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#f71818> a ontolex:Form ;
+    ontolex:writtenRep "은혜"@ko, "恩惠"@ko-Hani ;
+    ontolex:phoneticRep "은혜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71818-1> a ontolex:LexicalSense ;
+    skos:definition "自然や人が施す助け。"@ja ;
+    kg:japaneseEquivalent "恩恵"@ja, "恵み"@ja ;
+    kg:englishEquivalent "favor; help"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71818-2> a ontolex:LexicalSense ;
+    skos:definition "神が人間に施す愛。"@ja ;
+    kg:japaneseEquivalent "恩恵"@ja, "恵み"@ja, "恩寵"@ja ;
+    kg:englishEquivalent "divine love"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#w71184> a ontolex:Word ;
+    rdfs:label "은인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6069#f71184> ;
+    kg:japaneseForm "恩人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6069#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "おんじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71184> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%81%A9%E4%BA%BA> ;
+    kg:jmdictEntry "1183230" ;
+    kg:japaneseLexeme wd:L1081906 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6069#s71184-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#f71184> a ontolex:Form ;
+    ontolex:writtenRep "은인"@ko, "恩人"@ko-Hani ;
+    ontolex:phoneticRep "으닌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71184-1> a ontolex:LexicalSense ;
+    skos:definition "恩恵を施してくれた人。"@ja ;
+    kg:japaneseEquivalent "恩人"@ja ;
+    kg:englishEquivalent "savior; benefactor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#w90371> a ontolex:Word ;
+    rdfs:label "은공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6069#f90371> ;
+    kg:japaneseForm "恩功"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6069#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90371> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6069#s90371-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#f90371> a ontolex:Form ;
+    ontolex:writtenRep "은공"@ko, "恩功"@ko-Hani ;
+    ontolex:phoneticRep "은공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s90371-1> a ontolex:LexicalSense ;
+    skos:definition "恩恵と功労。"@ja ;
+    kg:japaneseEquivalent "恩"@ja ;
+    kg:englishEquivalent "favor and sacrifice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#w71190> a ontolex:Word ;
+    rdfs:label "은총"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6069#f71190> ;
+    kg:japaneseForm "恩寵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6069#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BF5#kanji> ;
+    kg:japaneseReading "おんちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71190> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%81%A9%E5%AF%B5> ;
+    kg:jmdictEntry "1183260" ;
+    kg:japaneseLexeme wd:L1082028 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6069#s71190-1>, <https://realcdh.github.io/kanjigo-lod/k/6069#s71190-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#f71190> a ontolex:Form ;
+    ontolex:writtenRep "은총"@ko, "恩寵"@ko-Hani ;
+    ontolex:phoneticRep "은총"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71190-1> a ontolex:LexicalSense ;
+    skos:definition "地位の高い人から受ける特別な関心と愛。"@ja ;
+    kg:japaneseEquivalent "恩寵"@ja ;
+    kg:englishEquivalent "care; attention"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71190-2> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、人類に対する神の恵みと愛。"@ja ;
+    kg:japaneseEquivalent "恩寵"@ja ;
+    kg:englishEquivalent "grace; blessing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#w71170> a ontolex:Word ;
+    rdfs:label "은사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6069#f71170> ;
+    kg:japaneseForm "恩師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6069#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "おんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71170> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%81%A9%E5%B8%AB> ;
+    kg:jmdictEntry "1183160" ;
+    kg:japaneseLexeme wd:L1081888 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6069#s71170-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#f71170> a ontolex:Form ;
+    ontolex:writtenRep "은사"@ko, "恩師"@ko-Hani ;
+    ontolex:phoneticRep "은사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71170-1> a ontolex:LexicalSense ;
+    skos:definition "教えを受けた、恩のある先生。"@ja ;
+    kg:japaneseEquivalent "恩師"@ja ;
+    kg:englishEquivalent "teacher"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#w90380> a ontolex:Word ;
+    rdfs:label "은덕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6069#f90380> ;
+    kg:japaneseForm "恩徳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6069#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji> ;
+    kg:japaneseReading "おんとく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90380> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%81%A9%E5%BE%B3> ;
+    kg:jmdictEntry "2094060" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6069#s90380-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#f90380> a ontolex:Form ;
+    ontolex:writtenRep "은덕"@ko, "恩德"@ko-Hani ;
+    ontolex:phoneticRep "은덕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s90380-1> a ontolex:LexicalSense ;
+    skos:definition "恩恵と徳。また、ありがたい徳。"@ja ;
+    kg:japaneseEquivalent "恩徳"@ja ;
+    kg:englishEquivalent "favor and virtue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#w71171> a ontolex:Word ;
+    rdfs:label "은사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6069#f71171> ;
+    kg:japaneseForm "恩賜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6069#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CDC#kanji> ;
+    kg:japaneseReading "おんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71171> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%81%A9%E8%B3%9C> ;
+    kg:jmdictEntry "1183170" ;
+    kg:japaneseLexeme wd:L1338585 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6069#s71171-1>, <https://realcdh.github.io/kanjigo-lod/k/6069#s71171-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6069#f71171> a ontolex:Form ;
+    ontolex:writtenRep "은사"@ko, "恩賜"@ko-Hani ;
+    ontolex:phoneticRep "은사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71171-1> a ontolex:LexicalSense ;
+    skos:definition "王が臣下に物を贈ること。また、その贈り物。"@ja ;
+    kg:japaneseEquivalent "恩賜"@ja ;
+    kg:englishEquivalent "bestowment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6069#s71171-2> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、神様が人に与えた才能。"@ja ;
+    kg:japaneseEquivalent "恩賜"@ja ;
+    kg:englishEquivalent "gift; talent"@en .

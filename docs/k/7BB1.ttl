@@ -1,0 +1,44 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BB1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BB1#kanji> a kg:Kanji ;
+    rdfs:label "箱"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875038 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131500000> .
+<https://realcdh.github.io/kanjigo-lod/k/7BB1#w62801> a ontolex:Word ;
+    rdfs:label "상자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BB1#f62801> ;
+    kg:japaneseForm "箱子"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BB1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62801> ;
+    kg:koreanLexeme wd:L1547740 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BB1#s62801-1>, <https://realcdh.github.io/kanjigo-lod/k/7BB1#s62801-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7BB1#f62801> a ontolex:Form ;
+    ontolex:writtenRep "상자"@ko, "箱子"@ko-Hani ;
+    ontolex:phoneticRep "상자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BB1#s62801-1> a ontolex:LexicalSense ;
+    skos:definition "木・紙などで作った、物を入れるための方形の器。"@ja ;
+    kg:japaneseEquivalent "箱"@ja, "函"@ja, "ケース"@ja ;
+    kg:englishEquivalent "box"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BB1#s62801-2> a ontolex:LexicalSense ;
+    skos:definition "物を箱に入れて数える単位。"@ja ;
+    kg:japaneseEquivalent "箱"@ja, "函"@ja ;
+    kg:englishEquivalent "box"@en .

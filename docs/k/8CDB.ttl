@@ -1,0 +1,282 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CDB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji> a kg:Kanji ;
+    rdfs:label "賛"@ja ;
+    kg:koreanForm "讚"@ko-Hani, "贊"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901350 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150800000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CDB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#r1> a kg:SoundPair ;
+    kg:onyomi "サン"@ja-Kana ;
+    kg:hangul "찬"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w24805> a ontolex:Word ;
+    rdfs:label "찬성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f24805> ;
+    kg:japaneseForm "賛成"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji> ;
+    kg:japaneseReading "さんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24805> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9B%E6%88%90> ;
+    kg:jmdictEntry "1304200" ;
+    kg:japaneseLexeme wd:L1558333 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s24805-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f24805> a ontolex:Form ;
+    ontolex:writtenRep "찬성"@ko, "贊成"@ko-Hani ;
+    ontolex:phoneticRep "찬ː성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s24805-1> a ontolex:LexicalSense ;
+    skos:definition "人の意見や考えなどが良いと認めて、それに同意すること。"@ja ;
+    kg:japaneseEquivalent "賛成"@ja ;
+    kg:englishEquivalent "agreement; consent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77935> a ontolex:Word ;
+    rdfs:label "찬조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77935> ;
+    kg:japaneseForm "賛助"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52A9#kanji> ;
+    kg:japaneseReading "さんじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77935> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9B%E5%8A%A9> ;
+    kg:jmdictEntry "1304190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77935-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77935> a ontolex:Form ;
+    ontolex:writtenRep "찬조"@ko, "贊助"@ko-Hani ;
+    ontolex:phoneticRep "찬ː조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77935-1> a ontolex:LexicalSense ;
+    skos:definition "ある事の趣旨に賛成して力を添えること。"@ja ;
+    kg:japaneseEquivalent "賛助"@ja ;
+    kg:englishEquivalent "support; sponsorship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77660> a ontolex:Word ;
+    rdfs:label "찬반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77660> ;
+    kg:japaneseForm "賛反"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77660> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77660-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77660> a ontolex:Form ;
+    ontolex:writtenRep "찬반"@ko, "贊反"@ko-Hani ;
+    ontolex:phoneticRep "찬ː반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77660-1> a ontolex:LexicalSense ;
+    skos:definition "賛成と反対。"@ja ;
+    kg:japaneseEquivalent "賛否"@ja ;
+    kg:englishEquivalent "approval and disapproval"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w79232> a ontolex:Word ;
+    rdfs:label "찬동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f79232> ;
+    kg:japaneseForm "賛同"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540C#kanji> ;
+    kg:japaneseReading "さんどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79232> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9B%E5%90%8C> ;
+    kg:jmdictEntry "1304210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s79232-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f79232> a ontolex:Form ;
+    ontolex:writtenRep "찬동"@ko, "贊同"@ko-Hani ;
+    ontolex:phoneticRep "찬ː동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s79232-1> a ontolex:LexicalSense ;
+    skos:definition "ある行動や意見などに賛成し、同意すること。"@ja ;
+    kg:japaneseEquivalent "賛同"@ja ;
+    kg:englishEquivalent "approval; support"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77870> a ontolex:Word ;
+    rdfs:label "찬양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77870> ;
+    kg:japaneseForm "賛揚"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63DA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77870> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77870-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77870> a ontolex:Form ;
+    ontolex:writtenRep "찬양"@ko, "讚揚"@ko-Hani ;
+    ontolex:phoneticRep "차ː냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77870-1> a ontolex:LexicalSense ;
+    skos:definition "美しさと素晴らしさを表現し、大きく褒め称えること。"@ja ;
+    kg:japaneseEquivalent "称え"@ja, "讃え"@ja, "褒め称え"@ja ;
+    kg:englishEquivalent "praise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77637> a ontolex:Word ;
+    rdfs:label "찬미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77637> ;
+    kg:japaneseForm "賛美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "さんび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77637> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9B%E7%BE%8E> ;
+    kg:jmdictEntry "1304240" ;
+    kg:japaneseLexeme wd:L1832969 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77637-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77637> a ontolex:Form ;
+    ontolex:writtenRep "찬미"@ko, "讚美"@ko-Hani ;
+    ontolex:phoneticRep "찬ː미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77637-1> a ontolex:LexicalSense ;
+    skos:definition "美しいものや立派なものを高く評価して褒め称えること。"@ja ;
+    kg:japaneseEquivalent "賛美"@ja, "讚美"@ja ;
+    kg:englishEquivalent "praise; compliment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77837> a ontolex:Word ;
+    rdfs:label "찬사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77837> ;
+    kg:japaneseForm "賛辞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    kg:japaneseReading "さんじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77837> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9B%E8%BE%9E> ;
+    kg:jmdictEntry "1304180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77837-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77837> a ontolex:Form ;
+    ontolex:writtenRep "찬사"@ko, "讚辭"@ko-Hani ;
+    ontolex:phoneticRep "찬ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77837-1> a ontolex:LexicalSense ;
+    skos:definition "立派な点を表現して褒め称える言葉や文章。"@ja ;
+    kg:japaneseEquivalent "賛辞"@ja, "讚辞"@ja ;
+    kg:englishEquivalent "praise; compliment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77932> a ontolex:Word ;
+    rdfs:label "찬송"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77932> ;
+    kg:japaneseForm "賛頌"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/980C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77932> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77932-1>, <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77932-2>, <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77932-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77932> a ontolex:Form ;
+    ontolex:writtenRep "찬송"@ko, "讚頌"@ko-Hani ;
+    ontolex:phoneticRep "찬ː송"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77932-1> a ontolex:LexicalSense ;
+    skos:definition "美しくて立派な徳行を褒め称えること。"@ja ;
+    kg:japaneseEquivalent "賛美"@ja, "讚美"@ja ;
+    kg:englishEquivalent "praise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77932-2> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、神様の愛と恩恵を表現して褒め称える歌。"@ja ;
+    kg:japaneseEquivalent "賛美"@ja, "讚美"@ja ;
+    kg:englishEquivalent "hymn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77932-3> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、神様の恩恵を褒め称えること。また、そのこと。"@ja ;
+    kg:japaneseEquivalent "賛美"@ja, "讚美"@ja ;
+    kg:englishEquivalent "glorification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77936> a ontolex:Word ;
+    rdfs:label "찬조금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77936> ;
+    kg:japaneseForm "賛助金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "さんじょきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77936> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77936-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77936> a ontolex:Form ;
+    ontolex:writtenRep "찬조금"@ko, "贊助金"@ko-Hani ;
+    ontolex:phoneticRep "찬ː조금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77936-1> a ontolex:LexicalSense ;
+    skos:definition "ある事の趣旨に賛成して力を添えるために出す金銭。"@ja ;
+    kg:japaneseEquivalent "賛助金"@ja ;
+    kg:englishEquivalent "contribution; donation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w91212> a ontolex:Word ;
+    rdfs:label "찬성표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f91212> ;
+    kg:japaneseForm "賛成票"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    kg:japaneseReading "さんせいひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91212> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B3%9B%E6%88%90%E7%A5%A8> ;
+    kg:jmdictEntry "2631480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s91212-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f91212> a ontolex:Form ;
+    ontolex:writtenRep "찬성표"@ko, "贊成票"@ko-Hani ;
+    ontolex:phoneticRep "찬ː성표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s91212-1> a ontolex:LexicalSense ;
+    skos:definition "投票で、賛成の意を表す票。"@ja ;
+    kg:japaneseEquivalent "賛成票"@ja ;
+    kg:englishEquivalent "approval vote; yes vote"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77838> a ontolex:Word ;
+    rdfs:label "찬송가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77838> ;
+    kg:japaneseForm "賛頌歌"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/980C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77838> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77838-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77838> a ontolex:Form ;
+    ontolex:writtenRep "찬송가"@ko, "讚頌歌"@ko-Hani ;
+    ontolex:phoneticRep "찬ː송가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77838-1> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、神様の愛と恩恵を表現して褒め称える歌。"@ja ;
+    kg:japaneseEquivalent "賛美歌"@ja ;
+    kg:englishEquivalent "hymn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#w77661> a ontolex:Word ;
+    rdfs:label "찬반양론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CDB#f77661> ;
+    kg:japaneseForm "賛反両論"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CDB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77661> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CDB#s77661-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#f77661> a ontolex:Form ;
+    ontolex:writtenRep "찬반양론"@ko, "贊反兩論"@ko-Hani ;
+    ontolex:phoneticRep "찬ː반냥논"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CDB#s77661-1> a ontolex:LexicalSense ;
+    skos:definition "賛成と反対が対立する二つの主張。"@ja ;
+    kg:japaneseEquivalent "賛否両論"@ja ;
+    kg:englishEquivalent "pros and cons"@en .

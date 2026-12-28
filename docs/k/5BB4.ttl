@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BB4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#kanji> a kg:Kanji ;
+    rdfs:label "宴"@ja ;
+    skos:exactMatch wd:Q55408465 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BB4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#r1> a kg:SoundPair ;
+    kg:onyomi "エン"@ja-Kana ;
+    kg:hangul "연"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#w67801> a ontolex:Word ;
+    rdfs:label "연회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BB4#f67801> ;
+    kg:japaneseForm "宴会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BB4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "えんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67801> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%B4%E4%BC%9A> ;
+    kg:jmdictEntry "1176320" ;
+    ontolex:denotes wd:Q626066 ;
+    kg:japaneseLexeme wd:L1327794 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BB4#s67801-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#f67801> a ontolex:Form ;
+    ontolex:writtenRep "연회"@ko, "宴會"@ko-Hani ;
+    ontolex:phoneticRep "연ː회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#s67801-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人が集まって酒食を共にしながら楽しむパーティー。"@ja ;
+    kg:japaneseEquivalent "宴会"@ja, "宴"@ja ;
+    kg:englishEquivalent "banquet; party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#w67803> a ontolex:Word ;
+    rdfs:label "연회장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BB4#f67803> ;
+    kg:japaneseForm "宴会場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BB4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "えんかいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67803> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%B4%E4%BC%9A%E5%A0%B4> ;
+    kg:jmdictEntry "1757400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BB4#s67803-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#f67803> a ontolex:Form ;
+    ontolex:writtenRep "연회장"@ko, "宴會場"@ko-Hani ;
+    ontolex:phoneticRep "연ː회장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BB4#s67803-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人が集まって酒食を共にしながら楽しむパーティーを行う所。"@ja ;
+    kg:japaneseEquivalent "宴会場"@ja ;
+    kg:englishEquivalent "banquet hall"@en .

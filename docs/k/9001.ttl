@@ -1,0 +1,643 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9001.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9001#kanji> a kg:Kanji ;
+    rdfs:label "送"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874874 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131090000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9001#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "송"@ko ;
+    kg:wordCount 73 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64673> a ontolex:Word ;
+    rdfs:label "송별회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64673> ;
+    kg:japaneseForm "送別会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "そうべつかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64673> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E5%88%A5%E4%BC%9A> ;
+    kg:jmdictEntry "1402860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64673-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64673> a ontolex:Form ;
+    ontolex:writtenRep "송별회"@ko, "送別會"@ko-Hani ;
+    ontolex:phoneticRep "송ː별회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64673-1> a ontolex:LexicalSense ;
+    skos:definition "別れて行く人を送る前に寂しい思いをいやし、幸運を祈る意味で開く会。"@ja ;
+    kg:japaneseEquivalent "送別会"@ja ;
+    kg:englishEquivalent "farewell party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64664> a ontolex:Word ;
+    rdfs:label "송년회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64664> ;
+    kg:japaneseForm "送年会"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64664> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64664-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64664> a ontolex:Form ;
+    ontolex:writtenRep "송년회"@ko, "送年會"@ko-Hani ;
+    ontolex:phoneticRep "송ː년회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64664-1> a ontolex:LexicalSense ;
+    skos:definition "年末に家族や友人、同僚たちと共に一年を省みながら楽しむ宴会。"@ja ;
+    kg:japaneseEquivalent "忘年会"@ja ;
+    kg:englishEquivalent "year-end party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64674> a ontolex:Word ;
+    rdfs:label "송부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64674> ;
+    kg:japaneseForm "送付"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED8#kanji> ;
+    kg:japaneseReading "そうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64674> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E4%BB%98> ;
+    kg:jmdictEntry "1402840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64674> a ontolex:Form ;
+    ontolex:writtenRep "송부"@ko, "送付"@ko-Hani ;
+    ontolex:phoneticRep "송ː부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64674-1> a ontolex:LexicalSense ;
+    skos:definition "手紙や書類、品物などを送り届けること。"@ja ;
+    kg:japaneseEquivalent "送付"@ja ;
+    kg:englishEquivalent "sending; forwarding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64812> a ontolex:Word ;
+    rdfs:label "송신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64812> ;
+    kg:japaneseForm "送信"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji> ;
+    kg:japaneseReading "そうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64812> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E4%BF%A1> ;
+    kg:jmdictEntry "1402820" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64812> a ontolex:Form ;
+    ontolex:writtenRep "송신"@ko, "送信"@ko-Hani ;
+    ontolex:phoneticRep "송신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64812-1> a ontolex:LexicalSense ;
+    skos:definition "主に電気や電波を利用して電報や電話・ラジオ・テレビジョン放送などの信号を送ること。"@ja ;
+    kg:japaneseEquivalent "送信"@ja ;
+    kg:englishEquivalent "transmission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63822> a ontolex:Word ;
+    rdfs:label "송출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63822> ;
+    kg:japaneseForm "送出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "そうしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63822> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E5%87%BA> ;
+    kg:jmdictEntry "1402810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63822-1>, <https://realcdh.github.io/kanjigo-lod/k/9001#s63822-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63822> a ontolex:Form ;
+    ontolex:writtenRep "송출"@ko, "送出"@ko-Hani ;
+    ontolex:phoneticRep "송ː출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63822-1> a ontolex:LexicalSense ;
+    skos:definition "労働者を海外に送り込むこと。"@ja ;
+    kg:japaneseEquivalent "送り込み"@ja ;
+    kg:englishEquivalent "sending; dispatch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63822-2> a ontolex:LexicalSense ;
+    skos:definition "電気・電波・情報などを機械的に伝達すること。"@ja ;
+    kg:japaneseEquivalent "送出"@ja ;
+    kg:englishEquivalent "transmission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64671> a ontolex:Word ;
+    rdfs:label "송별"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64671> ;
+    kg:japaneseForm "送別"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji> ;
+    kg:japaneseReading "そうべつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E5%88%A5> ;
+    kg:jmdictEntry "1402850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64671> a ontolex:Form ;
+    ontolex:writtenRep "송별"@ko, "送別"@ko-Hani ;
+    ontolex:phoneticRep "송ː별"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64671-1> a ontolex:LexicalSense ;
+    skos:definition "別れて行く人を送ること。"@ja ;
+    kg:japaneseEquivalent "送別"@ja ;
+    kg:englishEquivalent "farewell; send-off"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64662> a ontolex:Word ;
+    rdfs:label "송년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64662> ;
+    kg:japaneseForm "送年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "そうねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64662> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64662-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64662> a ontolex:Form ;
+    ontolex:writtenRep "송년"@ko, "送年"@ko-Hani ;
+    ontolex:phoneticRep "송ː년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64662-1> a ontolex:LexicalSense ;
+    skos:definition "一年を送り新年を迎えること。"@ja ;
+    kg:japaneseEquivalent "送年"@ja ;
+    kg:englishEquivalent "year-end"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63816> a ontolex:Word ;
+    rdfs:label "송장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63816> ;
+    kg:japaneseForm "送状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "おくりじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63816> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E3%82%8A%E7%8A%B6> ;
+    kg:jmdictEntry "1709660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63816-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63816> a ontolex:Form ;
+    ontolex:writtenRep "송장"@ko, "送狀"@ko-Hani ;
+    ontolex:phoneticRep "송ː짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63816-1> a ontolex:LexicalSense ;
+    skos:definition "貨物の受取人に送る、その貨物の内容について書いた文書。"@ja ;
+    kg:japaneseEquivalent "送り状"@ja, "インボイス"@ja ;
+    kg:englishEquivalent "invoice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64657> a ontolex:Word ;
+    rdfs:label "송구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64657> ;
+    kg:japaneseForm "送球"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7403#kanji> ;
+    kg:japaneseReading "そうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64657> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E7%90%83> ;
+    kg:jmdictEntry "1709750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64657-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64657> a ontolex:Form ;
+    ontolex:writtenRep "송구"@ko, "送球"@ko-Hani ;
+    ontolex:phoneticRep "송ː구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64657-1> a ontolex:LexicalSense ;
+    skos:definition "球技で、ボールを同じチームの選手へ送ること。"@ja ;
+    kg:japaneseEquivalent "送球"@ja ;
+    kg:englishEquivalent "throwing a ball"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64648> a ontolex:Word ;
+    rdfs:label "송고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64648> ;
+    kg:japaneseForm "送稿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A3F#kanji> ;
+    kg:japaneseReading "そうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64648> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E7%A8%BF> ;
+    kg:jmdictEntry "1629150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64648-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64648> a ontolex:Form ;
+    ontolex:writtenRep "송고"@ko, "送稿"@ko-Hani ;
+    ontolex:phoneticRep "송ː고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64648-1> a ontolex:LexicalSense ;
+    skos:definition "記者や作家などが原稿を編集担当者に送ること。"@ja ;
+    kg:japaneseEquivalent "送稿"@ja ;
+    kg:englishEquivalent "delivering the manuscript"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63824> a ontolex:Word ;
+    rdfs:label "송치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63824> ;
+    kg:japaneseForm "送致"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81F4#kanji> ;
+    kg:japaneseReading "そうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63824> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E8%87%B4> ;
+    kg:jmdictEntry "1654960" ;
+    ontolex:denotes wd:Q11252442 ;
+    kg:japaneseLexeme wd:L1833231 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63824-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63824> a ontolex:Form ;
+    ontolex:writtenRep "송치"@ko, "送致"@ko-Hani ;
+    ontolex:phoneticRep "송ː치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63824-1> a ontolex:LexicalSense ;
+    skos:definition "ある事件の被疑者に関する書類を、捜査機関から検察や上級の機関に送ること。"@ja ;
+    kg:japaneseEquivalent "送致"@ja ;
+    kg:englishEquivalent "sending; forwarding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64665> a ontolex:Word ;
+    rdfs:label "송달"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64665> ;
+    kg:japaneseForm "送達"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9054#kanji> ;
+    kg:japaneseReading "そうたつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64665> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E9%81%94> ;
+    kg:jmdictEntry "1654970" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571479> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64665-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64665> a ontolex:Form ;
+    ontolex:writtenRep "송달"@ko, "送達"@ko-Hani ;
+    ontolex:phoneticRep "송ː달"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64665-1> a ontolex:LexicalSense ;
+    skos:definition "手紙や書類、品物などを送り届けること。"@ja ;
+    kg:japaneseEquivalent "送達"@ja ;
+    kg:englishEquivalent "delivery; dispatch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63871> a ontolex:Word ;
+    rdfs:label "송환"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63871> ;
+    kg:japaneseForm "送還"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9084#kanji> ;
+    kg:japaneseReading "そうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63871> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E9%82%84> ;
+    kg:jmdictEntry "1402740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63871-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63871> a ontolex:Form ;
+    ontolex:writtenRep "송환"@ko, "送還"@ko-Hani ;
+    ontolex:phoneticRep "송ː환"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63871-1> a ontolex:LexicalSense ;
+    skos:definition "捕虜や不正入国者などを本国に送りかえすこと。"@ja ;
+    kg:japaneseEquivalent "送還"@ja ;
+    kg:englishEquivalent "repatriation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64660> a ontolex:Word ;
+    rdfs:label "송금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64660> ;
+    kg:japaneseForm "送金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "そうきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64660> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E9%87%91> ;
+    kg:jmdictEntry "1402750" ;
+    ontolex:denotes wd:Q1351807 ;
+    kg:japaneseLexeme wd:L1530969 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64660-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64660> a ontolex:Form ;
+    ontolex:writtenRep "송금"@ko, "送金"@ko-Hani ;
+    ontolex:phoneticRep "송ː금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64660-1> a ontolex:LexicalSense ;
+    skos:definition "銀行などの金融機関を通してお金を送ること。また、そのお金。"@ja ;
+    kg:japaneseEquivalent "送金"@ja ;
+    kg:englishEquivalent "remittance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63817> a ontolex:Word ;
+    rdfs:label "송전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63817> ;
+    kg:japaneseForm "送電"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji> ;
+    kg:japaneseReading "そうでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63817> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E9%9B%BB> ;
+    kg:jmdictEntry "1402830" ;
+    ontolex:denotes wd:Q200928 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571360> ;
+    kg:japaneseLexeme wd:L1530582 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63817-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63817> a ontolex:Form ;
+    ontolex:writtenRep "송전"@ko, "送電"@ko-Hani ;
+    ontolex:phoneticRep "송ː전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63817-1> a ontolex:LexicalSense ;
+    skos:definition "生産された電力を他の地域に送ること。"@ja ;
+    kg:japaneseEquivalent "送電"@ja ;
+    kg:englishEquivalent "electricity transmission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64814> a ontolex:Word ;
+    rdfs:label "송신소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64814> ;
+    kg:japaneseForm "送信所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "そうしんじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64814> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E4%BF%A1%E6%89%80> ;
+    kg:jmdictEntry "2404940" ;
+    ontolex:denotes wd:Q5367899 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64814-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64814> a ontolex:Form ;
+    ontolex:writtenRep "송신소"@ko, "送信所"@ko-Hani ;
+    ontolex:phoneticRep "송ː신소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64814-1> a ontolex:LexicalSense ;
+    skos:definition "有線・無銭電信の送信を担当する機関。"@ja ;
+    kg:japaneseEquivalent "送信所"@ja ;
+    kg:englishEquivalent "transmitting station"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64813> a ontolex:Word ;
+    rdfs:label "송신기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64813> ;
+    kg:japaneseForm "送信機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "そうしんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64813> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E4%BF%A1%E6%A9%9F> ;
+    kg:jmdictEntry "1709720" ;
+    ontolex:denotes wd:Q190157 ;
+    kg:japaneseLexeme wd:L1833228 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64813-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64813> a ontolex:Form ;
+    ontolex:writtenRep "송신기"@ko, "送信機"@ko-Hani ;
+    ontolex:phoneticRep "송ː신기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64813-1> a ontolex:LexicalSense ;
+    skos:definition "無線放送で、信号を送り出す装置。"@ja ;
+    kg:japaneseEquivalent "送信機"@ja ;
+    kg:englishEquivalent "transmitter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64815> a ontolex:Word ;
+    rdfs:label "송신자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64815> ;
+    kg:japaneseForm "送信者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "そうしんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64815> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E4%BF%A1%E8%80%85> ;
+    kg:jmdictEntry "2371670" ;
+    kg:japaneseLexeme wd:L1833229 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64815-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64815> a ontolex:Form ;
+    ontolex:writtenRep "송신자"@ko, "送信者"@ko-Hani ;
+    ontolex:phoneticRep "송ː신자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64815-1> a ontolex:LexicalSense ;
+    skos:definition "主に電気を利用して電報や電話・ラジオ・テレビジョン放送などの信号を送る人。"@ja ;
+    kg:japaneseEquivalent "送信者"@ja ;
+    kg:englishEquivalent "sender; transmitter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64672> a ontolex:Word ;
+    rdfs:label "송별식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64672> ;
+    kg:japaneseForm "送別式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "そうべつしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64672> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64672-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64672> a ontolex:Form ;
+    ontolex:writtenRep "송별식"@ko, "送別式"@ko-Hani ;
+    ontolex:phoneticRep "송ː별식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64672-1> a ontolex:LexicalSense ;
+    skos:definition "別れて行く人を送るための儀式。"@ja ;
+    kg:japaneseEquivalent "送別式"@ja ;
+    kg:englishEquivalent "farewell ceremony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64810> a ontolex:Word ;
+    rdfs:label "송수신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64810> ;
+    kg:japaneseForm "送受信"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji> ;
+    kg:japaneseReading "そうじゅしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64810> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E5%8F%97%E4%BF%A1> ;
+    kg:jmdictEntry "1402800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64810-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64810> a ontolex:Form ;
+    ontolex:writtenRep "송수신"@ko, "送受信"@ko-Hani ;
+    ontolex:phoneticRep "송ː수신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64810-1> a ontolex:LexicalSense ;
+    skos:definition "送信と受信。"@ja ;
+    kg:japaneseEquivalent "送受信"@ja ;
+    kg:englishEquivalent "transmitting and receiving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64663> a ontolex:Word ;
+    rdfs:label "송년호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64663> ;
+    kg:japaneseForm "送年号"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64663> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64663-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64663> a ontolex:Form ;
+    ontolex:writtenRep "송년호"@ko, "送年號"@ko-Hani ;
+    ontolex:phoneticRep "송ː년호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64663-1> a ontolex:LexicalSense ;
+    skos:definition "年末に特集で発行する、定期刊行物のその年度の最終版。"@ja ;
+    kg:japaneseEquivalent "年末号"@ja ;
+    kg:englishEquivalent "year-end special edition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64809> a ontolex:Word ;
+    rdfs:label "송수관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64809> ;
+    kg:japaneseForm "送水管"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BA1#kanji> ;
+    kg:japaneseReading "そうすいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64809> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E6%B0%B4%E7%AE%A1> ;
+    kg:jmdictEntry "1709630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64809-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64809> a ontolex:Form ;
+    ontolex:writtenRep "송수관"@ko, "送水管"@ko-Hani ;
+    ontolex:phoneticRep "송ː수관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64809-1> a ontolex:LexicalSense ;
+    skos:definition "上水道の水を送る管。"@ja ;
+    kg:japaneseEquivalent "送水管"@ja ;
+    kg:englishEquivalent "water pipe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63810> a ontolex:Word ;
+    rdfs:label "송유관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63810> ;
+    kg:japaneseForm "送油管"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CB9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BA1#kanji> ;
+    kg:japaneseReading "そうゆかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63810> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E6%B2%B9%E7%AE%A1> ;
+    kg:jmdictEntry "1709680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63810-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63810> a ontolex:Form ;
+    ontolex:writtenRep "송유관"@ko, "送油管"@ko-Hani ;
+    ontolex:phoneticRep "송ː유관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63810-1> a ontolex:LexicalSense ;
+    skos:definition "石油や原油などを他の地域に輸送するために設置した管。"@ja ;
+    kg:japaneseEquivalent "パイプライン"@ja ;
+    kg:englishEquivalent "oil pipeline"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63869> a ontolex:Word ;
+    rdfs:label "송화기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63869> ;
+    kg:japaneseForm "送話器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "そうわき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63869> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E8%A9%B1%E5%99%A8> ;
+    kg:jmdictEntry "1709790" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63869-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63869> a ontolex:Form ;
+    ontolex:writtenRep "송화기"@ko, "送話器"@ko-Hani ;
+    ontolex:phoneticRep "송ː화기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63869-1> a ontolex:LexicalSense ;
+    skos:definition "電話機で、口につけて音声を相手に送る装置。"@ja ;
+    kg:japaneseEquivalent "送話器"@ja ;
+    kg:englishEquivalent "mouthpiece"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w600603> a ontolex:Word ;
+    rdfs:label "송전탑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f600603> ;
+    kg:japaneseForm "送電塔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5854#kanji> ;
+    kg:japaneseReading "そうでんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600603> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E9%9B%BB%E5%A1%94> ;
+    kg:jmdictEntry "2857210" ;
+    ontolex:denotes wd:Q914711 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s600603-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f600603> a ontolex:Form ;
+    ontolex:writtenRep "송전탑"@ko, "送電塔"@ko-Hani ;
+    ontolex:phoneticRep "송ː전탑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s600603-1> a ontolex:LexicalSense ;
+    skos:definition "高電圧の電線をつなぐために建てられた、鉄でできた塔。"@ja ;
+    kg:japaneseEquivalent "送電塔"@ja ;
+    kg:englishEquivalent "transmission tower"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w63830> a ontolex:Word ;
+    rdfs:label "송풍기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f63830> ;
+    kg:japaneseForm "送風機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "そうふうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63830> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E9%A2%A8%E6%A9%9F> ;
+    kg:jmdictEntry "1709740" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571379> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s63830-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f63830> a ontolex:Form ;
+    ontolex:writtenRep "송풍기"@ko, "送風機"@ko-Hani ;
+    ontolex:phoneticRep "송ː풍기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s63830-1> a ontolex:LexicalSense ;
+    skos:definition "風を作って送り出す機械。"@ja ;
+    kg:japaneseEquivalent "送風機"@ja ;
+    kg:englishEquivalent "fan; air blower"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64811> a ontolex:Word ;
+    rdfs:label "송수화기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64811> ;
+    kg:japaneseForm "送受話器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53D7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "そうじゅわき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64811> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%81%E5%8F%97%E8%A9%B1%E5%99%A8> ;
+    kg:jmdictEntry "2868972" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64811-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64811> a ontolex:Form ;
+    ontolex:writtenRep "송수화기"@ko, "送受話器"@ko-Hani ;
+    ontolex:phoneticRep "송ː수화기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64811-1> a ontolex:LexicalSense ;
+    skos:definition "電話機の一部分で、音声を送り、またその音声を聞くことができる装置。"@ja ;
+    kg:japaneseEquivalent "送受話器"@ja, "受話器"@ja ;
+    kg:englishEquivalent "receiver"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9001#w64656> a ontolex:Word ;
+    rdfs:label "송구영신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9001#f64656> ;
+    kg:japaneseForm "送旧迎新"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9001#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FCE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64656> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9001#s64656-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9001#f64656> a ontolex:Form ;
+    ontolex:writtenRep "송구영신"@ko, "送舊迎新"@ko-Hani ;
+    ontolex:phoneticRep "송ː구영신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9001#s64656-1> a ontolex:LexicalSense ;
+    skos:definition "一年を送り新年を迎えること。"@ja ;
+    kg:japaneseEquivalent "送年"@ja, "年越し"@ja ;
+    kg:englishEquivalent "greeting the new year"@en .

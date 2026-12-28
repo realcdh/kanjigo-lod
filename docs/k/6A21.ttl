@@ -1,0 +1,429 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A21.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A21#kanji> a kg:Kanji ;
+    rdfs:label "模"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918711 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161760000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6A21#r1>, <https://realcdh.github.io/kanjigo-lod/k/6A21#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#r1> a kg:SoundPair ;
+    kg:onyomi "モ"@ja-Kana ;
+    kg:hangul "모"@ko ;
+    kg:wordCount 17 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#r2> a kg:SoundPair ;
+    kg:onyomi "ボ"@ja-Kana ;
+    kg:hangul "모"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w62397> a ontolex:Word ;
+    rdfs:label "모양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f62397> ;
+    kg:japaneseForm "模様"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/69D8#kanji> ;
+    kg:japaneseReading "もよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62397> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E6%A7%98> ;
+    kg:jmdictEntry "1533720" ;
+    kg:japaneseLexeme wd:L1314899 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-1>, <https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-2>, <https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-3>, <https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-4>, <https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-5>, <https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-6> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f62397> a ontolex:Form ;
+    ontolex:writtenRep "모양"@ko, "模樣"@ko-Hani ;
+    ontolex:phoneticRep "모양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-1> a ontolex:LexicalSense ;
+    skos:definition "外から見てわかる物事のありさまや姿。"@ja ;
+    kg:japaneseEquivalent "模様"@ja, "様子"@ja, "形"@ja ;
+    kg:englishEquivalent "shape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-2> a ontolex:LexicalSense ;
+    skos:definition "顔や身なりなどをきれいに飾ること。"@ja ;
+    kg:japaneseEquivalent "御洒落"@ja, "おめかし"@ja ;
+    kg:englishEquivalent "grooming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-3> a ontolex:LexicalSense ;
+    skos:definition "都合や状態、または成り行き。"@ja ;
+    kg:japaneseEquivalent "模様"@ja, "様子"@ja, "有様"@ja ;
+    kg:englishEquivalent "state; condition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-4> a ontolex:LexicalSense ;
+    skos:definition "他人に見られる姿。"@ja ;
+    kg:japaneseEquivalent "体面"@ja, "面目"@ja ;
+    kg:englishEquivalent "appearance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-5> a ontolex:LexicalSense ;
+    skos:definition "何かと似ている姿。"@ja ;
+    kg:japaneseEquivalent "形"@ja ;
+    kg:englishEquivalent "shape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s62397-6> a ontolex:LexicalSense ;
+    skos:definition "ある方式や方法。"@ja ;
+    kg:japaneseEquivalent "模様"@ja, "様子"@ja ;
+    kg:englishEquivalent "way"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w62398> a ontolex:Word ;
+    rdfs:label "모양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f62398> ;
+    kg:japaneseForm "模様"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/69D8#kanji> ;
+    kg:japaneseReading "もよう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62398> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E6%A7%98> ;
+    kg:jmdictEntry "1533720" ;
+    kg:japaneseLexeme wd:L1314899 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s62398-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f62398> a ontolex:Form ;
+    ontolex:writtenRep "모양"@ko, "模樣"@ko-Hani ;
+    ontolex:phoneticRep "모양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s62398-1> a ontolex:LexicalSense ;
+    skos:definition "そのように推し量り、推測されるという意を表す語。"@ja ;
+    kg:japaneseEquivalent "様"@ja ;
+    kg:englishEquivalent "moyang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w16138> a ontolex:Word ;
+    rdfs:label "모범"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f16138> ;
+    kg:japaneseForm "模範"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji> ;
+    kg:japaneseReading "もはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16138> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E7%AF%84> ;
+    kg:jmdictEntry "1533690" ;
+    kg:japaneseLexeme wd:L1230878 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s16138-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f16138> a ontolex:Form ;
+    ontolex:writtenRep "모범"@ko, "模範"@ko-Hani ;
+    ontolex:phoneticRep "모범"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s16138-1> a ontolex:LexicalSense ;
+    skos:definition "見習うべき行動。また、その行動をする人。"@ja ;
+    kg:japaneseEquivalent "模範"@ja, "手本"@ja ;
+    kg:englishEquivalent "model; example"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55800> a ontolex:Word ;
+    rdfs:label "모사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55800> ;
+    kg:japaneseForm "模写"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji> ;
+    kg:japaneseReading "もしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55800> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E5%86%99> ;
+    kg:jmdictEntry "1533670" ;
+    kg:japaneseLexeme wd:L1037520 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55800-1>, <https://realcdh.github.io/kanjigo-lod/k/6A21#s55800-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55800> a ontolex:Form ;
+    ontolex:writtenRep "모사"@ko, "模寫"@ko-Hani ;
+    ontolex:phoneticRep "모사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55800-1> a ontolex:LexicalSense ;
+    skos:definition "ある対象を真似てそのまま表現すること。"@ja ;
+    kg:japaneseEquivalent "物真似"@ja ;
+    kg:englishEquivalent "imitation; copy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55800-2> a ontolex:LexicalSense ;
+    skos:definition "ある絵を似せて写した絵。"@ja ;
+    kg:japaneseEquivalent "模写"@ja ;
+    kg:englishEquivalent "copy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55584> a ontolex:Word ;
+    rdfs:label "모조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55584> ;
+    kg:japaneseForm "模造"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji> ;
+    kg:japaneseReading "もぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E9%80%A0> ;
+    kg:jmdictEntry "1533680" ;
+    kg:japaneseLexeme wd:L1230877 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55584> a ontolex:Form ;
+    ontolex:writtenRep "모조"@ko, "模造"@ko-Hani ;
+    ontolex:phoneticRep "모조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55584-1> a ontolex:LexicalSense ;
+    skos:definition "他のものに似せてつくること。または、そうやってつくったもの。"@ja ;
+    kg:japaneseEquivalent "模造"@ja ;
+    kg:englishEquivalent "copy; duplicate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55798> a ontolex:Word ;
+    rdfs:label "모사품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55798> ;
+    kg:japaneseForm "模写品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "もしゃひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55798> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55798-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55798> a ontolex:Form ;
+    ontolex:writtenRep "모사품"@ko, "模寫品"@ko-Hani ;
+    ontolex:phoneticRep "모사품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55798-1> a ontolex:LexicalSense ;
+    skos:definition "原作の絵に似せて写した美術作品。"@ja ;
+    kg:japaneseEquivalent "模写品"@ja ;
+    kg:englishEquivalent "copy; duplicate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55828> a ontolex:Word ;
+    rdfs:label "모형도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55828> ;
+    kg:japaneseForm "模型図"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/578B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> ;
+    kg:japaneseReading "もけいず"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55828> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55828-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55828> a ontolex:Form ;
+    ontolex:writtenRep "모형도"@ko, "模型圖"@ko-Hani ;
+    ontolex:phoneticRep "모형도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55828-1> a ontolex:LexicalSense ;
+    skos:definition "実際の形に似せて描いた絵。"@ja ;
+    kg:japaneseEquivalent "模型図"@ja ;
+    kg:englishEquivalent "model diagram"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55802> a ontolex:Word ;
+    rdfs:label "모범수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55802> ;
+    kg:japaneseForm "模範囚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56DA#kanji> ;
+    kg:japaneseReading "もはんしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55802> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E7%AF%84%E5%9B%9A> ;
+    kg:jmdictEntry "1947590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55802-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55802> a ontolex:Form ;
+    ontolex:writtenRep "모범수"@ko, "模範囚"@ko-Hani ;
+    ontolex:phoneticRep "모범수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55802-1> a ontolex:LexicalSense ;
+    skos:definition "刑務所の規則をよく守って、他の囚人の模範になる囚人。"@ja ;
+    kg:japaneseEquivalent "模範囚"@ja ;
+    kg:englishEquivalent "model prisoner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55803> a ontolex:Word ;
+    rdfs:label "모범생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55803> ;
+    kg:japaneseForm "模範生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "もはんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55803> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E7%AF%84%E7%94%9F> ;
+    kg:jmdictEntry "1670980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55803-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55803> a ontolex:Form ;
+    ontolex:writtenRep "모범생"@ko, "模範生"@ko-Hani ;
+    ontolex:phoneticRep "모범생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55803-1> a ontolex:LexicalSense ;
+    skos:definition "学業や品行が優れていて、他の生徒・学生の模範になる生徒・学生。"@ja ;
+    kg:japaneseEquivalent "模範生"@ja ;
+    kg:englishEquivalent "model student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55978> a ontolex:Word ;
+    rdfs:label "모범적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55978> ;
+    kg:japaneseForm "模範的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "もはんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55978> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E7%AF%84%E7%9A%84> ;
+    kg:jmdictEntry "1670990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55978-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55978> a ontolex:Form ;
+    ontolex:writtenRep "모범적"@ko, "模範的"@ko-Hani ;
+    ontolex:phoneticRep "모범적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55978-1> a ontolex:LexicalSense ;
+    skos:definition "見習うに値すること。"@ja ;
+    kg:japaneseEquivalent "模範的"@ja ;
+    kg:englishEquivalent "model"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55979> a ontolex:Word ;
+    rdfs:label "모범적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55979> ;
+    kg:japaneseForm "模範的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "もはんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55979> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E7%AF%84%E7%9A%84> ;
+    kg:jmdictEntry "1670990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55979-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55979> a ontolex:Form ;
+    ontolex:writtenRep "모범적"@ko, "模範的"@ko-Hani ;
+    ontolex:phoneticRep "모범적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55979-1> a ontolex:LexicalSense ;
+    skos:definition "見習うに値するさま。"@ja ;
+    kg:japaneseEquivalent "模範的"@ja ;
+    kg:englishEquivalent "exemplary; model"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55829> a ontolex:Word ;
+    rdfs:label "모호성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55829> ;
+    kg:japaneseForm "模糊性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CCA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "もこせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55829> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55829-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55829> a ontolex:Form ;
+    ontolex:writtenRep "모호성"@ko, "模糊性"@ko-Hani ;
+    ontolex:phoneticRep "모호썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55829-1> a ontolex:LexicalSense ;
+    skos:definition "ある言葉に様々な意味が混ざっていて、何を示すかがはっきりしていない性質。"@ja ;
+    kg:japaneseEquivalent "模糊性"@ja ;
+    kg:englishEquivalent "ambiguity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55586> a ontolex:Word ;
+    rdfs:label "모조품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55586> ;
+    kg:japaneseForm "模造品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "もぞうひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55586> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E9%80%A0%E5%93%81> ;
+    kg:jmdictEntry "1670960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55586-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55586> a ontolex:Form ;
+    ontolex:writtenRep "모조품"@ko, "模造品"@ko-Hani ;
+    ontolex:phoneticRep "모조품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55586-1> a ontolex:LexicalSense ;
+    skos:definition "本物に似せてつくったもの。"@ja ;
+    kg:japaneseEquivalent "模造品"@ja ;
+    kg:englishEquivalent "imitation; counterfeit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55585> a ontolex:Word ;
+    rdfs:label "모조지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55585> ;
+    kg:japaneseForm "模造紙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    kg:japaneseReading "もぞうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55585> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E9%80%A0%E7%B4%99> ;
+    kg:jmdictEntry "1947580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55585-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55585> a ontolex:Form ;
+    ontolex:writtenRep "모조지"@ko, "模造紙"@ko-Hani ;
+    ontolex:phoneticRep "모조지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55585-1> a ontolex:LexicalSense ;
+    skos:definition "なかなか破れず、つやがあって、品質のよい紙。"@ja ;
+    kg:japaneseEquivalent "模造紙"@ja ;
+    kg:englishEquivalent "vellum paper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55576> a ontolex:Word ;
+    rdfs:label "모의실험"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55576> ;
+    kg:japaneseForm "模擬実験"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/64EC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9A13#kanji> ;
+    kg:japaneseReading "もぎじっけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55576> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%A1%E6%93%AC%E5%AE%9F%E9%A8%93> ;
+    kg:jmdictEntry "2847396" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55576-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55576> a ontolex:Form ;
+    ontolex:writtenRep "모의실험"@ko, "模擬實驗"@ko-Hani ;
+    ontolex:phoneticRep "모의실험"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55576-1> a ontolex:LexicalSense ;
+    skos:definition "実際の事件や現象の過程を検討し、その結果を予測するために行う実験。"@ja ;
+    kg:japaneseEquivalent "模擬実験"@ja ;
+    kg:englishEquivalent "simulation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55575> a ontolex:MultiwordExpression ;
+    rdfs:label "모의 수업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55575> ;
+    kg:japaneseForm "模擬授業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/64EC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6388#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "もぎじゅぎょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55575> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55575-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55575> a ontolex:Form ;
+    ontolex:writtenRep "모의 수업"@ko, "模擬授業"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55575-1> a ontolex:LexicalSense ;
+    skos:definition "前もって準備した教案に沿って実際の授業と同じような方式で実習をする授業。"@ja ;
+    kg:japaneseEquivalent "模擬授業"@ja ;
+    kg:englishEquivalent "simulation class"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w55573> a ontolex:Word ;
+    rdfs:label "모의고사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f55573> ;
+    kg:japaneseForm "模擬考査"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/64EC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8003#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67FB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55573> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s55573-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f55573> a ontolex:Form ;
+    ontolex:writtenRep "모의고사"@ko, "模擬考査"@ko-Hani ;
+    ontolex:phoneticRep "모의고사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s55573-1> a ontolex:LexicalSense ;
+    skos:definition "実際の試験に備えて、その内容と形式になぞって行う試験。"@ja ;
+    kg:japaneseEquivalent "模擬試験"@ja, "模擬テスト"@ja ;
+    kg:englishEquivalent "mock test"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#w601658> a ontolex:MultiwordExpression ;
+    rdfs:label "모범 답안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A21#f601658> ;
+    kg:japaneseForm "模範答案"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601658> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A21#s601658-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#f601658> a ontolex:Form ;
+    ontolex:writtenRep "모범 답안"@ko, "模範答案"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6A21#s601658-1> a ontolex:LexicalSense ;
+    skos:definition "ある問題に対して見習うべき解答。"@ja ;
+    kg:japaneseEquivalent "模範解答"@ja ;
+    kg:englishEquivalent "model answer"@en .

@@ -1,0 +1,174 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77AC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77AC#kanji> a kg:Kanji ;
+    rdfs:label "瞬"@ja ;
+    skos:exactMatch wd:Q55766000 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/77AC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#r1> a kg:SoundPair ;
+    kg:onyomi "シュン"@ja-Kana ;
+    kg:hangul "순"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#w71097> a ontolex:Word ;
+    rdfs:label "순간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77AC#f71097> ;
+    kg:japaneseForm "瞬間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "しゅんかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71097> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9E%AC%E9%96%93> ;
+    kg:jmdictEntry "1341210" ;
+    ontolex:denotes wd:Q16963779 ;
+    kg:japaneseLexeme wd:L1224523 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77AC#s71097-1>, <https://realcdh.github.io/kanjigo-lod/k/77AC#s71097-2> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#f71097> a ontolex:Form ;
+    ontolex:writtenRep "순간"@ko, "瞬間"@ko-Hani ;
+    ontolex:phoneticRep "순간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s71097-1> a ontolex:LexicalSense ;
+    skos:definition "非常に短い時間。"@ja ;
+    kg:japaneseEquivalent "瞬間"@ja, "瞬く間"@ja, "一瞬"@ja, "刹那"@ja ;
+    kg:englishEquivalent "moment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s71097-2> a ontolex:LexicalSense ;
+    skos:definition "ある事が起きたり、ある行動が行われるちょうどその時。"@ja ;
+    kg:japaneseEquivalent "瞬間"@ja, "とたん"@ja ;
+    kg:englishEquivalent "instant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#w15796> a ontolex:Word ;
+    rdfs:label "순식간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77AC#f15796> ;
+    kg:japaneseForm "瞬息間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/606F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15796> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77AC#s15796-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#f15796> a ontolex:Form ;
+    ontolex:writtenRep "순식간"@ko, "瞬息間"@ko-Hani ;
+    ontolex:phoneticRep "순식깐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s15796-1> a ontolex:LexicalSense ;
+    skos:definition "目を一度瞬くか一息をつくぐらいの、ほんのわずかな間。"@ja ;
+    kg:japaneseEquivalent "瞬く間"@ja ;
+    kg:englishEquivalent "instant; moment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#w15794> a ontolex:Word ;
+    rdfs:label "순간적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77AC#f15794> ;
+    kg:japaneseForm "瞬間的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しゅんかんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15794> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9E%AC%E9%96%93%E7%9A%84> ;
+    kg:jmdictEntry "2659110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77AC#s15794-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#f15794> a ontolex:Form ;
+    ontolex:writtenRep "순간적"@ko, "瞬間的"@ko-Hani ;
+    ontolex:phoneticRep "순간적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s15794-1> a ontolex:LexicalSense ;
+    skos:definition "非常に短い間のこと。"@ja ;
+    kg:japaneseEquivalent "瞬間的"@ja ;
+    kg:englishEquivalent "being momentary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#w15791> a ontolex:Word ;
+    rdfs:label "순간적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77AC#f15791> ;
+    kg:japaneseForm "瞬間的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しゅんかんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15791> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9E%AC%E9%96%93%E7%9A%84> ;
+    kg:jmdictEntry "2659110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77AC#s15791-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#f15791> a ontolex:Form ;
+    ontolex:writtenRep "순간적"@ko, "瞬間的"@ko-Hani ;
+    ontolex:phoneticRep "순간적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s15791-1> a ontolex:LexicalSense ;
+    skos:definition "非常に短い間にあるさま。"@ja ;
+    kg:japaneseEquivalent "瞬間的"@ja ;
+    kg:englishEquivalent "momentary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#w64881> a ontolex:Word ;
+    rdfs:label "순간순간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77AC#f64881> ;
+    kg:japaneseForm "瞬間瞬間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "しゅんかんしゅんかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64881> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77AC#s64881-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#f64881> a ontolex:Form ;
+    ontolex:writtenRep "순간순간"@ko, "瞬間瞬間"@ko-Hani ;
+    ontolex:phoneticRep "순간순간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s64881-1> a ontolex:LexicalSense ;
+    skos:definition "その時その時の瞬間。"@ja ;
+    kg:japaneseEquivalent "瞬間瞬間"@ja ;
+    kg:englishEquivalent "each moment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#w64882> a ontolex:Word ;
+    rdfs:label "순간순간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77AC#f64882> ;
+    kg:japaneseForm "瞬間瞬間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64882> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77AC#s64882-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#f64882> a ontolex:Form ;
+    ontolex:writtenRep "순간순간"@ko, "瞬間瞬間"@ko-Hani ;
+    ontolex:phoneticRep "순간순간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s64882-1> a ontolex:LexicalSense ;
+    skos:definition "その時その時の瞬間に。"@ja ;
+    kg:japaneseEquivalent "瞬間的に"@ja ;
+    kg:englishEquivalent "at every moment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#w64892> a ontolex:Word ;
+    rdfs:label "순발력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77AC#f64892> ;
+    kg:japaneseForm "瞬発力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "しゅんぱつりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64892> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9E%AC%E7%99%BA%E5%8A%9B> ;
+    kg:jmdictEntry "2404720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77AC#s64892-1>, <https://realcdh.github.io/kanjigo-lod/k/77AC#s64892-2> .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#f64892> a ontolex:Form ;
+    ontolex:writtenRep "순발력"@ko, "瞬發力"@ko-Hani ;
+    ontolex:phoneticRep "순발력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s64892-1> a ontolex:LexicalSense ;
+    skos:definition "筋肉が瞬間的に収縮することによって出る力。"@ja ;
+    kg:japaneseEquivalent "瞬発力"@ja ;
+    kg:englishEquivalent "muscle power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77AC#s64892-2> a ontolex:LexicalSense ;
+    skos:definition "ある物事が起きたとき、瞬間的に判断して発言したり行動したりする能力。"@ja ;
+    kg:japaneseEquivalent "瞬発力"@ja ;
+    kg:englishEquivalent "quick reaction"@en .

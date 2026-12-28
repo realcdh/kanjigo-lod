@@ -1,0 +1,23 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SPARQL | 日韓漢字語LOD</title><link rel="stylesheet" href="style.css">
+<header class="bar"><a href="./">日韓漢字語LOD</a><nav><a href="sparql.html">SPARQL</a><a href="vocab.html">語彙</a><a href="./#data">データ</a></nav></header>
+<main><h1>SPARQLで聞く</h1>
+<p>全データをこのブラウザの中に読み込んで検索します。検索サーバーはなく、入力した文は外に送られません。はじめに約8MB(データ3.4MB、検索プログラム4.4MB)を受け取ります。通信量が気になるときは、<a href="data/kanjigo.csv">CSV</a>か<a href="./#q">トップページの検索</a>を使ってください。</p>
+<div class="btns" id="ex"></div>
+<label for="q">検索文</label><textarea id="q" class="code" spellcheck="false"></textarea>
+<div class="btns"><button id="run" disabled>実行</button><span id="st" role="status">データを読み込んでいます(約8MB)</span></div>
+<div class="tw"><table id="out"></table></div></main>
+<script type="module">
+const $=s=>document.querySelector(s),w=new Worker("worker.js",{type:"module"});let ready;
+const run=()=>{$("#run").disabled=true;$("#st").textContent="検索しています";w.postMessage($("#q").value)};
+w.onmessage=({data:d})=>{$("#run").disabled=false;
+if(d.error){$("#st").textContent="エラー "+d.error;return}
+if(d.ready){ready=true;return run()}
+$("#st").textContent=`${d.n.toLocaleString()}件 ${Math.round(d.ms)}ミリ秒`+(d.n>500?"(先頭の500件を表示)":"");
+const t=$("#out");t.replaceChildren();const h=t.insertRow();for(const v of d.vars)h.append(Object.assign(document.createElement("th"),{textContent:v}));
+for(const r of d.rows){const x=t.insertRow();for(const v of r){const c=x.insertCell();if(/^https?:/.test(v)){c.append(Object.assign(document.createElement("a"),{href:v,textContent:v.replace(/^https?:\/\//,"")}))}else c.textContent=v}}};
+w.onerror=()=>{$("#st").textContent="このブラウザでは動きません。データを保存して手元で検索してください"};
+$("#run").onclick=run;$("#q").onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key=="Enter"&&!$("#run").disabled)run()};
+const Q=await (await fetch("data/queries.json")).json();
+for(const q of Q){const b=Object.assign(document.createElement("button"),{textContent:q.title,className:"sub"});b.onclick=()=>{$("#q").value=q.text;if(ready)run()};$("#ex").append(b)}
+$("#q").value=new URLSearchParams(location.search).get("query")||Q[0].text;
+</script></html>

@@ -1,0 +1,118 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80AF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80AF#kanji> a kg:Kanji ;
+    rdfs:label "肯"@ja ;
+    skos:exactMatch wd:Q55814467 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/80AF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "긍"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#w40132> a ontolex:Word ;
+    rdfs:label "긍정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80AF#f40132> ;
+    kg:japaneseForm "肯定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80AF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こうていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40132> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%AF%E5%AE%9A%E7%9A%84> ;
+    kg:jmdictEntry "1281200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80AF#s40132-1>, <https://realcdh.github.io/kanjigo-lod/k/80AF#s40132-2> .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#f40132> a ontolex:Form ;
+    ontolex:writtenRep "긍정적"@ko, "肯定的"@ko-Hani ;
+    ontolex:phoneticRep "긍ː정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#s40132-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や考えが適切である、または正しいと認めること。"@ja ;
+    kg:japaneseEquivalent "肯定的"@ja, "ポジティブな"@ja ;
+    kg:englishEquivalent "being positive; being affirmative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#s40132-2> a ontolex:LexicalSense ;
+    skos:definition "望ましく、認めるに値すること。"@ja ;
+    kg:japaneseEquivalent "肯定的"@ja, "ポジティブな"@ja ;
+    kg:englishEquivalent "being positive; being optimistic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#w40096> a ontolex:Word ;
+    rdfs:label "긍정적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80AF#f40096> ;
+    kg:japaneseForm "肯定的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80AF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こうていてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40096> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%AF%E5%AE%9A%E7%9A%84> ;
+    kg:jmdictEntry "1281200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80AF#s40096-1>, <https://realcdh.github.io/kanjigo-lod/k/80AF#s40096-2> .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#f40096> a ontolex:Form ;
+    ontolex:writtenRep "긍정적"@ko, "肯定的"@ko-Hani ;
+    ontolex:phoneticRep "긍ː정적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#s40096-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や考えが適切である、または正しいと認めるさま。"@ja ;
+    kg:japaneseEquivalent "肯定的"@ja ;
+    kg:englishEquivalent "affirmative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#s40096-2> a ontolex:LexicalSense ;
+    skos:definition "望ましかったり、認めるに値するさま。"@ja ;
+    kg:japaneseEquivalent "肯定的"@ja, "ポジティブな"@ja ;
+    kg:englishEquivalent "positive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#w40093> a ontolex:Word ;
+    rdfs:label "긍정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80AF#f40093> ;
+    kg:japaneseForm "肯定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80AF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "こうてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40093> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%AF%E5%AE%9A> ;
+    kg:jmdictEntry "1281180" ;
+    kg:japaneseLexeme wd:L1023983 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80AF#s40093-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#f40093> a ontolex:Form ;
+    ontolex:writtenRep "긍정"@ko, "肯定"@ko-Hani ;
+    ontolex:phoneticRep "긍ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#s40093-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や考えが正しいと認めること。"@ja ;
+    kg:japaneseEquivalent "肯定"@ja, "是認"@ja ;
+    kg:englishEquivalent "affirmation; acknowledgement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#w91779> a ontolex:Word ;
+    rdfs:label "긍정문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80AF#f91779> ;
+    kg:japaneseForm "肯定文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80AF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "こうていぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91779> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%AF%E5%AE%9A%E6%96%87> ;
+    kg:jmdictEntry "1760140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80AF#s91779-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#f91779> a ontolex:Form ;
+    ontolex:writtenRep "긍정문"@ko, "肯定文"@ko-Hani ;
+    ontolex:phoneticRep "긍ː정문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80AF#s91779-1> a ontolex:LexicalSense ;
+    skos:definition "肯定の意を表す文。"@ja ;
+    kg:japaneseEquivalent "肯定文"@ja ;
+    kg:englishEquivalent "affirmative sentence"@en .

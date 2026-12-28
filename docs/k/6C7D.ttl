@@ -1,0 +1,130 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6C7D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#kanji> a kg:Kanji ;
+    rdfs:label "汽"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552818 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120240000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6C7D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#w60632> a ontolex:Word ;
+    rdfs:label "기차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C7D#f60632> ;
+    kg:japaneseForm "汽車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C7D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "きしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60632> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%BD%E8%BB%8A> ;
+    kg:jmdictEntry "1222700" ;
+    kg:japaneseLexeme wd:L711115 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C7D#s60632-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#f60632> a ontolex:Form ;
+    ontolex:writtenRep "기차"@ko, "汽車"@ko-Hani ;
+    ontolex:phoneticRep "기차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#s60632-1> a ontolex:LexicalSense ;
+    skos:definition "人や物を載せて燃料の力で鉄道の上を走る、長さの長い車。"@ja ;
+    kg:japaneseEquivalent "汽車"@ja, "列車"@ja, "電車"@ja ;
+    kg:englishEquivalent "train"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#w38196> a ontolex:Word ;
+    rdfs:label "기차표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C7D#f38196> ;
+    kg:japaneseForm "汽車票"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C7D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38196> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C7D#s38196-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#f38196> a ontolex:Form ;
+    ontolex:writtenRep "기차표"@ko, "汽車票"@ko-Hani ;
+    ontolex:phoneticRep "기차표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#s38196-1> a ontolex:LexicalSense ;
+    skos:definition "汽車に乗るために金を出して買う切符。"@ja ;
+    kg:japaneseEquivalent "汽車の切符"@ja, "切符"@ja ;
+    kg:englishEquivalent "train ticket"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#w38193> a ontolex:Word ;
+    rdfs:label "기차역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C7D#f38193> ;
+    kg:japaneseForm "汽車駅"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C7D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38193> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C7D#s38193-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#f38193> a ontolex:Form ;
+    ontolex:writtenRep "기차역"@ko, "汽車驛"@ko-Hani ;
+    ontolex:phoneticRep "기차역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#s38193-1> a ontolex:LexicalSense ;
+    skos:definition "汽車に乗り降りする場所。"@ja ;
+    kg:japaneseEquivalent "汽車の駅"@ja, "駅"@ja ;
+    kg:englishEquivalent "train station"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#w23835> a ontolex:Word ;
+    rdfs:label "기차간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C7D#f23835> ;
+    kg:japaneseForm "汽車間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C7D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23835> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C7D#s23835-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#f23835> a ontolex:Form ;
+    ontolex:writtenRep "기차간"@ko, "汽車間"@ko-Hani ;
+    ontolex:phoneticRep "기차깐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#s23835-1> a ontolex:LexicalSense ;
+    skos:definition "汽車で乗客が乗ったり、荷物を載せるように作った間。"@ja ;
+    kg:japaneseEquivalent "車両"@ja ;
+    kg:englishEquivalent "railroad car"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#w23677> a ontolex:Word ;
+    rdfs:label "기선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C7D#f23677> ;
+    kg:japaneseForm "汽船"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C7D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8239#kanji> ;
+    kg:japaneseReading "きせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23677> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%BD%E8%88%B9> ;
+    kg:jmdictEntry "1222730" ;
+    kg:japaneseLexeme wd:L1346431 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C7D#s23677-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#f23677> a ontolex:Form ;
+    ontolex:writtenRep "기선"@ko, "汽船"@ko-Hani ;
+    ontolex:phoneticRep "기선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C7D#s23677-1> a ontolex:LexicalSense ;
+    skos:definition "蒸気機関の力で動く船。"@ja ;
+    kg:japaneseEquivalent "汽船"@ja, "蒸気船"@ja ;
+    kg:englishEquivalent "steamboat"@en .

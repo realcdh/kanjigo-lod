@@ -1,0 +1,126 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E2C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#kanji> a kg:Kanji ;
+    rdfs:label "測"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901578 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151300000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6E2C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#r1> a kg:SoundPair ;
+    kg:onyomi "ソク"@ja-Kana ;
+    kg:hangul "측"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#w79025> a ontolex:Word ;
+    rdfs:label "측정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E2C#f79025> ;
+    kg:japaneseForm "測定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E2C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "そくてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79025> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%AC%E5%AE%9A> ;
+    kg:jmdictEntry "1404570" ;
+    ontolex:denotes wd:Q12453 ;
+    kg:japaneseLexeme wd:L1830278 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E2C#s79025-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#f79025> a ontolex:Form ;
+    ontolex:writtenRep "측정"@ko, "測定"@ko-Hani ;
+    ontolex:phoneticRep "측쩡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#s79025-1> a ontolex:LexicalSense ;
+    skos:definition "一定の量を基準にして同じ種類の様々な対象の量を測ること。"@ja ;
+    kg:japaneseEquivalent "測定"@ja ;
+    kg:englishEquivalent "measurement; survey; sounding; gauging"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#w79016> a ontolex:Word ;
+    rdfs:label "측량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E2C#f79016> ;
+    kg:japaneseForm "測量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E2C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "そくりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79016> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%AC%E9%87%8F> ;
+    kg:jmdictEntry "1404590" ;
+    ontolex:denotes wd:Q816425 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571395> ;
+    kg:japaneseLexeme wd:L1524160 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E2C#s79016-1>, <https://realcdh.github.io/kanjigo-lod/k/6E2C#s79016-2>, <https://realcdh.github.io/kanjigo-lod/k/6E2C#s79016-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#f79016> a ontolex:Form ;
+    ontolex:writtenRep "측량"@ko, "測量"@ko-Hani ;
+    ontolex:phoneticRep "층냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#s79016-1> a ontolex:LexicalSense ;
+    skos:definition "器具を用いて物の高さ・深さ・広さ・方向などを測定すること。"@ja ;
+    kg:japaneseEquivalent "測量"@ja ;
+    kg:englishEquivalent "measurement; taking; gauge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#s79016-2> a ontolex:LexicalSense ;
+    skos:definition "地表上の各地点の位置と、その地点間の距離を求め、地形の高低や面積などを測定すること。"@ja ;
+    kg:japaneseEquivalent "測量"@ja ;
+    kg:englishEquivalent "measurement; survey"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#s79016-3> a ontolex:LexicalSense ;
+    skos:definition "心の中で推定すること。"@ja ;
+    kg:japaneseEquivalent "推し量り"@ja, "推察"@ja ;
+    kg:englishEquivalent "fathoming; thinking over"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#w79433> a ontolex:Word ;
+    rdfs:label "측정기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E2C#f79433> ;
+    kg:japaneseForm "測定器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E2C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "そくていき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79433> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%AC%E5%AE%9A%E5%99%A8> ;
+    kg:jmdictEntry "1941490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E2C#s79433-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#f79433> a ontolex:Form ;
+    ontolex:writtenRep "측정기"@ko, "測定器"@ko-Hani ;
+    ontolex:phoneticRep "측쩡기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#s79433-1> a ontolex:LexicalSense ;
+    skos:definition "量の大きさを測るのに用いる機械や器具。"@ja ;
+    kg:japaneseEquivalent "測定器"@ja ;
+    kg:englishEquivalent "measuring instrument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#w79021> a ontolex:Word ;
+    rdfs:label "측우기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E2C#f79021> ;
+    kg:japaneseForm "測雨器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E2C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "そくうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79021> ;
+    ontolex:denotes wd:Q5094226 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E2C#s79021-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#f79021> a ontolex:Form ;
+    ontolex:writtenRep "측우기"@ko, "測雨器"@ko-Hani ;
+    ontolex:phoneticRep "츠구기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E2C#s79021-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代に造った、雨量を測る計器。"@ja ;
+    kg:japaneseEquivalent "測雨器"@ja ;
+    kg:englishEquivalent "cheugugi"@en .

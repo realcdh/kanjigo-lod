@@ -1,0 +1,332 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9031.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9031#kanji> a kg:Kanji ;
+    rdfs:label "週"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553152 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120770000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9031#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#r1> a kg:SoundPair ;
+    kg:onyomi "シュウ"@ja-Kana ;
+    kg:hangul "주"@ko ;
+    kg:wordCount 18 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w46811> a ontolex:Word ;
+    rdfs:label "주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f46811> ;
+    kg:japaneseForm "週"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji> ;
+    kg:japaneseReading "しゅう"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=46811> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1> ;
+    kg:jmdictEntry "1333450" ;
+    kg:japaneseLexeme wd:L691548 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s46811-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f46811> a ontolex:Form ;
+    ontolex:writtenRep "주"@ko, "週"@ko-Hani ;
+    ontolex:phoneticRep "주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s46811-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日から日曜日までの7日間を一区切りとして数える単位。"@ja ;
+    kg:japaneseEquivalent "週"@ja ;
+    kg:englishEquivalent "week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w90850> a ontolex:Word ;
+    rdfs:label "주일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f90850> ;
+    kg:japaneseForm "週日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "しゅうじつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90850> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E6%97%A5> ;
+    kg:jmdictEntry "1699700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s90850-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f90850> a ontolex:Form ;
+    ontolex:writtenRep "주일"@ko, "週日"@ko-Hani ;
+    ontolex:phoneticRep "주일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s90850-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日から日曜日までの7日間。"@ja ;
+    kg:japaneseEquivalent "週"@ja, "週日"@ja ;
+    kg:englishEquivalent "week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w90851> a ontolex:Word ;
+    rdfs:label "주일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f90851> ;
+    kg:japaneseForm "週日"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "しゅうじつ"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90851> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E6%97%A5> ;
+    kg:jmdictEntry "1699700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s90851-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f90851> a ontolex:Form ;
+    ontolex:writtenRep "주일"@ko, "週日"@ko-Hani ;
+    ontolex:phoneticRep "주일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s90851-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日から日曜日までの7日を数える単位。"@ja ;
+    kg:japaneseEquivalent "週"@ja, "週間"@ja ;
+    kg:englishEquivalent "week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w19548> a ontolex:Word ;
+    rdfs:label "주말"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f19548> ;
+    kg:japaneseForm "週末"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji> ;
+    kg:japaneseReading "しゅうまつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19548> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E6%9C%AB> ;
+    kg:jmdictEntry "1333520" ;
+    ontolex:denotes wd:Q211391 ;
+    kg:japaneseLexeme wd:L592951 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s19548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f19548> a ontolex:Form ;
+    ontolex:writtenRep "주말"@ko, "週末"@ko-Hani ;
+    ontolex:phoneticRep "주말"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s19548-1> a ontolex:LexicalSense ;
+    skos:definition "一週間の末。"@ja ;
+    kg:japaneseEquivalent "週末"@ja ;
+    kg:englishEquivalent "weekend"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w75150> a ontolex:Word ;
+    rdfs:label "주말여행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f75150> ;
+    kg:japaneseForm "週末旅行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "しゅうまつりょこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75150> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s75150-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f75150> a ontolex:Form ;
+    ontolex:writtenRep "주말여행"@ko, "週末旅行"@ko-Hani ;
+    ontolex:phoneticRep "주말려행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75150-1> a ontolex:LexicalSense ;
+    skos:definition "週末に行く旅行。"@ja ;
+    kg:japaneseEquivalent "週末旅行"@ja ;
+    kg:englishEquivalent "weekend getaway"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w93725> a ontolex:Word ;
+    rdfs:label "주중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f93725> ;
+    kg:japaneseForm "週中"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93725> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s93725-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f93725> a ontolex:Form ;
+    ontolex:writtenRep "주중"@ko, "週中"@ko-Hani ;
+    ontolex:phoneticRep "주중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s93725-1> a ontolex:LexicalSense ;
+    skos:definition "一週間の中で週末ではない日。"@ja ;
+    kg:japaneseEquivalent "平日"@ja ;
+    kg:englishEquivalent "weekday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w77108> a ontolex:Word ;
+    rdfs:label "주초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f77108> ;
+    kg:japaneseForm "週初"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/521D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77108> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s77108-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f77108> a ontolex:Form ;
+    ontolex:writtenRep "주초"@ko, "週初"@ko-Hani ;
+    ontolex:phoneticRep "주초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s77108-1> a ontolex:LexicalSense ;
+    skos:definition "一週間の初め。"@ja ;
+    kg:japaneseEquivalent "週の初め"@ja ;
+    kg:englishEquivalent "the start of a week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w75832> a ontolex:Word ;
+    rdfs:label "주간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f75832> ;
+    kg:japaneseForm "週間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "しゅうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75832> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E9%96%93> ;
+    kg:jmdictEntry "1333500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s75832-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f75832> a ontolex:Form ;
+    ontolex:writtenRep "주간"@ko, "週間"@ko-Hani ;
+    ontolex:phoneticRep "주간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75832-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日から日曜日までの一週間。"@ja ;
+    kg:japaneseEquivalent "週間"@ja ;
+    kg:englishEquivalent "week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w75833> a ontolex:Word ;
+    rdfs:label "주간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f75833> ;
+    kg:japaneseForm "週間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "しゅうかん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75833> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E9%96%93> ;
+    kg:jmdictEntry "1333500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s75833-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f75833> a ontolex:Form ;
+    ontolex:writtenRep "주간"@ko, "週間"@ko-Hani ;
+    ontolex:phoneticRep "주간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75833-1> a ontolex:LexicalSense ;
+    skos:definition "1週間を基準に数える単位。"@ja ;
+    kg:japaneseEquivalent "週間"@ja ;
+    kg:englishEquivalent "week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w26897> a ontolex:Word ;
+    rdfs:label "주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f26897> ;
+    kg:japaneseForm "週"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji> ;
+    kg:japaneseReading "しゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26897> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1> ;
+    kg:jmdictEntry "1333450" ;
+    kg:japaneseLexeme wd:L691548 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s26897-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f26897> a ontolex:Form ;
+    ontolex:writtenRep "주"@ko, "週"@ko-Hani ;
+    ontolex:phoneticRep "주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s26897-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日から日曜日までの7日間。"@ja ;
+    kg:japaneseEquivalent "週"@ja ;
+    kg:englishEquivalent "week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w75830> a ontolex:Word ;
+    rdfs:label "주간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f75830> ;
+    kg:japaneseForm "週刊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/520A#kanji> ;
+    kg:japaneseReading "しゅうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75830> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E5%88%8A> ;
+    kg:jmdictEntry "1333460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s75830-1>, <https://realcdh.github.io/kanjigo-lod/k/9031#s75830-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f75830> a ontolex:Form ;
+    ontolex:writtenRep "주간"@ko, "週刊"@ko-Hani ;
+    ontolex:phoneticRep "주간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75830-1> a ontolex:LexicalSense ;
+    skos:definition "1週間ごとに、決まった日に本などを発行したり放送をしたりすること。"@ja ;
+    kg:japaneseEquivalent "週刊"@ja ;
+    kg:englishEquivalent "being weekly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75830-2> a ontolex:LexicalSense ;
+    skos:definition "1週間ごとに発刊する雑誌。"@ja ;
+    kg:japaneseEquivalent "週刊"@ja, "ウイークリー"@ja ;
+    kg:englishEquivalent "weekly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w75196> a ontolex:Word ;
+    rdfs:label "주번"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f75196> ;
+    kg:japaneseForm "週番"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji> ;
+    kg:japaneseReading "しゅうばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75196> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E7%95%AA> ;
+    kg:jmdictEntry "1699710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s75196-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f75196> a ontolex:Form ;
+    ontolex:writtenRep "주번"@ko, "週番"@ko-Hani ;
+    ontolex:phoneticRep "주번"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75196-1> a ontolex:LexicalSense ;
+    skos:definition "一週間ごとに交代して服する勤務。また、その当番の人。"@ja ;
+    kg:japaneseEquivalent "週番"@ja ;
+    kg:englishEquivalent "weekly duty; person assigned weekly duties"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w75868> a ontolex:Word ;
+    rdfs:label "주급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f75868> ;
+    kg:japaneseForm "週給"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji> ;
+    kg:japaneseReading "しゅうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75868> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E7%B5%A6> ;
+    kg:jmdictEntry "1699720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s75868-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f75868> a ontolex:Form ;
+    ontolex:writtenRep "주급"@ko, "週給"@ko-Hani ;
+    ontolex:phoneticRep "주급"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75868-1> a ontolex:LexicalSense ;
+    skos:definition "労働の対価として1週間単位で支給される報酬。"@ja ;
+    kg:japaneseEquivalent "週給"@ja ;
+    kg:englishEquivalent "weekly pay"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9031#w75835> a ontolex:Word ;
+    rdfs:label "주간지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9031#f75835> ;
+    kg:japaneseForm "週刊紙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9031#kanji>, <https://realcdh.github.io/kanjigo-lod/k/520A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    kg:japaneseReading "しゅうかんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75835> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B1%E5%88%8A%E7%B4%99> ;
+    kg:jmdictEntry "1333480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9031#s75835-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9031#f75835> a ontolex:Form ;
+    ontolex:writtenRep "주간지"@ko, "週刊紙"@ko-Hani ;
+    ontolex:phoneticRep "주간지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9031#s75835-1> a ontolex:LexicalSense ;
+    skos:definition "1週間に1回発行される新聞。"@ja ;
+    kg:japaneseEquivalent "週刊紙"@ja, "ウイークリー"@ja ;
+    kg:englishEquivalent "weekly newspaper"@en .

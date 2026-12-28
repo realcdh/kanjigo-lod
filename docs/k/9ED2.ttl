@@ -1,0 +1,291 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9ED2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji> a kg:Kanji ;
+    rdfs:label "黒"@ja ;
+    kg:koreanForm "黑"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q3595036 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120570000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9ED2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#r1> a kg:SoundPair ;
+    kg:onyomi "コク"@ja-Kana ;
+    kg:hangul "흑"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89228> a ontolex:Word ;
+    rdfs:label "흑백"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89228> ;
+    kg:japaneseForm "黒白"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji> ;
+    kg:reorderedForm "白黒"@ja ;
+    kg:japaneseReading "こくはく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89228> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%92%E7%99%BD> ;
+    kg:jmdictEntry "1579030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-1>, <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-2>, <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-3>, <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-4>, <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-5> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89228> a ontolex:Form ;
+    ontolex:writtenRep "흑백"@ko, "黑白"@ko-Hani ;
+    ontolex:phoneticRep "흑빽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-1> a ontolex:LexicalSense ;
+    skos:definition "黒い色と白い色。"@ja ;
+    kg:japaneseEquivalent "白黒"@ja ;
+    kg:englishEquivalent "black and white"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-2> a ontolex:LexicalSense ;
+    skos:definition "黒い色の濃淡によってできた色の状態。"@ja ;
+    kg:japaneseEquivalent "白黒"@ja ;
+    kg:englishEquivalent "black and white; monochrome"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-3> a ontolex:LexicalSense ;
+    skos:definition "物事の是非。"@ja ;
+    kg:japaneseEquivalent "白黒"@ja ;
+    kg:englishEquivalent "right and wrong; good and bad"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-4> a ontolex:LexicalSense ;
+    skos:definition "黒人と白人。"@ja ;
+    kg:japaneseEquivalent "白黒"@ja ;
+    kg:englishEquivalent "Negroid and Caucasian"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89228-5> a ontolex:LexicalSense ;
+    skos:definition "囲碁で、黒石と白石。また、黒石を打つ人と白石を打つ人。"@ja ;
+    kg:japaneseEquivalent "白黒"@ja ;
+    kg:englishEquivalent "Black and White"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89230> a ontolex:MultiwordExpression ;
+    rdfs:label "흑백 사진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89230> ;
+    kg:japaneseForm "黒白写真"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/771F#kanji> ;
+    kg:reorderedForm "白黒写真"@ja ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89230> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89230-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89230> a ontolex:Form ;
+    ontolex:writtenRep "흑백 사진"@ko, "黑白寫眞"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89230-1> a ontolex:LexicalSense ;
+    skos:definition "黒色の濃淡で表わす写真。"@ja ;
+    kg:japaneseEquivalent "白黒写真"@ja, "モノクロ写真"@ja ;
+    kg:englishEquivalent "black and white photograph; monochrome photograph"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89206> a ontolex:Word ;
+    rdfs:label "흑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89206> ;
+    kg:japaneseForm "黒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji> ;
+    kg:japaneseReading "くろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89206> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%92> ;
+    kg:jmdictEntry "1287410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89206-1>, <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89206-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89206> a ontolex:Form ;
+    ontolex:writtenRep "흑"@ko, "黑"@ko-Hani ;
+    ontolex:phoneticRep "흑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89206-1> a ontolex:LexicalSense ;
+    skos:definition "光がない時の夜空や墨のような色。"@ja ;
+    kg:japaneseEquivalent "黒"@ja ;
+    kg:englishEquivalent "black"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89206-2> a ontolex:LexicalSense ;
+    skos:definition "碁石の黒石。"@ja ;
+    kg:japaneseEquivalent "黒"@ja ;
+    kg:englishEquivalent "black stone; black piece"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89235> a ontolex:Word ;
+    rdfs:label "흑인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89235> ;
+    kg:japaneseForm "黒人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "こくじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89235> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%92%E4%BA%BA> ;
+    kg:jmdictEntry "1287830" ;
+    ontolex:denotes wd:Q817393 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566479> ;
+    kg:japaneseLexeme wd:L1834158 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89235-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89235> a ontolex:Form ;
+    ontolex:writtenRep "흑인"@ko, "黑人"@ko-Hani ;
+    ontolex:phoneticRep "흐긴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89235-1> a ontolex:LexicalSense ;
+    skos:definition "肌の色が黒または褐色の人種に属する人。"@ja ;
+    kg:japaneseEquivalent "黒人"@ja ;
+    kg:englishEquivalent "Negroid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89237> a ontolex:Word ;
+    rdfs:label "흑자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89237> ;
+    kg:japaneseForm "黒字"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji> ;
+    kg:japaneseReading "くろじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89237> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%92%E5%AD%97> ;
+    kg:jmdictEntry "1287710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89237-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89237> a ontolex:Form ;
+    ontolex:writtenRep "흑자"@ko, "黑字"@ko-Hani ;
+    ontolex:phoneticRep "흑짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89237-1> a ontolex:LexicalSense ;
+    skos:definition "収入が支出より多くて、利益が生じること。"@ja ;
+    kg:japaneseEquivalent "黒字"@ja ;
+    kg:englishEquivalent "surplus; being in the black"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89225> a ontolex:Word ;
+    rdfs:label "흑막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89225> ;
+    kg:japaneseForm "黒幕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E55#kanji> ;
+    kg:japaneseReading "くろまく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89225> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%92%E5%B9%95> ;
+    kg:jmdictEntry "1288160" ;
+    ontolex:denotes wd:Q1543753 ;
+    kg:japaneseLexeme wd:L1232458 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89225-1>, <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89225-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89225> a ontolex:Form ;
+    ontolex:writtenRep "흑막"@ko, "黑幕"@ko-Hani ;
+    ontolex:phoneticRep "흥막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89225-1> a ontolex:LexicalSense ;
+    skos:definition "黒い帳。"@ja ;
+    kg:japaneseEquivalent "黒幕"@ja ;
+    kg:englishEquivalent "black curtain; black drape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89225-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)外に現れない、陰険な内情。"@ja ;
+    kg:japaneseEquivalent "黒幕"@ja ;
+    kg:englishEquivalent "dark secret; inside story"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89234> a ontolex:Word ;
+    rdfs:label "흑심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89234> ;
+    kg:japaneseForm "黒心"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89234> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89234-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89234> a ontolex:Form ;
+    ontolex:writtenRep "흑심"@ko, "黑心"@ko-Hani ;
+    ontolex:phoneticRep "흑씸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89234-1> a ontolex:LexicalSense ;
+    skos:definition "邪悪で、よこしまな心。"@ja ;
+    kg:japaneseEquivalent "邪心"@ja ;
+    kg:englishEquivalent "evil mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89239> a ontolex:Word ;
+    rdfs:label "흑판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89239> ;
+    kg:japaneseForm "黒板"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/677F#kanji> ;
+    kg:japaneseReading "こくばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89239> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%92%E6%9D%BF> ;
+    kg:jmdictEntry "1288080" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00576002> ;
+    kg:japaneseLexeme wd:L1216401 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89239-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89239> a ontolex:Form ;
+    ontolex:writtenRep "흑판"@ko, "黑板"@ko-Hani ;
+    ontolex:phoneticRep "흑판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89239-1> a ontolex:LexicalSense ;
+    skos:definition "濃い緑色または黒色の、白墨で字を書く板。"@ja ;
+    kg:japaneseEquivalent "黒板"@ja ;
+    kg:englishEquivalent "blackboard; chalkboard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89231> a ontolex:Word ;
+    rdfs:label "흑색"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89231> ;
+    kg:japaneseForm "黒色"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji> ;
+    kg:japaneseReading "こくしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89231> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BB%92%E8%89%B2> ;
+    kg:jmdictEntry "1287790" ;
+    kg:japaneseLexeme wd:L1523967 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89231-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89231> a ontolex:Form ;
+    ontolex:writtenRep "흑색"@ko, "黑色"@ko-Hani ;
+    ontolex:phoneticRep "흑쌕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89231-1> a ontolex:LexicalSense ;
+    skos:definition "光がない時の夜空や墨のような色。"@ja ;
+    kg:japaneseEquivalent "黒色"@ja ;
+    kg:englishEquivalent "black"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89236> a ontolex:Word ;
+    rdfs:label "흑인종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89236> ;
+    kg:japaneseForm "黒人種"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    kg:japaneseReading "こくじんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89236> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89236-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89236> a ontolex:Form ;
+    ontolex:writtenRep "흑인종"@ko, "黑人種"@ko-Hani ;
+    ontolex:phoneticRep "흐긴종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89236-1> a ontolex:LexicalSense ;
+    skos:definition "肌の色が黒または褐色の人種。"@ja ;
+    kg:japaneseEquivalent "黒人種"@ja, "黒色人種"@ja ;
+    kg:englishEquivalent "Negroid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#w89232> a ontolex:Word ;
+    rdfs:label "흑색선전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9ED2#f89232> ;
+    kg:japaneseForm "黒色宣伝"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9ED2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8272#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89232> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9ED2#s89232-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#f89232> a ontolex:Form ;
+    ontolex:writtenRep "흑색선전"@ko, "黑色宣傳"@ko-Hani ;
+    ontolex:phoneticRep "흑쌕썬전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9ED2#s89232-1> a ontolex:LexicalSense ;
+    skos:definition "根拠のない話で相手に被害を与え、混乱と無秩序を引き起こす政治的な活動。"@ja ;
+    kg:japaneseEquivalent "誹謗中傷"@ja, "落選運動"@ja ;
+    kg:englishEquivalent "black propaganda"@en .

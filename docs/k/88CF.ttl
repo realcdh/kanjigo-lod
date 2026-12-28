@@ -1,0 +1,98 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/88CF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/88CF#kanji> a kg:Kanji ;
+    rdfs:label "裏"@ja ;
+    kg:koreanForm "裡"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918734 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161870000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/88CF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#r1> a kg:SoundPair ;
+    kg:onyomi "リ"@ja-Kana ;
+    kg:hangul "리"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" ;
+    kg:initialForm "이"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#w72013> a ontolex:Word ;
+    rdfs:label "이서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/88CF#f72013> ;
+    kg:japaneseForm "裏書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/88CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "うらがき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72013> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A3%8F%E6%9B%B8> ;
+    kg:jmdictEntry "1588440" ;
+    kg:japaneseLexeme wd:L1832639 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/88CF#s72013-1> .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#f72013> a ontolex:Form ;
+    ontolex:writtenRep "이서"@ko, "裏書"@ko-Hani ;
+    ontolex:phoneticRep "이ː서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#s72013-1> a ontolex:LexicalSense ;
+    skos:definition "小切手や手形などの裏に所有者の名前や電話番号など、必要な事項を記載して署名したり判子を押したりすること。"@ja ;
+    kg:japaneseEquivalent "裏書き"@ja, "裏書"@ja ;
+    kg:englishEquivalent "endorsement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#w71929> a ontolex:Word ;
+    rdfs:label "이면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/88CF#f71929> ;
+    kg:japaneseForm "裏面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/88CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "りめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71929> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A3%8F%E9%9D%A2> ;
+    kg:jmdictEntry "2858813" ;
+    kg:japaneseLexeme wd:L1505642 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/88CF#s71929-1>, <https://realcdh.github.io/kanjigo-lod/k/88CF#s71929-2> .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#f71929> a ontolex:Form ;
+    ontolex:writtenRep "이면"@ko, "裏面"@ko-Hani ;
+    ontolex:phoneticRep "이ː면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#s71929-1> a ontolex:LexicalSense ;
+    skos:definition "物の裏の面。"@ja ;
+    kg:japaneseEquivalent "裏面"@ja, "裏側"@ja ;
+    kg:englishEquivalent "back; rear"@en .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#s71929-2> a ontolex:LexicalSense ;
+    skos:definition "表面に現れなかったり、目に見えなかったりする部分。"@ja ;
+    kg:japaneseEquivalent "裏面"@ja, "裏側"@ja ;
+    kg:englishEquivalent "inside; the other side"@en .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#w71931> a ontolex:Word ;
+    rdfs:label "이면지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/88CF#f71931> ;
+    kg:japaneseForm "裏面紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/88CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71931> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/88CF#s71931-1> .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#f71931> a ontolex:Form ;
+    ontolex:writtenRep "이면지"@ko, "裏面紙"@ko-Hani ;
+    ontolex:phoneticRep "이ː면지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/88CF#s71931-1> a ontolex:LexicalSense ;
+    skos:definition "片面だけが利用された紙。また、利用されていない面。"@ja ;
+    kg:japaneseEquivalent "裏紙"@ja ;
+    kg:englishEquivalent "reusable paper; scrap paper"@en .

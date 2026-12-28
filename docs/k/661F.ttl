@@ -1,0 +1,76 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/661F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/661F#kanji> a kg:Kanji ;
+    rdfs:label "星"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553199 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120910000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/661F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/661F#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "성"@ko ;
+    kg:wordCount 25 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/661F#w84615> a ontolex:Word ;
+    rdfs:label "성좌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/661F#f84615> ;
+    kg:japaneseForm "星座"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/661F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA7#kanji> ;
+    kg:japaneseReading "せいざ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84615> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%9F%E5%BA%A7> ;
+    kg:jmdictEntry "1376360" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570477> ;
+    kg:japaneseLexeme wd:L711147 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/661F#s84615-1> .
+<https://realcdh.github.io/kanjigo-lod/k/661F#f84615> a ontolex:Form ;
+    ontolex:writtenRep "성좌"@ko, "星座"@ko-Hani ;
+    ontolex:phoneticRep "성좌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/661F#s84615-1> a ontolex:LexicalSense ;
+    skos:definition "複数の星が天球上につながっている様子に、それに類似した動物・もの・神話中の人物の名前をつけたもの。"@ja ;
+    kg:japaneseEquivalent "星座"@ja ;
+    kg:englishEquivalent "constellation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/661F#w64437> a ontolex:Word ;
+    rdfs:label "성운"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/661F#f64437> ;
+    kg:japaneseForm "星雲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/661F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96F2#kanji> ;
+    kg:japaneseReading "せいうん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64437> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%9F%E9%9B%B2> ;
+    kg:jmdictEntry "1376320" ;
+    ontolex:denotes wd:Q42372 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570462> ;
+    kg:japaneseLexeme wd:L672005 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/661F#s64437-1> .
+<https://realcdh.github.io/kanjigo-lod/k/661F#f64437> a ontolex:Form ;
+    ontolex:writtenRep "성운"@ko, "星雲"@ko-Hani ;
+    ontolex:phoneticRep "성운"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/661F#s64437-1> a ontolex:LexicalSense ;
+    skos:definition "雲のように広がって見える天体。"@ja ;
+    kg:japaneseEquivalent "星雲"@ja ;
+    kg:englishEquivalent "nebula"@en .

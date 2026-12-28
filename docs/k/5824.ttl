@@ -1,0 +1,49 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5824.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5824#kanji> a kg:Kanji ;
+    rdfs:label "堤"@ja ;
+    skos:exactMatch wd:Q55408295 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5824#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5824#r1> a kg:SoundPair ;
+    kg:onyomi "テイ"@ja-Kana ;
+    kg:hangul "제"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5824#w75683> a ontolex:Word ;
+    rdfs:label "제방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5824#f75683> ;
+    kg:japaneseForm "堤防"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5824#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9632#kanji> ;
+    kg:japaneseReading "ていぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75683> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A0%A4%E9%98%B2> ;
+    kg:jmdictEntry "1435350" ;
+    ontolex:denotes wd:Q105190 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572756> ;
+    kg:japaneseLexeme wd:L1413705 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5824#s75683-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5824#f75683> a ontolex:Form ;
+    ontolex:writtenRep "제방"@ko, "堤防"@ko-Hani ;
+    ontolex:phoneticRep "제방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5824#s75683-1> a ontolex:LexicalSense ;
+    skos:definition "川や海、湖などがあふれ出ることを防ぐために、土や石、コンクリートなどを盛り上げて作った施設。"@ja ;
+    kg:japaneseEquivalent "堤防"@ja, "堤"@ja ;
+    kg:englishEquivalent "bank; embankment; levee"@en .

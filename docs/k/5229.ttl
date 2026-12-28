@@ -1,0 +1,725 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5229.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5229#kanji> a kg:Kanji ;
+    rdfs:label "利"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884578 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141890000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5229#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#r1> a kg:SoundPair ;
+    kg:onyomi "リ"@ja-Kana ;
+    kg:hangul "리"@ko ;
+    kg:wordCount 66 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" ;
+    kg:initialForm "이"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w70750> a ontolex:Word ;
+    rdfs:label "이용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f70750> ;
+    kg:japaneseForm "利用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "りよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70750> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%94%A8> ;
+    kg:jmdictEntry "1549660" ;
+    kg:japaneseLexeme wd:L674876 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s70750-1>, <https://realcdh.github.io/kanjigo-lod/k/5229#s70750-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f70750> a ontolex:Form ;
+    ontolex:writtenRep "이용"@ko, "利用"@ko-Hani ;
+    ontolex:phoneticRep "이ː용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s70750-1> a ontolex:LexicalSense ;
+    skos:definition "対象を必要に応じて役立つように使うこと。"@ja ;
+    kg:japaneseEquivalent "利用"@ja ;
+    kg:englishEquivalent "use; utilization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s70750-2> a ontolex:LexicalSense ;
+    skos:definition "人や対象を自分の利益を得るための手段として使うこと。"@ja ;
+    kg:japaneseEquivalent "利用"@ja ;
+    kg:englishEquivalent "exploitation; use"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w24988> a ontolex:Word ;
+    rdfs:label "이자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f24988> ;
+    kg:japaneseForm "利子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "りし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24988> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%AD%90> ;
+    kg:jmdictEntry "1549560" ;
+    ontolex:denotes wd:Q170924 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569550> ;
+    kg:japaneseLexeme wd:L1504625 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s24988-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f24988> a ontolex:Form ;
+    ontolex:writtenRep "이자"@ko, "利子"@ko-Hani ;
+    ontolex:phoneticRep "이ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s24988-1> a ontolex:LexicalSense ;
+    skos:definition "金銭を借りた代価として支払う一定の比率の金銭。"@ja ;
+    kg:japaneseEquivalent "利子"@ja, "利息"@ja ;
+    kg:englishEquivalent "interest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w62482> a ontolex:Word ;
+    rdfs:label "이익"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f62482> ;
+    kg:japaneseForm "利益"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji> ;
+    kg:japaneseReading "りえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62482> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%9B%8A> ;
+    kg:jmdictEntry "1549470" ;
+    kg:japaneseLexeme wd:L1504631 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s62482-1>, <https://realcdh.github.io/kanjigo-lod/k/5229#s62482-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f62482> a ontolex:Form ;
+    ontolex:writtenRep "이익"@ko, "利益"@ko-Hani ;
+    ontolex:phoneticRep "이ː익"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s62482-1> a ontolex:LexicalSense ;
+    skos:definition "物質的、精神的に役立つこと。"@ja ;
+    kg:japaneseEquivalent "利益"@ja ;
+    kg:englishEquivalent "benefit; profit; interest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s62482-2> a ontolex:LexicalSense ;
+    skos:definition "一定期間稼いだ金額から関連費用を差し引いた残りの金額。"@ja ;
+    kg:japaneseEquivalent "利益"@ja, "利潤"@ja, "儲け"@ja ;
+    kg:englishEquivalent "profit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w71612> a ontolex:Word ;
+    rdfs:label "이기적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f71612> ;
+    kg:japaneseForm "利己的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DF1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りこてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%B7%B1%E7%9A%84> ;
+    kg:jmdictEntry "1549540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s71612-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f71612> a ontolex:Form ;
+    ontolex:writtenRep "이기적"@ko, "利己的"@ko-Hani ;
+    ontolex:phoneticRep "이ː기적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s71612-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益だけを考えること。"@ja ;
+    kg:japaneseEquivalent "利己的"@ja ;
+    kg:englishEquivalent "being selfish; being egoistic; being egocentric"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w71611> a ontolex:Word ;
+    rdfs:label "이기적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f71611> ;
+    kg:japaneseForm "利己的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DF1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りこてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71611> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%B7%B1%E7%9A%84> ;
+    kg:jmdictEntry "1549540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s71611-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f71611> a ontolex:Form ;
+    ontolex:writtenRep "이기적"@ko, "利己的"@ko-Hani ;
+    ontolex:phoneticRep "이ː기적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s71611-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益だけを考えるさま。"@ja ;
+    kg:japaneseEquivalent "利己的"@ja ;
+    kg:englishEquivalent "selfish; self-centered; egotistic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w73471> a ontolex:Word ;
+    rdfs:label "이용객"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f73471> ;
+    kg:japaneseForm "利用客"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA2#kanji> ;
+    kg:japaneseReading "りようきゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73471> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%94%A8%E5%AE%A2> ;
+    kg:jmdictEntry "2664580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s73471-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f73471> a ontolex:Form ;
+    ontolex:writtenRep "이용객"@ko, "利用客"@ko-Hani ;
+    ontolex:phoneticRep "이ː용객"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s73471-1> a ontolex:LexicalSense ;
+    skos:definition "ある施設や交通手段などを利用する客。"@ja ;
+    kg:japaneseEquivalent "利用客"@ja ;
+    kg:englishEquivalent "user; passenger; visitor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w73470> a ontolex:Word ;
+    rdfs:label "이용료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f73470> ;
+    kg:japaneseForm "利用料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "りようりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73470> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%94%A8%E6%96%99> ;
+    kg:jmdictEntry "2254350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s73470-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f73470> a ontolex:Form ;
+    ontolex:writtenRep "이용료"@ko, "利用料"@ko-Hani ;
+    ontolex:phoneticRep "이ː용뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s73470-1> a ontolex:LexicalSense ;
+    skos:definition "何かを利用した代価として出す金銭。"@ja ;
+    kg:japaneseEquivalent "利用料"@ja ;
+    kg:englishEquivalent "charge; fee"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w24888> a ontolex:Word ;
+    rdfs:label "이용자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f24888> ;
+    kg:japaneseForm "利用者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "りようしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24888> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%94%A8%E8%80%85> ;
+    kg:jmdictEntry "1549670" ;
+    kg:japaneseLexeme wd:L578940 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s24888-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f24888> a ontolex:Form ;
+    ontolex:writtenRep "이용자"@ko, "利用者"@ko-Hani ;
+    ontolex:phoneticRep "이ː용자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s24888-1> a ontolex:LexicalSense ;
+    skos:definition "ある物や施設、制度などを利用する者。"@ja ;
+    kg:japaneseEquivalent "利用者"@ja, "ユーザー"@ja ;
+    kg:englishEquivalent "user"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w24967> a ontolex:Word ;
+    rdfs:label "이해관계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f24967> ;
+    kg:japaneseForm "利害関係"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FC2#kanji> ;
+    kg:japaneseReading "りがいかんけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24967> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%AE%B3%E9%96%A2%E4%BF%82> ;
+    kg:jmdictEntry "1758370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s24967-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f24967> a ontolex:Form ;
+    ontolex:writtenRep "이해관계"@ko, "利害關係"@ko-Hani ;
+    ontolex:phoneticRep "이ː해관계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s24967-1> a ontolex:LexicalSense ;
+    skos:definition "利害が互いに影響し合う関係。"@ja ;
+    kg:japaneseEquivalent "利害関係"@ja ;
+    kg:englishEquivalent "interests"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72855> a ontolex:Word ;
+    rdfs:label "이타"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72855> ;
+    kg:japaneseForm "利他"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED6#kanji> ;
+    kg:japaneseReading "りた"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72855> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E4%BB%96> ;
+    kg:jmdictEntry "1549610" ;
+    kg:japaneseLexeme wd:L1504628 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72855-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72855> a ontolex:Form ;
+    ontolex:writtenRep "이타"@ko, "利他"@ko-Hani ;
+    ontolex:phoneticRep "이ː타"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72855-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益よりも他人の利益を重んじること。"@ja ;
+    kg:japaneseEquivalent "利他"@ja ;
+    kg:englishEquivalent "altruism; selflessness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w71608> a ontolex:Word ;
+    rdfs:label "이기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f71608> ;
+    kg:japaneseForm "利器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "りき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71608> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%99%A8> ;
+    kg:jmdictEntry "1758460" ;
+    kg:japaneseLexeme wd:L1504636 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s71608-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f71608> a ontolex:Form ;
+    ontolex:writtenRep "이기"@ko, "利器"@ko-Hani ;
+    ontolex:phoneticRep "이ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s71608-1> a ontolex:LexicalSense ;
+    skos:definition "便利な機械や器具。"@ja ;
+    kg:japaneseEquivalent "利器"@ja ;
+    kg:englishEquivalent "convenience"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w24995> a ontolex:Word ;
+    rdfs:label "이해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f24995> ;
+    kg:japaneseForm "利害"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB3#kanji> ;
+    kg:japaneseReading "りがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24995> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%AE%B3> ;
+    kg:jmdictEntry "1549500" ;
+    kg:japaneseLexeme wd:L1504629 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s24995-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f24995> a ontolex:Form ;
+    ontolex:writtenRep "이해"@ko, "利害"@ko-Hani ;
+    ontolex:phoneticRep "이ː해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s24995-1> a ontolex:LexicalSense ;
+    skos:definition "利益と損害。"@ja ;
+    kg:japaneseEquivalent "利害"@ja ;
+    kg:englishEquivalent "gains and losses; interests"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72082> a ontolex:Word ;
+    rdfs:label "이득"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72082> ;
+    kg:japaneseForm "利得"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F97#kanji> ;
+    kg:japaneseReading "りとく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72082> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%BE%97> ;
+    kg:jmdictEntry "1549630" ;
+    kg:japaneseLexeme wd:L1504634 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72082-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72082> a ontolex:Form ;
+    ontolex:writtenRep "이득"@ko, "利得"@ko-Hani ;
+    ontolex:phoneticRep "이ː득"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72082-1> a ontolex:LexicalSense ;
+    skos:definition "利益を得ること。また、その利益。"@ja ;
+    kg:japaneseEquivalent "利得"@ja ;
+    kg:englishEquivalent "profit; gain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w71944> a ontolex:Word ;
+    rdfs:label "이문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f71944> ;
+    kg:japaneseForm "利文"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71944> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s71944-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f71944> a ontolex:Form ;
+    ontolex:writtenRep "이문"@ko, "利文"@ko-Hani ;
+    ontolex:phoneticRep "이ː문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s71944-1> a ontolex:LexicalSense ;
+    skos:definition "利益として手に入った金。"@ja ;
+    kg:japaneseEquivalent "利鞘"@ja, "マージン"@ja ;
+    kg:englishEquivalent "margin; profit margin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w71603> a ontolex:Word ;
+    rdfs:label "이권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f71603> ;
+    kg:japaneseForm "利権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "りけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71603> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E6%A8%A9> ;
+    kg:jmdictEntry "1549520" ;
+    kg:japaneseLexeme wd:L1504637 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s71603-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f71603> a ontolex:Form ;
+    ontolex:writtenRep "이권"@ko, "利權"@ko-Hani ;
+    ontolex:phoneticRep "이ː꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s71603-1> a ontolex:LexicalSense ;
+    skos:definition "利益を得る権利。"@ja ;
+    kg:japaneseEquivalent "利権"@ja ;
+    kg:englishEquivalent "interest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72564> a ontolex:Word ;
+    rdfs:label "이윤"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72564> ;
+    kg:japaneseForm "利潤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F64#kanji> ;
+    kg:japaneseReading "りじゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72564> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E6%BD%A4> ;
+    kg:jmdictEntry "1549580" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569582> ;
+    kg:japaneseLexeme wd:L1037629 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72564-1>, <https://realcdh.github.io/kanjigo-lod/k/5229#s72564-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72564> a ontolex:Form ;
+    ontolex:writtenRep "이윤"@ko, "利潤"@ko-Hani ;
+    ontolex:phoneticRep "이ː윤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72564-1> a ontolex:LexicalSense ;
+    skos:definition "商売でもうけた金。"@ja ;
+    kg:japaneseEquivalent "利潤"@ja, "利益"@ja ;
+    kg:englishEquivalent "profit; gain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72564-2> a ontolex:LexicalSense ;
+    skos:definition "企業の総収益から製品の生産にかかった費用などを差し引いた純利益。"@ja ;
+    kg:japaneseEquivalent "利潤"@ja ;
+    kg:englishEquivalent "net profit; net income"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72682> a ontolex:Word ;
+    rdfs:label "이점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72682> ;
+    kg:japaneseForm "利点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "りてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72682> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%82%B9> ;
+    kg:jmdictEntry "1549620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72682-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72682> a ontolex:Form ;
+    ontolex:writtenRep "이점"@ko, "利點"@ko-Hani ;
+    ontolex:phoneticRep "이ː쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72682-1> a ontolex:LexicalSense ;
+    skos:definition "利益となる点。"@ja ;
+    kg:japaneseEquivalent "利点"@ja ;
+    kg:englishEquivalent "advantage; merit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72565> a ontolex:Word ;
+    rdfs:label "이율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72565> ;
+    kg:japaneseForm "利率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "りりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72565> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%8E%87> ;
+    kg:jmdictEntry "1549680" ;
+    kg:japaneseLexeme wd:L1504633 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72565-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72565> a ontolex:Form ;
+    ontolex:writtenRep "이율"@ko, "利率"@ko-Hani ;
+    ontolex:phoneticRep "이ː율"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72565-1> a ontolex:LexicalSense ;
+    skos:definition "借りた金銭に対する利息の割合。"@ja ;
+    kg:japaneseEquivalent "利率"@ja ;
+    kg:englishEquivalent "interest rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72856> a ontolex:Word ;
+    rdfs:label "이타심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72856> ;
+    kg:japaneseForm "利他心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "りたしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72856> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72856-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72856> a ontolex:Form ;
+    ontolex:writtenRep "이타심"@ko, "利他心"@ko-Hani ;
+    ontolex:phoneticRep "이ː타심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72856-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益よりも他人の利益を重んじる心。"@ja ;
+    kg:japaneseEquivalent "利他心"@ja ;
+    kg:englishEquivalent "sense of altruism; selfless mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72708> a ontolex:Word ;
+    rdfs:label "이타적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72708> ;
+    kg:japaneseForm "利他的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りたてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72708> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E4%BB%96%E7%9A%84> ;
+    kg:jmdictEntry "2871261" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72708-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72708> a ontolex:Form ;
+    ontolex:writtenRep "이타적"@ko, "利他的"@ko-Hani ;
+    ontolex:phoneticRep "이ː타적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72708-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益よりも他人の利益を重んじること。"@ja ;
+    kg:japaneseEquivalent "利他的"@ja ;
+    kg:englishEquivalent "being altruistic; being selfless"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72857> a ontolex:Word ;
+    rdfs:label "이타적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72857> ;
+    kg:japaneseForm "利他的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りたてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E4%BB%96%E7%9A%84> ;
+    kg:jmdictEntry "2871261" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72857> a ontolex:Form ;
+    ontolex:writtenRep "이타적"@ko, "利他的"@ko-Hani ;
+    ontolex:phoneticRep "이ː타적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72857-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益よりも他人の利益を重んずるさま。"@ja ;
+    kg:japaneseEquivalent "利他的"@ja ;
+    kg:englishEquivalent "altruistic; selfless"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72600> a ontolex:Word ;
+    rdfs:label "이자율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72600> ;
+    kg:japaneseForm "利子率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "りしりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72600> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%AD%90%E7%8E%87> ;
+    kg:jmdictEntry "2398180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72600-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72600> a ontolex:Form ;
+    ontolex:writtenRep "이자율"@ko, "利子率"@ko-Hani ;
+    ontolex:phoneticRep "이ː자율"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72600-1> a ontolex:LexicalSense ;
+    skos:definition "借りた金銭に対する利子の比率。"@ja ;
+    kg:japaneseEquivalent "利子率"@ja ;
+    kg:englishEquivalent "interest rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w71610> a ontolex:Word ;
+    rdfs:label "이기심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f71610> ;
+    kg:japaneseForm "利己心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DF1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "りこしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71610> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%B7%B1%E5%BF%83> ;
+    kg:jmdictEntry "1758100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s71610-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f71610> a ontolex:Form ;
+    ontolex:writtenRep "이기심"@ko, "利己心"@ko-Hani ;
+    ontolex:phoneticRep "이ː기심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s71610-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益だけを考える心。"@ja ;
+    kg:japaneseEquivalent "利己心"@ja ;
+    kg:englishEquivalent "selfishness; egoistic mind; self-centered mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w73285> a ontolex:Word ;
+    rdfs:label "이용률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f73285> ;
+    kg:japaneseForm "利用率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "りようりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73285> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E7%94%A8%E7%8E%87> ;
+    kg:jmdictEntry "2391920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s73285-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f73285> a ontolex:Form ;
+    ontolex:writtenRep "이용률"@ko, "利用率"@ko-Hani ;
+    ontolex:phoneticRep "이ː용뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s73285-1> a ontolex:LexicalSense ;
+    skos:definition "利用する比率。または、利用される比率。"@ja ;
+    kg:japaneseEquivalent "利用率"@ja ;
+    kg:englishEquivalent "use rate; utilization rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72589> a ontolex:Word ;
+    rdfs:label "이익금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72589> ;
+    kg:japaneseForm "利益金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "りえききん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72589> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72589-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72589> a ontolex:Form ;
+    ontolex:writtenRep "이익금"@ko, "利益金"@ko-Hani ;
+    ontolex:phoneticRep "이ː익끔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72589-1> a ontolex:LexicalSense ;
+    skos:definition "稼いだ金銭のうち、純粋な利益として残った金銭。"@ja ;
+    kg:japaneseEquivalent "利益金"@ja ;
+    kg:englishEquivalent "profit; gain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72709> a ontolex:Word ;
+    rdfs:label "이타주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72709> ;
+    kg:japaneseForm "利他主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ED6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "りたしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72709> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E4%BB%96%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1758190" ;
+    ontolex:denotes wd:Q167323 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569562> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72709-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72709> a ontolex:Form ;
+    ontolex:writtenRep "이타주의"@ko, "利他主義"@ko-Hani ;
+    ontolex:phoneticRep "이ː타주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72709-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益よりも他人の利益を重んじる考え方。"@ja ;
+    kg:japaneseEquivalent "利他主義"@ja ;
+    kg:englishEquivalent "altruism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72919> a ontolex:Word ;
+    rdfs:label "이해득실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72919> ;
+    kg:japaneseForm "利害得失"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5931#kanji> ;
+    kg:japaneseReading "りがいとくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72919> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%AE%B3%E5%BE%97%E5%A4%B1> ;
+    kg:jmdictEntry "1758360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72919-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72919> a ontolex:Form ;
+    ontolex:writtenRep "이해득실"@ko, "利害得失"@ko-Hani ;
+    ontolex:phoneticRep "이ː해득씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72919-1> a ontolex:LexicalSense ;
+    skos:definition "利害と損得。"@ja ;
+    kg:japaneseEquivalent "利害得失"@ja ;
+    kg:englishEquivalent "loss and profit; pluses and minuses"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w72929> a ontolex:Word ;
+    rdfs:label "이해타산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f72929> ;
+    kg:japaneseForm "利害打算"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6253#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72929> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s72929-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f72929> a ontolex:Form ;
+    ontolex:writtenRep "이해타산"@ko, "利害打算"@ko-Hani ;
+    ontolex:phoneticRep "이ː해타산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s72929-1> a ontolex:LexicalSense ;
+    skos:definition "利害をにらみ合わせること。"@ja ;
+    kg:japaneseEquivalent "損得勘定"@ja ;
+    kg:englishEquivalent "calculation of gain and loss; weighing benefit and harm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w71621> a ontolex:Word ;
+    rdfs:label "이기주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f71621> ;
+    kg:japaneseForm "利己主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DF1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "りこしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71621> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%A9%E5%B7%B1%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1612240" ;
+    ontolex:denotes wd:Q238350 ;
+    kg:japaneseLexeme wd:L1291143 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s71621-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f71621> a ontolex:Form ;
+    ontolex:writtenRep "이기주의"@ko, "利己主義"@ko-Hani ;
+    ontolex:phoneticRep "이ː기주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s71621-1> a ontolex:LexicalSense ;
+    skos:definition "周りの人や自分が属している集団を配慮せず、自分の利益だけ追及する態度。"@ja ;
+    kg:japaneseEquivalent "利己主義"@ja ;
+    kg:englishEquivalent "egoism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w600204> a ontolex:Word ;
+    rdfs:label "이기주의적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f600204> ;
+    kg:japaneseForm "利己主義的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DF1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りこしゅぎてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600204> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s600204-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f600204> a ontolex:Form ;
+    ontolex:writtenRep "이기주의적"@ko, "利己主義的"@ko-Hani ;
+    ontolex:phoneticRep "이ː기주의적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s600204-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益だけを考えること。"@ja ;
+    kg:japaneseEquivalent "利己主義的"@ja ;
+    kg:englishEquivalent "being selfish"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5229#w600205> a ontolex:Word ;
+    rdfs:label "이기주의적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5229#f600205> ;
+    kg:japaneseForm "利己主義的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DF1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "りこしゅぎてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600205> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5229#s600205-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5229#f600205> a ontolex:Form ;
+    ontolex:writtenRep "이기주의적"@ko, "利己主義的"@ko-Hani ;
+    ontolex:phoneticRep "이ː기주의적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5229#s600205-1> a ontolex:LexicalSense ;
+    skos:definition "自分の利益だけを考えるさま。"@ja ;
+    kg:japaneseEquivalent "利己主義的"@ja ;
+    kg:englishEquivalent "selfish"@en .

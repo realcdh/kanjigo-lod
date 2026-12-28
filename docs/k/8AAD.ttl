@@ -1,0 +1,275 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AAD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji> a kg:Kanji ;
+    rdfs:label "読"@ja ;
+    kg:koreanForm "讀"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553278 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121260000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8AAD#r1>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#r1> a kg:SoundPair ;
+    kg:onyomi "ドク"@ja-Kana ;
+    kg:hangul "독"@ko ;
+    kg:wordCount 33 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#r2> a kg:SoundPair ;
+    kg:onyomi "トウ"@ja-Kana ;
+    kg:hangul "두"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48896> a ontolex:Word ;
+    rdfs:label "독서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48896> ;
+    kg:japaneseForm "読書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "どくしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48896> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E6%9B%B8> ;
+    kg:jmdictEntry "1456420" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561668> ;
+    kg:japaneseLexeme wd:L1327353 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48896-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48896> a ontolex:Form ;
+    ontolex:writtenRep "독서"@ko, "讀書"@ko-Hani ;
+    ontolex:phoneticRep "독써"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48896-1> a ontolex:LexicalSense ;
+    skos:definition "本を読むこと。"@ja ;
+    kg:japaneseEquivalent "読書"@ja ;
+    kg:englishEquivalent "reading"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48501> a ontolex:Word ;
+    rdfs:label "독자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48501> ;
+    kg:japaneseForm "読者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "どくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48501> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E8%80%85> ;
+    kg:jmdictEntry "1456400" ;
+    kg:japaneseLexeme wd:L1832873 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48501-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48501> a ontolex:Form ;
+    ontolex:writtenRep "독자"@ko, "讀者"@ko-Hani ;
+    ontolex:phoneticRep "독짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48501-1> a ontolex:LexicalSense ;
+    skos:definition "本や新聞、雑誌などを読む人。"@ja ;
+    kg:japaneseEquivalent "読者"@ja ;
+    kg:englishEquivalent "reader"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48582> a ontolex:Word ;
+    rdfs:label "독후감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48582> ;
+    kg:japaneseForm "読後感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "どくごかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48582> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E5%BE%8C%E6%84%9F> ;
+    kg:jmdictEntry "1688320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48582-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48582> a ontolex:Form ;
+    ontolex:writtenRep "독후감"@ko, "讀後感"@ko-Hani ;
+    ontolex:phoneticRep "도쿠감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48582-1> a ontolex:LexicalSense ;
+    skos:definition "本を読んだ後の感想。また、その感想を書いた文。"@ja ;
+    kg:japaneseEquivalent "読後感"@ja, "読後感想文"@ja ;
+    kg:englishEquivalent "book report"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48901> a ontolex:Word ;
+    rdfs:label "독서실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48901> ;
+    kg:japaneseForm "読書室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "どくしょしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48901> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E6%9B%B8%E5%AE%A4> ;
+    kg:jmdictEntry "1688380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48901-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48901> a ontolex:Form ;
+    ontolex:writtenRep "독서실"@ko, "讀書室"@ko-Hani ;
+    ontolex:phoneticRep "독써실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48901-1> a ontolex:LexicalSense ;
+    skos:definition "一人で本を読んだり勉強できるように設けてある店。"@ja ;
+    kg:japaneseEquivalent "読書室"@ja ;
+    kg:englishEquivalent "study room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48577> a ontolex:Word ;
+    rdfs:label "독해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48577> ;
+    kg:japaneseForm "読解"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E3#kanji> ;
+    kg:japaneseReading "どっかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48577> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E8%A7%A3> ;
+    kg:jmdictEntry "1456370" ;
+    ontolex:denotes wd:Q3269423 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01217768> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48577-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48577> a ontolex:Form ;
+    ontolex:writtenRep "독해"@ko, "讀解"@ko-Hani ;
+    ontolex:phoneticRep "도캐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48577-1> a ontolex:LexicalSense ;
+    skos:definition "文を読んでその内容を理解すること。"@ja ;
+    kg:japaneseEquivalent "読解"@ja ;
+    kg:englishEquivalent "reading comprehension"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48903> a ontolex:Word ;
+    rdfs:label "독서력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48903> ;
+    kg:japaneseForm "読書力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "どくしょりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48903> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E6%9B%B8%E5%8A%9B> ;
+    kg:jmdictEntry "1688350" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48903-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48903> a ontolex:Form ;
+    ontolex:writtenRep "독서력"@ko, "讀書力"@ko-Hani ;
+    ontolex:phoneticRep "독써력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48903-1> a ontolex:LexicalSense ;
+    skos:definition "本を読んで理解する能力。"@ja ;
+    kg:japaneseEquivalent "読書力"@ja ;
+    kg:englishEquivalent "reading competency; reading comprehension"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48897> a ontolex:Word ;
+    rdfs:label "독서광"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48897> ;
+    kg:japaneseForm "読書狂"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72C2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48897> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48897-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48897> a ontolex:Form ;
+    ontolex:writtenRep "독서광"@ko, "讀書狂"@ko-Hani ;
+    ontolex:phoneticRep "독써광"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48897-1> a ontolex:LexicalSense ;
+    skos:definition "本が大好きで沢山読む人。"@ja ;
+    kg:japaneseEquivalent "本の虫"@ja, "書淫"@ja ;
+    kg:englishEquivalent "bookworm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48506> a ontolex:Word ;
+    rdfs:label "독자층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48506> ;
+    kg:japaneseForm "読者層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "どくしゃそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48506> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E8%80%85%E5%B1%A4> ;
+    kg:jmdictEntry "1456410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48506-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48506> a ontolex:Form ;
+    ontolex:writtenRep "독자층"@ko, "讀者層"@ko-Hani ;
+    ontolex:phoneticRep "독짜층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48506-1> a ontolex:LexicalSense ;
+    skos:definition "特定の本、新聞、雑誌などを読む人々の階層。"@ja ;
+    kg:japaneseEquivalent "読者層"@ja ;
+    kg:englishEquivalent "readers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48502> a ontolex:Word ;
+    rdfs:label "독자란"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48502> ;
+    kg:japaneseForm "読者欄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B04#kanji> ;
+    kg:japaneseReading "どくしゃらん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48502> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E8%80%85%E6%AC%84> ;
+    kg:jmdictEntry "1688300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48502-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48502> a ontolex:Form ;
+    ontolex:writtenRep "독자란"@ko, "讀者欄"@ko-Hani ;
+    ontolex:phoneticRep "독짜란"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48502-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や雑誌などで読者の文を載せる欄。"@ja ;
+    kg:japaneseEquivalent "読者欄"@ja ;
+    kg:englishEquivalent "reader's column"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48578> a ontolex:Word ;
+    rdfs:label "독해력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48578> ;
+    kg:japaneseForm "読解力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "どっかいりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48578> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E8%A7%A3%E5%8A%9B> ;
+    kg:jmdictEntry "1898570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48578-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48578> a ontolex:Form ;
+    ontolex:writtenRep "독해력"@ko, "讀解力"@ko-Hani ;
+    ontolex:phoneticRep "도캐력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48578-1> a ontolex:LexicalSense ;
+    skos:definition "文を読んでその内容を理解する能力。"@ja ;
+    kg:japaneseEquivalent "読解力"@ja ;
+    kg:englishEquivalent "reading comprehension ability"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#w48899> a ontolex:Word ;
+    rdfs:label "독서삼매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAD#f48899> ;
+    kg:japaneseForm "読書三昧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E09#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6627#kanji> ;
+    kg:japaneseReading "どくしょざんまい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48899> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AD%E6%9B%B8%E4%B8%89%E6%98%A7> ;
+    kg:jmdictEntry "1688360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAD#s48899-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#f48899> a ontolex:Form ;
+    ontolex:writtenRep "독서삼매"@ko, "讀書三昧"@ko-Hani ;
+    ontolex:phoneticRep "독써삼매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAD#s48899-1> a ontolex:LexicalSense ;
+    skos:definition "他のことは全く思わず、読書にだけふけっている状態。"@ja ;
+    kg:japaneseEquivalent "読書三昧"@ja ;
+    kg:englishEquivalent "lost in reading"@en .

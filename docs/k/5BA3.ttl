@@ -1,0 +1,432 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BA3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji> a kg:Kanji ;
+    rdfs:label "宣"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911966 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161030000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BA3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "선"@ko ;
+    kg:wordCount 20 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w44909> a ontolex:Word ;
+    rdfs:label "선전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f44909> ;
+    kg:japaneseForm "宣伝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji> ;
+    kg:japaneseReading "せんでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=44909> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E4%BC%9D> ;
+    kg:jmdictEntry "1389730" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570651> ;
+    kg:japaneseLexeme wd:L1224745 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s44909-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f44909> a ontolex:Form ;
+    ontolex:writtenRep "선전"@ko, "宣傳"@ko-Hani ;
+    ontolex:phoneticRep "선전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s44909-1> a ontolex:LexicalSense ;
+    skos:definition "ある主義や主張、物の効能などを人々に広く伝え知らせること。"@ja ;
+    kg:japaneseEquivalent "宣伝"@ja ;
+    kg:englishEquivalent "advertisement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63393> a ontolex:Word ;
+    rdfs:label "선고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63393> ;
+    kg:japaneseForm "宣告"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji> ;
+    kg:japaneseReading "せんこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63393> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E5%91%8A> ;
+    kg:jmdictEntry "1389700" ;
+    kg:japaneseLexeme wd:L1554256 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63393-1>, <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63393-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63393> a ontolex:Form ;
+    ontolex:writtenRep "선고"@ko, "宣告"@ko-Hani ;
+    ontolex:phoneticRep "선고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63393-1> a ontolex:LexicalSense ;
+    skos:definition "決定や事実などを告げ知らせること。"@ja ;
+    kg:japaneseEquivalent "宣告"@ja ;
+    kg:englishEquivalent "announcement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63393-2> a ontolex:LexicalSense ;
+    skos:definition "裁判所で裁判長が判決を言い渡すこと。"@ja ;
+    kg:japaneseEquivalent "宣告"@ja ;
+    kg:englishEquivalent "sentence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63169> a ontolex:Word ;
+    rdfs:label "선포"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63169> ;
+    kg:japaneseForm "宣布"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E03#kanji> ;
+    kg:japaneseReading "せんぷ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63169> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E5%B8%83> ;
+    kg:jmdictEntry "1646130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63169-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63169> a ontolex:Form ;
+    ontolex:writtenRep "선포"@ko, "宣布"@ko-Hani ;
+    ontolex:phoneticRep "선포"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63169-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や内容を公式に広く知らせること。"@ja ;
+    kg:japaneseEquivalent "宣布"@ja ;
+    kg:englishEquivalent "announcement; proclamation; promulgation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63105> a ontolex:Word ;
+    rdfs:label "선양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63105> ;
+    kg:japaneseForm "宣揚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63DA#kanji> ;
+    kg:japaneseReading "せんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63105> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E6%8F%9A> ;
+    kg:jmdictEntry "1666500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63105-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63105> a ontolex:Form ;
+    ontolex:writtenRep "선양"@ko, "宣揚"@ko-Hani ;
+    ontolex:phoneticRep "서냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63105-1> a ontolex:LexicalSense ;
+    skos:definition "権威や名声などを広く世の中に知らせること。"@ja ;
+    kg:japaneseEquivalent "宣揚"@ja ;
+    kg:englishEquivalent "exaltation; promotion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63407> a ontolex:Word ;
+    rdfs:label "선교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63407> ;
+    kg:japaneseForm "宣教"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji> ;
+    kg:japaneseReading "せんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63407> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E6%95%99> ;
+    kg:jmdictEntry "1389660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63407-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63407> a ontolex:Form ;
+    ontolex:writtenRep "선교"@ko, "宣敎"@ko-Hani ;
+    ontolex:phoneticRep "선교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63407-1> a ontolex:LexicalSense ;
+    skos:definition "宗教を遠くまで伝道して広めること。"@ja ;
+    kg:japaneseEquivalent "宣教"@ja ;
+    kg:englishEquivalent "mission work; missionary work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63115> a ontolex:Word ;
+    rdfs:label "선언"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63115> ;
+    kg:japaneseForm "宣言"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji> ;
+    kg:japaneseReading "せんげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63115> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E8%A8%80> ;
+    kg:jmdictEntry "1389680" ;
+    kg:japaneseLexeme wd:L1224744 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63115-1>, <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63115-2>, <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63115-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63115> a ontolex:Form ;
+    ontolex:writtenRep "선언"@ko, "宣言"@ko-Hani ;
+    ontolex:phoneticRep "서넌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63115-1> a ontolex:LexicalSense ;
+    skos:definition "自分の考えや立場をはっきり表明すること。"@ja ;
+    kg:japaneseEquivalent "宣言"@ja ;
+    kg:englishEquivalent "clear statement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63115-2> a ontolex:LexicalSense ;
+    skos:definition "国家・団体・個人が、主張や方針、立場などを公式的に世の中に知らせること。"@ja ;
+    kg:japaneseEquivalent "宣言"@ja ;
+    kg:englishEquivalent "declaration; proclamation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63115-3> a ontolex:LexicalSense ;
+    skos:definition "会議や行事の進行を調整するために発言すること。また、その発言。"@ja ;
+    kg:japaneseEquivalent "宣言"@ja ;
+    kg:englishEquivalent "announcement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w62944> a ontolex:Word ;
+    rdfs:label "선서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f62944> ;
+    kg:japaneseForm "宣誓"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A93#kanji> ;
+    kg:japaneseReading "せんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62944> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E8%AA%93> ;
+    kg:jmdictEntry "1389710" ;
+    ontolex:denotes wd:Q381045 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570748> ;
+    kg:japaneseLexeme wd:L1827746 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s62944-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f62944> a ontolex:Form ;
+    ontolex:writtenRep "선서"@ko, "宣誓"@ko-Hani ;
+    ontolex:phoneticRep "선서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s62944-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人の前で何かを認めるか守り抜くことを公式に誓って述べること。"@ja ;
+    kg:japaneseEquivalent "宣誓"@ja ;
+    kg:englishEquivalent "oath"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w64401> a ontolex:Word ;
+    rdfs:label "선전문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f64401> ;
+    kg:japaneseForm "宣伝文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "せんでんぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64401> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E4%BC%9D%E6%96%87> ;
+    kg:jmdictEntry "2243770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s64401-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f64401> a ontolex:Form ;
+    ontolex:writtenRep "선전문"@ko, "宣傳文"@ko-Hani ;
+    ontolex:phoneticRep "선전문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s64401-1> a ontolex:LexicalSense ;
+    skos:definition "ある主義や主張、物の効能などを人々に広く伝え知らせる文章。"@ja ;
+    kg:japaneseEquivalent "宣伝文"@ja ;
+    kg:englishEquivalent "advertisement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w64402> a ontolex:Word ;
+    rdfs:label "선전물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f64402> ;
+    kg:japaneseForm "宣伝物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "せんでんぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64402> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s64402-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f64402> a ontolex:Form ;
+    ontolex:writtenRep "선전물"@ko, "宣傳物"@ko-Hani ;
+    ontolex:phoneticRep "선전물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s64402-1> a ontolex:LexicalSense ;
+    skos:definition "ある主義や主張、物の特長などを人々に広く伝え知らせるのに使われるもの。"@ja ;
+    kg:japaneseEquivalent "宣伝物"@ja ;
+    kg:englishEquivalent "advertising material; promotional material"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w64403> a ontolex:Word ;
+    rdfs:label "선전용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f64403> ;
+    kg:japaneseForm "宣伝用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "せんでんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64403> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s64403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f64403> a ontolex:Form ;
+    ontolex:writtenRep "선전용"@ko, "宣傳用"@ko-Hani ;
+    ontolex:phoneticRep "선전뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s64403-1> a ontolex:LexicalSense ;
+    skos:definition "ある主義や主張、物の効能などを人々に広く伝え知らせるのに使うこと。また、そのようなもの。"@ja ;
+    kg:japaneseEquivalent "宣伝用"@ja ;
+    kg:englishEquivalent "advertising; promoting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63410> a ontolex:Word ;
+    rdfs:label "선교회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63410> ;
+    kg:japaneseForm "宣教会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "せんきょうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63410> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63410-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63410> a ontolex:Form ;
+    ontolex:writtenRep "선교회"@ko, "宣敎會"@ko-Hani ;
+    ontolex:phoneticRep "선교회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63410-1> a ontolex:LexicalSense ;
+    skos:definition "宗教を遠くまで伝道して広めるために組織した会。"@ja ;
+    kg:japaneseEquivalent "宣教会"@ja ;
+    kg:englishEquivalent "mission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63408> a ontolex:Word ;
+    rdfs:label "선교사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63408> ;
+    kg:japaneseForm "宣教師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "せんきょうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63408> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E6%95%99%E5%B8%AB> ;
+    kg:jmdictEntry "1389670" ;
+    ontolex:denotes wd:Q219477 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570699> ;
+    kg:japaneseLexeme wd:L1827745 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63408-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63408> a ontolex:Form ;
+    ontolex:writtenRep "선교사"@ko, "宣敎師"@ko-Hani ;
+    ontolex:phoneticRep "선교사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63408-1> a ontolex:LexicalSense ;
+    skos:definition "宗教を遠くまで伝道して広める人。"@ja ;
+    kg:japaneseEquivalent "宣教師"@ja, "ミッショナリー"@ja ;
+    kg:englishEquivalent "missionary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63121> a ontolex:Word ;
+    rdfs:label "선언문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63121> ;
+    kg:japaneseForm "宣言文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "せんげんぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63121> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E8%A8%80%E6%96%87> ;
+    kg:jmdictEntry "2369670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63121-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63121> a ontolex:Form ;
+    ontolex:writtenRep "선언문"@ko, "宣言文"@ko-Hani ;
+    ontolex:phoneticRep "서넌문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63121-1> a ontolex:LexicalSense ;
+    skos:definition "国家・団体・個人の主張や方針、立場などを公式的に世の中に知らせる内容を書いた文章。"@ja ;
+    kg:japaneseEquivalent "宣言文"@ja ;
+    kg:englishEquivalent "declaration; proclamation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63123> a ontolex:Word ;
+    rdfs:label "선언서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63123> ;
+    kg:japaneseForm "宣言書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "せんげんしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63123> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E8%A8%80%E6%9B%B8> ;
+    kg:jmdictEntry "1666480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63123-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63123> a ontolex:Form ;
+    ontolex:writtenRep "선언서"@ko, "宣言書"@ko-Hani ;
+    ontolex:phoneticRep "서넌서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63123-1> a ontolex:LexicalSense ;
+    skos:definition "国家・団体・個人の主張や方針、立場などを公式的に世の中に知らせる内容を書いた文章や文書。"@ja ;
+    kg:japaneseEquivalent "宣言書"@ja ;
+    kg:englishEquivalent "declaration; proclamation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63126> a ontolex:Word ;
+    rdfs:label "선언적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63126> ;
+    kg:japaneseForm "宣言的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんげんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63126> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E8%A8%80%E7%9A%84> ;
+    kg:jmdictEntry "1921240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63126-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63126> a ontolex:Form ;
+    ontolex:writtenRep "선언적"@ko, "宣言的"@ko-Hani ;
+    ontolex:phoneticRep "서넌적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63126-1> a ontolex:LexicalSense ;
+    skos:definition "ある主張や方針、立場などを世の中に知らせること。"@ja ;
+    kg:japaneseEquivalent "宣言的"@ja ;
+    kg:englishEquivalent "being declaratory; being proclamatory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w63125> a ontolex:Word ;
+    rdfs:label "선언적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f63125> ;
+    kg:japaneseForm "宣言的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せんげんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63125> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E8%A8%80%E7%9A%84> ;
+    kg:jmdictEntry "1921240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s63125-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f63125> a ontolex:Form ;
+    ontolex:writtenRep "선언적"@ko, "宣言的"@ko-Hani ;
+    ontolex:phoneticRep "서넌적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s63125-1> a ontolex:LexicalSense ;
+    skos:definition "ある主張や方針、立場などを世の中に知らせるさま。"@ja ;
+    kg:japaneseEquivalent "宣言的"@ja ;
+    kg:englishEquivalent "declaring; proclaiming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w62945> a ontolex:Word ;
+    rdfs:label "선서문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f62945> ;
+    kg:japaneseForm "宣誓文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A93#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "せんせいぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62945> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s62945-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f62945> a ontolex:Form ;
+    ontolex:writtenRep "선서문"@ko, "宣誓文"@ko-Hani ;
+    ontolex:phoneticRep "선서문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s62945-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人の前で何かを認めるか守り抜くことを公式に誓う内容を書いた文。"@ja ;
+    kg:japaneseEquivalent "宣誓文"@ja ;
+    kg:englishEquivalent "affidavit; written oath"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#w62715> a ontolex:MultiwordExpression ;
+    rdfs:label "선전 포고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BA3#f62715> ;
+    kg:japaneseForm "宣戦布告"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E03#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji> ;
+    kg:japaneseReading "せんせんふこく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62715> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%A3%E6%88%A6%E5%B8%83%E5%91%8A> ;
+    kg:jmdictEntry "1666510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BA3#s62715-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#f62715> a ontolex:Form ;
+    ontolex:writtenRep "선전 포고"@ko, "宣戰布告"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5BA3#s62715-1> a ontolex:LexicalSense ;
+    skos:definition "ある国が相手国に対して戦争行為を開始する意思を公式に宣言して知らせる行為。"@ja ;
+    kg:japaneseEquivalent "宣戦布告"@ja ;
+    kg:englishEquivalent "declaration of war"@en .

@@ -1,0 +1,46 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/758B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/758B#kanji> a kg:Kanji ;
+    rdfs:label "疋"@ja ;
+    skos:exactMatch wd:Q109754701 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/758B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/758B#r1> a kg:SoundPair ;
+    kg:onyomi "ヒキ"@ja-Kana ;
+    kg:hangul "필"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/758B#w85877> a ontolex:Word ;
+    rdfs:label "필"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/758B#f85877> ;
+    kg:japaneseForm "疋"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/758B#kanji> ;
+    kg:japaneseReading "ひき"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85877> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%96%8B> ;
+    kg:jmdictEntry "1583370" ;
+    kg:japaneseLexeme wd:L1557166 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/758B#s85877-1> .
+<https://realcdh.github.io/kanjigo-lod/k/758B#f85877> a ontolex:Form ;
+    ontolex:writtenRep "필"@ko, "疋"@ko-Hani ;
+    ontolex:phoneticRep "필"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/758B#s85877-1> a ontolex:LexicalSense ;
+    skos:definition "一定の長さに巻いた麻・木綿・絹などの布を数える単位。"@ja ;
+    kg:japaneseEquivalent "疋"@ja, "反"@ja ;
+    kg:englishEquivalent "pil"@en .

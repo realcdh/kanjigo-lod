@@ -1,0 +1,100 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BFF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#kanji> a kg:Kanji ;
+    rdfs:label "寿"@ja ;
+    kg:koreanForm "壽"@ko-Hani ;
+    skos:exactMatch wd:Q55408011 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BFF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#r1> a kg:SoundPair ;
+    kg:onyomi "ジュ"@ja-Kana ;
+    kg:hangul "수"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#w15632> a ontolex:Word ;
+    rdfs:label "수명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BFF#f15632> ;
+    kg:japaneseForm "寿命"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BFF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji> ;
+    kg:japaneseReading "じゅみょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15632> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%BF%E5%91%BD> ;
+    kg:jmdictEntry "1330240" ;
+    kg:japaneseLexeme wd:L1324064 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BFF#s15632-1>, <https://realcdh.github.io/kanjigo-lod/k/5BFF#s15632-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#f15632> a ontolex:Form ;
+    ontolex:writtenRep "수명"@ko, "壽命"@ko-Hani ;
+    ontolex:phoneticRep "수명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#s15632-1> a ontolex:LexicalSense ;
+    skos:definition "人間や動植物が生きている期間。"@ja ;
+    kg:japaneseEquivalent "寿命"@ja, "命数"@ja ;
+    kg:englishEquivalent "lifespan; lifetime"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#s15632-2> a ontolex:LexicalSense ;
+    skos:definition "物の使用に耐える期間。"@ja ;
+    kg:japaneseEquivalent "寿命"@ja ;
+    kg:englishEquivalent "lifespan; life cycle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#w64165> a ontolex:Word ;
+    rdfs:label "수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BFF#f64165> ;
+    kg:japaneseForm "寿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BFF#kanji> ;
+    kg:japaneseReading "じゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64165> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%BF> ;
+    kg:jmdictEntry "2843030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BFF#s64165-1>, <https://realcdh.github.io/kanjigo-lod/k/5BFF#s64165-2>, <https://realcdh.github.io/kanjigo-lod/k/5BFF#s64165-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#f64165> a ontolex:Form ;
+    ontolex:writtenRep "수"@ko, "壽"@ko-Hani ;
+    ontolex:phoneticRep "수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#s64165-1> a ontolex:LexicalSense ;
+    skos:definition "命の長いこと。"@ja ;
+    kg:japaneseEquivalent "寿"@ja, "長生き"@ja, "長寿"@ja, "長命"@ja ;
+    kg:englishEquivalent "longevity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#s64165-2> a ontolex:LexicalSense ;
+    skos:definition "人が生きている期間。"@ja ;
+    kg:japaneseEquivalent "寿命"@ja ;
+    kg:englishEquivalent "lifespan; lifetime"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#s64165-3> a ontolex:LexicalSense ;
+    skos:definition "老人の年齢を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "御年"@ja, "寿"@ja, "年齢"@ja ;
+    kg:englishEquivalent "age"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#w91788> a ontolex:Word ;
+    rdfs:label "수의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BFF#f91788> ;
+    kg:japaneseForm "寿衣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BFF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8863#kanji> ;
+    kg:japaneseReading "じゅい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91788> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BFF#s91788-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#f91788> a ontolex:Form ;
+    ontolex:writtenRep "수의"@ko, "壽衣"@ko-Hani ;
+    ontolex:phoneticRep "수의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BFF#s91788-1> a ontolex:LexicalSense ;
+    skos:definition "死者に着せる衣。"@ja ;
+    kg:japaneseEquivalent "寿衣"@ja ;
+    kg:englishEquivalent "shroud"@en .

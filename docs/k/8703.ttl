@@ -1,0 +1,57 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8703.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8703#kanji> a kg:Kanji ;
+    rdfs:label "蜃"@ja ;
+    skos:exactMatch wd:Q109761281 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8703#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8703#r1> a kg:SoundPair ;
+    kg:onyomi "シン"@ja-Kana ;
+    kg:hangul "신"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8703#w66184> a ontolex:Word ;
+    rdfs:label "신기루"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8703#f66184> ;
+    kg:japaneseForm "蜃気楼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8703#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697C#kanji> ;
+    kg:japaneseReading "しんきろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66184> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%9C%83%E6%B0%97%E6%A5%BC> ;
+    kg:jmdictEntry "1571970" ;
+    ontolex:denotes wd:Q308762 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571055> ;
+    kg:japaneseLexeme wd:L1832520 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8703#s66184-1>, <https://realcdh.github.io/kanjigo-lod/k/8703#s66184-2>, <https://realcdh.github.io/kanjigo-lod/k/8703#s66184-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8703#f66184> a ontolex:Form ;
+    ontolex:writtenRep "신기루"@ko, "蜃氣樓"@ko-Hani ;
+    ontolex:phoneticRep "신ː기루"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8703#s66184-1> a ontolex:LexicalSense ;
+    skos:definition "空気中で光が屈折し、空中や地上に実際存在しない物体が見える現象。"@ja ;
+    kg:japaneseEquivalent "蜃気楼"@ja, "貝櫓"@ja ;
+    kg:englishEquivalent "mirage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8703#s66184-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）何の根拠や基盤のない事物や思想。"@ja ;
+    kg:japaneseEquivalent "蜃気楼"@ja ;
+    kg:englishEquivalent "mirage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8703#s66184-3> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）急に現れて少し後に姿を消す美しくて幻想的なこと。"@ja ;
+    kg:japaneseEquivalent "蜃気楼"@ja ;
+    kg:englishEquivalent "mirage"@en .

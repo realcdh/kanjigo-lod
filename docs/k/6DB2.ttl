@@ -1,0 +1,124 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6DB2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#kanji> a kg:Kanji ;
+    rdfs:label "液"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901205 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150100000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6DB2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#r1> a kg:SoundPair ;
+    kg:onyomi "エキ"@ja-Kana ;
+    kg:hangul "액"@ko ;
+    kg:wordCount 20 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#w66727> a ontolex:Word ;
+    rdfs:label "액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6DB2#f66727> ;
+    kg:japaneseForm "液"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6DB2#kanji> ;
+    kg:japaneseReading "えき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66727> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B6%B2> ;
+    kg:jmdictEntry "1174970" ;
+    kg:japaneseLexeme wd:L1327008 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6DB2#s66727-1>, <https://realcdh.github.io/kanjigo-lod/k/6DB2#s66727-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#f66727> a ontolex:Form ;
+    ontolex:writtenRep "액"@ko, "液"@ko-Hani ;
+    ontolex:phoneticRep "액"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#s66727-1> a ontolex:LexicalSense ;
+    skos:definition "水や油のような、流動する物体。"@ja ;
+    kg:japaneseEquivalent "液"@ja, "液体"@ja ;
+    kg:englishEquivalent "liquid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#s66727-2> a ontolex:LexicalSense ;
+    skos:definition "「液体」の意を表す語。"@ja ;
+    kg:japaneseEquivalent "液"@ja, "液体"@ja ;
+    kg:englishEquivalent "liquid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#w66736> a ontolex:Word ;
+    rdfs:label "액체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6DB2#f66736> ;
+    kg:japaneseForm "液体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6DB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "えきたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66736> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B6%B2%E4%BD%93> ;
+    kg:jmdictEntry "1175030" ;
+    ontolex:denotes wd:Q11435 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561895> ;
+    kg:japaneseLexeme wd:L1327062 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6DB2#s66736-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#f66736> a ontolex:Form ;
+    ontolex:writtenRep "액체"@ko, "液體"@ko-Hani ;
+    ontolex:phoneticRep "액체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#s66736-1> a ontolex:LexicalSense ;
+    skos:definition "水や油のように、一定の体積を持つが一定した形がなく、流動性がある物質、"@ja ;
+    kg:japaneseEquivalent "液体"@ja ;
+    kg:englishEquivalent "liquid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#w66735> a ontolex:Word ;
+    rdfs:label "액정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6DB2#f66735> ;
+    kg:japaneseForm "液晶"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6DB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6676#kanji> ;
+    kg:japaneseReading "えきしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66735> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B6%B2%E6%99%B6> ;
+    kg:jmdictEntry "1175000" ;
+    ontolex:denotes wd:Q203989 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561894> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6DB2#s66735-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#f66735> a ontolex:Form ;
+    ontolex:writtenRep "액정"@ko, "液晶"@ko-Hani ;
+    ontolex:phoneticRep "액쩡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#s66735-1> a ontolex:LexicalSense ;
+    skos:definition "主に電気製品の画面表示に用いられる、液体と固体との中間状態にある物質。"@ja ;
+    kg:japaneseEquivalent "液晶"@ja, "液状結晶"@ja ;
+    kg:englishEquivalent "liquid crystal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#w17403> a ontolex:Word ;
+    rdfs:label "액상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6DB2#f17403> ;
+    kg:japaneseForm "液状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6DB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "えきじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17403> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B6%B2%E7%8A%B6> ;
+    kg:jmdictEntry "1175010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6DB2#s17403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#f17403> a ontolex:Form ;
+    ontolex:writtenRep "액상"@ko, "液狀"@ko-Hani ;
+    ontolex:phoneticRep "액쌍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6DB2#s17403-1> a ontolex:LexicalSense ;
+    skos:definition "液体になっている状態。"@ja ;
+    kg:japaneseEquivalent "液状"@ja ;
+    kg:englishEquivalent "liquid; being liquefied"@en .

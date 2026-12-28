@@ -1,0 +1,74 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9038.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9038#kanji> a kg:Kanji ;
+    rdfs:label "逸"@ja ;
+    skos:exactMatch wd:Q55814479 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9038#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9038#r1> a kg:SoundPair ;
+    kg:onyomi "イツ"@ja-Kana ;
+    kg:hangul "일"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/9038#w73082> a ontolex:Word ;
+    rdfs:label "일탈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9038#f73082> ;
+    kg:japaneseForm "逸脱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9038#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8131#kanji> ;
+    kg:japaneseReading "いつだつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73082> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B8%E8%84%B1> ;
+    kg:jmdictEntry "1167750" ;
+    ontolex:denotes wd:Q623184 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9038#s73082-1>, <https://realcdh.github.io/kanjigo-lod/k/9038#s73082-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9038#f73082> a ontolex:Form ;
+    ontolex:writtenRep "일탈"@ko, "逸脫"@ko-Hani ;
+    ontolex:phoneticRep "일탈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9038#s73082-1> a ontolex:LexicalSense ;
+    skos:definition "決まった領域や体系、もともとの目的や方向からそれること。"@ja ;
+    kg:japaneseEquivalent "逸脱"@ja ;
+    kg:englishEquivalent "deviation; departure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9038#s73082-2> a ontolex:LexicalSense ;
+    skos:definition "道理や社会の規範に外れること。"@ja ;
+    kg:japaneseEquivalent "逸脱"@ja ;
+    kg:englishEquivalent "deviation; breakaway; digression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9038#w73096> a ontolex:Word ;
+    rdfs:label "일화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9038#f73096> ;
+    kg:japaneseForm "逸話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9038#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "いつわ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73096> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%B8%E8%A9%B1> ;
+    kg:jmdictEntry "1167810" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564326> ;
+    kg:japaneseLexeme wd:L1041755 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9038#s73096-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9038#f73096> a ontolex:Form ;
+    ontolex:writtenRep "일화"@ko, "逸話"@ko-Hani ;
+    ontolex:phoneticRep "일화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9038#s73096-1> a ontolex:LexicalSense ;
+    skos:definition "ある人や物事に関する興味深い話。"@ja ;
+    kg:japaneseEquivalent "逸話"@ja ;
+    kg:englishEquivalent "anecdote; episode"@en .

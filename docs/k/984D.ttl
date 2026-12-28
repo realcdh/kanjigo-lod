@@ -1,0 +1,111 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/984D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/984D#kanji> a kg:Kanji ;
+    rdfs:label "額"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901244 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150240000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/984D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/984D#r1> a kg:SoundPair ;
+    kg:onyomi "ガク"@ja-Kana ;
+    kg:hangul "액"@ko ;
+    kg:wordCount 37 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/984D#w66734> a ontolex:Word ;
+    rdfs:label "액자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/984D#f66734> ;
+    kg:japaneseForm "額子"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/984D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66734> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/984D#s66734-1> .
+<https://realcdh.github.io/kanjigo-lod/k/984D#f66734> a ontolex:Form ;
+    ontolex:writtenRep "액자"@ko, "額子"@ko-Hani ;
+    ontolex:phoneticRep "액짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/984D#s66734-1> a ontolex:LexicalSense ;
+    skos:definition "図画・文字・写真などを入れるための枠。"@ja ;
+    kg:japaneseEquivalent "額"@ja, "額縁"@ja ;
+    kg:englishEquivalent "frame"@en .
+<https://realcdh.github.io/kanjigo-lod/k/984D#w14283> a ontolex:Word ;
+    rdfs:label "액수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/984D#f14283> ;
+    kg:japaneseForm "額数"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/984D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14283> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/984D#s14283-1> .
+<https://realcdh.github.io/kanjigo-lod/k/984D#f14283> a ontolex:Form ;
+    ontolex:writtenRep "액수"@ko, "額數"@ko-Hani ;
+    ontolex:phoneticRep "액쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/984D#s14283-1> a ontolex:LexicalSense ;
+    skos:definition "金銭の量を表す数字。"@ja ;
+    kg:japaneseEquivalent "金額"@ja ;
+    kg:englishEquivalent "sum; amount"@en .
+<https://realcdh.github.io/kanjigo-lod/k/984D#w17402> a ontolex:Word ;
+    rdfs:label "액면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/984D#f17402> ;
+    kg:japaneseForm "額面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/984D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "がくめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17402> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A1%8D%E9%9D%A2> ;
+    kg:jmdictEntry "1207540" ;
+    kg:japaneseLexeme wd:L1405979 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/984D#s17402-1>, <https://realcdh.github.io/kanjigo-lod/k/984D#s17402-2> .
+<https://realcdh.github.io/kanjigo-lod/k/984D#f17402> a ontolex:Form ;
+    ontolex:writtenRep "액면"@ko, "額面"@ko-Hani ;
+    ontolex:phoneticRep "앵면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/984D#s17402-1> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)言葉や文章で表現されたそのままの事実。"@ja ;
+    kg:japaneseEquivalent "額面"@ja ;
+    kg:englishEquivalent "face value"@en .
+<https://realcdh.github.io/kanjigo-lod/k/984D#s17402-2> a ontolex:LexicalSense ;
+    skos:definition "有価証券や貨幣に記載された金額。"@ja ;
+    kg:japaneseEquivalent "額面"@ja ;
+    kg:englishEquivalent "face value; par value"@en .
+<https://realcdh.github.io/kanjigo-lod/k/984D#w66730> a ontolex:Word ;
+    rdfs:label "액면가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/984D#f66730> ;
+    kg:japaneseForm "額面価"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/984D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66730> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/984D#s66730-1> .
+<https://realcdh.github.io/kanjigo-lod/k/984D#f66730> a ontolex:Form ;
+    ontolex:writtenRep "액면가"@ko, "額面價"@ko-Hani ;
+    ontolex:phoneticRep "앵면까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/984D#s66730-1> a ontolex:LexicalSense ;
+    skos:definition "貨幣や有価証券の表面に記された金額どおりの価格。"@ja ;
+    kg:japaneseEquivalent "額面価格"@ja, "額面金額"@ja ;
+    kg:englishEquivalent "face value"@en .

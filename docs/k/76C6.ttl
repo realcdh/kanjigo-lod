@@ -1,0 +1,72 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/76C6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/76C6#kanji> a kg:Kanji ;
+    rdfs:label "盆"@ja ;
+    skos:exactMatch wd:Q55765988 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/76C6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/76C6#r1> a kg:SoundPair ;
+    kg:onyomi "ボン"@ja-Kana ;
+    kg:hangul "분"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/76C6#w60339> a ontolex:Word ;
+    rdfs:label "분지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/76C6#f60339> ;
+    kg:japaneseForm "盆地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/76C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "ぼんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60339> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%86%E5%9C%B0> ;
+    kg:jmdictEntry "1523760" ;
+    ontolex:denotes wd:Q813672 ;
+    kg:japaneseLexeme wd:L1551817 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/76C6#s60339-1> .
+<https://realcdh.github.io/kanjigo-lod/k/76C6#f60339> a ontolex:Form ;
+    ontolex:writtenRep "분지"@ko, "盆地"@ko-Hani ;
+    ontolex:phoneticRep "분지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/76C6#s60339-1> a ontolex:LexicalSense ;
+    skos:definition "周囲がさらに高い地形に囲まれている平地。"@ja ;
+    kg:japaneseEquivalent "盆地"@ja ;
+    kg:englishEquivalent "basin"@en .
+<https://realcdh.github.io/kanjigo-lod/k/76C6#w60333> a ontolex:Word ;
+    rdfs:label "분재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/76C6#f60333> ;
+    kg:japaneseForm "盆栽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/76C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683D#kanji> ;
+    kg:japaneseReading "ぼんさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60333> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%86%E6%A0%BD> ;
+    kg:jmdictEntry "1523730" ;
+    ontolex:denotes wd:Q64365 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560858> ;
+    kg:japaneseLexeme wd:L683613 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/76C6#s60333-1> .
+<https://realcdh.github.io/kanjigo-lod/k/76C6#f60333> a ontolex:Form ;
+    ontolex:writtenRep "분재"@ko, "盆栽"@ko-Hani ;
+    ontolex:phoneticRep "분재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/76C6#s60333-1> a ontolex:LexicalSense ;
+    skos:definition "鉢植えの草木の幹や枝に手を加えて美しく育てること。また、その草木。"@ja ;
+    kg:japaneseEquivalent "盆栽"@ja ;
+    kg:englishEquivalent "bonsai"@en .

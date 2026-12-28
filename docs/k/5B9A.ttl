@@ -1,0 +1,777 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B9A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> a kg:Kanji ;
+    rdfs:label "定"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874990 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131310000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B9A#r1>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#r1> a kg:SoundPair ;
+    kg:onyomi "テイ"@ja-Kana ;
+    kg:hangul "정"@ko ;
+    kg:wordCount 113 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#r2> a kg:SoundPair ;
+    kg:onyomi "ジョウ"@ja-Kana ;
+    kg:hangul "정"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75671> a ontolex:Word ;
+    rdfs:label "정원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75671> ;
+    kg:japaneseForm "定員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "ていいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E5%93%A1> ;
+    kg:jmdictEntry "1435400" ;
+    kg:japaneseLexeme wd:L1413225 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75671-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75671> a ontolex:Form ;
+    ontolex:writtenRep "정원"@ko, "定員"@ko-Hani ;
+    ontolex:phoneticRep "정ː원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75671-1> a ontolex:LexicalSense ;
+    skos:definition "一定の規定によって定められた人数。"@ja ;
+    kg:japaneseEquivalent "定員"@ja ;
+    kg:englishEquivalent "capacity; the maximum number of admissions"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w31740> a ontolex:Word ;
+    rdfs:label "정기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f31740> ;
+    kg:japaneseForm "定期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "ていき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%9C%9F> ;
+    kg:jmdictEntry "1435490" ;
+    kg:japaneseLexeme wd:L1122065 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s31740-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f31740> a ontolex:Form ;
+    ontolex:writtenRep "정기"@ko, "定期"@ko-Hani ;
+    ontolex:phoneticRep "정ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s31740-1> a ontolex:LexicalSense ;
+    skos:definition "期限や期間があらかじめ定まっていること。 また、その期限や期間。"@ja ;
+    kg:japaneseEquivalent "定期"@ja ;
+    kg:englishEquivalent "being periodic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75614> a ontolex:Word ;
+    rdfs:label "정착"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75614> ;
+    kg:japaneseForm "定着"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji> ;
+    kg:japaneseReading "ていちゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75614> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E7%9D%80> ;
+    kg:jmdictEntry "1435730" ;
+    kg:japaneseLexeme wd:L1530368 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75614-1>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75614-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75614> a ontolex:Form ;
+    ontolex:writtenRep "정착"@ko, "定着"@ko-Hani ;
+    ontolex:phoneticRep "정ː착"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75614-1> a ontolex:LexicalSense ;
+    skos:definition "一定の場所に住居を定めて暮らすこと。"@ja ;
+    kg:japaneseEquivalent "定着"@ja, "定住"@ja ;
+    kg:englishEquivalent "settlement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75614-2> a ontolex:LexicalSense ;
+    skos:definition "新しい文化現象や学説などが当たり前のものとして社会的に認められること。"@ja ;
+    kg:japaneseEquivalent "定着"@ja ;
+    kg:englishEquivalent "taking root"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75882> a ontolex:Word ;
+    rdfs:label "정의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75882> ;
+    kg:japaneseForm "定義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "ていぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75882> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E7%BE%A9> ;
+    kg:jmdictEntry "1435530" ;
+    kg:japaneseLexeme wd:L1413235 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75882-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75882> a ontolex:Form ;
+    ontolex:writtenRep "정의"@ko, "定義"@ko-Hani ;
+    ontolex:phoneticRep "정ː의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75882-1> a ontolex:LexicalSense ;
+    skos:definition "ある言葉や物の意味を明確に限定すること。また、その意味。"@ja ;
+    kg:japaneseEquivalent "定義"@ja ;
+    kg:englishEquivalent "definition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76579> a ontolex:Word ;
+    rdfs:label "정식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76579> ;
+    kg:japaneseForm "定食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "ていしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76579> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E9%A3%9F> ;
+    kg:jmdictEntry "1435650" ;
+    kg:japaneseLexeme wd:L1263368 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76579-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76579> a ontolex:Form ;
+    ontolex:writtenRep "정식"@ko, "定食"@ko-Hani ;
+    ontolex:phoneticRep "정ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76579-1> a ontolex:LexicalSense ;
+    skos:definition "食堂で、あらかじめ献立と値段を決めて販売する食事。"@ja ;
+    kg:japaneseEquivalent "定食"@ja ;
+    kg:englishEquivalent "set menu item"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w31742> a ontolex:Word ;
+    rdfs:label "정기적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f31742> ;
+    kg:japaneseForm "定期的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ていきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31742> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%9C%9F%E7%9A%84> ;
+    kg:jmdictEntry "1777250" ;
+    kg:japaneseLexeme wd:L1234576 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s31742-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f31742> a ontolex:Form ;
+    ontolex:writtenRep "정기적"@ko, "定期的"@ko-Hani ;
+    ontolex:phoneticRep "정ː기적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s31742-1> a ontolex:LexicalSense ;
+    skos:definition "期限や期間があらかじめ定まっていること。"@ja ;
+    kg:japaneseEquivalent "定期的"@ja ;
+    kg:englishEquivalent "being periodic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w31741> a ontolex:Word ;
+    rdfs:label "정기적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f31741> ;
+    kg:japaneseForm "定期的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ていきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31741> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%9C%9F%E7%9A%84> ;
+    kg:jmdictEntry "1777250" ;
+    kg:japaneseLexeme wd:L1234576 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s31741-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f31741> a ontolex:Form ;
+    ontolex:writtenRep "정기적"@ko, "定期的"@ko-Hani ;
+    ontolex:phoneticRep "정ː기적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s31741-1> a ontolex:LexicalSense ;
+    skos:definition "期限や期間があらかじめ定まっているさま。"@ja ;
+    kg:japaneseEquivalent "定期的"@ja ;
+    kg:englishEquivalent "periodic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w74998> a ontolex:MultiwordExpression ;
+    rdfs:label "정기 휴일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f74998> ;
+    kg:japaneseForm "定期休日"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74998> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s74998-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f74998> a ontolex:Form ;
+    ontolex:writtenRep "정기 휴일"@ko, "定期休日"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s74998-1> a ontolex:LexicalSense ;
+    skos:definition "定期的に休むように決められた曜日や日。"@ja ;
+    kg:japaneseEquivalent "定休日"@ja, "定休"@ja ;
+    kg:englishEquivalent "regular holiday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76075> a ontolex:Word ;
+    rdfs:label "정례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76075> ;
+    kg:japaneseForm "定例"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F8B#kanji> ;
+    kg:japaneseReading "ていれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76075> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E4%BE%8B> ;
+    kg:jmdictEntry "1435800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76075-1>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76075-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76075> a ontolex:Form ;
+    ontolex:writtenRep "정례"@ko, "定例"@ko-Hani ;
+    ontolex:phoneticRep "정ː녜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76075-1> a ontolex:LexicalSense ;
+    skos:definition "決まった規則や慣例。"@ja ;
+    kg:japaneseEquivalent "定例"@ja ;
+    kg:englishEquivalent "regulation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76075-2> a ontolex:LexicalSense ;
+    skos:definition "定期的に続けること。"@ja ;
+    kg:japaneseEquivalent "定例"@ja ;
+    kg:englishEquivalent "being periodic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w77512> a ontolex:Word ;
+    rdfs:label "정가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f77512> ;
+    kg:japaneseForm "定価"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    kg:japaneseReading "ていか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77512> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E4%BE%A1> ;
+    kg:jmdictEntry "1435410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s77512-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f77512> a ontolex:Form ;
+    ontolex:writtenRep "정가"@ko, "定價"@ko-Hani ;
+    ontolex:phoneticRep "정ː까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s77512-1> a ontolex:LexicalSense ;
+    skos:definition "商品に一定の値段をつけること。また、その値段。"@ja ;
+    kg:japaneseEquivalent "定価"@ja ;
+    kg:englishEquivalent "original price"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75626> a ontolex:Word ;
+    rdfs:label "정처"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75626> ;
+    kg:japaneseForm "定処"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51E6#kanji> ;
+    kg:japaneseReading "ていしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75626> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75626-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75626> a ontolex:Form ;
+    ontolex:writtenRep "정처"@ko, "定處"@ko-Hani ;
+    ontolex:phoneticRep "정ː처"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75626-1> a ontolex:LexicalSense ;
+    skos:definition "定まった場所。 また、一定の場所。"@ja ;
+    kg:japaneseEquivalent "定所"@ja, "定処"@ja ;
+    kg:englishEquivalent "aim"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w74962> a ontolex:Word ;
+    rdfs:label "정각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f74962> ;
+    kg:japaneseForm "定刻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/523B#kanji> ;
+    kg:japaneseReading "ていこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74962> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E5%88%BB> ;
+    kg:jmdictEntry "1435580" ;
+    kg:japaneseLexeme wd:L1263367 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s74962-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f74962> a ontolex:Form ;
+    ontolex:writtenRep "정각"@ko, "定刻"@ko-Hani ;
+    ontolex:phoneticRep "정ː각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s74962-1> a ontolex:LexicalSense ;
+    skos:definition "定められた時刻。"@ja ;
+    kg:japaneseEquivalent "定刻"@ja ;
+    kg:englishEquivalent "schedule"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75372> a ontolex:Word ;
+    rdfs:label "정혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75372> ;
+    kg:japaneseForm "定婚"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75372> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75372-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75372> a ontolex:Form ;
+    ontolex:writtenRep "정혼"@ko, "定婚"@ko-Hani ;
+    ontolex:phoneticRep "정ː혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75372-1> a ontolex:LexicalSense ;
+    skos:definition "結婚の約束をすること。"@ja ;
+    kg:japaneseEquivalent "婚約"@ja ;
+    kg:englishEquivalent "engagement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76945> a ontolex:Word ;
+    rdfs:label "정형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76945> ;
+    kg:japaneseForm "定形"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    kg:japaneseReading "ていけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76945> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E5%BD%A2> ;
+    kg:jmdictEntry "1598250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76945-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76945> a ontolex:Form ;
+    ontolex:writtenRep "정형"@ko, "定形"@ko-Hani ;
+    ontolex:phoneticRep "정ː형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76945-1> a ontolex:LexicalSense ;
+    skos:definition "一定の形式や形。"@ja ;
+    kg:japaneseEquivalent "定型"@ja ;
+    kg:englishEquivalent "set format; archetype"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76578> a ontolex:Word ;
+    rdfs:label "정시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76578> ;
+    kg:japaneseForm "定時"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6642#kanji> ;
+    kg:japaneseReading "ていじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76578> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%99%82> ;
+    kg:jmdictEntry "1435590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76578-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76578> a ontolex:Form ;
+    ontolex:writtenRep "정시"@ko, "定時"@ko-Hani ;
+    ontolex:phoneticRep "정ː시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76578-1> a ontolex:LexicalSense ;
+    skos:definition "決まった時期や時間。"@ja ;
+    kg:japaneseEquivalent "定時"@ja ;
+    kg:englishEquivalent "time"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w74981> a ontolex:Word ;
+    rdfs:label "정관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f74981> ;
+    kg:japaneseForm "定款"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B3E#kanji> ;
+    kg:japaneseReading "ていかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74981> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%AC%BE> ;
+    kg:jmdictEntry "1435480" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572759> ;
+    kg:japaneseLexeme wd:L1234630 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s74981-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f74981> a ontolex:Form ;
+    ontolex:writtenRep "정관"@ko, "定款"@ko-Hani ;
+    ontolex:phoneticRep "정ː관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s74981-1> a ontolex:LexicalSense ;
+    skos:definition "法人の目的、組織、業務執行などに関する基本規則。また、それを記した文書。"@ja ;
+    kg:japaneseEquivalent "定款"@ja ;
+    kg:englishEquivalent "articles of incorporation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76545> a ontolex:Word ;
+    rdfs:label "정석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76545> ;
+    kg:japaneseForm "定石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "じょうせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76545> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E7%9F%B3> ;
+    kg:jmdictEntry "1435690" ;
+    kg:japaneseLexeme wd:L1413220 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76545-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76545> a ontolex:Form ;
+    ontolex:writtenRep "정석"@ko, "定石"@ko-Hani ;
+    ontolex:phoneticRep "정ː석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76545-1> a ontolex:LexicalSense ;
+    skos:definition "既に決まっているやり方。また、多くの人が従うやり方。"@ja ;
+    kg:japaneseEquivalent "定石"@ja, "定跡"@ja ;
+    kg:englishEquivalent "standard; rule"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76292> a ontolex:Word ;
+    rdfs:label "정립"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76292> ;
+    kg:japaneseForm "定立"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> ;
+    kg:japaneseReading "ていりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76292> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E7%AB%8B> ;
+    kg:jmdictEntry "1777020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76292-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76292> a ontolex:Form ;
+    ontolex:writtenRep "정립"@ko, "定立"@ko-Hani ;
+    ontolex:phoneticRep "정ː닙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76292-1> a ontolex:LexicalSense ;
+    skos:definition "方法、内容、理論、法則などを決めて立てること。"@ja ;
+    kg:japaneseEquivalent "確立"@ja ;
+    kg:englishEquivalent "setting; establishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75656> a ontolex:Word ;
+    rdfs:label "정평"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75656> ;
+    kg:japaneseForm "定評"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A55#kanji> ;
+    kg:japaneseReading "ていひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75656> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E8%A9%95> ;
+    kg:jmdictEntry "1435760" ;
+    kg:japaneseLexeme wd:L1413226 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75656-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75656> a ontolex:Form ;
+    ontolex:writtenRep "정평"@ko, "定評"@ko-Hani ;
+    ontolex:phoneticRep "정ː평"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75656-1> a ontolex:LexicalSense ;
+    skos:definition "広く一般に認められている良い評価。"@ja ;
+    kg:japaneseEquivalent "定評"@ja ;
+    kg:englishEquivalent "acclaim"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76546> a ontolex:Word ;
+    rdfs:label "정설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76546> ;
+    kg:japaneseForm "定説"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji> ;
+    kg:japaneseReading "ていせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76546> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E8%AA%AC> ;
+    kg:jmdictEntry "1435700" ;
+    kg:japaneseLexeme wd:L1413228 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76546-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76546> a ontolex:Form ;
+    ontolex:writtenRep "정설"@ko, "定說"@ko-Hani ;
+    ontolex:phoneticRep "정ː설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76546-1> a ontolex:LexicalSense ;
+    skos:definition "一般的に正しいと広く知られている見解や主張。"@ja ;
+    kg:japaneseEquivalent "定説"@ja ;
+    kg:englishEquivalent "standard theory; mainstream theory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76068> a ontolex:Word ;
+    rdfs:label "정량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76068> ;
+    kg:japaneseForm "定量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "ていりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76068> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E9%87%8F> ;
+    kg:jmdictEntry "1435790" ;
+    kg:japaneseLexeme wd:L1413234 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76068> a ontolex:Form ;
+    ontolex:writtenRep "정량"@ko, "定量"@ko-Hani ;
+    ontolex:phoneticRep "정ː냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76068-1> a ontolex:LexicalSense ;
+    skos:definition "一定に決められた量。"@ja ;
+    kg:japaneseEquivalent "定量"@ja ;
+    kg:englishEquivalent "right quantity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75658> a ontolex:Word ;
+    rdfs:label "정액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75658> ;
+    kg:japaneseForm "定額"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji> ;
+    kg:japaneseReading "ていがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75658> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E9%A1%8D> ;
+    kg:jmdictEntry "1435450" ;
+    kg:japaneseLexeme wd:L1413236 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75658-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75658> a ontolex:Form ;
+    ontolex:writtenRep "정액"@ko, "定額"@ko-Hani ;
+    ontolex:phoneticRep "정ː액"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75658-1> a ontolex:LexicalSense ;
+    skos:definition "定まった額。"@ja ;
+    kg:japaneseEquivalent "定額"@ja ;
+    kg:englishEquivalent "certain amount; being fixed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75674> a ontolex:Word ;
+    rdfs:label "정원제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75674> ;
+    kg:japaneseForm "定員制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "ていいんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75674> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75674-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75674> a ontolex:Form ;
+    ontolex:writtenRep "정원제"@ko, "定員制"@ko-Hani ;
+    ontolex:phoneticRep "정ː원제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75674-1> a ontolex:LexicalSense ;
+    skos:definition "仕事や集まりなどに参加する人数を一定に決めておいた制度。"@ja ;
+    kg:japaneseEquivalent "定員制"@ja ;
+    kg:englishEquivalent "quota"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w600918> a ontolex:Word ;
+    rdfs:label "정형화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f600918> ;
+    kg:japaneseForm "定型化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/578B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "ていけいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600918> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s600918-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f600918> a ontolex:Form ;
+    ontolex:writtenRep "정형화"@ko, "定型化"@ko-Hani ;
+    ontolex:phoneticRep "정ː형화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s600918-1> a ontolex:LexicalSense ;
+    skos:definition "一定の形式や形を整えるようになること。または、そうすること。"@ja ;
+    kg:japaneseEquivalent "定型化"@ja ;
+    kg:englishEquivalent "standardization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w76946> a ontolex:Word ;
+    rdfs:label "정형시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f76946> ;
+    kg:japaneseForm "定型詩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/578B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji> ;
+    kg:japaneseReading "ていけいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76946> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E5%9E%8B%E8%A9%A9> ;
+    kg:jmdictEntry "1435550" ;
+    ontolex:denotes wd:Q843847 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s76946-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f76946> a ontolex:Form ;
+    ontolex:writtenRep "정형시"@ko, "定型詩"@ko-Hani ;
+    ontolex:phoneticRep "정ː형시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s76946-1> a ontolex:LexicalSense ;
+    skos:definition "決まった形式や規則などに沿って作った詩。"@ja ;
+    kg:japaneseEquivalent "定型詩"@ja ;
+    kg:englishEquivalent "poetry with a fixed form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w74996> a ontolex:Word ;
+    rdfs:label "정기권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f74996> ;
+    kg:japaneseForm "定期券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "ていきけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74996> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%9C%9F%E5%88%B8> ;
+    kg:jmdictEntry "1435510" ;
+    kg:japaneseLexeme wd:L1234575 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s74996-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f74996> a ontolex:Form ;
+    ontolex:writtenRep "정기권"@ko, "定期券"@ko-Hani ;
+    ontolex:phoneticRep "정ː기꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s74996-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間、一定区間を一定回数で往復できる、汽車や地下鉄などの乗車券。"@ja ;
+    kg:japaneseEquivalent "定期券"@ja, "定期乗車券"@ja, "定期"@ja ;
+    kg:englishEquivalent "pass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75617> a ontolex:Word ;
+    rdfs:label "정착지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75617> ;
+    kg:japaneseForm "定着地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "ていちゃくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75617> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75617-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75617> a ontolex:Form ;
+    ontolex:writtenRep "정착지"@ko, "定着地"@ko-Hani ;
+    ontolex:phoneticRep "정ː착찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75617-1> a ontolex:LexicalSense ;
+    skos:definition "一定の場所に住居を定めて暮らす土地。"@ja ;
+    kg:japaneseEquivalent "定着地"@ja ;
+    kg:englishEquivalent "settlement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75616> a ontolex:Word ;
+    rdfs:label "정착민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75616> ;
+    kg:japaneseForm "定着民"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75616> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75616-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75616> a ontolex:Form ;
+    ontolex:writtenRep "정착민"@ko, "定着民"@ko-Hani ;
+    ontolex:phoneticRep "정ː창민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75616-1> a ontolex:LexicalSense ;
+    skos:definition "一定の場所に住居を定めて暮らす人。"@ja ;
+    kg:japaneseEquivalent "移住民"@ja, "移住者"@ja ;
+    kg:englishEquivalent "settler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75912> a ontolex:Word ;
+    rdfs:label "정족수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75912> ;
+    kg:japaneseForm "定足数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "ていそくすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75912> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E8%B6%B3%E6%95%B0> ;
+    kg:jmdictEntry "1435720" ;
+    ontolex:denotes wd:Q526999 ;
+    kg:japaneseLexeme wd:L1827712 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75912-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75912> a ontolex:Form ;
+    ontolex:writtenRep "정족수"@ko, "定足數"@ko-Hani ;
+    ontolex:phoneticRep "정ː족쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75912-1> a ontolex:LexicalSense ;
+    skos:definition "会議や裁判などで、議事進行と決定に必要な最小限の出席人数。"@ja ;
+    kg:japaneseEquivalent "定足数"@ja ;
+    kg:englishEquivalent "quorum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w75660> a ontolex:Word ;
+    rdfs:label "정액권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f75660> ;
+    kg:japaneseForm "定額券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "ていがくけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75660> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s75660-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f75660> a ontolex:Form ;
+    ontolex:writtenRep "정액권"@ko, "定額券"@ko-Hani ;
+    ontolex:phoneticRep "정ː액꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s75660-1> a ontolex:LexicalSense ;
+    skos:definition "一定の金額をあらかじめ払って、その金額に当たる回数だけ列車や電車などに乗れる乗車券。"@ja ;
+    kg:japaneseEquivalent "定額券"@ja, "回数券"@ja, "回数乗車券"@ja ;
+    kg:englishEquivalent "pass; prepaid ticket"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w90664> a ontolex:MultiwordExpression ;
+    rdfs:label "정기 휴업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f90664> ;
+    kg:japaneseForm "定期休業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "ていききゅうぎょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90664> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s90664-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f90664> a ontolex:Form ;
+    ontolex:writtenRep "정기 휴업"@ko, "定期休業"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s90664-1> a ontolex:LexicalSense ;
+    skos:definition "商店や会社などが定期的に決まった日や期間に営業を休むこと。"@ja ;
+    kg:japaneseEquivalent "定期休業"@ja, "定休"@ja ;
+    kg:englishEquivalent "regular closing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w74997> a ontolex:MultiwordExpression ;
+    rdfs:label "정기 예금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f74997> ;
+    kg:japaneseForm "定期預金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ていきよきん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74997> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%9C%9F%E9%A0%90%E9%87%91> ;
+    kg:jmdictEntry "1777290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s74997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f74997> a ontolex:Form ;
+    ontolex:writtenRep "정기 예금"@ko, "定期預金"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s74997-1> a ontolex:LexicalSense ;
+    skos:definition "一定金額を金融機関に預けて、あらかじめ決めておいた期間内には引き出せない預金。"@ja ;
+    kg:japaneseEquivalent "定期預金"@ja, "定期"@ja ;
+    kg:englishEquivalent "term deposit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w74995> a ontolex:MultiwordExpression ;
+    rdfs:label "정기 간행물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f74995> ;
+    kg:japaneseForm "定期刊行物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/520A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "ていきかんこうぶつ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74995> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E6%9C%9F%E5%88%8A%E8%A1%8C%E7%89%A9> ;
+    kg:jmdictEntry "1435500" ;
+    kg:japaneseLexeme wd:L1234520 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s74995-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f74995> a ontolex:Form ;
+    ontolex:writtenRep "정기 간행물"@ko, "定期刊行物"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s74995-1> a ontolex:LexicalSense ;
+    skos:definition "定期的に発行される出版物。"@ja ;
+    kg:japaneseEquivalent "定期刊行物"@ja ;
+    kg:englishEquivalent "periodical"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#w600285> a ontolex:Word ;
+    rdfs:label "정액제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B9A#f600285> ;
+    kg:japaneseForm "定額制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "ていがくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600285> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%9A%E9%A1%8D%E5%88%B6> ;
+    kg:jmdictEntry "2860770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B9A#s600285-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#f600285> a ontolex:Form ;
+    ontolex:writtenRep "정액제"@ko, "定額制"@ko-Hani ;
+    ontolex:phoneticRep "정ː액쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B9A#s600285-1> a ontolex:LexicalSense ;
+    skos:definition "物やサービスの価格をあらかじめ決めて売る制度。"@ja ;
+    kg:japaneseEquivalent "定額制"@ja ;
+    kg:englishEquivalent "flat rate"@en .

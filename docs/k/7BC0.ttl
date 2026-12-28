@@ -1,0 +1,300 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BC0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> a kg:Kanji ;
+    rdfs:label "節"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881767 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141160000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7BC0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#r1> a kg:SoundPair ;
+    kg:onyomi "セツ"@ja-Kana ;
+    kg:hangul "절"@ko ;
+    kg:wordCount 45 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w31700> a ontolex:Word ;
+    rdfs:label "절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f31700> ;
+    kg:japaneseForm "節"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    kg:japaneseReading "せつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31700> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80> ;
+    kg:jmdictEntry "1386140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s31700-1>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#s31700-2>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#s31700-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f31700> a ontolex:Form ;
+    ontolex:writtenRep "절"@ko, "節"@ko-Hani ;
+    ontolex:phoneticRep "절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s31700-1> a ontolex:LexicalSense ;
+    skos:definition "文章の内容をいくつかの段落に分けて叙述する時の一つの段落。"@ja ;
+    kg:japaneseEquivalent "節"@ja ;
+    kg:englishEquivalent "paragraph; passage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s31700-2> a ontolex:LexicalSense ;
+    skos:definition "主語と述語はあるが、独立して使われず、他の文の一つの成分として使われる単位。"@ja ;
+    kg:japaneseEquivalent "節"@ja ;
+    kg:englishEquivalent "clause"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s31700-3> a ontolex:LexicalSense ;
+    skos:definition "二つ以上の歌詞で構成された歌で、それを分けた各部分。"@ja ;
+    kg:japaneseEquivalent "節"@ja ;
+    kg:englishEquivalent "verse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w31713> a ontolex:Word ;
+    rdfs:label "절차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f31713> ;
+    kg:japaneseForm "節次"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B21#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31713> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s31713-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f31713> a ontolex:Form ;
+    ontolex:writtenRep "절차"@ko, "節次"@ko-Hani ;
+    ontolex:phoneticRep "절차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s31713-1> a ontolex:LexicalSense ;
+    skos:definition "物事を行う順序や方法。"@ja ;
+    kg:japaneseEquivalent "手続き"@ja, "手続"@ja, "手順"@ja ;
+    kg:englishEquivalent "procedure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w31711> a ontolex:Word ;
+    rdfs:label "절약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f31711> ;
+    kg:japaneseForm "節約"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D04#kanji> ;
+    kg:japaneseReading "せつやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31711> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E7%B4%84> ;
+    kg:jmdictEntry "1386350" ;
+    ontolex:denotes wd:Q1858477 ;
+    kg:japaneseLexeme wd:L1831625 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s31711-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f31711> a ontolex:Form ;
+    ontolex:writtenRep "절약"@ko, "節約"@ko-Hani ;
+    ontolex:phoneticRep "저략"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s31711-1> a ontolex:LexicalSense ;
+    skos:definition "無駄遣いをせず、必要な時だけに使って費用を少なくすること。"@ja ;
+    kg:japaneseEquivalent "節約"@ja ;
+    kg:englishEquivalent "savings; reduction; conservation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w81826> a ontolex:Word ;
+    rdfs:label "절제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f81826> ;
+    kg:japaneseForm "節制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "せっせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81826> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E5%88%B6> ;
+    kg:jmdictEntry "1386270" ;
+    ontolex:denotes wd:Q1147795 ;
+    kg:japaneseLexeme wd:L1224724 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s81826-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f81826> a ontolex:Form ;
+    ontolex:writtenRep "절제"@ko, "節制"@ko-Hani ;
+    ontolex:phoneticRep "절쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s81826-1> a ontolex:LexicalSense ;
+    skos:definition "度を越さないように適切に調整して制限すること。"@ja ;
+    kg:japaneseEquivalent "節制"@ja ;
+    kg:englishEquivalent "restraint; moderation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w83389> a ontolex:Word ;
+    rdfs:label "절도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f83389> ;
+    kg:japaneseForm "節度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "せつど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83389> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E5%BA%A6> ;
+    kg:jmdictEntry "1386320" ;
+    kg:japaneseLexeme wd:L1224725 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s83389-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f83389> a ontolex:Form ;
+    ontolex:writtenRep "절도"@ko, "節度"@ko-Hani ;
+    ontolex:phoneticRep "절또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s83389-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や行動が整っており、適度であること。"@ja ;
+    kg:japaneseEquivalent "節度"@ja ;
+    kg:englishEquivalent "discipline"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w83542> a ontolex:Word ;
+    rdfs:label "절기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f83542> ;
+    kg:japaneseForm "節気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "せっき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83542> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E6%B0%97> ;
+    kg:jmdictEntry "1386210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s83542-1>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#s83542-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f83542> a ontolex:Form ;
+    ontolex:writtenRep "절기"@ko, "節氣"@ko-Hani ;
+    ontolex:phoneticRep "절기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s83542-1> a ontolex:LexicalSense ;
+    skos:definition "1年を24等分した季節の区分。"@ja ;
+    kg:japaneseEquivalent "節気"@ja, "二十四節気"@ja ;
+    kg:englishEquivalent "seasonal division"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s83542-2> a ontolex:LexicalSense ;
+    skos:definition "1年の中で何かをするのに最もよい時期。"@ja ;
+    kg:englishEquivalent "season"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w83382> a ontolex:Word ;
+    rdfs:label "절감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f83382> ;
+    kg:japaneseForm "節減"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E1B#kanji> ;
+    kg:japaneseReading "せつげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83382> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E6%B8%9B> ;
+    kg:jmdictEntry "1386230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s83382-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f83382> a ontolex:Form ;
+    ontolex:writtenRep "절감"@ko, "節減"@ko-Hani ;
+    ontolex:phoneticRep "절감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s83382-1> a ontolex:LexicalSense ;
+    skos:definition "切り詰めて減らすこと。"@ja ;
+    kg:japaneseEquivalent "節減"@ja ;
+    kg:englishEquivalent "reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w81794> a ontolex:Word ;
+    rdfs:label "절세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f81794> ;
+    kg:japaneseForm "節税"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji> ;
+    kg:japaneseReading "せつぜい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81794> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E7%A8%8E> ;
+    kg:jmdictEntry "1386280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s81794-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f81794> a ontolex:Form ;
+    ontolex:writtenRep "절세"@ko, "節稅"@ko-Hani ;
+    ontolex:phoneticRep "절쎄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s81794-1> a ontolex:LexicalSense ;
+    skos:definition "税負担を軽減すること。"@ja ;
+    kg:japaneseEquivalent "節税"@ja ;
+    kg:englishEquivalent "tax savings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w81833> a ontolex:Word ;
+    rdfs:label "절주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f81833> ;
+    kg:japaneseForm "節酒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji> ;
+    kg:japaneseReading "せっしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81833> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E9%85%92> ;
+    kg:jmdictEntry "1386240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s81833-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f81833> a ontolex:Form ;
+    ontolex:writtenRep "절주"@ko, "節酒"@ko-Hani ;
+    ontolex:phoneticRep "절쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s81833-1> a ontolex:LexicalSense ;
+    skos:definition "酒を飲む量を適切に減らすこと。"@ja ;
+    kg:japaneseEquivalent "節酒"@ja ;
+    kg:englishEquivalent "moderate drinking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w93408> a ontolex:Word ;
+    rdfs:label "절전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f93408> ;
+    kg:japaneseForm "節電"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji> ;
+    kg:japaneseReading "せつでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93408> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E9%9B%BB> ;
+    kg:jmdictEntry "1386310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s93408-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f93408> a ontolex:Form ;
+    ontolex:writtenRep "절전"@ko, "節電"@ko-Hani ;
+    ontolex:phoneticRep "절쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s93408-1> a ontolex:LexicalSense ;
+    skos:definition "電気を節約して使うこと。"@ja ;
+    kg:japaneseEquivalent "節電"@ja ;
+    kg:englishEquivalent "power saving; energy conserving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w81798> a ontolex:Word ;
+    rdfs:label "절식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f81798> ;
+    kg:japaneseForm "節食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "せっしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81798> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%80%E9%A3%9F> ;
+    kg:jmdictEntry "1386250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s81798-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f81798> a ontolex:Form ;
+    ontolex:writtenRep "절식"@ko, "節食"@ko-Hani ;
+    ontolex:phoneticRep "절씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s81798-1> a ontolex:LexicalSense ;
+    skos:definition "食物の摂取量を減らしたり、簡単に食べたりすること。"@ja ;
+    kg:japaneseEquivalent "節食"@ja ;
+    kg:englishEquivalent "diet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#w600281> a ontolex:Word ;
+    rdfs:label "절차상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC0#f600281> ;
+    kg:japaneseForm "節次上"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600281> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC0#s600281-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#f600281> a ontolex:Form ;
+    ontolex:writtenRep "절차상"@ko, "節次上"@ko-Hani ;
+    ontolex:phoneticRep "절차상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC0#s600281-1> a ontolex:LexicalSense ;
+    skos:definition "仕事を処理するための手順や方法の側面。"@ja ;
+    kg:japaneseEquivalent "手続き上"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .

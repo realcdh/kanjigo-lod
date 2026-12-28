@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5510.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5510#kanji> a kg:Kanji ;
+    rdfs:label "唐"@ja ;
+    skos:exactMatch wd:Q55408181 .
+<https://realcdh.github.io/kanjigo-lod/k/5510#w90410> a ontolex:Word ;
+    rdfs:label "당면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5510#f90410> ;
+    kg:japaneseForm "唐麺"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5510#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90410> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5510#s90410-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5510#f90410> a ontolex:Form ;
+    ontolex:writtenRep "당면"@ko, "唐麵"@ko-Hani ;
+    ontolex:phoneticRep "당면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5510#s90410-1> a ontolex:LexicalSense ;
+    skos:definition "じゃがいもやさつまいもなどが入っているでんぷんでつくった麺。"@ja ;
+    kg:japaneseEquivalent "春雨"@ja ;
+    kg:englishEquivalent "Chinese noodles"@en .

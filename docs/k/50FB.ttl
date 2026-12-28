@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/50FB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/50FB#kanji> a kg:Kanji ;
+    rdfs:label "僻"@ja ;
+    skos:exactMatch wd:Q109737813 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/50FB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/50FB#r1> a kg:SoundPair ;
+    kg:onyomi "ヘキ"@ja-Kana ;
+    kg:hangul "벽"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/50FB#w58210> a ontolex:Word ;
+    rdfs:label "벽지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/50FB#f58210> ;
+    kg:japaneseForm "僻地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/50FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "へきち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58210> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%83%BB%E5%9C%B0> ;
+    kg:jmdictEntry "1509240" ;
+    kg:japaneseLexeme wd:L1494102 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/50FB#s58210-1> .
+<https://realcdh.github.io/kanjigo-lod/k/50FB#f58210> a ontolex:Form ;
+    ontolex:writtenRep "벽지"@ko, "僻地"@ko-Hani ;
+    ontolex:phoneticRep "벽찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/50FB#s58210-1> a ontolex:LexicalSense ;
+    skos:definition "都市から遠く離れた土地。"@ja ;
+    kg:japaneseEquivalent "僻地"@ja, "奥地"@ja ;
+    kg:englishEquivalent "remote area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/50FB#w58214> a ontolex:Word ;
+    rdfs:label "벽촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/50FB#f58214> ;
+    kg:japaneseForm "僻村"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/50FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    kg:japaneseReading "へきそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58214> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%83%BB%E6%9D%91> ;
+    kg:jmdictEntry "1509230" ;
+    kg:japaneseLexeme wd:L1494107 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/50FB#s58214-1> .
+<https://realcdh.github.io/kanjigo-lod/k/50FB#f58214> a ontolex:Form ;
+    ontolex:writtenRep "벽촌"@ko, "僻村"@ko-Hani ;
+    ontolex:phoneticRep "벽촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/50FB#s58214-1> a ontolex:LexicalSense ;
+    skos:definition "他の村と遠く離れた片田舎の村。"@ja ;
+    kg:japaneseEquivalent "僻村"@ja ;
+    kg:englishEquivalent "remote village"@en .

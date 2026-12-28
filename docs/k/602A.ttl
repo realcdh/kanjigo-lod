@@ -1,0 +1,284 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/602A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/602A#kanji> a kg:Kanji ;
+    rdfs:label "怪"@ja ;
+    skos:exactMatch wd:Q55414248 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/602A#r1>, <https://realcdh.github.io/kanjigo-lod/k/602A#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#r1> a kg:SoundPair ;
+    kg:onyomi "カイ"@ja-Kana ;
+    kg:hangul "괴"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/602A#r2> a kg:SoundPair ;
+    kg:onyomi "ケ"@ja-Kana ;
+    kg:hangul "괴"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30861> a ontolex:Word ;
+    rdfs:label "괴물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30861> ;
+    kg:japaneseForm "怪物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "かいぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30861> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%AA%E7%89%A9> ;
+    kg:jmdictEntry "1200330" ;
+    ontolex:denotes wd:Q276453 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564482> ;
+    kg:japaneseLexeme wd:L1399577 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30861-1>, <https://realcdh.github.io/kanjigo-lod/k/602A#s30861-2> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30861> a ontolex:Form ;
+    ontolex:writtenRep "괴물"@ko, "怪物"@ko-Hani ;
+    ontolex:phoneticRep "괴ː물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30861-1> a ontolex:LexicalSense ;
+    skos:definition "奇怪な動物。"@ja ;
+    kg:japaneseEquivalent "怪物"@ja ;
+    kg:englishEquivalent "monster"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30861-2> a ontolex:LexicalSense ;
+    skos:definition "奇怪なほど普通でない人。"@ja ;
+    kg:japaneseEquivalent "怪物"@ja ;
+    kg:englishEquivalent "freak"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30848> a ontolex:Word ;
+    rdfs:label "괴력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30848> ;
+    kg:japaneseForm "怪力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "かいりき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30848> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%AA%E5%8A%9B> ;
+    kg:jmdictEntry "1200360" ;
+    ontolex:denotes wd:Q4386945 ;
+    kg:japaneseLexeme wd:L1400614 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30848-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30848> a ontolex:Form ;
+    ontolex:writtenRep "괴력"@ko, "怪力"@ko-Hani ;
+    ontolex:phoneticRep "괴ː력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30848-1> a ontolex:LexicalSense ;
+    skos:definition "不思議なほど強い力。"@ja ;
+    kg:japaneseEquivalent "怪力"@ja ;
+    kg:englishEquivalent "superhuman strength"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30869> a ontolex:Word ;
+    rdfs:label "괴성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30869> ;
+    kg:japaneseForm "怪声"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30869> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30869-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30869> a ontolex:Form ;
+    ontolex:writtenRep "괴성"@ko, "怪聲"@ko-Hani ;
+    ontolex:phoneticRep "괴ː성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30869-1> a ontolex:LexicalSense ;
+    skos:definition "とても怪しい声。"@ja ;
+    kg:japaneseEquivalent "奇声"@ja ;
+    kg:englishEquivalent "odd sound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30864> a ontolex:Word ;
+    rdfs:label "괴변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30864> ;
+    kg:japaneseForm "怪変"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5909#kanji> ;
+    kg:japaneseReading "けへん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30864> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30864-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30864> a ontolex:Form ;
+    ontolex:writtenRep "괴변"@ko, "怪變"@ko-Hani ;
+    ontolex:phoneticRep "괴ː변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30864-1> a ontolex:LexicalSense ;
+    skos:definition "思いもよらない、非常におかしな事件や事故。"@ja ;
+    kg:japaneseEquivalent "怪変"@ja ;
+    kg:englishEquivalent "strange incident"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30841> a ontolex:Word ;
+    rdfs:label "괴기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30841> ;
+    kg:japaneseForm "怪奇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5947#kanji> ;
+    kg:japaneseReading "かいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30841> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%AA%E5%A5%87> ;
+    kg:jmdictEntry "1200240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30841-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30841> a ontolex:Form ;
+    ontolex:writtenRep "괴기"@ko, "怪奇"@ko-Hani ;
+    ontolex:phoneticRep "괴ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30841-1> a ontolex:LexicalSense ;
+    skos:definition "怪しく不思議なこと。"@ja ;
+    kg:japaneseEquivalent "怪奇"@ja ;
+    kg:englishEquivalent "mystery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30879> a ontolex:Word ;
+    rdfs:label "괴한"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30879> ;
+    kg:japaneseForm "怪漢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji> ;
+    kg:japaneseReading "かいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30879> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%AA%E6%BC%A2> ;
+    kg:jmdictEntry "1670400" ;
+    kg:japaneseLexeme wd:L1344542 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30879-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30879> a ontolex:Form ;
+    ontolex:writtenRep "괴한"@ko, "怪漢"@ko-Hani ;
+    ontolex:phoneticRep "괴ː한"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30879-1> a ontolex:LexicalSense ;
+    skos:definition "誰なのか正体が分からない悪い人。"@ja ;
+    kg:japaneseEquivalent "怪漢"@ja ;
+    kg:englishEquivalent "suspicious person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30871> a ontolex:Word ;
+    rdfs:label "괴수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30871> ;
+    kg:japaneseForm "怪獣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7363#kanji> ;
+    kg:japaneseReading "かいじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30871> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%AA%E7%8D%A3> ;
+    kg:jmdictEntry "1200280" ;
+    ontolex:denotes wd:Q1065444 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/001213162> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30871-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30871> a ontolex:Form ;
+    ontolex:writtenRep "괴수"@ko, "怪獸"@ko-Hani ;
+    ontolex:phoneticRep "괴ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30871-1> a ontolex:LexicalSense ;
+    skos:definition "空想の動物で、怖くてとても奇怪な獣。"@ja ;
+    kg:japaneseEquivalent "怪獣"@ja ;
+    kg:englishEquivalent "monster"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30876> a ontolex:Word ;
+    rdfs:label "괴질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30876> ;
+    kg:japaneseForm "怪疾"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75BE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30876> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30876-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30876> a ontolex:Form ;
+    ontolex:writtenRep "괴질"@ko, "怪疾"@ko-Hani ;
+    ontolex:phoneticRep "괴ː질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30876-1> a ontolex:LexicalSense ;
+    skos:definition "原因が分からない不思議な病気。"@ja ;
+    kg:japaneseEquivalent "奇病"@ja ;
+    kg:englishEquivalent "unidentified disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30863> a ontolex:Word ;
+    rdfs:label "괴벽"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30863> ;
+    kg:japaneseForm "怪癖"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7656#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30863> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30863-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30863> a ontolex:Form ;
+    ontolex:writtenRep "괴벽"@ko, "怪癖"@ko-Hani ;
+    ontolex:phoneticRep "괴ː벽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30863-1> a ontolex:LexicalSense ;
+    skos:definition "とても奇妙な癖。"@ja ;
+    kg:japaneseEquivalent "奇癖"@ja ;
+    kg:englishEquivalent "weird habit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30868> a ontolex:Word ;
+    rdfs:label "괴석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30868> ;
+    kg:japaneseForm "怪石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "かいせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30868> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%AA%E7%9F%B3> ;
+    kg:jmdictEntry "1670300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30868-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30868> a ontolex:Form ;
+    ontolex:writtenRep "괴석"@ko, "怪石"@ko-Hani ;
+    ontolex:phoneticRep "괴ː석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30868-1> a ontolex:LexicalSense ;
+    skos:definition "変わった形の石。"@ja ;
+    kg:japaneseEquivalent "怪石"@ja ;
+    kg:englishEquivalent "weird stone"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30847> a ontolex:Word ;
+    rdfs:label "괴담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30847> ;
+    kg:japaneseForm "怪談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "かいだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30847> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%80%AA%E8%AB%87> ;
+    kg:jmdictEntry "1200310" ;
+    ontolex:denotes wd:Q1341659 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564483> ;
+    kg:japaneseLexeme wd:L1398350 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30847-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30847> a ontolex:Form ;
+    ontolex:writtenRep "괴담"@ko, "怪談"@ko-Hani ;
+    ontolex:phoneticRep "괴ː담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30847-1> a ontolex:LexicalSense ;
+    skos:definition "怖くて気味の悪い話。"@ja ;
+    kg:japaneseEquivalent "怪談"@ja ;
+    kg:englishEquivalent "spooky story"@en .
+<https://realcdh.github.io/kanjigo-lod/k/602A#w30870> a ontolex:Word ;
+    rdfs:label "괴소문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/602A#f30870> ;
+    kg:japaneseForm "怪所聞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/602A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji>, <https://realcdh.github.io/kanjigo-lod/k/805E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30870> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/602A#s30870-1> .
+<https://realcdh.github.io/kanjigo-lod/k/602A#f30870> a ontolex:Form ;
+    ontolex:writtenRep "괴소문"@ko, "怪所聞"@ko-Hani ;
+    ontolex:phoneticRep "괴ː소문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/602A#s30870-1> a ontolex:LexicalSense ;
+    skos:definition "とても怪しい噂。"@ja ;
+    kg:japaneseEquivalent "変な噂"@ja ;
+    kg:englishEquivalent "odd rumor"@en .

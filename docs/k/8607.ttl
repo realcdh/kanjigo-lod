@@ -1,0 +1,66 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8607.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8607#kanji> a kg:Kanji ;
+    rdfs:label "蘇"@ja ;
+    skos:exactMatch wd:Q109761019 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8607#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8607#r1> a kg:SoundPair ;
+    kg:onyomi "ソ"@ja-Kana ;
+    kg:hangul "소"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8607#w63848> a ontolex:Word ;
+    rdfs:label "소철"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8607#f63848> ;
+    kg:japaneseForm "蘇鉄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8607#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9244#kanji> ;
+    kg:japaneseReading "そてつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63848> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%98%87%E9%89%84> ;
+    kg:jmdictEntry "1749980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8607#s63848-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8607#f63848> a ontolex:Form ;
+    ontolex:writtenRep "소철"@ko, "蘇鐵"@ko-Hani ;
+    ontolex:phoneticRep "소철"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8607#s63848-1> a ontolex:LexicalSense ;
+    skos:definition "枝がなく幹の最上部から羽状の大きい葉が色々な方向に向かって生える木。"@ja ;
+    kg:japaneseEquivalent "蘇鉄"@ja ;
+    kg:englishEquivalent "cycad; fern palm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8607#w92056> a ontolex:Word ;
+    rdfs:label "소련"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8607#f92056> ;
+    kg:japaneseForm "蘇連"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8607#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9023#kanji> ;
+    kg:japaneseReading "それん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92056> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%98%87%E9%80%A3> ;
+    kg:jmdictEntry "1075680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8607#s92056-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8607#f92056> a ontolex:Form ;
+    ontolex:writtenRep "소련"@ko, "蘇聯"@ko-Hani ;
+    ontolex:phoneticRep "소련"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8607#s92056-1> a ontolex:LexicalSense ;
+    skos:definition "1922年から1991年までユーラシア大陸の北部に存在していた、最初の社会主義連邦国家。東ヨーロッパの国々に莫大な影響力を有していたが、1991年の社会主義の崩壊と共に連邦が解体消滅した。正式名称は「ソビエト社会主義共和国連邦」。"@ja ;
+    kg:japaneseEquivalent "ソ連"@ja ;
+    kg:englishEquivalent "Soviet Union"@en .

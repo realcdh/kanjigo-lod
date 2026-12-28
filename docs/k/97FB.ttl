@@ -1,0 +1,134 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/97FB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/97FB#kanji> a kg:Kanji ;
+    rdfs:label "韻"@ja ;
+    skos:exactMatch wd:Q55814982 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/97FB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#r1> a kg:SoundPair ;
+    kg:onyomi "イン"@ja-Kana ;
+    kg:hangul "운"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#w68980> a ontolex:Word ;
+    rdfs:label "운"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97FB#f68980> ;
+    kg:japaneseForm "韻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97FB#kanji> ;
+    kg:japaneseReading "いん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68980> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%BB> ;
+    kg:jmdictEntry "1170930" ;
+    kg:japaneseLexeme wd:L1546603 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97FB#s68980-1>, <https://realcdh.github.io/kanjigo-lod/k/97FB#s68980-2> .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#f68980> a ontolex:Form ;
+    ontolex:writtenRep "운"@ko, "韻"@ko-Hani ;
+    ontolex:phoneticRep "운ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#s68980-1> a ontolex:LexicalSense ;
+    skos:definition "漢詩の韻として付ける文字。"@ja ;
+    kg:japaneseEquivalent "韻"@ja ;
+    kg:englishEquivalent "the start of a conversation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#s68980-2> a ontolex:LexicalSense ;
+    skos:definition "歌でそれぞれの行の同じ位置に規則的に用いられた、同じか似ている文字。"@ja ;
+    kg:japaneseEquivalent "韻"@ja ;
+    kg:englishEquivalent "rhyme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#w69302> a ontolex:Word ;
+    rdfs:label "운율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97FB#f69302> ;
+    kg:japaneseForm "韻律"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8B#kanji> ;
+    kg:japaneseReading "いんりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69302> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%BB%E5%BE%8B> ;
+    kg:jmdictEntry "1170990" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00576287> ;
+    kg:japaneseLexeme wd:L1330177 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97FB#s69302-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#f69302> a ontolex:Form ;
+    ontolex:writtenRep "운율"@ko, "韻律"@ko-Hani ;
+    ontolex:phoneticRep "우ː뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#s69302-1> a ontolex:LexicalSense ;
+    skos:definition "詩で、似ている音声の特性が一定して繰り返される形式。"@ja ;
+    kg:japaneseEquivalent "韻律"@ja ;
+    kg:englishEquivalent "rhythm; cadence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#w68826> a ontolex:Word ;
+    rdfs:label "운문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97FB#f68826> ;
+    kg:japaneseForm "韻文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "いんぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68826> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9F%BB%E6%96%87> ;
+    kg:jmdictEntry "1170980" ;
+    ontolex:denotes wd:Q1661 ;
+    kg:japaneseLexeme wd:L1231373 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97FB#s68826-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#f68826> a ontolex:Form ;
+    ontolex:writtenRep "운문"@ko, "韻文"@ko-Hani ;
+    ontolex:phoneticRep "운ː문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#s68826-1> a ontolex:LexicalSense ;
+    skos:definition "詩のように一定の規則やリズムに従って作った文。"@ja ;
+    kg:japaneseEquivalent "韻文"@ja ;
+    kg:englishEquivalent "verse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#w68933> a ontolex:Word ;
+    rdfs:label "운소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97FB#f68933> ;
+    kg:japaneseForm "韻素"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68933> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97FB#s68933-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#f68933> a ontolex:Form ;
+    ontolex:writtenRep "운소"@ko, "韻素"@ko-Hani ;
+    ontolex:phoneticRep "운ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#s68933-1> a ontolex:LexicalSense ;
+    skos:definition "音声の高低、長短、強弱などのように、単語の意味を区別する機能を持つ音声の単位。"@ja ;
+    kg:japaneseEquivalent "音素"@ja ;
+    kg:englishEquivalent "prosodeme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#w69316> a ontolex:Word ;
+    rdfs:label "운치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/97FB#f69316> ;
+    kg:japaneseForm "韻致"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/97FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81F4#kanji> ;
+    kg:japaneseReading "いんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69316> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/97FB#s69316-1> .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#f69316> a ontolex:Form ;
+    ontolex:writtenRep "운치"@ko, "韻致"@ko-Hani ;
+    ontolex:phoneticRep "운ː치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/97FB#s69316-1> a ontolex:LexicalSense ;
+    skos:definition "穏やかで美しい雰囲気。"@ja ;
+    kg:japaneseEquivalent "趣"@ja, "韻致"@ja, "風韻"@ja, "風致"@ja ;
+    kg:englishEquivalent "being picturesque; being graceful"@en .

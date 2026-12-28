@@ -1,0 +1,100 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F0F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#kanji> a kg:Kanji ;
+    rdfs:label "伏"@ja ;
+    skos:exactMatch wd:Q55406135 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4F0F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#r1> a kg:SoundPair ;
+    kg:onyomi "フク"@ja-Kana ;
+    kg:hangul "복"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#w59557> a ontolex:Word ;
+    rdfs:label "복병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F0F#f59557> ;
+    kg:japaneseForm "伏兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "ふくへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59557> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%8F%E5%85%B5> ;
+    kg:jmdictEntry "1500310" ;
+    kg:japaneseLexeme wd:L1476534 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F0F#s59557-1>, <https://realcdh.github.io/kanjigo-lod/k/4F0F#s59557-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#f59557> a ontolex:Form ;
+    ontolex:writtenRep "복병"@ko, "伏兵"@ko-Hani ;
+    ontolex:phoneticRep "복뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#s59557-1> a ontolex:LexicalSense ;
+    skos:definition "待ち伏せして敵を奇襲するため、敵が通りそうなところに軍勢を隠すこと。また、その軍勢。"@ja ;
+    kg:japaneseEquivalent "伏兵"@ja ;
+    kg:englishEquivalent "ambush"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#s59557-2> a ontolex:LexicalSense ;
+    skos:definition "予期できない、意外な敵や競争相手。"@ja ;
+    kg:japaneseEquivalent "伏兵"@ja ;
+    kg:englishEquivalent "dark horse; surprise rival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#w59570> a ontolex:Word ;
+    rdfs:label "복선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F0F#f59570> ;
+    kg:japaneseForm "伏線"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji> ;
+    kg:japaneseReading "ふくせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59570> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%8F%E7%B7%9A> ;
+    kg:jmdictEntry "1500290" ;
+    kg:japaneseLexeme wd:L1248772 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F0F#s59570-1>, <https://realcdh.github.io/kanjigo-lod/k/4F0F#s59570-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#f59570> a ontolex:Form ;
+    ontolex:writtenRep "복선"@ko, "伏線"@ko-Hani ;
+    ontolex:phoneticRep "복썬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#s59570-1> a ontolex:LexicalSense ;
+    skos:definition "万が一の場合に備え、密かに前もって立てておいた計画。"@ja ;
+    kg:japaneseEquivalent "伏線"@ja ;
+    kg:englishEquivalent "plot; plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#s59570-2> a ontolex:LexicalSense ;
+    skos:definition "小説や戯曲などで、後に起こる事件を前もって読者にほのめかすこと。"@ja ;
+    kg:japaneseEquivalent "伏線"@ja ;
+    kg:englishEquivalent "foreshadowing; subplot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#w59547> a ontolex:Word ;
+    rdfs:label "복마전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F0F#f59547> ;
+    kg:japaneseForm "伏魔殿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BBF#kanji> ;
+    kg:japaneseReading "ふくまでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59547> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%8F%E9%AD%94%E6%AE%BF> ;
+    kg:jmdictEntry "1500320" ;
+    ontolex:denotes wd:Q124101754 ;
+    kg:japaneseLexeme wd:L1036901 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F0F#s59547-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#f59547> a ontolex:Form ;
+    ontolex:writtenRep "복마전"@ko, "伏魔殿"@ko-Hani ;
+    ontolex:phoneticRep "봉마전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F0F#s59547-1> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）悪い集団がひそかに集まってさまざまな悪事を企むところ。"@ja ;
+    kg:japaneseEquivalent "伏魔殿"@ja ;
+    kg:englishEquivalent "abode of demons"@en .

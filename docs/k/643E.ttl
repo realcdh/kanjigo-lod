@@ -1,0 +1,66 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/643E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/643E#kanji> a kg:Kanji ;
+    rdfs:label "搾"@ja ;
+    skos:exactMatch wd:Q55414705 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/643E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/643E#r1> a kg:SoundPair ;
+    kg:onyomi "サク"@ja-Kana ;
+    kg:hangul "착"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/643E#w79225> a ontolex:Word ;
+    rdfs:label "착취"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/643E#f79225> ;
+    kg:japaneseForm "搾取"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/643E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53D6#kanji> ;
+    kg:japaneseReading "さくしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79225> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%90%BE%E5%8F%96> ;
+    kg:jmdictEntry "1298170" ;
+    kg:japaneseLexeme wd:L1829045 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/643E#s79225-1> .
+<https://realcdh.github.io/kanjigo-lod/k/643E#f79225> a ontolex:Form ;
+    ontolex:writtenRep "착취"@ko, "搾取"@ko-Hani ;
+    ontolex:phoneticRep "착취"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/643E#s79225-1> a ontolex:LexicalSense ;
+    skos:definition "資源や財産、労働力などを正当な代価なしに奪って利用すること。"@ja ;
+    kg:japaneseEquivalent "搾取"@ja ;
+    kg:englishEquivalent "exploitation; extortion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/643E#w601767> a ontolex:Word ;
+    rdfs:label "착즙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/643E#f601767> ;
+    kg:japaneseForm "搾汁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/643E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C41#kanji> ;
+    kg:japaneseReading "さくじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601767> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/643E#s601767-1> .
+<https://realcdh.github.io/kanjigo-lod/k/643E#f601767> a ontolex:Form ;
+    ontolex:writtenRep "착즙"@ko, "搾汁"@ko-Hani ;
+    ontolex:phoneticRep "착쯥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/643E#s601767-1> a ontolex:LexicalSense ;
+    skos:definition "果物や野菜のように水気のある物体から汁を搾ること。また、その汁。"@ja ;
+    kg:japaneseEquivalent "搾汁"@ja ;
+    kg:englishEquivalent "juice"@en .

@@ -1,0 +1,159 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DF4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji> a kg:Kanji ;
+    rdfs:label "練"@ja ;
+    kg:koreanForm "鍊"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875333 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131980000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7DF4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#r1> a kg:SoundPair ;
+    kg:onyomi "レン"@ja-Kana ;
+    kg:hangul "련"@ko ;
+    kg:wordCount 19 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" ;
+    kg:initialForm "연"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#w20746> a ontolex:Word ;
+    rdfs:label "연습장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DF4#f20746> ;
+    kg:japaneseForm "練習帳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E33#kanji> ;
+    kg:japaneseReading "れんしゅうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20746> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%B4%E7%BF%92%E5%B8%B3> ;
+    kg:jmdictEntry "1781450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DF4#s20746-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#f20746> a ontolex:Form ;
+    ontolex:writtenRep "연습장"@ko, "練習帳"@ko-Hani ;
+    ontolex:phoneticRep "연ː습짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#s20746-1> a ontolex:LexicalSense ;
+    skos:definition "練習するために使うノート。"@ja ;
+    kg:japaneseEquivalent "練習帳"@ja ;
+    kg:englishEquivalent "exercise book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#w20713> a ontolex:Word ;
+    rdfs:label "연습생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DF4#f20713> ;
+    kg:japaneseForm "練習生"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "れんしゅうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20713> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%B4%E7%BF%92%E7%94%9F> ;
+    kg:jmdictEntry "1948790" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DF4#s20713-1>, <https://realcdh.github.io/kanjigo-lod/k/7DF4#s20713-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#f20713> a ontolex:Form ;
+    ontolex:writtenRep "연습생"@ko, "練習生"@ko-Hani ;
+    ontolex:phoneticRep "연ː습쌩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#s20713-1> a ontolex:LexicalSense ;
+    skos:definition "ある技術や知識を得るために練習する人。"@ja ;
+    kg:japaneseEquivalent "見習い"@ja, "見習"@ja ;
+    kg:englishEquivalent "trainee; apprentice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#s20713-2> a ontolex:LexicalSense ;
+    skos:definition "音楽や演技、運動などの分野で、専門的に活動するために特定団体に所属して練習をしながら準備する人。"@ja ;
+    kg:japaneseEquivalent "研修生"@ja ;
+    kg:englishEquivalent "trainee"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#w601749> a ontolex:Word ;
+    rdfs:label "연습실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DF4#f601749> ;
+    kg:japaneseForm "練習室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "れんしゅうしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601749> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DF4#s601749-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#f601749> a ontolex:Form ;
+    ontolex:writtenRep "연습실"@ko, "練習室"@ko-Hani ;
+    ontolex:phoneticRep "연ː습씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#s601749-1> a ontolex:LexicalSense ;
+    skos:definition "練習のために設けられた部屋。"@ja ;
+    kg:japaneseEquivalent "練習室"@ja, "稽古場"@ja ;
+    kg:englishEquivalent "practice room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#w67571> a ontolex:Word ;
+    rdfs:label "연습용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DF4#f67571> ;
+    kg:japaneseForm "練習用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "れんしゅうよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67571> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DF4#s67571-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#f67571> a ontolex:Form ;
+    ontolex:writtenRep "연습용"@ko, "練習用"@ko-Hani ;
+    ontolex:phoneticRep "연ː슴뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#s67571-1> a ontolex:LexicalSense ;
+    skos:definition "練習に使われること。また、練習するのに使うもの。"@ja ;
+    kg:japaneseEquivalent "練習用"@ja ;
+    kg:englishEquivalent "something for practice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#w20708> a ontolex:Word ;
+    rdfs:label "연습량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DF4#f20708> ;
+    kg:japaneseForm "練習量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "れんしゅうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20708> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DF4#s20708-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#f20708> a ontolex:Form ;
+    ontolex:writtenRep "연습량"@ko, "練習量"@ko-Hani ;
+    ontolex:phoneticRep "연ː슴냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#s20708-1> a ontolex:LexicalSense ;
+    skos:definition "何かを上手に行うために練習・訓練する量。"@ja ;
+    kg:japaneseEquivalent "練習量"@ja ;
+    kg:englishEquivalent "amount of practice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#w20678> a ontolex:Word ;
+    rdfs:label "연병장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DF4#f20678> ;
+    kg:japaneseForm "練兵場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DF4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "れんぺいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20678> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%B4%E5%85%B5%E5%A0%B4> ;
+    kg:jmdictEntry "1781400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DF4#s20678-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#f20678> a ontolex:Form ;
+    ontolex:writtenRep "연병장"@ko, "練兵場"@ko-Hani ;
+    ontolex:phoneticRep "연ː병장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DF4#s20678-1> a ontolex:LexicalSense ;
+    skos:definition "兵士を訓練させるために作った運動場。"@ja ;
+    kg:japaneseEquivalent "練兵場"@ja ;
+    kg:englishEquivalent "drill ground"@en .

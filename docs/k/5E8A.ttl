@@ -1,0 +1,87 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E8A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji> a kg:Kanji ;
+    rdfs:label "床"@ja ;
+    kg:koreanForm "牀"@ko-Hani ;
+    skos:exactMatch wd:Q55414123 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5E8A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "상"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#w16444> a ontolex:Word ;
+    rdfs:label "상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8A#f16444> ;
+    kg:japaneseForm "床"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji> ;
+    kg:japaneseReading "しょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16444> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%8A> ;
+    kg:jmdictEntry "2085520" ;
+    kg:japaneseLexeme wd:L1313331 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8A#s16444-1>, <https://realcdh.github.io/kanjigo-lod/k/5E8A#s16444-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#f16444> a ontolex:Form ;
+    ontolex:writtenRep "상"@ko, "床"@ko-Hani ;
+    ontolex:phoneticRep "상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#s16444-1> a ontolex:LexicalSense ;
+    skos:definition "料理をのせたり小物などをのせたりできる家具。"@ja ;
+    kg:japaneseEquivalent "膳"@ja ;
+    kg:englishEquivalent "table"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#s16444-2> a ontolex:LexicalSense ;
+    skos:definition "「膳立て」を表す語。"@ja ;
+    kg:japaneseEquivalent "膳"@ja ;
+    kg:englishEquivalent "table"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#w61741> a ontolex:Word ;
+    rdfs:label "상석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8A#f61741> ;
+    kg:japaneseForm "床石"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61741> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8A#s61741-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#f61741> a ontolex:Form ;
+    ontolex:writtenRep "상석"@ko, "床石"@ko-Hani ;
+    ontolex:phoneticRep "상석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#s61741-1> a ontolex:LexicalSense ;
+    skos:definition "墓の前に供え物が並べられるように置いた、石作りの膳。"@ja ;
+    kg:englishEquivalent "stone table of a tomb"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#w61719> a ontolex:Word ;
+    rdfs:label "상보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E8A#f61719> ;
+    kg:japaneseForm "床褓"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8913#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61719> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E8A#s61719-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#f61719> a ontolex:Form ;
+    ontolex:writtenRep "상보"@ko, "床褓"@ko-Hani ;
+    ontolex:phoneticRep "상뽀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E8A#s61719-1> a ontolex:LexicalSense ;
+    skos:definition "食べ物をのせた膳に埃やハエなどが取り付かないように覆っておく風呂敷。"@ja ;
+    kg:japaneseEquivalent "お膳掛け"@ja ;
+    kg:englishEquivalent "tablecloth"@en .

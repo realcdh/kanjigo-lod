@@ -1,0 +1,114 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98FC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/98FC#kanji> a kg:Kanji ;
+    rdfs:label "飼"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901363 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150880000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/98FC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "사"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#w61910> a ontolex:Word ;
+    rdfs:label "사료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98FC#f61910> ;
+    kg:japaneseForm "飼料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "しりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61910> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%BC%E6%96%99> ;
+    kg:jmdictEntry "1312990" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565201> ;
+    kg:japaneseLexeme wd:L1547976 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98FC#s61910-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#f61910> a ontolex:Form ;
+    ontolex:writtenRep "사료"@ko, "飼料"@ko-Hani ;
+    ontolex:phoneticRep "사료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#s61910-1> a ontolex:LexicalSense ;
+    skos:definition "家や農場などで飼っている動物に与えるえさ。"@ja ;
+    kg:japaneseEquivalent "飼料"@ja ;
+    kg:englishEquivalent "feed; fodder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#w61652> a ontolex:Word ;
+    rdfs:label "사육"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98FC#f61652> ;
+    kg:japaneseForm "飼育"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji> ;
+    kg:japaneseReading "しいく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61652> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%BC%E8%82%B2> ;
+    kg:jmdictEntry "1312980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98FC#s61652-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#f61652> a ontolex:Form ;
+    ontolex:writtenRep "사육"@ko, "飼育"@ko-Hani ;
+    ontolex:phoneticRep "사육"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#s61652-1> a ontolex:LexicalSense ;
+    skos:definition "家畜や動物を飼い育てること。"@ja ;
+    kg:japaneseEquivalent "飼育"@ja ;
+    kg:englishEquivalent "breeding; raising; rearing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#w61653> a ontolex:Word ;
+    rdfs:label "사육장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98FC#f61653> ;
+    kg:japaneseForm "飼育場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "しいくじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61653> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A3%BC%E8%82%B2%E5%A0%B4> ;
+    kg:jmdictEntry "2836290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98FC#s61653-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#f61653> a ontolex:Form ;
+    ontolex:writtenRep "사육장"@ko, "飼育場"@ko-Hani ;
+    ontolex:phoneticRep "사육짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#s61653-1> a ontolex:LexicalSense ;
+    skos:definition "家畜や動物を飼い育てる場所。"@ja ;
+    kg:japaneseEquivalent "飼育場"@ja ;
+    kg:englishEquivalent "breeding farm; stud farm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#w600635> a ontolex:Word ;
+    rdfs:label "사육사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/98FC#f600635> ;
+    kg:japaneseForm "飼育士"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/98FC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600635> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/98FC#s600635-1> .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#f600635> a ontolex:Form ;
+    ontolex:writtenRep "사육사"@ko, "飼育士"@ko-Hani ;
+    ontolex:phoneticRep "사육싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/98FC#s600635-1> a ontolex:LexicalSense ;
+    skos:definition "動物園で動物の世話をする仕事を職業とする人。"@ja ;
+    kg:japaneseEquivalent "飼育員"@ja, "飼育係"@ja ;
+    kg:englishEquivalent "zookeeper"@en .

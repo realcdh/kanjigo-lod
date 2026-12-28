@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8DA8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8DA8#kanji> a kg:Kanji ;
+    rdfs:label "趨"@ja ;
+    skos:exactMatch wd:Q109763548 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8DA8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8DA8#r1> a kg:SoundPair ;
+    kg:onyomi "スウ"@ja-Kana ;
+    kg:hangul "추"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8DA8#w80403> a ontolex:Word ;
+    rdfs:label "추세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8DA8#f80403> ;
+    kg:japaneseForm "趨勢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8DA8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji> ;
+    kg:japaneseReading "すうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80403> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B6%A8%E5%8B%A2> ;
+    kg:jmdictEntry "1373390" ;
+    kg:japaneseLexeme wd:L1224684 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8DA8#s80403-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8DA8#f80403> a ontolex:Form ;
+    ontolex:writtenRep "추세"@ko, "趨勢"@ko-Hani ;
+    ontolex:phoneticRep "추세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8DA8#s80403-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄や現象が一定の方向へと進んでいく動き。"@ja ;
+    kg:japaneseEquivalent "趨勢"@ja, "傾向"@ja, "流れ"@ja ;
+    kg:englishEquivalent "trend; tendency"@en .

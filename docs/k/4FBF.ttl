@@ -1,0 +1,551 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4FBF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> a kg:Kanji ;
+    rdfs:label "便"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884427 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141740000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4FBF#r1>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#r2>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#r3> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#r1> a kg:SoundPair ;
+    kg:onyomi "ビン"@ja-Kana ;
+    kg:hangul "편"@ko ;
+    kg:wordCount 17 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#r2> a kg:SoundPair ;
+    kg:onyomi "ベン"@ja-Kana ;
+    kg:hangul "변"@ko ;
+    kg:wordCount 13 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#r3> a kg:SoundPair ;
+    kg:onyomi "ベン"@ja-Kana ;
+    kg:hangul "편"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82024> a ontolex:Word ;
+    rdfs:label "편리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82024> ;
+    kg:japaneseForm "便利"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5229#kanji> ;
+    kg:japaneseReading "べんり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82024> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E5%88%A9> ;
+    kg:jmdictEntry "1512610" ;
+    kg:japaneseLexeme wd:L1556757 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82024-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82024> a ontolex:Form ;
+    ontolex:writtenRep "편리"@ko, "便利"@ko-Hani ;
+    ontolex:phoneticRep "펼리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82024-1> a ontolex:LexicalSense ;
+    skos:definition "利用しやすく、都合の良いこと。"@ja ;
+    kg:japaneseEquivalent "便利"@ja ;
+    kg:englishEquivalent "convenience; handiness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82047> a ontolex:Word ;
+    rdfs:label "편안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82047> ;
+    kg:japaneseForm "便安"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B89#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82047> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82047-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82047> a ontolex:Form ;
+    ontolex:writtenRep "편안"@ko, "便安"@ko-Hani ;
+    ontolex:phoneticRep "펴난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82047-1> a ontolex:LexicalSense ;
+    skos:definition "心身が安定していて気持ちが良いこと。"@ja ;
+    kg:japaneseEquivalent "気楽"@ja, "心地よさ"@ja, "平安"@ja ;
+    kg:englishEquivalent "comfort; ease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82055> a ontolex:Word ;
+    rdfs:label "편의점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82055> ;
+    kg:japaneseForm "便宜店"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E97#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82055> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82055-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82055> a ontolex:Form ;
+    ontolex:writtenRep "편의점"@ko, "便宜店"@ko-Hani ;
+    ontolex:phoneticRep "펴늬점"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82055-1> a ontolex:LexicalSense ;
+    skos:definition "長い間、または一日中営業していて、簡単な生活必需品、食料品、インスタント食品などを扱う小売店。"@ja ;
+    kg:japaneseEquivalent "コンビニエンスストア"@ja, "コンビニ"@ja ;
+    kg:englishEquivalent "convenience store"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82077> a ontolex:MultiwordExpression ;
+    rdfs:label "편지봉투"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82077> ;
+    kg:japaneseForm "便紙封套"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5957#kanji> ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82077> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82077-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82077> a ontolex:Form ;
+    ontolex:writtenRep "편지봉투"@ko, "便紙封套"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82077-1> a ontolex:LexicalSense ;
+    skos:definition "手紙を入れる紙の袋。"@ja ;
+    kg:japaneseEquivalent "封筒"@ja, "状袋"@ja ;
+    kg:englishEquivalent "letter envelope"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w71320> a ontolex:Word ;
+    rdfs:label "편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f71320> ;
+    kg:japaneseForm "便"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "びん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71320> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF> ;
+    kg:jmdictEntry "1512360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s71320-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f71320> a ontolex:Form ;
+    ontolex:writtenRep "편"@ko, "便"@ko-Hani ;
+    ontolex:phoneticRep "편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s71320-1> a ontolex:LexicalSense ;
+    skos:definition "物事をいくつかに分けたとき、その一つ一つ。"@ja ;
+    kg:japaneseEquivalent "方"@ja, "味方"@ja ;
+    kg:englishEquivalent "party; side"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w71321> a ontolex:Word ;
+    rdfs:label "편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f71321> ;
+    kg:japaneseForm "便"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "びん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71321> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF> ;
+    kg:jmdictEntry "1512360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s71321-1>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#s71321-2>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#s71321-3> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f71321> a ontolex:Form ;
+    ontolex:writtenRep "편"@ko, "便"@ko-Hani ;
+    ontolex:phoneticRep "편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s71321-1> a ontolex:LexicalSense ;
+    skos:definition "何かが進む、または向かう方向。"@ja ;
+    kg:japaneseEquivalent "方"@ja ;
+    kg:englishEquivalent "direction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s71321-2> a ontolex:LexicalSense ;
+    skos:definition "互いに違う立場のうち、片方を取り上げて指す語。"@ja ;
+    kg:japaneseEquivalent "方"@ja ;
+    kg:englishEquivalent "side; party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s71321-3> a ontolex:LexicalSense ;
+    skos:definition "どちらかといえばこちらだという部類。"@ja ;
+    kg:japaneseEquivalent "方"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w87700> a ontolex:Word ;
+    rdfs:label "편의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f87700> ;
+    kg:japaneseForm "便宜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9C#kanji> ;
+    kg:japaneseReading "べんぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87700> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E5%AE%9C> ;
+    kg:jmdictEntry "1512480" ;
+    kg:japaneseLexeme wd:L1495599 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s87700-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f87700> a ontolex:Form ;
+    ontolex:writtenRep "편의"@ko, "便宜"@ko-Hani ;
+    ontolex:phoneticRep "펴늬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s87700-1> a ontolex:LexicalSense ;
+    skos:definition "都合や条件などが良いこと。"@ja ;
+    kg:japaneseEquivalent "便宜"@ja ;
+    kg:englishEquivalent "convenience"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w58547> a ontolex:Word ;
+    rdfs:label "변비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f58547> ;
+    kg:japaneseForm "便秘"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D8#kanji> ;
+    kg:japaneseReading "べんぴ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58547> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E7%A7%98> ;
+    kg:jmdictEntry "1512580" ;
+    ontolex:denotes wd:Q178436 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560602> ;
+    kg:japaneseLexeme wd:L1495600 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s58547-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f58547> a ontolex:Form ;
+    ontolex:writtenRep "변비"@ko, "便祕"@ko-Hani ;
+    ontolex:phoneticRep "변비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s58547-1> a ontolex:LexicalSense ;
+    skos:definition "大便が大腸に長く滞っていて、よく出ない症状。"@ja ;
+    kg:japaneseEquivalent "便秘"@ja ;
+    kg:englishEquivalent "constipation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w601802> a ontolex:Word ;
+    rdfs:label "편의성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f601802> ;
+    kg:japaneseForm "便宜性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "べんぎせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601802> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s601802-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f601802> a ontolex:Form ;
+    ontolex:writtenRep "편의성"@ko, "便宜性"@ko-Hani ;
+    ontolex:phoneticRep "펴늬썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s601802-1> a ontolex:LexicalSense ;
+    skos:definition "都合や条件などが良い特性。"@ja ;
+    kg:japaneseEquivalent "便宜性"@ja, "利便性"@ja ;
+    kg:englishEquivalent "convenience"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w601592> a ontolex:Word ;
+    rdfs:label "변비약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f601592> ;
+    kg:japaneseForm "便秘薬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/85AC#kanji> ;
+    kg:japaneseReading "べんぴやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601592> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s601592-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f601592> a ontolex:Form ;
+    ontolex:writtenRep "변비약"@ko, "便祕藥"@ko-Hani ;
+    ontolex:phoneticRep "변비약"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s601592-1> a ontolex:LexicalSense ;
+    skos:definition "大便が大腸からうまく出ない時に使う薬。"@ja ;
+    kg:japaneseEquivalent "便秘薬"@ja ;
+    kg:englishEquivalent "laxative; constipation medicine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82080> a ontolex:Word ;
+    rdfs:label "편지함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82080> ;
+    kg:japaneseForm "便紙函"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82080> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82080-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82080> a ontolex:Form ;
+    ontolex:writtenRep "편지함"@ko, "便紙函"@ko-Hani ;
+    ontolex:phoneticRep "편ː지함"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82080-1> a ontolex:LexicalSense ;
+    skos:definition "手紙を集めておく箱。また、配達された手紙などを受け取るための箱。"@ja ;
+    kg:japaneseEquivalent "文箱"@ja, "郵便受け"@ja ;
+    kg:englishEquivalent "mailbox"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82078> a ontolex:Word ;
+    rdfs:label "편지지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82078> ;
+    kg:japaneseForm "便紙紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82078> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82078-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82078> a ontolex:Form ;
+    ontolex:writtenRep "편지지"@ko, "便紙紙"@ko-Hani ;
+    ontolex:phoneticRep "편ː지지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82078-1> a ontolex:LexicalSense ;
+    skos:definition "手紙を書く用紙。"@ja ;
+    kg:japaneseEquivalent "便箋"@ja, "書簡箋"@ja ;
+    kg:englishEquivalent "letter paper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w71322> a ontolex:Word ;
+    rdfs:label "편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f71322> ;
+    kg:japaneseForm "便"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "びん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71322> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF> ;
+    kg:jmdictEntry "1512360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s71322-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f71322> a ontolex:Form ;
+    ontolex:writtenRep "편"@ko, "便"@ko-Hani ;
+    ontolex:phoneticRep "편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s71322-1> a ontolex:LexicalSense ;
+    skos:definition "人の移動や物を届けるのに用いる機会や手段。"@ja ;
+    kg:japaneseEquivalent "便"@ja, "伝"@ja ;
+    kg:englishEquivalent "pyeon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w58216> a ontolex:Word ;
+    rdfs:label "변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f58216> ;
+    kg:japaneseForm "便"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "べん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58216> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF> ;
+    kg:jmdictEntry "1512370" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s58216-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f58216> a ontolex:Form ;
+    ontolex:writtenRep "변"@ko, "便"@ko-Hani ;
+    ontolex:phoneticRep "변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s58216-1> a ontolex:LexicalSense ;
+    skos:definition "大便と小便。特に大便。"@ja ;
+    kg:japaneseEquivalent "便"@ja ;
+    kg:englishEquivalent "feces; stool"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82035> a ontolex:Word ;
+    rdfs:label "편승"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82035> ;
+    kg:japaneseForm "便乗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E57#kanji> ;
+    kg:japaneseReading "びんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82035> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E4%B9%97> ;
+    kg:jmdictEntry "1512530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82035-1>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82035-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82035> a ontolex:Form ;
+    ontolex:writtenRep "편승"@ko, "便乘"@ko-Hani ;
+    ontolex:phoneticRep "편승"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82035-1> a ontolex:LexicalSense ;
+    skos:definition "他人の乗り物に、ついでに乗せてもらうこと。"@ja ;
+    kg:japaneseEquivalent "便乗"@ja ;
+    kg:englishEquivalent "hitchhiking; getting a ride"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82035-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)他の力を利用して、自分の都合の良いようにすること。"@ja ;
+    kg:japaneseEquivalent "便乗"@ja ;
+    kg:englishEquivalent "taking advantage of"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w58246> a ontolex:Word ;
+    rdfs:label "변기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f58246> ;
+    kg:japaneseForm "便器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "べんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58246> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E5%99%A8> ;
+    kg:jmdictEntry "1512470" ;
+    ontolex:denotes wd:Q7857 ;
+    kg:japaneseLexeme wd:L1495603 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s58246-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f58246> a ontolex:Form ;
+    ontolex:writtenRep "변기"@ko, "便器"@ko-Hani ;
+    ontolex:phoneticRep "변기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s58246-1> a ontolex:LexicalSense ;
+    skos:definition "トイレに設置しておく、大小便をとる器。"@ja ;
+    kg:japaneseEquivalent "便器"@ja ;
+    kg:englishEquivalent "toilet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w58437> a ontolex:Word ;
+    rdfs:label "변의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f58437> ;
+    kg:japaneseForm "便意"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji> ;
+    kg:japaneseReading "べんい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58437> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E6%84%8F> ;
+    kg:jmdictEntry "1512420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s58437-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f58437> a ontolex:Form ;
+    ontolex:writtenRep "변의"@ko, "便意"@ko-Hani ;
+    ontolex:phoneticRep "벼늬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s58437-1> a ontolex:LexicalSense ;
+    skos:definition "大小便がしたい気持ち。"@ja ;
+    kg:japaneseEquivalent "便意"@ja ;
+    kg:englishEquivalent "urge to relieve oneself"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w58294> a ontolex:Word ;
+    rdfs:label "변소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f58294> ;
+    kg:japaneseForm "便所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "べんじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58294> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E6%89%80> ;
+    kg:jmdictEntry "1512520" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560612> ;
+    kg:japaneseLexeme wd:L1457377 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s58294-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f58294> a ontolex:Form ;
+    ontolex:writtenRep "변소"@ko, "便所"@ko-Hani ;
+    ontolex:phoneticRep "변소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s58294-1> a ontolex:LexicalSense ;
+    skos:definition "大小便をするために設けられた場所。"@ja ;
+    kg:japaneseEquivalent "便所"@ja, "手洗い"@ja, "トイレ"@ja ;
+    kg:englishEquivalent "lavatory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82034> a ontolex:Word ;
+    rdfs:label "편수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82034> ;
+    kg:japaneseForm "便数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "びんすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82034> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82034-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82034> a ontolex:Form ;
+    ontolex:writtenRep "편수"@ko, "便數"@ko-Hani ;
+    ontolex:phoneticRep "편쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82034-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機・船・自動車・電車などが運行する回数。"@ja ;
+    kg:japaneseEquivalent "便数"@ja ;
+    kg:englishEquivalent "number of flights; number of trips"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82028> a ontolex:Word ;
+    rdfs:label "편법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82028> ;
+    kg:japaneseForm "便法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "べんぽう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82028> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E6%B3%95> ;
+    kg:jmdictEntry "1512600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82028-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82028> a ontolex:Form ;
+    ontolex:writtenRep "편법"@ko, "便法"@ko-Hani ;
+    ontolex:phoneticRep "편뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82028-1> a ontolex:LexicalSense ;
+    skos:definition "正常の手続きに従わない、簡単で便利な方法。"@ja ;
+    kg:japaneseEquivalent "便法"@ja ;
+    kg:englishEquivalent "expedient"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82058> a ontolex:Word ;
+    rdfs:label "편익"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82058> ;
+    kg:japaneseForm "便益"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76CA#kanji> ;
+    kg:japaneseReading "べんえき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82058> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E7%9B%8A> ;
+    kg:jmdictEntry "1512450" ;
+    kg:japaneseLexeme wd:L1495601 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82058-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82058> a ontolex:Form ;
+    ontolex:writtenRep "편익"@ko, "便益"@ko-Hani ;
+    ontolex:phoneticRep "펴닉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82058-1> a ontolex:LexicalSense ;
+    skos:definition "便利で利益のあること。"@ja ;
+    kg:japaneseEquivalent "便益"@ja ;
+    kg:englishEquivalent "convenience; advantage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82019> a ontolex:Word ;
+    rdfs:label "편람"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82019> ;
+    kg:japaneseForm "便覧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89A7#kanji> ;
+    kg:japaneseReading "べんらん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82019> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%BF%E8%A6%A7> ;
+    kg:jmdictEntry "1583970" ;
+    ontolex:denotes wd:Q1338914 ;
+    kg:japaneseLexeme wd:L1825856 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82019-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82019> a ontolex:Form ;
+    ontolex:writtenRep "편람"@ko, "便覽"@ko-Hani ;
+    ontolex:phoneticRep "펼람"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82019-1> a ontolex:LexicalSense ;
+    skos:definition "物事の内容を知るのに便利なように、重要な事柄だけを簡単に編集した本。"@ja ;
+    kg:japaneseEquivalent "便覧"@ja, "ハンドブック"@ja ;
+    kg:englishEquivalent "handbook; guide"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w82025> a ontolex:Word ;
+    rdfs:label "편리성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f82025> ;
+    kg:japaneseForm "便利性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "べんりせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82025> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s82025-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f82025> a ontolex:Form ;
+    ontolex:writtenRep "편리성"@ko, "便利性"@ko-Hani ;
+    ontolex:phoneticRep "펼리썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s82025-1> a ontolex:LexicalSense ;
+    skos:definition "利用しやすく、都合の良い特性。"@ja ;
+    kg:japaneseEquivalent "便利性"@ja ;
+    kg:englishEquivalent "convenience; handiness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#w92240> a ontolex:Word ;
+    rdfs:label "변소간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4FBF#f92240> ;
+    kg:japaneseForm "便所間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92240> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4FBF#s92240-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#f92240> a ontolex:Form ;
+    ontolex:writtenRep "변소간"@ko, "便所間"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4FBF#s92240-1> a ontolex:LexicalSense .

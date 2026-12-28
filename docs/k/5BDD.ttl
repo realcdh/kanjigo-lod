@@ -1,0 +1,175 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BDD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji> a kg:Kanji ;
+    rdfs:label "寝"@ja ;
+    kg:koreanForm "寢"@ko-Hani ;
+    skos:exactMatch wd:Q55408476 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BDD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#r1> a kg:SoundPair ;
+    kg:onyomi "シン"@ja-Kana ;
+    kg:hangul "침"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#w36702> a ontolex:Word ;
+    rdfs:label "침대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BDD#f36702> ;
+    kg:japaneseForm "寝台"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    kg:japaneseReading "しんだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36702> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%9D%E5%8F%B0> ;
+    kg:jmdictEntry "1580570" ;
+    kg:japaneseLexeme wd:L1313200 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BDD#s36702-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#f36702> a ontolex:Form ;
+    ontolex:writtenRep "침대"@ko, "寢臺"@ko-Hani ;
+    ontolex:phoneticRep "침ː대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#s36702-1> a ontolex:LexicalSense ;
+    skos:definition "人が横になって寝られるように作られた家具。"@ja ;
+    kg:japaneseEquivalent "寝台"@ja, "ベッド"@ja ;
+    kg:englishEquivalent "bed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#w72159> a ontolex:Word ;
+    rdfs:label "침실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BDD#f72159> ;
+    kg:japaneseForm "寝室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "しんしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72159> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%9D%E5%AE%A4> ;
+    kg:jmdictEntry "1360140" ;
+    ontolex:denotes wd:Q193837 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571145> ;
+    kg:japaneseLexeme wd:L625717 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BDD#s72159-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#f72159> a ontolex:Form ;
+    ontolex:writtenRep "침실"@ko, "寢室"@ko-Hani ;
+    ontolex:phoneticRep "침ː실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#s72159-1> a ontolex:LexicalSense ;
+    skos:definition "住宅で、主に寝るために使う部屋。"@ja ;
+    kg:japaneseEquivalent "寝室"@ja, "ベッドルーム"@ja ;
+    kg:englishEquivalent "bedroom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#w80745> a ontolex:Word ;
+    rdfs:label "침구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BDD#f80745> ;
+    kg:japaneseForm "寝具"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5177#kanji> ;
+    kg:japaneseReading "しんぐ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80745> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%9D%E5%85%B7> ;
+    kg:jmdictEntry "1360080" ;
+    ontolex:denotes wd:Q1762457 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571031> ;
+    kg:japaneseLexeme wd:L1827759 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BDD#s80745-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#f80745> a ontolex:Form ;
+    ontolex:writtenRep "침구"@ko, "寢具"@ko-Hani ;
+    ontolex:phoneticRep "침ː구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#s80745-1> a ontolex:LexicalSense ;
+    skos:definition "布団・毛布・枕など、寝る時に用いる用具。"@ja ;
+    kg:japaneseEquivalent "寝具"@ja, "夜具"@ja ;
+    kg:englishEquivalent "bedding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#w80748> a ontolex:Word ;
+    rdfs:label "침낭"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BDD#f80748> ;
+    kg:japaneseForm "寝嚢"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56A2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80748> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BDD#s80748-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#f80748> a ontolex:Form ;
+    ontolex:writtenRep "침낭"@ko, "寢囊"@ko-Hani ;
+    ontolex:phoneticRep "침ː낭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#s80748-1> a ontolex:LexicalSense ;
+    skos:definition "二重の布の間に綿や羽毛などの保温材を詰めて袋状にし、その中に入って寝られるように作られた寝具。"@ja ;
+    kg:japaneseEquivalent "寝袋"@ja, "シュラーフザック"@ja, "シュラフ"@ja ;
+    kg:englishEquivalent "sleeping bag"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#w80781> a ontolex:Word ;
+    rdfs:label "침상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BDD#f80781> ;
+    kg:japaneseForm "寝床"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E8A#kanji> ;
+    kg:japaneseReading "ねどこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80781> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%9D%E5%BA%8A> ;
+    kg:jmdictEntry "1360150" ;
+    kg:japaneseLexeme wd:L1313330 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BDD#s80781-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#f80781> a ontolex:Form ;
+    ontolex:writtenRep "침상"@ko, "寢牀"@ko-Hani ;
+    ontolex:phoneticRep "침ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#s80781-1> a ontolex:LexicalSense ;
+    skos:definition "横になって寝られるように作られた家具。"@ja ;
+    kg:japaneseEquivalent "寝台"@ja, "ベッド"@ja ;
+    kg:englishEquivalent "bed"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#w80805> a ontolex:Word ;
+    rdfs:label "침식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BDD#f80805> ;
+    kg:japaneseForm "寝食"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    kg:japaneseReading "しんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80805> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AF%9D%E9%A3%9F> ;
+    kg:jmdictEntry "1360160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BDD#s80805-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#f80805> a ontolex:Form ;
+    ontolex:writtenRep "침식"@ko, "寢食"@ko-Hani ;
+    ontolex:phoneticRep "침ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#s80805-1> a ontolex:LexicalSense ;
+    skos:definition "寝ることと食べること。"@ja ;
+    kg:japaneseEquivalent "寝食"@ja, "日常生活"@ja ;
+    kg:englishEquivalent "meals and lodging"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#w80751> a ontolex:Word ;
+    rdfs:label "침대보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BDD#f80751> ;
+    kg:japaneseForm "寝台褓"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8913#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80751> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BDD#s80751-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#f80751> a ontolex:Form ;
+    ontolex:writtenRep "침대보"@ko, "寢臺褓"@ko-Hani ;
+    ontolex:phoneticRep "침ː대뽀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BDD#s80751-1> a ontolex:LexicalSense ;
+    skos:definition "ベッドに被せる広い布。"@ja ;
+    kg:japaneseEquivalent "ベッドカバー"@ja, "シーツ"@ja, "リネン"@ja, "リンネル"@ja ;
+    kg:englishEquivalent "sheet; bed cover"@en .

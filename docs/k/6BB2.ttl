@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BB2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BB2#kanji> a kg:Kanji ;
+    rdfs:label "殲"@ja ;
+    skos:exactMatch wd:Q109751457 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6BB2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6BB2#r1> a kg:SoundPair ;
+    kg:onyomi "セン"@ja-Kana ;
+    kg:hangul "섬"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/6BB2#w62965> a ontolex:Word ;
+    rdfs:label "섬멸"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6BB2#f62965> ;
+    kg:japaneseForm "殲滅"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6BB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6EC5#kanji> ;
+    kg:japaneseReading "せんめつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62965> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AE%B2%E6%BB%85> ;
+    kg:jmdictEntry "1568490" ;
+    kg:japaneseLexeme wd:L1032207 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6BB2#s62965-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6BB2#f62965> a ontolex:Form ;
+    ontolex:writtenRep "섬멸"@ko, "殲滅"@ko-Hani ;
+    ontolex:phoneticRep "섬멸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6BB2#s62965-1> a ontolex:LexicalSense ;
+    skos:definition "一人残さずすっかり滅ぼすこと。"@ja ;
+    kg:japaneseEquivalent "殲滅"@ja ;
+    kg:englishEquivalent "annihilation; destruction"@en .

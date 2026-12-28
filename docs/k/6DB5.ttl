@@ -1,0 +1,46 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6DB5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6DB5#kanji> a kg:Kanji ;
+    rdfs:label "涵"@ja ;
+    skos:exactMatch wd:Q109752410 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6DB5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6DB5#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "함"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/6DB5#w84286> a ontolex:Word ;
+    rdfs:label "함양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6DB5#f84286> ;
+    kg:japaneseForm "涵養"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6DB5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/990A#kanji> ;
+    kg:japaneseReading "かんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84286> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B6%B5%E9%A4%8A> ;
+    kg:jmdictEntry "1568730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6DB5#s84286-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6DB5#f84286> a ontolex:Form ;
+    ontolex:writtenRep "함양"@ko, "涵養"@ko-Hani ;
+    ontolex:phoneticRep "하먕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6DB5#s84286-1> a ontolex:LexicalSense ;
+    skos:definition "知識や能力を高め、品性などを磨くこと。"@ja ;
+    kg:japaneseEquivalent "涵養"@ja, "修養"@ja ;
+    kg:englishEquivalent "cultivation; fostering; development"@en .

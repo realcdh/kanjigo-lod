@@ -1,0 +1,564 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7AF6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji> a kg:Kanji ;
+    rdfs:label "競"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879269 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140480000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7AF6#r1>, <https://realcdh.github.io/kanjigo-lod/k/7AF6#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "경"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#r2> a kg:SoundPair ;
+    kg:onyomi "ケイ"@ja-Kana ;
+    kg:hangul "경"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w60094> a ontolex:Word ;
+    rdfs:label "경기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f60094> ;
+    kg:japaneseForm "競技"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6280#kanji> ;
+    kg:japaneseReading "きょうぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60094> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E6%8A%80> ;
+    kg:jmdictEntry "1234080" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567121> ;
+    kg:japaneseLexeme wd:L1258232 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s60094-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f60094> a ontolex:Form ;
+    ontolex:writtenRep "경기"@ko, "競技"@ko-Hani ;
+    ontolex:phoneticRep "경ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s60094-1> a ontolex:LexicalSense ;
+    skos:definition "運動や技術などの能力の優劣を互いに競うこと。"@ja ;
+    kg:japaneseEquivalent "競技"@ja ;
+    kg:englishEquivalent "game; match"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w25688> a ontolex:Word ;
+    rdfs:label "경쟁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f25688> ;
+    kg:japaneseForm "競争"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji> ;
+    kg:japaneseReading "きょうそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25688> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E4%BA%89> ;
+    kg:jmdictEntry "1234140" ;
+    ontolex:denotes wd:Q476300 ;
+    kg:japaneseLexeme wd:L1224699 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s25688-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f25688> a ontolex:Form ;
+    ontolex:writtenRep "경쟁"@ko, "競爭"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s25688-1> a ontolex:LexicalSense ;
+    skos:definition "ある分野で勝敗や優劣を競い合うこと。"@ja ;
+    kg:japaneseEquivalent "競争"@ja ;
+    kg:englishEquivalent "competition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w25686> a ontolex:Word ;
+    rdfs:label "경쟁력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f25686> ;
+    kg:japaneseForm "競争力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "きょうそうりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25686> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E4%BA%89%E5%8A%9B> ;
+    kg:jmdictEntry "1234180" ;
+    ontolex:denotes wd:Q155953 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s25686-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f25686> a ontolex:Form ;
+    ontolex:writtenRep "경쟁력"@ko, "競爭力"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s25686-1> a ontolex:LexicalSense ;
+    skos:definition "相手との競争において優位に立つほどの能力やパワー。"@ja ;
+    kg:japaneseEquivalent "競争力"@ja ;
+    kg:englishEquivalent "competitiveness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w32356> a ontolex:Word ;
+    rdfs:label "경기장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f32356> ;
+    kg:japaneseForm "競技場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6280#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "きょうぎじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32356> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E6%8A%80%E5%A0%B4> ;
+    kg:jmdictEntry "1800030" ;
+    ontolex:denotes wd:Q1076486 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s32356-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f32356> a ontolex:Form ;
+    ontolex:writtenRep "경기장"@ko, "競技場"@ko-Hani ;
+    ontolex:phoneticRep "경ː기장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s32356-1> a ontolex:LexicalSense ;
+    skos:definition "試合ができる施設と観覧できる席などを備えた場所。"@ja ;
+    kg:japaneseEquivalent "競技場"@ja, "スタジアム"@ja ;
+    kg:englishEquivalent "stadium; sports ground"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w26078> a ontolex:Word ;
+    rdfs:label "경합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f26078> ;
+    kg:japaneseForm "競合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "きょうごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26078> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E5%90%88> ;
+    kg:jmdictEntry "1234100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s26078-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f26078> a ontolex:Form ;
+    ontolex:writtenRep "경합"@ko, "競合"@ko-Hani ;
+    ontolex:phoneticRep "경ː합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s26078-1> a ontolex:LexicalSense ;
+    skos:definition "利益と権利が伴うことを担当するため、お互い競い合うこと。"@ja ;
+    kg:japaneseEquivalent "競合"@ja, "競争"@ja, "角逐"@ja, "競合い"@ja ;
+    kg:englishEquivalent "competition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w32398> a ontolex:Word ;
+    rdfs:label "경매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f32398> ;
+    kg:japaneseForm "競売"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji> ;
+    kg:japaneseReading "きょうばい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32398> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E5%A3%B2> ;
+    kg:jmdictEntry "1234220" ;
+    ontolex:denotes wd:Q177923 ;
+    kg:japaneseLexeme wd:L1369953 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s32398-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f32398> a ontolex:Form ;
+    ontolex:writtenRep "경매"@ko, "競賣"@ko-Hani ;
+    ontolex:phoneticRep "경ː매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s32398-1> a ontolex:LexicalSense ;
+    skos:definition "物を買おうとする人が多いとき、最も高い値をつけた人に物を売ること。"@ja ;
+    kg:japaneseEquivalent "競売"@ja, "競り売り"@ja, "オークション"@ja ;
+    kg:englishEquivalent "auction; public sale"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w29822> a ontolex:Word ;
+    rdfs:label "경보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f29822> ;
+    kg:japaneseForm "競歩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B69#kanji> ;
+    kg:japaneseReading "きょうほ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29822> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E6%AD%A9> ;
+    kg:jmdictEntry "1234230" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567133> ;
+    kg:japaneseLexeme wd:L1831563 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s29822-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f29822> a ontolex:Form ;
+    ontolex:writtenRep "경보"@ko, "競步"@ko-Hani ;
+    ontolex:phoneticRep "경ː보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s29822-1> a ontolex:LexicalSense ;
+    skos:definition "片足が土に落ちる前にもう一方の足が土につくようにして、速く歩くのを競うスポーツ競技。"@ja ;
+    kg:japaneseEquivalent "競歩"@ja ;
+    kg:englishEquivalent "walking race; walking marathon; walkathon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30777> a ontolex:Word ;
+    rdfs:label "경연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30777> ;
+    kg:japaneseForm "競演"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji> ;
+    kg:japaneseReading "きょうえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30777> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E6%BC%94> ;
+    kg:jmdictEntry "1234070" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30777-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30777> a ontolex:Form ;
+    ontolex:writtenRep "경연"@ko, "競演"@ko-Hani ;
+    ontolex:phoneticRep "경ː연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30777-1> a ontolex:LexicalSense ;
+    skos:definition "複数の参加者が芸術や技術などの優劣を競うこと。"@ja ;
+    kg:japaneseEquivalent "競演"@ja, "コンテスト"@ja ;
+    kg:englishEquivalent "contest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w25919> a ontolex:Word ;
+    rdfs:label "경주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f25919> ;
+    kg:japaneseForm "競走"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8D70#kanji> ;
+    kg:japaneseReading "きょうそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25919> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E8%B5%B0> ;
+    kg:jmdictEntry "1234190" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567285> ;
+    kg:japaneseLexeme wd:L1368492 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s25919-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f25919> a ontolex:Form ;
+    ontolex:writtenRep "경주"@ko, "競走"@ko-Hani ;
+    ontolex:phoneticRep "경ː주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s25919-1> a ontolex:LexicalSense ;
+    skos:definition "人・動物・車などが一定の距離を走ってその速さを競うこと。"@ja ;
+    kg:japaneseEquivalent "競走"@ja ;
+    kg:englishEquivalent "race"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w25940> a ontolex:Word ;
+    rdfs:label "경진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f25940> ;
+    kg:japaneseForm "競進"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9032#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25940> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s25940-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f25940> a ontolex:Form ;
+    ontolex:writtenRep "경진"@ko, "競進"@ko-Hani ;
+    ontolex:phoneticRep "경ː진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s25940-1> a ontolex:LexicalSense ;
+    skos:definition "製品や商品、また実力の優劣を競うこと。"@ja ;
+    kg:japaneseEquivalent "コンテスト"@ja, "コンクール"@ja ;
+    kg:englishEquivalent "competitive exhibition; exposition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30741> a ontolex:Word ;
+    rdfs:label "경선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30741> ;
+    kg:japaneseForm "競選"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9078#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30741> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30741-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30741> a ontolex:Form ;
+    ontolex:writtenRep "경선"@ko, "競選"@ko-Hani ;
+    ontolex:phoneticRep "경ː선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30741-1> a ontolex:LexicalSense ;
+    skos:definition "本番の本選挙に先立って候補者を絞るために多数の候補のうち一人を選ぶ選挙。"@ja ;
+    kg:japaneseEquivalent "予備選"@ja, "予備選挙"@ja ;
+    kg:englishEquivalent "election"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w32394> a ontolex:Word ;
+    rdfs:label "경마"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f32394> ;
+    kg:japaneseForm "競馬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99AC#kanji> ;
+    kg:japaneseReading "けいば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32394> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E9%A6%AC> ;
+    kg:jmdictEntry "1234210" ;
+    ontolex:denotes wd:Q187916 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565297> ;
+    kg:japaneseLexeme wd:L1404190 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s32394-1>, <https://realcdh.github.io/kanjigo-lod/k/7AF6#s32394-2>, <https://realcdh.github.io/kanjigo-lod/k/7AF6#s32394-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f32394> a ontolex:Form ;
+    ontolex:writtenRep "경마"@ko, "競馬"@ko-Hani ;
+    ontolex:phoneticRep "경ː마"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s32394-1> a ontolex:LexicalSense ;
+    skos:definition "馬に乗って一定の距離を走って速さを競う競技。"@ja ;
+    kg:japaneseEquivalent "競馬"@ja ;
+    kg:englishEquivalent "horse racing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s32394-2> a ontolex:LexicalSense ;
+    skos:definition "最も速く走ると思われる馬に金を賭ける娯楽。"@ja ;
+    kg:japaneseEquivalent "競馬"@ja ;
+    kg:englishEquivalent "horse racing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s32394-3> a ontolex:LexicalSense ;
+    skos:definition "競走に出場させるための馬。"@ja ;
+    kg:japaneseEquivalent "競走馬"@ja ;
+    kg:englishEquivalent "race horse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30589> a ontolex:Word ;
+    rdfs:label "경쟁국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30589> ;
+    kg:japaneseForm "競争国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "きょうそうこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30589> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30589-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30589> a ontolex:Form ;
+    ontolex:writtenRep "경쟁국"@ko, "競爭國"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30589-1> a ontolex:LexicalSense ;
+    skos:definition "特定の分野において競い合うライバル関係にある相手国。"@ja ;
+    kg:japaneseEquivalent "競争国"@ja ;
+    kg:englishEquivalent "rival country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30586> a ontolex:Word ;
+    rdfs:label "경쟁심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30586> ;
+    kg:japaneseForm "競争心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "きょうそうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30586> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E4%BA%89%E5%BF%83> ;
+    kg:jmdictEntry "1799970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30586-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30586> a ontolex:Form ;
+    ontolex:writtenRep "경쟁심"@ko, "競爭心"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30586-1> a ontolex:LexicalSense ;
+    skos:definition "人と競って先行したり勝ちたいと思う気持ち。"@ja ;
+    kg:japaneseEquivalent "競争心"@ja, "競争意識"@ja ;
+    kg:englishEquivalent "competitive spirit; sense of rivalry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30595> a ontolex:Word ;
+    rdfs:label "경쟁률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30595> ;
+    kg:japaneseForm "競争率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "きょうそうりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30595> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E4%BA%89%E7%8E%87> ;
+    kg:jmdictEntry "1933210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30595-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30595> a ontolex:Form ;
+    ontolex:writtenRep "경쟁률"@ko, "競爭率"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30595-1> a ontolex:LexicalSense ;
+    skos:definition "募集定員と志願した人の数を比較して割合で表した数値。"@ja ;
+    kg:japaneseEquivalent "競争率"@ja ;
+    kg:englishEquivalent "competition rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30622> a ontolex:Word ;
+    rdfs:label "경쟁적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30622> ;
+    kg:japaneseForm "競争的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きょうそうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30622> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30622-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30622> a ontolex:Form ;
+    ontolex:writtenRep "경쟁적"@ko, "競爭的"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30622-1> a ontolex:LexicalSense ;
+    skos:definition "ある分野において他と張り合って勝敗・優劣を競い合うこと。"@ja ;
+    kg:japaneseEquivalent "競争的"@ja ;
+    kg:englishEquivalent "being competitive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30590> a ontolex:Word ;
+    rdfs:label "경쟁적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30590> ;
+    kg:japaneseForm "競争的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30590> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30590-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30590> a ontolex:Form ;
+    ontolex:writtenRep "경쟁적"@ko, "競爭的"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30590-1> a ontolex:LexicalSense ;
+    skos:definition "驚くほど素晴らしく、かつ珍しいと思う価値のあるさま。"@ja ;
+    kg:japaneseEquivalent "驚異的"@ja ;
+    kg:englishEquivalent "competitive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w600548> a ontolex:Word ;
+    rdfs:label "경쟁사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f600548> ;
+    kg:japaneseForm "競争社"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600548> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s600548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f600548> a ontolex:Form ;
+    ontolex:writtenRep "경쟁사"@ko, "競爭社"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s600548-1> a ontolex:LexicalSense ;
+    skos:definition "ある分野で勝敗や優劣を競い合う会社。"@ja ;
+    kg:japaneseEquivalent "競合他社"@ja ;
+    kg:englishEquivalent "competitor; a rival company"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30597> a ontolex:Word ;
+    rdfs:label "경쟁자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30597> ;
+    kg:japaneseForm "競争者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "きょうそうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30597> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E4%BA%89%E8%80%85> ;
+    kg:jmdictEntry "1799980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30597-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30597> a ontolex:Form ;
+    ontolex:writtenRep "경쟁자"@ko, "競爭者"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30597-1> a ontolex:LexicalSense ;
+    skos:definition "特定の分野において勝敗・優劣などを競い合うライバル関係にある相手。"@ja ;
+    kg:japaneseEquivalent "競争者"@ja ;
+    kg:englishEquivalent "competitor; rival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30781> a ontolex:Word ;
+    rdfs:label "경연장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30781> ;
+    kg:japaneseForm "競演場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "きょうえんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30781> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30781-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30781> a ontolex:Form ;
+    ontolex:writtenRep "경연장"@ko, "競演場"@ko-Hani ;
+    ontolex:phoneticRep "경ː연장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30781-1> a ontolex:LexicalSense ;
+    skos:definition "複数の参加者が芸術や技術などの優劣を競う場所。"@ja ;
+    kg:japaneseEquivalent "競演場"@ja ;
+    kg:englishEquivalent "venue of a contest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w25922> a ontolex:Word ;
+    rdfs:label "경주장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f25922> ;
+    kg:japaneseForm "競走場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8D70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "きょうそうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25922> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E8%B5%B0%E5%A0%B4> ;
+    kg:jmdictEntry "2809240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s25922-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f25922> a ontolex:Form ;
+    ontolex:writtenRep "경주장"@ko, "競走場"@ko-Hani ;
+    ontolex:phoneticRep "경ː주장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s25922-1> a ontolex:LexicalSense ;
+    skos:definition "競走をするために作った場所。"@ja ;
+    kg:japaneseEquivalent "競走場"@ja, "レースコース"@ja, "トラック"@ja ;
+    kg:englishEquivalent "track; racecourse; velodrome; motordrome"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w32395> a ontolex:Word ;
+    rdfs:label "경마장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f32395> ;
+    kg:japaneseForm "競馬場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "けいばじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32395> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E9%A6%AC%E5%A0%B4> ;
+    kg:jmdictEntry "1630180" ;
+    ontolex:denotes wd:Q11822917 ;
+    kg:japaneseLexeme wd:L1404191 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s32395-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f32395> a ontolex:Form ;
+    ontolex:writtenRep "경마장"@ko, "競馬場"@ko-Hani ;
+    ontolex:phoneticRep "경ː마장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s32395-1> a ontolex:LexicalSense ;
+    skos:definition "競馬ができる施設と観覧できる席を備えた競技場。"@ja ;
+    kg:japaneseEquivalent "競馬場"@ja ;
+    kg:englishEquivalent "race track; racecourse; turf"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30591> a ontolex:Word ;
+    rdfs:label "경쟁의식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30591> ;
+    kg:japaneseForm "競争意識"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji> ;
+    kg:japaneseReading "きょうそういしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30591> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%B6%E4%BA%89%E6%84%8F%E8%AD%98> ;
+    kg:jmdictEntry "2866590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30591-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30591> a ontolex:Form ;
+    ontolex:writtenRep "경쟁의식"@ko, "競爭意識"@ko-Hani ;
+    ontolex:phoneticRep "경ː쟁의식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30591-1> a ontolex:LexicalSense ;
+    skos:definition "人と競って先行したり勝ちたいという思い。"@ja ;
+    kg:japaneseEquivalent "競争意識"@ja, "競争心"@ja ;
+    kg:englishEquivalent "competitive spirit; sense of rivalry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#w30779> a ontolex:MultiwordExpression ;
+    rdfs:label "경연 대회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7AF6#f30779> ;
+    kg:japaneseForm "競演大会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "きょうえんたいかい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30779> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7AF6#s30779-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#f30779> a ontolex:Form ;
+    ontolex:writtenRep "경연 대회"@ko, "競演大會"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/7AF6#s30779-1> a ontolex:LexicalSense ;
+    skos:definition "複数の人が集まって実力の優劣を競う大会。"@ja ;
+    kg:japaneseEquivalent "コンテスト"@ja, "コンクール"@ja, "コンペティション"@ja, "コンペ"@ja, "競演大会"@ja ;
+    kg:englishEquivalent "contest"@en .

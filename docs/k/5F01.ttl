@@ -1,0 +1,322 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F01.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F01#kanji> a kg:Kanji ;
+    rdfs:label "弁"@ja ;
+    kg:koreanForm "瓣"@ko-Hani, "辯"@ko-Hani, "辨"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901659 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151740000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5F01#r1>, <https://realcdh.github.io/kanjigo-lod/k/5F01#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#r1> a kg:SoundPair ;
+    kg:onyomi "ベン"@ja-Kana ;
+    kg:hangul "변"@ko ;
+    kg:wordCount 25 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#r2> a kg:SoundPair ;
+    kg:onyomi "ベン"@ja-Kana ;
+    kg:hangul "판"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58560> a ontolex:Word ;
+    rdfs:label "변호사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58560> ;
+    kg:japaneseForm "弁護士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "べんごし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58560> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E8%AD%B7%E5%A3%AB> ;
+    kg:jmdictEntry "1512850" ;
+    ontolex:denotes wd:Q40348 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560594> ;
+    kg:japaneseLexeme wd:L1504089 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58560-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58560> a ontolex:Form ;
+    ontolex:writtenRep "변호사"@ko, "辯護士"@ko-Hani ;
+    ontolex:phoneticRep "변ː호사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58560-1> a ontolex:LexicalSense ;
+    skos:definition "法的な資格を持って、被告や原告を弁論し、法律に関する仕事を専門に行う人。"@ja ;
+    kg:japaneseEquivalent "弁護士"@ja ;
+    kg:englishEquivalent "lawyer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w14472> a ontolex:Word ;
+    rdfs:label "변명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f14472> ;
+    kg:japaneseForm "弁明"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji> ;
+    kg:japaneseReading "べんめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14472> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E6%98%8E> ;
+    kg:jmdictEntry "1513140" ;
+    kg:japaneseLexeme wd:L1319015 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s14472-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f14472> a ontolex:Form ;
+    ontolex:writtenRep "변명"@ko, "辨明"@ko-Hani ;
+    ontolex:phoneticRep "변ː명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s14472-1> a ontolex:LexicalSense ;
+    skos:definition "理解や容赦を求めるために、自分の過ちやミスについてその理由を説明すること。"@ja ;
+    kg:japaneseEquivalent "言い訳"@ja, "弁明"@ja, "弁解"@ja ;
+    kg:englishEquivalent "excuse; justification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58242> a ontolex:Word ;
+    rdfs:label "변상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58242> ;
+    kg:japaneseForm "弁償"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/511F#kanji> ;
+    kg:japaneseReading "べんしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58242> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E5%84%9F> ;
+    kg:jmdictEntry "1512980" ;
+    kg:japaneseLexeme wd:L1498354 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58242-1>, <https://realcdh.github.io/kanjigo-lod/k/5F01#s58242-2>, <https://realcdh.github.io/kanjigo-lod/k/5F01#s58242-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58242> a ontolex:Form ;
+    ontolex:writtenRep "변상"@ko, "辨償"@ko-Hani ;
+    ontolex:phoneticRep "변ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58242-1> a ontolex:LexicalSense ;
+    skos:definition "借りた金を返すこと。"@ja ;
+    kg:japaneseEquivalent "返済"@ja ;
+    kg:englishEquivalent "paying back; reimbursement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58242-2> a ontolex:LexicalSense ;
+    skos:definition "人に与えた損害を金銭で補ったり、元の状態に戻してやったりすること。"@ja ;
+    kg:japaneseEquivalent "弁償"@ja ;
+    kg:englishEquivalent "compensation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58242-3> a ontolex:LexicalSense ;
+    skos:definition "罪を犯した代価として金銭や価値のあるものを出すこと。"@ja ;
+    kg:japaneseEquivalent "弁償"@ja ;
+    kg:englishEquivalent "indemnification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58829> a ontolex:Word ;
+    rdfs:label "변별"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58829> ;
+    kg:japaneseForm "弁別"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji> ;
+    kg:japaneseReading "べんべつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58829> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E5%88%A5> ;
+    kg:jmdictEntry "1513110" ;
+    kg:japaneseLexeme wd:L1503446 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58829-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58829> a ontolex:Form ;
+    ontolex:writtenRep "변별"@ko, "辨別"@ko-Hani ;
+    ontolex:phoneticRep "변ː별"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58829-1> a ontolex:LexicalSense ;
+    skos:definition "互いに似ている物事の違いを見分けること。"@ja ;
+    kg:japaneseEquivalent "弁別"@ja ;
+    kg:englishEquivalent "distinction; discrimination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58548> a ontolex:Word ;
+    rdfs:label "변사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58548> ;
+    kg:japaneseForm "弁士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "べんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58548> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E5%A3%AB> ;
+    kg:jmdictEntry "1512960" ;
+    kg:japaneseLexeme wd:L1502961 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58548> a ontolex:Form ;
+    ontolex:writtenRep "변사"@ko, "辯士"@ko-Hani ;
+    ontolex:phoneticRep "변ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58548-1> a ontolex:LexicalSense ;
+    skos:definition "無声映画に合わせて話の筋を説明し、せりふをしゃべる人。"@ja ;
+    kg:japaneseEquivalent "弁士"@ja, "活弁"@ja ;
+    kg:englishEquivalent "silent-film narrator"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58857> a ontolex:Word ;
+    rdfs:label "변제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58857> ;
+    kg:japaneseForm "弁済"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E08#kanji> ;
+    kg:japaneseReading "べんさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E6%B8%88> ;
+    kg:jmdictEntry "1512940" ;
+    kg:japaneseLexeme wd:L1498357 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58857-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58857> a ontolex:Form ;
+    ontolex:writtenRep "변제"@ko, "辨濟"@ko-Hani ;
+    ontolex:phoneticRep "변ː제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58857-1> a ontolex:LexicalSense ;
+    skos:definition "借りたものや借金を返すこと。"@ja ;
+    kg:japaneseEquivalent "返済"@ja ;
+    kg:englishEquivalent "repayment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w80728> a ontolex:Word ;
+    rdfs:label "판막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f80728> ;
+    kg:japaneseForm "弁膜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/819C#kanji> ;
+    kg:japaneseReading "べんまく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80728> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E8%86%9C> ;
+    kg:jmdictEntry "1513120" ;
+    kg:japaneseLexeme wd:L1828337 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s80728-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f80728> a ontolex:Form ;
+    ontolex:writtenRep "판막"@ko, "瓣膜"@ko-Hani ;
+    ontolex:phoneticRep "판막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s80728-1> a ontolex:LexicalSense ;
+    skos:definition "心臓や血管の内部にある、血液の逆流を防ぐための膜。"@ja ;
+    kg:japaneseEquivalent "弁膜"@ja ;
+    kg:englishEquivalent "valve"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58389> a ontolex:Word ;
+    rdfs:label "변론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58389> ;
+    kg:japaneseForm "弁論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "べんろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58389> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E8%AB%96> ;
+    kg:jmdictEntry "1513170" ;
+    kg:japaneseLexeme wd:L1504084 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58389-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58389> a ontolex:Form ;
+    ontolex:writtenRep "변론"@ko, "辯論"@ko-Hani ;
+    ontolex:phoneticRep "별ː론"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58389-1> a ontolex:LexicalSense ;
+    skos:definition "被告を弁護するために、被告自身や弁護人が法廷で陳述すること。また、その陳述。"@ja ;
+    kg:japaneseEquivalent "弁論"@ja ;
+    kg:englishEquivalent "pleading; statement of defense in court"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58592> a ontolex:Word ;
+    rdfs:label "변호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58592> ;
+    kg:japaneseForm "弁護"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji> ;
+    kg:japaneseReading "べんご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58592> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E8%AD%B7> ;
+    kg:jmdictEntry "1512830" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575190> ;
+    kg:japaneseLexeme wd:L1504087 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58592-1>, <https://realcdh.github.io/kanjigo-lod/k/5F01#s58592-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58592> a ontolex:Form ;
+    ontolex:writtenRep "변호"@ko, "辯護"@ko-Hani ;
+    ontolex:phoneticRep "변ː호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58592-1> a ontolex:LexicalSense ;
+    skos:definition "他人のためにかばって弁明すること。"@ja ;
+    kg:japaneseEquivalent "弁護"@ja ;
+    kg:englishEquivalent "defense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58592-2> a ontolex:LexicalSense ;
+    skos:definition "法律で、裁判時に弁護人が被告人の立場で述べること。"@ja ;
+    kg:japaneseEquivalent "弁護"@ja ;
+    kg:englishEquivalent "defense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w600623> a ontolex:Word ;
+    rdfs:label "변별력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f600623> ;
+    kg:japaneseForm "弁別力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "べんべつりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600623> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s600623-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f600623> a ontolex:Form ;
+    ontolex:writtenRep "변별력"@ko, "辨別力"@ko-Hani ;
+    ontolex:phoneticRep "변ː별력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s600623-1> a ontolex:LexicalSense ;
+    skos:definition "似たもの同士の違いを見分けることができる能力。"@ja ;
+    kg:japaneseEquivalent "弁別力"@ja ;
+    kg:englishEquivalent "discrimination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58604> a ontolex:Word ;
+    rdfs:label "변리사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58604> ;
+    kg:japaneseForm "弁理士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "べんりし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58604> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E7%90%86%E5%A3%AB> ;
+    kg:jmdictEntry "1513160" ;
+    ontolex:denotes wd:Q1144892 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560603> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58604-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58604> a ontolex:Form ;
+    ontolex:writtenRep "변리사"@ko, "辨理士"@ko-Hani ;
+    ontolex:phoneticRep "별ː리사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58604-1> a ontolex:LexicalSense ;
+    skos:definition "あるものや方法などの発明と関連し、特許を得られるように全ての事務を代行する人。"@ja ;
+    kg:japaneseEquivalent "弁理士"@ja ;
+    kg:englishEquivalent "patent lawyer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#w58571> a ontolex:Word ;
+    rdfs:label "변호인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F01#f58571> ;
+    kg:japaneseForm "弁護人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "べんごにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58571> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%81%E8%AD%B7%E4%BA%BA> ;
+    kg:jmdictEntry "1512880" ;
+    ontolex:denotes wd:Q11245174 ;
+    kg:japaneseLexeme wd:L1504116 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F01#s58571-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#f58571> a ontolex:Form ;
+    ontolex:writtenRep "변호인"@ko, "辯護人"@ko-Hani ;
+    ontolex:phoneticRep "변ː호인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F01#s58571-1> a ontolex:LexicalSense ;
+    skos:definition "刑事訴訟で被疑者・被告人のために弁護する人。"@ja ;
+    kg:japaneseEquivalent "弁護人"@ja ;
+    kg:englishEquivalent "counsel"@en .

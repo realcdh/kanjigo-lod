@@ -1,0 +1,87 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/59B9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/59B9#kanji> a kg:Kanji ;
+    rdfs:label "妹"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553316 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121460000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/59B9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#r1> a kg:SoundPair ;
+    kg:onyomi "マイ"@ja-Kana ;
+    kg:hangul "매"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#w55223> a ontolex:Word ;
+    rdfs:label "매형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59B9#f55223> ;
+    kg:japaneseForm "妹兄"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5144#kanji> ;
+    kg:japaneseReading "いもせ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55223> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A6%B9%E5%85%84> ;
+    kg:jmdictEntry "2844143" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59B9#s55223-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#f55223> a ontolex:Form ;
+    ontolex:writtenRep "매형"@ko, "妹兄"@ko-Hani ;
+    ontolex:phoneticRep "매형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#s55223-1> a ontolex:LexicalSense ;
+    skos:definition "姉の夫を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "姉婿"@ja ;
+    kg:englishEquivalent "elder sister's husband"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#w55559> a ontolex:Word ;
+    rdfs:label "매부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59B9#f55559> ;
+    kg:japaneseForm "妹夫"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55559> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59B9#s55559-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#f55559> a ontolex:Form ;
+    ontolex:writtenRep "매부"@ko, "妹夫"@ko-Hani ;
+    ontolex:phoneticRep "매부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#s55559-1> a ontolex:LexicalSense ;
+    skos:definition "男の兄弟が姉妹の夫を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "姉婿"@ja, "妹婿"@ja ;
+    kg:englishEquivalent "sister's husband"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#w55728> a ontolex:Word ;
+    rdfs:label "매제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59B9#f55728> ;
+    kg:japaneseForm "妹弟"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55728> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59B9#s55728-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#f55728> a ontolex:Form ;
+    ontolex:writtenRep "매제"@ko, "妹弟"@ko-Hani ;
+    ontolex:phoneticRep "매제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59B9#s55728-1> a ontolex:LexicalSense ;
+    skos:definition "妹の夫を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "妹婿"@ja ;
+    kg:englishEquivalent "brother-in-law"@en .

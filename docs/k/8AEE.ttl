@@ -1,0 +1,66 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AEE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#kanji> a kg:Kanji ;
+    rdfs:label "諮"@ja ;
+    skos:exactMatch wd:Q55814646 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8AEE#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "자"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#w91052> a ontolex:Word ;
+    rdfs:label "자문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AEE#f91052> ;
+    kg:japaneseForm "諮問"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AEE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/554F#kanji> ;
+    kg:japaneseReading "しもん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91052> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%AE%E5%95%8F> ;
+    kg:jmdictEntry "1312660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AEE#s91052-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#f91052> a ontolex:Form ;
+    ontolex:writtenRep "자문"@ko, "諮問"@ko-Hani ;
+    ontolex:phoneticRep "자ː문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#s91052-1> a ontolex:LexicalSense ;
+    skos:definition "何かをより効率的で正確に処理するために、専門家や専門機関に意見を尋ね求めること。"@ja ;
+    kg:japaneseEquivalent "諮問"@ja ;
+    kg:englishEquivalent "request for advice; consultation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#w73547> a ontolex:MultiwordExpression ;
+    rdfs:label "자문 기관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AEE#f73547> ;
+    kg:japaneseForm "諮問機関"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AEE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/554F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji> ;
+    kg:japaneseReading "しもんきかん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73547> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%AE%E5%95%8F%E6%A9%9F%E9%96%A2> ;
+    kg:jmdictEntry "1312670" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570996> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AEE#s73547-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#f73547> a ontolex:Form ;
+    ontolex:writtenRep "자문 기관"@ko, "諮問機關"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8AEE#s73547-1> a ontolex:LexicalSense ;
+    skos:definition "特定の組織や機関の諮問に応じて、意見を提供する機関。"@ja ;
+    kg:japaneseEquivalent "諮問機関"@ja ;
+    kg:englishEquivalent "consultative body; advisory organization"@en .

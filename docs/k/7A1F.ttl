@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A1F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A1F#kanji> a kg:Kanji ;
+    rdfs:label "稟"@ja ;
+    skos:exactMatch wd:Q109756021 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7A1F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A1F#r1> a kg:SoundPair ;
+    kg:onyomi "ヒン"@ja-Kana ;
+    kg:hangul "품"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/7A1F#w88421> a ontolex:Word ;
+    rdfs:label "품성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A1F#f88421> ;
+    kg:japaneseForm "稟性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ひんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88421> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%9F%E6%80%A7> ;
+    kg:jmdictEntry "1805600" ;
+    kg:japaneseLexeme wd:L1419838 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A1F#s88421-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A1F#f88421> a ontolex:Form ;
+    ontolex:writtenRep "품성"@ko, "稟性"@ko-Hani ;
+    ontolex:phoneticRep "품ː성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A1F#s88421-1> a ontolex:LexicalSense ;
+    skos:definition "生まれつきの性格や性質。"@ja ;
+    kg:japaneseEquivalent "稟性"@ja, "天性"@ja ;
+    kg:englishEquivalent "nature; disposition"@en .

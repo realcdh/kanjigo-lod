@@ -1,0 +1,183 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51E1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51E1#kanji> a kg:Kanji ;
+    rdfs:label "凡"@ja ;
+    skos:exactMatch wd:Q55407950 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/51E1#r1>, <https://realcdh.github.io/kanjigo-lod/k/51E1#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#r1> a kg:SoundPair ;
+    kg:onyomi "ボン"@ja-Kana ;
+    kg:hangul "범"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#r2> a kg:SoundPair ;
+    kg:onyomi "ハン"@ja-Kana ;
+    kg:hangul "범"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#w59050> a ontolex:Word ;
+    rdfs:label "범사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51E1#f59050> ;
+    kg:japaneseForm "凡事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "ぼんじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59050> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%A1%E4%BA%8B> ;
+    kg:jmdictEntry "2829676" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51E1#s59050-1>, <https://realcdh.github.io/kanjigo-lod/k/51E1#s59050-2> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#f59050> a ontolex:Form ;
+    ontolex:writtenRep "범사"@ko, "凡事"@ko-Hani ;
+    ontolex:phoneticRep "범ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s59050-1> a ontolex:LexicalSense ;
+    skos:definition "全ての事。"@ja ;
+    kg:japaneseEquivalent "万事"@ja, "凡事"@ja ;
+    kg:englishEquivalent "all matters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s59050-2> a ontolex:LexicalSense ;
+    skos:definition "ありきたりのこと。"@ja ;
+    kg:japaneseEquivalent "凡事"@ja ;
+    kg:englishEquivalent "ordinary matters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#w91301> a ontolex:Word ;
+    rdfs:label "범인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51E1#f91301> ;
+    kg:japaneseForm "凡人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ぼんじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91301> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%A1%E4%BA%BA> ;
+    kg:jmdictEntry "1584290" ;
+    kg:japaneseLexeme wd:L1291003 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51E1#s91301-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#f91301> a ontolex:Form ;
+    ontolex:writtenRep "범인"@ko, "凡人"@ko-Hani ;
+    ontolex:phoneticRep "버ː민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s91301-1> a ontolex:LexicalSense ;
+    skos:definition "平凡な人。"@ja ;
+    kg:japaneseEquivalent "凡人"@ja ;
+    kg:englishEquivalent "ordinary person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#w59044> a ontolex:Word ;
+    rdfs:label "범례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51E1#f59044> ;
+    kg:japaneseForm "凡例"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F8B#kanji> ;
+    kg:japaneseReading "はんれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59044> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%A1%E4%BE%8B> ;
+    kg:jmdictEntry "1523690" ;
+    kg:japaneseLexeme wd:L1036766 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51E1#s59044-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#f59044> a ontolex:Form ;
+    ontolex:writtenRep "범례"@ko, "凡例"@ko-Hani ;
+    ontolex:phoneticRep "범ː녜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s59044-1> a ontolex:LexicalSense ;
+    skos:definition "書物の巻頭にその本を読む上で必要な参考事項を述べたもの。"@ja ;
+    kg:japaneseEquivalent "凡例"@ja ;
+    kg:englishEquivalent "introductory remarks; explanatory notes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#w59056> a ontolex:Word ;
+    rdfs:label "범속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51E1#f59056> ;
+    kg:japaneseForm "凡俗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji> ;
+    kg:japaneseReading "ぼんぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59056> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%A1%E4%BF%97> ;
+    kg:jmdictEntry "1523630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51E1#s59056-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#f59056> a ontolex:Form ;
+    ontolex:writtenRep "범속"@ko, "凡俗"@ko-Hani ;
+    ontolex:phoneticRep "범ː속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s59056-1> a ontolex:LexicalSense ;
+    skos:definition "平凡で俗であること。"@ja ;
+    kg:japaneseEquivalent "凡俗"@ja ;
+    kg:englishEquivalent "mediocrity; commonplaceness; vulgarity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#w59049> a ontolex:Word ;
+    rdfs:label "범부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51E1#f59049> ;
+    kg:japaneseForm "凡夫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    kg:japaneseReading "ぼんぷ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59049> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%A1%E5%A4%AB> ;
+    kg:jmdictEntry "1584310" ;
+    ontolex:denotes wd:Q11395442 ;
+    kg:japaneseLexeme wd:L1291004 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51E1#s59049-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#f59049> a ontolex:Form ;
+    ontolex:writtenRep "범부"@ko, "凡夫"@ko-Hani ;
+    ontolex:phoneticRep "범ː부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s59049-1> a ontolex:LexicalSense ;
+    skos:definition "平凡な人。"@ja ;
+    kg:japaneseEquivalent "凡夫"@ja ;
+    kg:englishEquivalent "ordinary person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#w59061> a ontolex:Word ;
+    rdfs:label "범실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51E1#f59061> ;
+    kg:japaneseForm "凡失"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5931#kanji> ;
+    kg:japaneseReading "ぼんしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59061> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%A1%E5%A4%B1> ;
+    kg:jmdictEntry "1523550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51E1#s59061-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#f59061> a ontolex:Form ;
+    ontolex:writtenRep "범실"@ko, "凡失"@ko-Hani ;
+    ontolex:phoneticRep "범ː실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s59061-1> a ontolex:LexicalSense ;
+    skos:definition "運動競技でよくある平凡な失策。"@ja ;
+    kg:japaneseEquivalent "凡失"@ja ;
+    kg:englishEquivalent "error"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#w58263> a ontolex:Word ;
+    rdfs:label "범절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51E1#f58263> ;
+    kg:japaneseForm "凡節"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51E1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=58263> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51E1#s58263-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#f58263> a ontolex:Form ;
+    ontolex:writtenRep "범절"@ko, "凡節"@ko-Hani ;
+    ontolex:phoneticRep "범ː절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51E1#s58263-1> a ontolex:LexicalSense ;
+    skos:definition "礼儀・制度に合致する秩序や方法。"@ja ;
+    kg:japaneseEquivalent "行儀作法"@ja, "マナー"@ja ;
+    kg:englishEquivalent "manners; etiquette"@en .

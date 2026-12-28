@@ -1,0 +1,50 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9041.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9041#kanji> a kg:Kanji ;
+    rdfs:label "遁"@ja ;
+    skos:exactMatch wd:Q109764309 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9041#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9041#r1> a kg:SoundPair ;
+    kg:onyomi "トン"@ja-Kana ;
+    kg:hangul "둔"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9041#w48861> a ontolex:Word ;
+    rdfs:label "둔갑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9041#f48861> ;
+    kg:japaneseForm "遁甲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9041#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7532#kanji> ;
+    kg:japaneseReading "とんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48861> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%81%E7%94%B2> ;
+    kg:jmdictEntry "2545970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9041#s48861-1>, <https://realcdh.github.io/kanjigo-lod/k/9041#s48861-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9041#f48861> a ontolex:Form ;
+    ontolex:writtenRep "둔갑"@ko, "遁甲"@ko-Hani ;
+    ontolex:phoneticRep "둔ː갑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9041#s48861-1> a ontolex:LexicalSense ;
+    skos:definition "妖術を使って自分の身を隠したり他のものに変えたりすること。"@ja ;
+    kg:japaneseEquivalent "遁甲"@ja, "変身"@ja ;
+    kg:englishEquivalent "transformation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9041#s48861-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)事物の本来の姿や性質が変わったり隠れたりすること。"@ja ;
+    kg:japaneseEquivalent "遁甲"@ja, "変身"@ja ;
+    kg:englishEquivalent "transformation"@en .

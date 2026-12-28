@@ -1,0 +1,791 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/611B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/611B#kanji> a kg:Kanji ;
+    rdfs:label "愛"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q22947590 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140010000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/611B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#r1> a kg:SoundPair ;
+    kg:onyomi "アイ"@ja-Kana ;
+    kg:hangul "애"@ko ;
+    kg:wordCount 66 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w73134> a ontolex:Word ;
+    rdfs:label "애인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f73134> ;
+    kg:japaneseForm "愛人"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "あいじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73134> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E4%BA%BA> ;
+    kg:jmdictEntry "1150870" ;
+    kg:japaneseLexeme wd:L1557895 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s73134-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f73134> a ontolex:Form ;
+    ontolex:writtenRep "애인"@ko, "愛人"@ko-Hani ;
+    ontolex:phoneticRep "애ː인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s73134-1> a ontolex:LexicalSense ;
+    skos:definition "男女の間において愛し合っている人。"@ja ;
+    kg:japaneseEquivalent "恋人"@ja ;
+    kg:englishEquivalent "lover; one's beloved"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w14269> a ontolex:Word ;
+    rdfs:label "애정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f14269> ;
+    kg:japaneseForm "愛情"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60C5#kanji> ;
+    kg:japaneseReading "あいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14269> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E6%83%85> ;
+    kg:jmdictEntry "1150860" ;
+    kg:japaneseLexeme wd:L1555828 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s14269-1>, <https://realcdh.github.io/kanjigo-lod/k/611B#s14269-2> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f14269> a ontolex:Form ;
+    ontolex:writtenRep "애정"@ko, "愛情"@ko-Hani ;
+    ontolex:phoneticRep "애ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s14269-1> a ontolex:LexicalSense ;
+    skos:definition "人、または物を愛する心。"@ja ;
+    kg:japaneseEquivalent "愛情"@ja, "情愛"@ja ;
+    kg:englishEquivalent "love; affection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s14269-2> a ontolex:LexicalSense ;
+    skos:definition "男女間で互いを恋い慕い、愛する心。"@ja ;
+    kg:japaneseEquivalent "愛情"@ja, "情愛"@ja ;
+    kg:englishEquivalent "love; affection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w25090> a ontolex:Word ;
+    rdfs:label "애견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f25090> ;
+    kg:japaneseForm "愛犬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72AC#kanji> ;
+    kg:japaneseReading "あいけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25090> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E7%8A%AC> ;
+    kg:jmdictEntry "1150640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s25090-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f25090> a ontolex:Form ;
+    ontolex:writtenRep "애견"@ko, "愛犬"@ko-Hani ;
+    ontolex:phoneticRep "애ː견"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s25090-1> a ontolex:LexicalSense ;
+    skos:definition "犬をかわいがること。また、その犬。"@ja ;
+    kg:japaneseEquivalent "愛犬"@ja ;
+    kg:englishEquivalent "pet; pet dog"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66701> a ontolex:Word ;
+    rdfs:label "애완동물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66701> ;
+    kg:japaneseForm "愛玩動物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/73A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "あいがんどうぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66701> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E7%8E%A9%E5%8B%95%E7%89%A9> ;
+    kg:jmdictEntry "1791530" ;
+    kg:japaneseLexeme wd:L741195 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66701-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66701> a ontolex:Form ;
+    ontolex:writtenRep "애완동물"@ko, "愛玩動物"@ko-Hani ;
+    ontolex:phoneticRep "애ː완동물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66701-1> a ontolex:LexicalSense ;
+    skos:definition "好きで、そばに置いてかわいがりながら飼う動物。"@ja ;
+    kg:japaneseEquivalent "愛玩動物"@ja, "ペット"@ja ;
+    kg:englishEquivalent "pet animal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66713> a ontolex:Word ;
+    rdfs:label "애창"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66713> ;
+    kg:japaneseForm "愛唱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5531#kanji> ;
+    kg:japaneseReading "あいしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66713> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%94%B1> ;
+    kg:jmdictEntry "1150800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66713-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66713> a ontolex:Form ;
+    ontolex:writtenRep "애창"@ko, "愛唱"@ko-Hani ;
+    ontolex:phoneticRep "애ː창"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66713-1> a ontolex:LexicalSense ;
+    skos:definition "ある歌を日ごろ好んで歌うこと。"@ja ;
+    kg:japaneseEquivalent "愛唱"@ja ;
+    kg:englishEquivalent "love to sing a song"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66389> a ontolex:Word ;
+    rdfs:label "애국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66389> ;
+    kg:japaneseForm "愛国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "あいこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66389> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%9B%BD> ;
+    kg:jmdictEntry "1150710" ;
+    kg:japaneseLexeme wd:L1152209 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66389-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66389> a ontolex:Form ;
+    ontolex:writtenRep "애국"@ko, "愛國"@ko-Hani ;
+    ontolex:phoneticRep "애ː국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66389-1> a ontolex:LexicalSense ;
+    skos:definition "自分の国を愛すること。"@ja ;
+    kg:japaneseEquivalent "愛国"@ja ;
+    kg:englishEquivalent "patriotism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66724> a ontolex:Word ;
+    rdfs:label "애호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66724> ;
+    kg:japaneseForm "愛好"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/597D#kanji> ;
+    kg:japaneseReading "あいこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66724> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%A5%BD> ;
+    kg:jmdictEntry "1150680" ;
+    kg:japaneseLexeme wd:L1152152 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66724-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66724> a ontolex:Form ;
+    ontolex:writtenRep "애호"@ko, "愛好"@ko-Hani ;
+    ontolex:phoneticRep "애ː호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66724-1> a ontolex:LexicalSense ;
+    skos:definition "愛し好むこと。"@ja ;
+    kg:japaneseEquivalent "愛好"@ja ;
+    kg:englishEquivalent "love; liking; fondness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66380> a ontolex:Word ;
+    rdfs:label "애교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66380> ;
+    kg:japaneseForm "愛嬌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B0C#kanji> ;
+    kg:japaneseReading "あいきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66380> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%AC%8C> ;
+    kg:jmdictEntry "1150620" ;
+    kg:japaneseLexeme wd:L641838 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66380-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66380> a ontolex:Form ;
+    ontolex:writtenRep "애교"@ko, "愛嬌"@ko-Hani ;
+    ontolex:phoneticRep "애ː교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66380-1> a ontolex:LexicalSense ;
+    skos:definition "人にかわいらしく見られようとする態度。"@ja ;
+    kg:japaneseEquivalent "愛嬌"@ja, "愛敬"@ja ;
+    kg:englishEquivalent "charms; winningness; coquetry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w25168> a ontolex:Word ;
+    rdfs:label "애무"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f25168> ;
+    kg:japaneseForm "愛撫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/64AB#kanji> ;
+    kg:japaneseReading "あいぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25168> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E6%92%AB> ;
+    kg:jmdictEntry "1151060" ;
+    kg:japaneseLexeme wd:L1152234 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s25168-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f25168> a ontolex:Form ;
+    ontolex:writtenRep "애무"@ko, "愛撫"@ko-Hani ;
+    ontolex:phoneticRep "애ː무"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s25168-1> a ontolex:LexicalSense ;
+    skos:definition "異性を愛して撫でさすること。"@ja ;
+    kg:japaneseEquivalent "愛撫"@ja ;
+    kg:englishEquivalent "caress; affectionate stroking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66699> a ontolex:Word ;
+    rdfs:label "애완"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66699> ;
+    kg:japaneseForm "愛玩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/73A9#kanji> ;
+    kg:japaneseReading "あいがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66699> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E7%8E%A9> ;
+    kg:jmdictEntry "1150570" ;
+    kg:japaneseLexeme wd:L641831 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66699-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66699> a ontolex:Form ;
+    ontolex:writtenRep "애완"@ko, "愛玩"@ko-Hani ;
+    ontolex:phoneticRep "애ː완"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66699-1> a ontolex:LexicalSense ;
+    skos:definition "動植物や物が好きで、そばに置いてかわいがったり慈しみ楽しむこと。"@ja ;
+    kg:japaneseEquivalent "愛玩"@ja ;
+    kg:englishEquivalent "loving; cherishing; fondling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w25202> a ontolex:Word ;
+    rdfs:label "애용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f25202> ;
+    kg:japaneseForm "愛用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "あいよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25202> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E7%94%A8> ;
+    kg:jmdictEntry "1151090" ;
+    kg:japaneseLexeme wd:L1819172 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s25202-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f25202> a ontolex:Form ;
+    ontolex:writtenRep "애용"@ko, "愛用"@ko-Hani ;
+    ontolex:phoneticRep "애ː용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s25202-1> a ontolex:LexicalSense ;
+    skos:definition "特定のものや場所などを好んで日ごろよく使用すること。"@ja ;
+    kg:japaneseEquivalent "愛用"@ja ;
+    kg:englishEquivalent "using regularly; preference; patronage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66712> a ontolex:Word ;
+    rdfs:label "애착"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66712> ;
+    kg:japaneseForm "愛着"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji> ;
+    kg:japaneseReading "あいちゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66712> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E7%9D%80> ;
+    kg:jmdictEntry "1575680" ;
+    ontolex:denotes wd:Q1124198 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00995494> ;
+    kg:japaneseLexeme wd:L641840 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66712-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66712> a ontolex:Form ;
+    ontolex:writtenRep "애착"@ko, "愛着"@ko-Hani ;
+    ontolex:phoneticRep "애ː착"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66712-1> a ontolex:LexicalSense ;
+    skos:definition "非常に愛していて離れられないこと。また、その気持ち。"@ja ;
+    kg:japaneseEquivalent "愛着"@ja ;
+    kg:englishEquivalent "attachment; affection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w17395> a ontolex:Word ;
+    rdfs:label "애칭"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f17395> ;
+    kg:japaneseForm "愛称"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79F0#kanji> ;
+    kg:japaneseReading "あいしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17395> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E7%A7%B0> ;
+    kg:jmdictEntry "1150840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s17395-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f17395> a ontolex:Form ;
+    ontolex:writtenRep "애칭"@ko, "愛稱"@ko-Hani ;
+    ontolex:phoneticRep "애ː칭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s17395-1> a ontolex:LexicalSense ;
+    skos:definition "実名の代わりに親しみを込めて優しく呼ぶ名前。"@ja ;
+    kg:japaneseEquivalent "愛称"@ja, "ニックネーム"@ja ;
+    kg:englishEquivalent "pet name; nickname"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66612> a ontolex:Word ;
+    rdfs:label "애독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66612> ;
+    kg:japaneseForm "愛読"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji> ;
+    kg:japaneseReading "あいどく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E8%AA%AD> ;
+    kg:jmdictEntry "1150990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66612-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66612> a ontolex:Form ;
+    ontolex:writtenRep "애독"@ko, "愛讀"@ko-Hani ;
+    ontolex:phoneticRep "애ː독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66612-1> a ontolex:LexicalSense ;
+    skos:definition "特定の本や雑誌などを好んでよく読むこと。"@ja ;
+    kg:japaneseEquivalent "愛読"@ja ;
+    kg:englishEquivalent "enjoying reading; being widely read"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66616> a ontolex:Word ;
+    rdfs:label "애마"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66616> ;
+    kg:japaneseForm "愛馬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99AC#kanji> ;
+    kg:japaneseReading "あいば"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66616> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E9%A6%AC> ;
+    kg:jmdictEntry "1151040" ;
+    kg:japaneseLexeme wd:L1152233 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66616-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66616> a ontolex:Form ;
+    ontolex:writtenRep "애마"@ko, "愛馬"@ko-Hani ;
+    ontolex:phoneticRep "애ː마"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66616-1> a ontolex:LexicalSense ;
+    skos:definition "大事にして愛する馬。"@ja ;
+    kg:japaneseEquivalent "愛馬"@ja ;
+    kg:englishEquivalent "favorite horse; pet horse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w17394> a ontolex:Word ;
+    rdfs:label "애창곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f17394> ;
+    kg:japaneseForm "愛唱曲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5531#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F2#kanji> ;
+    kg:japaneseReading "あいしょうきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17394> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%94%B1%E6%9B%B2> ;
+    kg:jmdictEntry "1150820" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s17394-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f17394> a ontolex:Form ;
+    ontolex:writtenRep "애창곡"@ko, "愛唱曲"@ko-Hani ;
+    ontolex:phoneticRep "애ː창곡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s17394-1> a ontolex:LexicalSense ;
+    skos:definition "好んでよく歌う歌。"@ja ;
+    kg:japaneseEquivalent "愛唱歌"@ja, "愛唱曲"@ja ;
+    kg:englishEquivalent "one's favorite song"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66466> a ontolex:Word ;
+    rdfs:label "애국심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66466> ;
+    kg:japaneseForm "愛国心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "あいこくしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66466> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%9B%BD%E5%BF%83> ;
+    kg:jmdictEntry "1150740" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00560105> ;
+    kg:japaneseLexeme wd:L1152210 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66466-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66466> a ontolex:Form ;
+    ontolex:writtenRep "애국심"@ko, "愛國心"@ko-Hani ;
+    ontolex:phoneticRep "애ː국씸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66466-1> a ontolex:LexicalSense ;
+    skos:definition "自分の国を愛する心。"@ja ;
+    kg:japaneseEquivalent "愛国心"@ja ;
+    kg:englishEquivalent "patriotism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66492> a ontolex:Word ;
+    rdfs:label "애국적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66492> ;
+    kg:japaneseForm "愛国的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "あいこくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66492> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%9B%BD%E7%9A%84> ;
+    kg:jmdictEntry "2854959" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66492-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66492> a ontolex:Form ;
+    ontolex:writtenRep "애국적"@ko, "愛國的"@ko-Hani ;
+    ontolex:phoneticRep "애ː국쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66492-1> a ontolex:LexicalSense ;
+    skos:definition "自分の国を愛すること。"@ja ;
+    kg:japaneseEquivalent "愛国的"@ja ;
+    kg:englishEquivalent "being patriotic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66491> a ontolex:Word ;
+    rdfs:label "애국적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66491> ;
+    kg:japaneseForm "愛国的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "あいこくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66491> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%9B%BD%E7%9A%84> ;
+    kg:jmdictEntry "2854959" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66491-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66491> a ontolex:Form ;
+    ontolex:writtenRep "애국적"@ko, "愛國的"@ko-Hani ;
+    ontolex:phoneticRep "애ː국쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66491-1> a ontolex:LexicalSense ;
+    skos:definition "自分の国を愛するさま。"@ja ;
+    kg:japaneseEquivalent "愛国的"@ja ;
+    kg:englishEquivalent "patriotic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66467> a ontolex:Word ;
+    rdfs:label "애국자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66467> ;
+    kg:japaneseForm "愛国者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "あいこくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66467> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%9B%BD%E8%80%85> ;
+    kg:jmdictEntry "1150720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66467> a ontolex:Form ;
+    ontolex:writtenRep "애국자"@ko, "愛國者"@ko-Hani ;
+    ontolex:phoneticRep "애ː국짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66467-1> a ontolex:LexicalSense ;
+    skos:definition "自分の国を愛する人。"@ja ;
+    kg:japaneseEquivalent "愛国者"@ja ;
+    kg:englishEquivalent "patriot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w91967> a ontolex:Word ;
+    rdfs:label "애호가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f91967> ;
+    kg:japaneseForm "愛好家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/597D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "あいこうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91967> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%A5%BD%E5%AE%B6> ;
+    kg:jmdictEntry "1150690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s91967-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f91967> a ontolex:Form ;
+    ontolex:writtenRep "애호가"@ko, "愛好家"@ko-Hani ;
+    ontolex:phoneticRep "애ː호가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s91967-1> a ontolex:LexicalSense ;
+    skos:definition "ある対象や仕事などを好んで愛する人。"@ja ;
+    kg:japaneseEquivalent "愛好家"@ja ;
+    kg:englishEquivalent "lover; fan; enthusiast"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66716> a ontolex:Word ;
+    rdfs:label "애처가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66716> ;
+    kg:japaneseForm "愛妻家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "あいさいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66716> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%A6%BB%E5%AE%B6> ;
+    kg:jmdictEntry "1791500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66716-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66716> a ontolex:Form ;
+    ontolex:writtenRep "애처가"@ko, "愛妻家"@ko-Hani ;
+    ontolex:phoneticRep "애ː처가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66716-1> a ontolex:LexicalSense ;
+    skos:definition "妻を大事にして愛してやまない夫。"@ja ;
+    kg:japaneseEquivalent "愛妻家"@ja ;
+    kg:englishEquivalent "faithful husband; doting husband"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66708> a ontolex:Word ;
+    rdfs:label "애제자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66708> ;
+    kg:japaneseForm "愛弟子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "まなでし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66708> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%BC%9F%E5%AD%90> ;
+    kg:jmdictEntry "1150980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66708-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66708> a ontolex:Form ;
+    ontolex:writtenRep "애제자"@ko, "愛弟子"@ko-Hani ;
+    ontolex:phoneticRep "애ː제자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66708-1> a ontolex:LexicalSense ;
+    skos:definition "師匠が特にかわいがる弟子。"@ja ;
+    kg:japaneseEquivalent "愛弟子"@ja ;
+    kg:englishEquivalent "one's favorite student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w25182> a ontolex:Word ;
+    rdfs:label "애교심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f25182> ;
+    kg:japaneseForm "愛校心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6821#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "あいこうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25182> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E6%A0%A1%E5%BF%83> ;
+    kg:jmdictEntry "1929120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s25182-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f25182> a ontolex:Form ;
+    ontolex:writtenRep "애교심"@ko, "愛校心"@ko-Hani ;
+    ontolex:phoneticRep "애ː교심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s25182-1> a ontolex:LexicalSense ;
+    skos:definition "自分が通っている学校、または卒業した母校を大事にして愛する心。"@ja ;
+    kg:japaneseEquivalent "愛校心"@ja ;
+    kg:englishEquivalent "love for one's school"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66700> a ontolex:Word ;
+    rdfs:label "애완견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66700> ;
+    kg:japaneseForm "愛玩犬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/73A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72AC#kanji> ;
+    kg:japaneseReading "あいがんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66700> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E7%8E%A9%E7%8A%AC> ;
+    kg:jmdictEntry "2714170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66700-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66700> a ontolex:Form ;
+    ontolex:writtenRep "애완견"@ko, "愛玩犬"@ko-Hani ;
+    ontolex:phoneticRep "애ː완견"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66700-1> a ontolex:LexicalSense ;
+    skos:definition "好きで、そばに置いてかわいがる飼い犬。"@ja ;
+    kg:japaneseEquivalent "愛玩犬"@ja ;
+    kg:englishEquivalent "pet dog"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66702> a ontolex:Word ;
+    rdfs:label "애완용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66702> ;
+    kg:japaneseForm "愛玩用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/73A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "あいがんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66702> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66702-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66702> a ontolex:Form ;
+    ontolex:writtenRep "애완용"@ko, "愛玩用"@ko-Hani ;
+    ontolex:phoneticRep "애ː완뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66702-1> a ontolex:LexicalSense ;
+    skos:definition "好きで、そばに置いてかわいがったり慈しみ楽しむためのもの。"@ja ;
+    kg:japaneseEquivalent "愛玩用"@ja ;
+    kg:englishEquivalent "keeping as a pet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w17393> a ontolex:Word ;
+    rdfs:label "애착심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f17393> ;
+    kg:japaneseForm "愛着心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "あいちゃくしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17393> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s17393-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f17393> a ontolex:Form ;
+    ontolex:writtenRep "애착심"@ko, "愛着心"@ko-Hani ;
+    ontolex:phoneticRep "애ː착씸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s17393-1> a ontolex:LexicalSense ;
+    skos:definition "非常に愛したりその愛情にひかれて、どうしても離れられない気持ち。"@ja ;
+    kg:japaneseEquivalent "愛着心"@ja ;
+    kg:englishEquivalent "attachment; affection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66717> a ontolex:Word ;
+    rdfs:label "애청자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66717> ;
+    kg:japaneseForm "愛聴者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8074#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "あいちょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66717> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66717-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66717> a ontolex:Form ;
+    ontolex:writtenRep "애청자"@ko, "愛聽者"@ko-Hani ;
+    ontolex:phoneticRep "애ː청자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66717-1> a ontolex:LexicalSense ;
+    skos:definition "ラジオやテレビの特定番組を聴いたり見たりすることを楽しむ人。"@ja ;
+    kg:japaneseEquivalent "愛聴者"@ja ;
+    kg:englishEquivalent "regular listener; regular viewer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w25198> a ontolex:Word ;
+    rdfs:label "애장품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f25198> ;
+    kg:japaneseForm "愛蔵品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8535#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "あいぞうひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25198> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s25198-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f25198> a ontolex:Form ;
+    ontolex:writtenRep "애장품"@ko, "愛藏品"@ko-Hani ;
+    ontolex:phoneticRep "애ː장품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s25198-1> a ontolex:LexicalSense ;
+    skos:definition "大事に所持しているもの。"@ja ;
+    kg:japaneseEquivalent "愛蔵品"@ja ;
+    kg:englishEquivalent "cherished things; treasures"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66614> a ontolex:Word ;
+    rdfs:label "애독자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66614> ;
+    kg:japaneseForm "愛読者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "あいどくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66614> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E8%AA%AD%E8%80%85> ;
+    kg:jmdictEntry "1151000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66614-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66614> a ontolex:Form ;
+    ontolex:writtenRep "애독자"@ko, "愛讀者"@ko-Hani ;
+    ontolex:phoneticRep "애ː독짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66614-1> a ontolex:LexicalSense ;
+    skos:definition "特定の本や雑誌などを好んでよく読む人。"@ja ;
+    kg:japaneseEquivalent "愛読者"@ja ;
+    kg:englishEquivalent "reader; readership; devoted reader"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66709> a ontolex:Word ;
+    rdfs:label "애주가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66709> ;
+    kg:japaneseForm "愛酒家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "あいしゅか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66709> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66709-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66709> a ontolex:Form ;
+    ontolex:writtenRep "애주가"@ko, "愛酒家"@ko-Hani ;
+    ontolex:phoneticRep "애ː주가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66709-1> a ontolex:LexicalSense ;
+    skos:definition "酒を飲むのを非常に好む人。"@ja ;
+    kg:japaneseEquivalent "愛酒家"@ja, "酒好き"@ja, "左党"@ja, "左利き"@ja ;
+    kg:englishEquivalent "elbow-bender; alcohol enthusiast; lover of alcoholic beverage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66710> a ontolex:Word ;
+    rdfs:label "애지중지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66710> ;
+    kg:japaneseForm "愛之重之"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66710> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66710-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66710> a ontolex:Form ;
+    ontolex:writtenRep "애지중지"@ko, "愛之重之"@ko-Hani ;
+    ontolex:phoneticRep "애ː지중지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66710-1> a ontolex:LexicalSense ;
+    skos:definition "非常に愛して大事にするさま。"@ja ;
+    kg:japaneseEquivalent "愛重"@ja ;
+    kg:englishEquivalent "(love) blindly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66499> a ontolex:Word ;
+    rdfs:label "애국주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66499> ;
+    kg:japaneseForm "愛国主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "あいこくしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66499> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%9B%BD%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1150730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66499-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66499> a ontolex:Form ;
+    ontolex:writtenRep "애국주의"@ko, "愛國主義"@ko-Hani ;
+    ontolex:phoneticRep "애ː국쭈의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66499-1> a ontolex:LexicalSense ;
+    skos:definition "自分の国を愛し、自国のためにすべてを捧げて尽くすべきだという思想。また、その態度。"@ja ;
+    kg:japaneseEquivalent "愛国主義"@ja, "パトリオティズム"@ja ;
+    kg:englishEquivalent "patriotism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w25192> a ontolex:Word ;
+    rdfs:label "애국정신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f25192> ;
+    kg:japaneseForm "愛国精神"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CBE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/795E#kanji> ;
+    kg:japaneseReading "あいこくせいしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25192> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s25192-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f25192> a ontolex:Form ;
+    ontolex:writtenRep "애국정신"@ko, "愛國精神"@ko-Hani ;
+    ontolex:phoneticRep "애ː국쩡신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s25192-1> a ontolex:LexicalSense ;
+    skos:definition "自分の国を大事にし、愛する精神。"@ja ;
+    kg:japaneseEquivalent "愛国精神"@ja ;
+    kg:englishEquivalent "patriotic spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/611B#w66465> a ontolex:Word ;
+    rdfs:label "애국가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/611B#f66465> ;
+    kg:japaneseForm "愛国歌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/611B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    kg:japaneseReading "あいこくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66465> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%9B%E5%9B%BD%E6%AD%8C> ;
+    kg:jmdictEntry "2724110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/611B#s66465-1> .
+<https://realcdh.github.io/kanjigo-lod/k/611B#f66465> a ontolex:Form ;
+    ontolex:writtenRep "애국가"@ko, "愛國歌"@ko-Hani ;
+    ontolex:phoneticRep "애ː국까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/611B#s66465-1> a ontolex:LexicalSense ;
+    skos:definition "韓国の国歌。"@ja ;
+    kg:japaneseEquivalent "愛国歌"@ja ;
+    kg:englishEquivalent "Korean national anthem"@en .

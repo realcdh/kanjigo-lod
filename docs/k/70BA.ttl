@@ -1,0 +1,109 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/70BA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/70BA#kanji> a kg:Kanji ;
+    rdfs:label "為"@ja ;
+    kg:koreanForm "爲"@ko-Hani ;
+    skos:exactMatch wd:Q55765754 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/70BA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#r1> a kg:SoundPair ;
+    kg:onyomi "イ"@ja-Kana ;
+    kg:hangul "위"@ko ;
+    kg:wordCount 18 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#w26758> a ontolex:Word ;
+    rdfs:label "위주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70BA#f26758> ;
+    kg:japaneseForm "為主"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26758> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70BA#s26758-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#f26758> a ontolex:Form ;
+    ontolex:writtenRep "위주"@ko, "爲主"@ko-Hani ;
+    ontolex:phoneticRep "위주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#s26758-1> a ontolex:LexicalSense ;
+    skos:definition "何かを一番重要視する。"@ja ;
+    kg:japaneseEquivalent "本位"@ja ;
+    kg:englishEquivalent "center; focus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#w69643> a ontolex:Word ;
+    rdfs:label "위인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70BA#f69643> ;
+    kg:japaneseForm "為人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ひととなり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69643> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%BA%E4%BA%BA> ;
+    kg:jmdictEntry "1157270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70BA#s69643-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#f69643> a ontolex:Form ;
+    ontolex:writtenRep "위인"@ko, "爲人"@ko-Hani ;
+    ontolex:phoneticRep "위인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#s69643-1> a ontolex:LexicalSense ;
+    skos:definition "人柄で分かる人の性質。"@ja ;
+    kg:japaneseEquivalent "人となり"@ja, "為人"@ja ;
+    kg:englishEquivalent "person; figure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#w69660> a ontolex:Word ;
+    rdfs:label "위정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70BA#f69660> ;
+    kg:japaneseForm "為政"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/653F#kanji> ;
+    kg:japaneseReading "いせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69660> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%BA%E6%94%BF> ;
+    kg:jmdictEntry "1803550" ;
+    kg:japaneseLexeme wd:L1041744 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70BA#s69660-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#f69660> a ontolex:Form ;
+    ontolex:writtenRep "위정"@ko, "爲政"@ko-Hani ;
+    ontolex:phoneticRep "위정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#s69660-1> a ontolex:LexicalSense ;
+    skos:definition "政治を行うこと。"@ja ;
+    kg:japaneseEquivalent "為政"@ja ;
+    kg:englishEquivalent "administration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#w69661> a ontolex:Word ;
+    rdfs:label "위정자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70BA#f69661> ;
+    kg:japaneseForm "為政者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/653F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "いせいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69661> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%BA%E6%94%BF%E8%80%85> ;
+    kg:jmdictEntry "1157300" ;
+    kg:japaneseLexeme wd:L1320519 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70BA#s69661-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#f69661> a ontolex:Form ;
+    ontolex:writtenRep "위정자"@ko, "爲政者"@ko-Hani ;
+    ontolex:phoneticRep "위정자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70BA#s69661-1> a ontolex:LexicalSense ;
+    skos:definition "政治を行う者。"@ja ;
+    kg:japaneseEquivalent "為政者"@ja, "為政家"@ja ;
+    kg:englishEquivalent "politician; statesman; policymaker"@en .

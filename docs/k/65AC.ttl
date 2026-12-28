@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65AC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65AC#kanji> a kg:Kanji ;
+    rdfs:label "斬"@ja ;
+    skos:exactMatch wd:Q55852065 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/65AC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AC#r1> a kg:SoundPair ;
+    kg:onyomi "ザン"@ja-Kana ;
+    kg:hangul "참"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/65AC#w78759> a ontolex:Word ;
+    rdfs:label "참형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AC#f78759> ;
+    kg:japaneseForm "斬刑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5211#kanji> ;
+    kg:japaneseReading "ざんけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78759> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AC#s78759-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AC#f78759> a ontolex:Form ;
+    ontolex:writtenRep "참형"@ko, "斬刑"@ko-Hani ;
+    ontolex:phoneticRep "참ː형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AC#s78759-1> a ontolex:LexicalSense ;
+    skos:definition "首を切って殺すこと。また、首切りの刑罰。"@ja ;
+    kg:japaneseEquivalent "斬刑"@ja, "斬首"@ja, "斬罪"@ja, "打ち首"@ja ;
+    kg:englishEquivalent "decapitation; beheading"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65AC#w78323> a ontolex:Word ;
+    rdfs:label "참신성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65AC#f78323> ;
+    kg:japaneseForm "斬新性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ざんしんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78323> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%AC%E6%96%B0%E6%80%A7> ;
+    kg:jmdictEntry "2849882" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65AC#s78323-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65AC#f78323> a ontolex:Form ;
+    ontolex:writtenRep "참신성"@ko, "斬新性"@ko-Hani ;
+    ontolex:phoneticRep "참ː신썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65AC#s78323-1> a ontolex:LexicalSense ;
+    skos:definition "新しくて新鮮な性質。"@ja ;
+    kg:japaneseEquivalent "斬新性"@ja ;
+    kg:englishEquivalent "originality"@en .

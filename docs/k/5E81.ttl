@@ -1,0 +1,70 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E81.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E81#kanji> a kg:Kanji ;
+    rdfs:label "庁"@ja ;
+    kg:koreanForm "廳"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918616 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161310000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5E81#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E81#r1> a kg:SoundPair ;
+    kg:onyomi "チョウ"@ja-Kana ;
+    kg:hangul "청"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5E81#w79286> a ontolex:Word ;
+    rdfs:label "청사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E81#f79286> ;
+    kg:japaneseForm "庁舎"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E81#kanji>, <https://realcdh.github.io/kanjigo-lod/k/820E#kanji> ;
+    kg:japaneseReading "ちょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79286> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BA%81%E8%88%8E> ;
+    kg:jmdictEntry "1427600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E81#s79286-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E81#f79286> a ontolex:Form ;
+    ontolex:writtenRep "청사"@ko, "廳舍"@ko-Hani ;
+    ontolex:phoneticRep "청사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E81#s79286-1> a ontolex:LexicalSense ;
+    skos:definition "国家の事務を執行する国家機関が事務所に用いる建物。"@ja ;
+    kg:japaneseEquivalent "庁舎"@ja ;
+    kg:englishEquivalent "government office building"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E81#w79327> a ontolex:Word ;
+    rdfs:label "청장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E81#f79327> ;
+    kg:japaneseForm "庁長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E81#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "ちょうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79327> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E81#s79327-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E81#f79327> a ontolex:Form ;
+    ontolex:writtenRep "청장"@ko, "廳長"@ko-Hani ;
+    ontolex:phoneticRep "청장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E81#s79327-1> a ontolex:LexicalSense ;
+    skos:definition "市庁や警察庁のように「庁」がつく機関で最も地位が高い人。"@ja ;
+    kg:japaneseEquivalent "庁長"@ja, "庁の長"@ja ;
+    kg:englishEquivalent "chief; director"@en .

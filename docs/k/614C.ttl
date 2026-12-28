@@ -1,0 +1,43 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/614C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/614C#kanji> a kg:Kanji ;
+    rdfs:label "慌"@ja ;
+    skos:exactMatch wd:Q55414361 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/614C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/614C#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "황"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/614C#w87406> a ontolex:Word ;
+    rdfs:label "황망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/614C#f87406> ;
+    kg:japaneseForm "慌忙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/614C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD9#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87406> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/614C#s87406-1> .
+<https://realcdh.github.io/kanjigo-lod/k/614C#f87406> a ontolex:Form ;
+    ontolex:writtenRep "황망"@ko, "慌忙"@ko-Hani ;
+    ontolex:phoneticRep "황망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/614C#s87406-1> a ontolex:LexicalSense ;
+    skos:definition "非常に慌てて、途方に暮れてばたばたしていること。"@ja ;
+    kg:japaneseEquivalent "慌ただしさ"@ja ;
+    kg:englishEquivalent "urgency; haste; precipitousness"@en .

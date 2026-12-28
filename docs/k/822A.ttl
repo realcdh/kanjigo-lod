@@ -1,0 +1,355 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/822A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/822A#kanji> a kg:Kanji ;
+    rdfs:label "航"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54879559 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150610000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/822A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "항"@ko ;
+    kg:wordCount 23 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w84806> a ontolex:Word ;
+    rdfs:label "항공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f84806> ;
+    kg:japaneseForm "航空"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji> ;
+    kg:japaneseReading "こうくう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84806> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA> ;
+    kg:jmdictEntry "1281270" ;
+    ontolex:denotes wd:Q765633 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566313> ;
+    kg:japaneseLexeme wd:L1315185 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s84806-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f84806> a ontolex:Form ;
+    ontolex:writtenRep "항공"@ko, "航空"@ko-Hani ;
+    ontolex:phoneticRep "항ː공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s84806-1> a ontolex:LexicalSense ;
+    skos:definition "航空機などに乗って空中を飛行すること。"@ja ;
+    kg:japaneseEquivalent "航空"@ja ;
+    kg:englishEquivalent "aviation; air"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w84807> a ontolex:Word ;
+    rdfs:label "항공권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f84807> ;
+    kg:japaneseForm "航空券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "こうくうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84807> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA%E5%88%B8> ;
+    kg:jmdictEntry "1281330" ;
+    ontolex:denotes wd:Q1140537 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s84807-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f84807> a ontolex:Form ;
+    ontolex:writtenRep "항공권"@ko, "航空券"@ko-Hani ;
+    ontolex:phoneticRep "항ː공꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s84807-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機に乗るためのチケット。"@ja ;
+    kg:japaneseEquivalent "航空券"@ja ;
+    kg:englishEquivalent "airline ticket; flight ticket"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w85335> a ontolex:Word ;
+    rdfs:label "항공편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f85335> ;
+    kg:japaneseForm "航空便"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "こうくうびん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85335> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA%E4%BE%BF> ;
+    kg:jmdictEntry "1281360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s85335-1>, <https://realcdh.github.io/kanjigo-lod/k/822A#s85335-2> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f85335> a ontolex:Form ;
+    ontolex:writtenRep "항공편"@ko, "航空便"@ko-Hani ;
+    ontolex:phoneticRep "항ː공편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85335-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機などの交通手段。"@ja ;
+    kg:japaneseEquivalent "航空便"@ja, "フライト"@ja, "空の便"@ja ;
+    kg:englishEquivalent "air transportation; flight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85335-2> a ontolex:LexicalSense ;
+    skos:definition "飛行機で手紙や物などを送達する業務。また、その制度。"@ja ;
+    kg:japaneseEquivalent "航空便"@ja ;
+    kg:englishEquivalent "air mail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w85322> a ontolex:Word ;
+    rdfs:label "항공료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f85322> ;
+    kg:japaneseForm "航空料"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85322> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s85322-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f85322> a ontolex:Form ;
+    ontolex:writtenRep "항공료"@ko, "航空料"@ko-Hani ;
+    ontolex:phoneticRep "항ː공뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85322-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機などを利用するときに支払う金額。"@ja ;
+    kg:japaneseEquivalent "航空運賃"@ja, "航空料金"@ja ;
+    kg:englishEquivalent "airfare; flight fare"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w85326> a ontolex:MultiwordExpression ;
+    rdfs:label "항공 우편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f85326> ;
+    kg:japaneseForm "航空郵便"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90F5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "こうくうゆうびん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA%E9%83%B5%E4%BE%BF> ;
+    kg:jmdictEntry "1638770" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566472> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s85326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f85326> a ontolex:Form ;
+    ontolex:writtenRep "항공 우편"@ko, "航空郵便"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85326-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機で手紙や物などを送達する業務。また、その制度。"@ja ;
+    kg:japaneseEquivalent "航空郵便"@ja, "航空便"@ja, "エアメール"@ja ;
+    kg:englishEquivalent "air mail"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w86039> a ontolex:Word ;
+    rdfs:label "항해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f86039> ;
+    kg:japaneseForm "航海"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji> ;
+    kg:japaneseReading "こうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86039> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E6%B5%B7> ;
+    kg:jmdictEntry "1281250" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566238> ;
+    kg:japaneseLexeme wd:L1083968 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s86039-1>, <https://realcdh.github.io/kanjigo-lod/k/822A#s86039-2> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f86039> a ontolex:Form ;
+    ontolex:writtenRep "항해"@ko, "航海"@ko-Hani ;
+    ontolex:phoneticRep "항ː해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s86039-1> a ontolex:LexicalSense ;
+    skos:definition "船で海を航行すること。"@ja ;
+    kg:japaneseEquivalent "航海"@ja ;
+    kg:englishEquivalent "voyage; sailing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s86039-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)ある目標に向かって進むこと。また、その過程。"@ja ;
+    kg:japaneseEquivalent "航海"@ja ;
+    kg:englishEquivalent "voyage; sailing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w85360> a ontolex:Word ;
+    rdfs:label "항로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f85360> ;
+    kg:japaneseForm "航路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "こうろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85360> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E8%B7%AF> ;
+    kg:jmdictEntry "1281440" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566636> ;
+    kg:japaneseLexeme wd:L1087655 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s85360-1>, <https://realcdh.github.io/kanjigo-lod/k/822A#s85360-2> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f85360> a ontolex:Form ;
+    ontolex:writtenRep "항로"@ko, "航路"@ko-Hani ;
+    ontolex:phoneticRep "항ː노"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85360-1> a ontolex:LexicalSense ;
+    skos:definition "船舶が海の上で通行する一定の経路。"@ja ;
+    kg:japaneseEquivalent "航路"@ja ;
+    kg:englishEquivalent "sea route; seaway; waterway"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85360-2> a ontolex:LexicalSense ;
+    skos:definition "飛行機などが空中で通行する一定の経路。"@ja ;
+    kg:japaneseEquivalent "航路"@ja ;
+    kg:englishEquivalent "air route; airway"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w86043> a ontolex:Word ;
+    rdfs:label "항해사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f86043> ;
+    kg:japaneseForm "航海士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "こうかいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86043> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E6%B5%B7%E5%A3%AB> ;
+    kg:jmdictEntry "1935180" ;
+    ontolex:denotes wd:Q254651 ;
+    kg:japaneseLexeme wd:L1831538 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s86043-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f86043> a ontolex:Form ;
+    ontolex:writtenRep "항해사"@ko, "航海士"@ko-Hani ;
+    ontolex:phoneticRep "항ː해사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s86043-1> a ontolex:LexicalSense ;
+    skos:definition "船長を助けて船舶運航の一般業務を担当する船員。"@ja ;
+    kg:japaneseEquivalent "航海士"@ja ;
+    kg:englishEquivalent "navigator; mate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w86048> a ontolex:Word ;
+    rdfs:label "항해술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f86048> ;
+    kg:japaneseForm "航海術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "こうかいじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86048> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E6%B5%B7%E8%A1%93> ;
+    kg:jmdictEntry "1685700" ;
+    ontolex:denotes wd:Q3337280 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566245> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s86048-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f86048> a ontolex:Form ;
+    ontolex:writtenRep "항해술"@ko, "航海術"@ko-Hani ;
+    ontolex:phoneticRep "항ː해술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s86048-1> a ontolex:LexicalSense ;
+    skos:definition "船舶の航行に関する技術。"@ja ;
+    kg:japaneseEquivalent "航海術"@ja ;
+    kg:englishEquivalent "navigation; seamanship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w84808> a ontolex:Word ;
+    rdfs:label "항공기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f84808> ;
+    kg:japaneseForm "航空機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "こうくうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84808> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA%E6%A9%9F> ;
+    kg:jmdictEntry "1281320" ;
+    ontolex:denotes wd:Q11436 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566348> ;
+    kg:japaneseLexeme wd:L1262556 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s84808-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f84808> a ontolex:Form ;
+    ontolex:writtenRep "항공기"@ko, "航空機"@ko-Hani ;
+    ontolex:phoneticRep "항ː공기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s84808-1> a ontolex:LexicalSense ;
+    skos:definition "人や物を乗せて空中を飛行する交通手段。"@ja ;
+    kg:japaneseEquivalent "航空機"@ja ;
+    kg:englishEquivalent "airplane; aircraft; plane"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w85324> a ontolex:Word ;
+    rdfs:label "항공사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f85324> ;
+    kg:japaneseForm "航空社"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85324> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s85324-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f85324> a ontolex:Form ;
+    ontolex:writtenRep "항공사"@ko, "航空社"@ko-Hani ;
+    ontolex:phoneticRep "항ː공사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85324-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機を用いて人や物を輸送する仕事をする会社。"@ja ;
+    kg:japaneseEquivalent "航空会社"@ja, "エアライン"@ja ;
+    kg:englishEquivalent "airline"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w84809> a ontolex:Word ;
+    rdfs:label "항공로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f84809> ;
+    kg:japaneseForm "航空路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "こうくうろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84809> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA%E8%B7%AF> ;
+    kg:jmdictEntry "1685680" ;
+    ontolex:denotes wd:Q1423981 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566390> ;
+    kg:japaneseLexeme wd:L1262557 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s84809-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f84809> a ontolex:Form ;
+    ontolex:writtenRep "항공로"@ko, "航空路"@ko-Hani ;
+    ontolex:phoneticRep "항ː공노"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s84809-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機の安全な航行のため、空中に設定された通路。"@ja ;
+    kg:japaneseEquivalent "航空路"@ja, "エアウエー"@ja ;
+    kg:englishEquivalent "air route; airway"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w85325> a ontolex:MultiwordExpression ;
+    rdfs:label "항공 사진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f85325> ;
+    kg:japaneseForm "航空写真"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/771F#kanji> ;
+    kg:japaneseReading "こうくうしゃしん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85325> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA%E5%86%99%E7%9C%9F> ;
+    kg:jmdictEntry "1685610" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566466> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s85325-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f85325> a ontolex:Form ;
+    ontolex:writtenRep "항공 사진"@ko, "航空寫眞"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85325-1> a ontolex:LexicalSense ;
+    skos:definition "地図制作や地質調査などに用いるために、飛行中の航空機から地上を撮影した写真。"@ja ;
+    kg:japaneseEquivalent "航空写真"@ja, "空中写真"@ja ;
+    kg:englishEquivalent "aerial photograph"@en .
+<https://realcdh.github.io/kanjigo-lod/k/822A#w85323> a ontolex:MultiwordExpression ;
+    rdfs:label "항공 모함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/822A#f85323> ;
+    kg:japaneseForm "航空母艦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/822A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8266#kanji> ;
+    kg:japaneseReading "こうくうぼかん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85323> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%88%AA%E7%A9%BA%E6%AF%8D%E8%89%A6> ;
+    kg:jmdictEntry "1281370" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566319> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/822A#s85323-1> .
+<https://realcdh.github.io/kanjigo-lod/k/822A#f85323> a ontolex:Form ;
+    ontolex:writtenRep "항공 모함"@ko, "航空母艦"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/822A#s85323-1> a ontolex:LexicalSense ;
+    skos:definition "飛行機などを搭載し、その離艦・着艦ができる施設を備えた海軍の軍艦。"@ja ;
+    kg:japaneseEquivalent "航空母艦"@ja, "空母"@ja ;
+    kg:englishEquivalent "aircraft carrier"@en .

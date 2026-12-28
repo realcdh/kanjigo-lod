@@ -1,0 +1,167 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6C5A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji> a kg:Kanji ;
+    rdfs:label "汚"@ja ;
+    skos:exactMatch wd:Q55765859 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6C5A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#r1> a kg:SoundPair ;
+    kg:onyomi "オ"@ja-Kana ;
+    kg:hangul "오"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#w21874> a ontolex:Word ;
+    rdfs:label "오염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C5A#f21874> ;
+    kg:japaneseForm "汚染"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67D3#kanji> ;
+    kg:japaneseReading "おせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21874> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%9A%E6%9F%93> ;
+    kg:jmdictEntry "1179040" ;
+    ontolex:denotes wd:Q58734 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568947> ;
+    kg:japaneseLexeme wd:L1334204 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C5A#s21874-1>, <https://realcdh.github.io/kanjigo-lod/k/6C5A#s21874-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#f21874> a ontolex:Form ;
+    ontolex:writtenRep "오염"@ko, "汚染"@ko-Hani ;
+    ontolex:phoneticRep "오ː염"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s21874-1> a ontolex:LexicalSense ;
+    skos:definition "汚れること。"@ja ;
+    kg:japaneseEquivalent "汚染"@ja ;
+    kg:englishEquivalent "pollution; contamination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s21874-2> a ontolex:LexicalSense ;
+    skos:definition "純粋さがなくなること。"@ja ;
+    kg:japaneseEquivalent "汚染"@ja, "汚れ"@ja ;
+    kg:englishEquivalent "corruption"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#w70224> a ontolex:Word ;
+    rdfs:label "오명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C5A#f70224> ;
+    kg:japaneseForm "汚名"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    kg:japaneseReading "おめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70224> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%9A%E5%90%8D> ;
+    kg:jmdictEntry "1179130" ;
+    kg:japaneseLexeme wd:L1336024 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C5A#s70224-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#f70224> a ontolex:Form ;
+    ontolex:writtenRep "오명"@ko, "汚名"@ko-Hani ;
+    ontolex:phoneticRep "오ː명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s70224-1> a ontolex:LexicalSense ;
+    skos:definition "過ちや間違いなどによってけがれ、恥をかいた名前や不名誉。"@ja ;
+    kg:japaneseEquivalent "汚名"@ja ;
+    kg:englishEquivalent "bad name; disgrace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#w68013> a ontolex:Word ;
+    rdfs:label "오수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C5A#f68013> ;
+    kg:japaneseForm "汚水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "おすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68013> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%9A%E6%B0%B4> ;
+    kg:jmdictEntry "1179030" ;
+    kg:japaneseLexeme wd:L1334202 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C5A#s68013-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#f68013> a ontolex:Form ;
+    ontolex:writtenRep "오수"@ko, "汚水"@ko-Hani ;
+    ontolex:phoneticRep "오ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s68013-1> a ontolex:LexicalSense ;
+    skos:definition "汚れた水。"@ja ;
+    kg:japaneseEquivalent "汚水"@ja ;
+    kg:englishEquivalent "wastewater; dirty water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#w68082> a ontolex:Word ;
+    rdfs:label "오점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C5A#f68082> ;
+    kg:japaneseForm "汚点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "おてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68082> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%9A%E7%82%B9> ;
+    kg:jmdictEntry "1179110" ;
+    kg:japaneseLexeme wd:L1021011 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C5A#s68082-1>, <https://realcdh.github.io/kanjigo-lod/k/6C5A#s68082-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#f68082> a ontolex:Form ;
+    ontolex:writtenRep "오점"@ko, "汚點"@ko-Hani ;
+    ontolex:phoneticRep "오ː쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s68082-1> a ontolex:LexicalSense ;
+    skos:definition "汚い点。"@ja ;
+    kg:japaneseEquivalent "汚点"@ja ;
+    kg:englishEquivalent "stain; smudge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s68082-2> a ontolex:LexicalSense ;
+    skos:definition "不名誉で、恥ずかしい欠点。"@ja ;
+    kg:japaneseEquivalent "汚点"@ja, "傷"@ja ;
+    kg:englishEquivalent "shame"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#w91962> a ontolex:Word ;
+    rdfs:label "오물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C5A#f91962> ;
+    kg:japaneseForm "汚物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "おぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91962> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%9A%E7%89%A9> ;
+    kg:jmdictEntry "1179120" ;
+    kg:japaneseLexeme wd:L1335423 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C5A#s91962-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#f91962> a ontolex:Form ;
+    ontolex:writtenRep "오물"@ko, "汚物"@ko-Hani ;
+    ontolex:phoneticRep "오ː물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s91962-1> a ontolex:LexicalSense ;
+    skos:definition "汚れていて不潔なゴミ、または大便・小便のような排泄物。"@ja ;
+    kg:japaneseEquivalent "汚物"@ja ;
+    kg:englishEquivalent "filth; sewage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#w68050> a ontolex:Word ;
+    rdfs:label "오욕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6C5A#f68050> ;
+    kg:japaneseForm "汚辱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FB1#kanji> ;
+    kg:japaneseReading "おじょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68050> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B1%9A%E8%BE%B1> ;
+    kg:jmdictEntry "1179020" ;
+    kg:japaneseLexeme wd:L1021007 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6C5A#s68050-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#f68050> a ontolex:Form ;
+    ontolex:writtenRep "오욕"@ko, "汚辱"@ko-Hani ;
+    ontolex:phoneticRep "오ː욕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6C5A#s68050-1> a ontolex:LexicalSense ;
+    skos:definition "名誉などをけがして辱め、侮辱すること。"@ja ;
+    kg:japaneseEquivalent "汚辱"@ja ;
+    kg:englishEquivalent "disgrace"@en .

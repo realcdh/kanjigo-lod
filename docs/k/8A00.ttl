@@ -1,0 +1,655 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A00.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A00#kanji> a kg:Kanji ;
+    rdfs:label "言"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552834 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120380000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A00#r1>, <https://realcdh.github.io/kanjigo-lod/k/8A00#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#r1> a kg:SoundPair ;
+    kg:onyomi "ゲン"@ja-Kana ;
+    kg:hangul "언"@ko ;
+    kg:wordCount 62 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#r2> a kg:SoundPair ;
+    kg:onyomi "ゴン"@ja-Kana ;
+    kg:hangul "언"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w15101> a ontolex:Word ;
+    rdfs:label "언어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f15101> ;
+    kg:japaneseForm "言語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "げんご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15101> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AA%9E> ;
+    kg:jmdictEntry "1264420" ;
+    ontolex:denotes wd:Q315 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562332> ;
+    kg:koreanLexeme wd:L30568 ;
+    kg:japaneseLexeme wd:L711385 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s15101-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f15101> a ontolex:Form ;
+    ontolex:writtenRep "언어"@ko, "言語"@ko-Hani ;
+    ontolex:phoneticRep "어너"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s15101-1> a ontolex:LexicalSense ;
+    skos:definition "人の考えや感情などを表現・伝達するための、音声や文字などの手段。また、その体系。"@ja ;
+    kg:japaneseEquivalent "言語"@ja ;
+    kg:englishEquivalent "language"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67203> a ontolex:Word ;
+    rdfs:label "언급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67203> ;
+    kg:japaneseForm "言及"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CA#kanji> ;
+    kg:japaneseReading "げんきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67203> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E5%8F%8A> ;
+    kg:jmdictEntry "1264410" ;
+    kg:japaneseLexeme wd:L1385241 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67203-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67203> a ontolex:Form ;
+    ontolex:writtenRep "언급"@ko, "言及"@ko-Hani ;
+    ontolex:phoneticRep "언급"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67203-1> a ontolex:LexicalSense ;
+    skos:definition "ある事態や事案にふれること。"@ja ;
+    kg:japaneseEquivalent "言及"@ja ;
+    kg:englishEquivalent "mentioning; referring; reference"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w15175> a ontolex:Word ;
+    rdfs:label "언론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f15175> ;
+    kg:japaneseForm "言論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "げんろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15175> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AB%96> ;
+    kg:jmdictEntry "1264580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s15175-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f15175> a ontolex:Form ;
+    ontolex:writtenRep "언론"@ko, "言論"@ko-Hani ;
+    ontolex:phoneticRep "얼론"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s15175-1> a ontolex:LexicalSense ;
+    skos:definition "新聞や放送などのメディアを通して、ある事実や意見を広く知らせること。"@ja ;
+    kg:japaneseEquivalent "言論"@ja, "マスコミ"@ja ;
+    kg:englishEquivalent "press; journalism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67278> a ontolex:Word ;
+    rdfs:label "언어적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67278> ;
+    kg:japaneseForm "言語的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "げんごてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67278> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67278-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67278> a ontolex:Form ;
+    ontolex:writtenRep "언어적"@ko, "言語的"@ko-Hani ;
+    ontolex:phoneticRep "어너적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67278-1> a ontolex:LexicalSense ;
+    skos:definition "話し言葉や書き言葉に関すること。また、話し言葉や書き言葉で行うこと。"@ja ;
+    kg:japaneseEquivalent "言語的"@ja ;
+    kg:englishEquivalent "being linguistic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67279> a ontolex:Word ;
+    rdfs:label "언어적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67279> ;
+    kg:japaneseForm "言語的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "げんごてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67279> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67279-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67279> a ontolex:Form ;
+    ontolex:writtenRep "언어적"@ko, "言語的"@ko-Hani ;
+    ontolex:phoneticRep "어너적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67279-1> a ontolex:LexicalSense ;
+    skos:definition "話や文章によるさま。また、話や文章を使って行うさま。"@ja ;
+    kg:japaneseEquivalent "言語的"@ja ;
+    kg:englishEquivalent "linguistic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67218> a ontolex:Word ;
+    rdfs:label "언어생활"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67218> ;
+    kg:japaneseForm "言語生活"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji> ;
+    kg:japaneseReading "げんごせいかつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67218> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AA%9E%E7%94%9F%E6%B4%BB> ;
+    kg:jmdictEntry "2744950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67218-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67218> a ontolex:Form ;
+    ontolex:writtenRep "언어생활"@ko, "言語生活"@ko-Hani ;
+    ontolex:phoneticRep "어너생활"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67218-1> a ontolex:LexicalSense ;
+    skos:definition "話す・聞く・書く・読むの四つの言語行動の側面からとらえた人間の生活。"@ja ;
+    kg:japaneseEquivalent "言語生活"@ja ;
+    kg:englishEquivalent "linguistic practice; linguistic life"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67220> a ontolex:MultiwordExpression ;
+    rdfs:label "언어 능력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67220> ;
+    kg:japaneseForm "言語能力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "げんごのうりょく"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67220> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AA%9E%E8%83%BD%E5%8A%9B> ;
+    kg:jmdictEntry "1920740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67220-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67220> a ontolex:Form ;
+    ontolex:writtenRep "언어 능력"@ko, "言語能力"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67220-1> a ontolex:LexicalSense ;
+    skos:definition "言語を使う人に備わっている、無限の文法的な文が作り出せる能力。"@ja ;
+    kg:japaneseEquivalent "言語能力"@ja ;
+    kg:englishEquivalent "language proficiency; linguistic ability"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67223> a ontolex:MultiwordExpression ;
+    rdfs:label "언어 예술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67223> ;
+    kg:japaneseForm "言語芸術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "げんごげいじゅつ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67223> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67223-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67223> a ontolex:Form ;
+    ontolex:writtenRep "언어 예술"@ko, "言語藝術"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67223-1> a ontolex:LexicalSense ;
+    skos:definition "詩・小説・戯曲などのように、話や文章を表現手段にする芸術。"@ja ;
+    kg:japaneseEquivalent "言語芸術"@ja ;
+    kg:englishEquivalent "language art"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67225> a ontolex:MultiwordExpression ;
+    rdfs:label "언어 장애"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67225> ;
+    kg:japaneseForm "言語障害"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/969C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB3#kanji> ;
+    kg:japaneseReading "げんごしょうがい"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67225> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AA%9E%E9%9A%9C%E5%AE%B3> ;
+    kg:jmdictEntry "1756560" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562342> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67225-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67225> a ontolex:Form ;
+    ontolex:writtenRep "언어 장애"@ko, "言語障礙"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67225-1> a ontolex:LexicalSense ;
+    skos:definition "言葉を正確に発音できなかったり、理解に苦しむなどの病症。"@ja ;
+    kg:japaneseEquivalent "言語障害"@ja ;
+    kg:englishEquivalent "speech disorder; speech impediment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67213> a ontolex:MultiwordExpression ;
+    rdfs:label "언론 기관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67213> ;
+    kg:japaneseForm "言論機関"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A2#kanji> ;
+    kg:japaneseReading "げんろんきかん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67213> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AB%96%E6%A9%9F%E9%96%A2> ;
+    kg:jmdictEntry "1756580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67213-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67213> a ontolex:Form ;
+    ontolex:writtenRep "언론 기관"@ko, "言論機關"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67213-1> a ontolex:LexicalSense ;
+    skos:definition "新聞社・雑誌社・テレビ局やラジオ局など、ニュースや情報、意見などを大衆に提供する機関。"@ja ;
+    kg:japaneseEquivalent "マスコミ機関"@ja ;
+    kg:englishEquivalent "mass media; press"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67287> a ontolex:Word ;
+    rdfs:label "언중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67287> ;
+    kg:japaneseForm "言中"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67287> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67287-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67287> a ontolex:Form ;
+    ontolex:writtenRep "언중"@ko, "言中"@ko-Hani ;
+    ontolex:phoneticRep "언중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67287-1> a ontolex:LexicalSense ;
+    skos:definition "言葉の中。また、話をしているところ。"@ja ;
+    kg:japaneseEquivalent "話の中"@ja ;
+    kg:englishEquivalent "being during one's speech; being behind one's remark"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27611> a ontolex:Word ;
+    rdfs:label "언쟁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27611> ;
+    kg:japaneseForm "言争"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E89#kanji> ;
+    kg:japaneseReading "いいあらそい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27611> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E3%81%84%E4%BA%89%E3%81%84> ;
+    kg:jmdictEntry "1756300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27611-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27611> a ontolex:Form ;
+    ontolex:writtenRep "언쟁"@ko, "言爭"@ko-Hani ;
+    ontolex:phoneticRep "언쟁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27611-1> a ontolex:LexicalSense ;
+    skos:definition "自分が正しいと主張しながら言い争うこと。"@ja ;
+    kg:japaneseEquivalent "言い争い"@ja, "口喧嘩"@ja, "口論"@ja ;
+    kg:englishEquivalent "argument; bickering; row"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67216> a ontolex:Word ;
+    rdfs:label "언성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67216> ;
+    kg:japaneseForm "言声"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67216> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67216-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67216> a ontolex:Form ;
+    ontolex:writtenRep "언성"@ko, "言聲"@ko-Hani ;
+    ontolex:phoneticRep "언성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67216-1> a ontolex:LexicalSense ;
+    skos:definition "人が言う声。"@ja ;
+    kg:japaneseEquivalent "声"@ja ;
+    kg:englishEquivalent "voice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27601> a ontolex:Word ;
+    rdfs:label "언변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27601> ;
+    kg:japaneseForm "言弁"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27601> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27601-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27601> a ontolex:Form ;
+    ontolex:writtenRep "언변"@ko, "言辯"@ko-Hani ;
+    ontolex:phoneticRep "언변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27601-1> a ontolex:LexicalSense ;
+    skos:definition "口先のうまいこと。"@ja ;
+    kg:japaneseEquivalent "口弁"@ja, "口辯"@ja, "話術"@ja ;
+    kg:englishEquivalent "eloquence; gift of gab"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27600> a ontolex:Word ;
+    rdfs:label "언문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27600> ;
+    kg:japaneseForm "言文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "げんぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27600> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E6%96%87> ;
+    kg:jmdictEntry "2863681" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27600-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27600> a ontolex:Form ;
+    ontolex:writtenRep "언문"@ko, "言文"@ko-Hani ;
+    ontolex:phoneticRep "언문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27600-1> a ontolex:LexicalSense ;
+    skos:definition "話し言葉と書き言葉。"@ja ;
+    kg:japaneseEquivalent "言文"@ja ;
+    kg:englishEquivalent "speech and writing; spoken and written language"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67208> a ontolex:Word ;
+    rdfs:label "언도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67208> ;
+    kg:japaneseForm "言渡"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E21#kanji> ;
+    kg:japaneseReading "いいわたし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67208> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E3%81%84%E6%B8%A1%E3%81%97> ;
+    kg:jmdictEntry "1631000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67208-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67208> a ontolex:Form ;
+    ontolex:writtenRep "언도"@ko, "言渡"@ko-Hani ;
+    ontolex:phoneticRep "언도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67208-1> a ontolex:LexicalSense ;
+    skos:definition "裁判所で、裁判長が判決を告げること。"@ja ;
+    kg:japaneseEquivalent "言い渡し"@ja, "宣告"@ja ;
+    kg:englishEquivalent "sentence; delivery of a decision"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27604> a ontolex:Word ;
+    rdfs:label "언약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27604> ;
+    kg:japaneseForm "言約"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D04#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27604> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27604-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27604> a ontolex:Form ;
+    ontolex:writtenRep "언약"@ko, "言約"@ko-Hani ;
+    ontolex:phoneticRep "어냑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27604-1> a ontolex:LexicalSense ;
+    skos:definition "言葉のうえで約束すること。また、その約束。"@ja ;
+    kg:japaneseEquivalent "口約束"@ja, "口約"@ja ;
+    kg:englishEquivalent "one's word; promise; swear"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67290> a ontolex:Word ;
+    rdfs:label "언행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67290> ;
+    kg:japaneseForm "言行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "げんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67290> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%A1%8C> ;
+    kg:jmdictEntry "1264470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67290-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67290> a ontolex:Form ;
+    ontolex:writtenRep "언행"@ko, "言行"@ko-Hani ;
+    ontolex:phoneticRep "언행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67290-1> a ontolex:LexicalSense ;
+    skos:definition "言葉と行動。"@ja ;
+    kg:japaneseEquivalent "言行"@ja ;
+    kg:englishEquivalent "words and actions"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27613> a ontolex:Word ;
+    rdfs:label "언질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27613> ;
+    kg:japaneseForm "言質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "げんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27613> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%B3%AA> ;
+    kg:jmdictEntry "1264490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27613-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27613> a ontolex:Form ;
+    ontolex:writtenRep "언질"@ko, "言質"@ko-Hani ;
+    ontolex:phoneticRep "언질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27613-1> a ontolex:LexicalSense ;
+    skos:definition "のちの証拠となる言葉。また、将来のことについての推測を可能にしてくれる言葉。"@ja ;
+    kg:japaneseEquivalent "言質"@ja ;
+    kg:englishEquivalent "implicit pledge; one's words; clue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27602> a ontolex:Word ;
+    rdfs:label "언사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27602> ;
+    kg:japaneseForm "言辞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    kg:japaneseReading "げんじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27602> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%BE%9E> ;
+    kg:jmdictEntry "1756500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27602-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27602> a ontolex:Form ;
+    ontolex:writtenRep "언사"@ko, "言辭"@ko-Hani ;
+    ontolex:phoneticRep "언사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27602-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や言葉遣い。"@ja ;
+    kg:japaneseEquivalent "言辞"@ja ;
+    kg:englishEquivalent "words; remark; language"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67281> a ontolex:Word ;
+    rdfs:label "언어학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67281> ;
+    kg:japaneseForm "言語学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "げんごがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67281> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AA%9E%E5%AD%A6> ;
+    kg:jmdictEntry "1264430" ;
+    ontolex:denotes wd:Q8162 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562334> ;
+    kg:japaneseLexeme wd:L1832760 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67281-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67281> a ontolex:Form ;
+    ontolex:writtenRep "언어학"@ko, "言語學"@ko-Hani ;
+    ontolex:phoneticRep "어너학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67281-1> a ontolex:LexicalSense ;
+    skos:definition "言語を研究する学問。"@ja ;
+    kg:japaneseEquivalent "言語学"@ja ;
+    kg:englishEquivalent "linguistics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67215> a ontolex:Word ;
+    rdfs:label "언론인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67215> ;
+    kg:japaneseForm "言論人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67215> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67215-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67215> a ontolex:Form ;
+    ontolex:writtenRep "언론인"@ko, "言論人"@ko-Hani ;
+    ontolex:phoneticRep "얼로닌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67215-1> a ontolex:LexicalSense ;
+    skos:definition "新聞社・雑誌社・放送局などのメディア機関で、言論と関係した仕事を職業とする人。"@ja ;
+    kg:japaneseEquivalent "ジャーナリスト"@ja ;
+    kg:englishEquivalent "journalist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67212> a ontolex:Word ;
+    rdfs:label "언론계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67212> ;
+    kg:japaneseForm "言論界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "げんろんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67212> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AB%96%E7%95%8C> ;
+    kg:jmdictEntry "2638280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67212-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67212> a ontolex:Form ;
+    ontolex:writtenRep "언론계"@ko, "言論界"@ko-Hani ;
+    ontolex:phoneticRep "얼론계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67212-1> a ontolex:LexicalSense ;
+    skos:definition "言論関連の仕事をする人たちの活動分野。"@ja ;
+    kg:japaneseEquivalent "言論界"@ja, "マスコミ業界"@ja ;
+    kg:englishEquivalent "press; media"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67214> a ontolex:Word ;
+    rdfs:label "언론사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67214> ;
+    kg:japaneseForm "言論社"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67214> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67214-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67214> a ontolex:Form ;
+    ontolex:writtenRep "언론사"@ko, "言論社"@ko-Hani ;
+    ontolex:phoneticRep "얼론사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67214-1> a ontolex:LexicalSense ;
+    skos:definition "新聞社や放送局など、言論を担当する会社。"@ja ;
+    kg:japaneseEquivalent "マスコミ"@ja ;
+    kg:englishEquivalent "press"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27612> a ontolex:Word ;
+    rdfs:label "언중유골"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27612> ;
+    kg:japaneseForm "言中有骨"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6709#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9AA8#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27612> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27612-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27612> a ontolex:Form ;
+    ontolex:writtenRep "언중유골"@ko, "言中有骨"@ko-Hani ;
+    ontolex:phoneticRep "언중뉴골"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27612-1> a ontolex:LexicalSense ;
+    skos:definition "言葉の中に骨があるという意で、何気ない言葉の中に底意が潜んでいるという意味の語。"@ja ;
+    kg:englishEquivalent "hidden meaning in a remark"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27614> a ontolex:Word ;
+    rdfs:label "언행일치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27614> ;
+    kg:japaneseForm "言行一致"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81F4#kanji> ;
+    kg:japaneseReading "げんこういっち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27614> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%A1%8C%E4%B8%80%E8%87%B4> ;
+    kg:jmdictEntry "1264480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27614-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27614> a ontolex:Form ;
+    ontolex:writtenRep "언행일치"@ko, "言行一致"@ko-Hani ;
+    ontolex:phoneticRep "언행일치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27614-1> a ontolex:LexicalSense ;
+    skos:definition "言葉と行動が一致していること。また、言った通りに実行すること。"@ja ;
+    kg:japaneseEquivalent "言行一致"@ja ;
+    kg:englishEquivalent "correspondence of words to actions; consistency between words and actions"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67282> a ontolex:Word ;
+    rdfs:label "언어학자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67282> ;
+    kg:japaneseForm "言語学者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "げんごがくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67282> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AA%9E%E5%AD%A6%E8%80%85> ;
+    kg:jmdictEntry "1264440" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562335> ;
+    kg:japaneseLexeme wd:L1832761 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67282-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67282> a ontolex:Form ;
+    ontolex:writtenRep "언어학자"@ko, "言語學者"@ko-Hani ;
+    ontolex:phoneticRep "어너학짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67282-1> a ontolex:LexicalSense ;
+    skos:definition "言語学を専門的に研究する人。"@ja ;
+    kg:japaneseEquivalent "言語学者"@ja ;
+    kg:englishEquivalent "linguist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w27606> a ontolex:MultiwordExpression ;
+    rdfs:label "언어 활동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f27606> ;
+    kg:japaneseForm "言語活動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "げんごかつどう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27606> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%80%E8%AA%9E%E6%B4%BB%E5%8B%95> ;
+    kg:jmdictEntry "2657320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s27606-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f27606> a ontolex:Form ;
+    ontolex:writtenRep "언어 활동"@ko, "言語活動"@ko-Hani ;
+    ontolex:phoneticRep ""@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s27606-1> a ontolex:LexicalSense ;
+    skos:definition "話や文章を通して理解し表現する活動。"@ja ;
+    kg:japaneseEquivalent "言語活動"@ja ;
+    kg:englishEquivalent "speech function"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w67221> a ontolex:MultiwordExpression ;
+    rdfs:label "언어 수행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f67221> ;
+    kg:japaneseForm "言語遂行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9042#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "げんごすいこう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67221> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s67221-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f67221> a ontolex:Form ;
+    ontolex:writtenRep "언어 수행"@ko, "言語遂行"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s67221-1> a ontolex:LexicalSense ;
+    skos:definition "具体的な場面で言語を実際に使用すること。"@ja ;
+    kg:japaneseEquivalent "言語遂行"@ja ;
+    kg:englishEquivalent "language execution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#w600187> a ontolex:Word ;
+    rdfs:label "언어권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A00#f600187> ;
+    kg:japaneseForm "言語圏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/570F#kanji> ;
+    kg:japaneseReading "げんごけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600187> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A00#s600187-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#f600187> a ontolex:Form ;
+    ontolex:writtenRep "언어권"@ko, "言語圈"@ko-Hani ;
+    ontolex:phoneticRep "어너꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A00#s600187-1> a ontolex:LexicalSense ;
+    skos:definition "同じ言語が使われる範囲や地域。"@ja ;
+    kg:japaneseEquivalent "言語圏"@ja ;
+    kg:englishEquivalent "language area"@en .

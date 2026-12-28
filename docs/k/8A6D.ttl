@@ -1,0 +1,49 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A6D.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A6D#kanji> a kg:Kanji ;
+    rdfs:label "詭"@ja ;
+    skos:exactMatch wd:Q109762578 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A6D#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A6D#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "궤"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8A6D#w38139> a ontolex:Word ;
+    rdfs:label "궤변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A6D#f38139> ;
+    kg:japaneseForm "詭弁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A6D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji> ;
+    kg:japaneseReading "きべん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38139> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%AD%E5%BC%81> ;
+    kg:jmdictEntry "1572650" ;
+    ontolex:denotes wd:Q1483917 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565692> ;
+    kg:japaneseLexeme wd:L1022171 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A6D#s38139-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A6D#f38139> a ontolex:Form ;
+    ontolex:writtenRep "궤변"@ko, "詭辯"@ko-Hani ;
+    ontolex:phoneticRep "궤ː변"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A6D#s38139-1> a ontolex:LexicalSense ;
+    skos:definition "外見はもっともらしいが、実際は道理に合わない言葉を言いつくろって相手をだまし、自分の主張を合理化する言葉。"@ja ;
+    kg:japaneseEquivalent "詭弁"@ja ;
+    kg:englishEquivalent "sophistry"@en .

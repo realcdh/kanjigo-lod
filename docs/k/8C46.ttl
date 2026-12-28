@@ -1,0 +1,100 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8C46.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8C46#kanji> a kg:Kanji ;
+    rdfs:label "豆"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875002 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131390000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8C46#r1>, <https://realcdh.github.io/kanjigo-lod/k/8C46#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#r1> a kg:SoundPair ;
+    kg:onyomi "トウ"@ja-Kana ;
+    kg:hangul "두"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#r2> a kg:SoundPair ;
+    kg:onyomi "ズ"@ja-Kana ;
+    kg:hangul "두"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#w45275> a ontolex:Word ;
+    rdfs:label "두부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8C46#f45275> ;
+    kg:japaneseForm "豆腐"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8C46#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8150#kanji> ;
+    kg:japaneseReading "とうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=45275> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B1%86%E8%85%90> ;
+    kg:jmdictEntry "1450070" ;
+    ontolex:denotes wd:Q177378 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573161> ;
+    kg:japaneseLexeme wd:L908490 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8C46#s45275-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#f45275> a ontolex:Form ;
+    ontolex:writtenRep "두부"@ko, "豆腐"@ko-Hani ;
+    ontolex:phoneticRep "두부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#s45275-1> a ontolex:LexicalSense ;
+    skos:definition "大豆を砕いて作った白くて柔らかい食べ物。"@ja ;
+    kg:japaneseEquivalent "豆腐"@ja ;
+    kg:englishEquivalent "tofu"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#w46812> a ontolex:Word ;
+    rdfs:label "두유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8C46#f46812> ;
+    kg:japaneseForm "豆乳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8C46#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E73#kanji> ;
+    kg:japaneseReading "とうにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=46812> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B1%86%E4%B9%B3> ;
+    kg:jmdictEntry "1450060" ;
+    ontolex:denotes wd:Q192199 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575908> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8C46#s46812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#f46812> a ontolex:Form ;
+    ontolex:writtenRep "두유"@ko, "豆乳"@ko-Hani ;
+    ontolex:phoneticRep "두유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#s46812-1> a ontolex:LexicalSense ;
+    skos:definition "水に浸した大豆を挽いて作った飲み物。"@ja ;
+    kg:japaneseEquivalent "豆乳"@ja ;
+    kg:englishEquivalent "soybean milk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#w68714> a ontolex:Word ;
+    rdfs:label "두만강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8C46#f68714> ;
+    kg:japaneseForm "豆満江"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8C46#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C5F#kanji> ;
+    kg:japaneseReading "とぅまんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68714> ;
+    ontolex:denotes wd:Q55499 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8C46#s68714-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#f68714> a ontolex:Form ;
+    ontolex:writtenRep "두만강"@ko, "豆滿江"@ko-Hani ;
+    ontolex:phoneticRep "두만강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8C46#s68714-1> a ontolex:LexicalSense ;
+    skos:definition "白頭(ペクトゥ)山から始まって東海(トンヘ)に流れ込む河川。北韓と中国の国境を成しながら流れる。韓半島で二番目に長い川。"@ja ;
+    kg:japaneseEquivalent "豆満江"@ja ;
+    kg:englishEquivalent "Dumangang River"@en .

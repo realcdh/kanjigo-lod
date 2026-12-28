@@ -1,0 +1,737 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5EFA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji> a kg:Kanji ;
+    rdfs:label "建"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879484 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140600000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5EFA#r1>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#r1> a kg:SoundPair ;
+    kg:onyomi "ケン"@ja-Kana ;
+    kg:hangul "건"@ko ;
+    kg:wordCount 39 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#r2> a kg:SoundPair ;
+    kg:onyomi "コン"@ja-Kana ;
+    kg:hangul "건"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w28029> a ontolex:Word ;
+    rdfs:label "건물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f28029> ;
+    kg:japaneseForm "建物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "たてもの"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28029> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%89%A9> ;
+    kg:jmdictEntry "1257540" ;
+    kg:koreanLexeme wd:L269902 ;
+    kg:japaneseLexeme wd:L6172 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s28029-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f28029> a ontolex:Form ;
+    ontolex:writtenRep "건물"@ko, "建物"@ko-Hani ;
+    ontolex:phoneticRep "건ː물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s28029-1> a ontolex:LexicalSense ;
+    skos:definition "住居・業務・物品の保管などの目的で造った、壁と屋根がある建造物。"@ja ;
+    kg:japaneseEquivalent "建物"@ja ;
+    kg:englishEquivalent "building; structure; edifice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w65296> a ontolex:Word ;
+    rdfs:label "건축"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f65296> ;
+    kg:japaneseForm "建築"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji> ;
+    kg:japaneseReading "けんちく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65296> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AF%89> ;
+    kg:jmdictEntry "1257500" ;
+    ontolex:denotes wd:Q12271 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565563> ;
+    kg:japaneseLexeme wd:L1221308 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s65296-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f65296> a ontolex:Form ;
+    ontolex:writtenRep "건축"@ko, "建築"@ko-Hani ;
+    ontolex:phoneticRep "건ː축"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s65296-1> a ontolex:LexicalSense ;
+    skos:definition "住宅・建物・橋などを設計して造ること。"@ja ;
+    kg:japaneseEquivalent "建築"@ja ;
+    kg:englishEquivalent "architecture; construction; building"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w15888> a ontolex:Word ;
+    rdfs:label "건설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f15888> ;
+    kg:japaneseForm "建設"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji> ;
+    kg:japaneseReading "けんせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15888> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%A8%AD> ;
+    kg:jmdictEntry "1257420" ;
+    ontolex:denotes wd:Q3875186 ;
+    kg:japaneseLexeme wd:L1374916 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s15888-1>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#s15888-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f15888> a ontolex:Form ;
+    ontolex:writtenRep "건설"@ko, "建設"@ko-Hani ;
+    ontolex:phoneticRep "건ː설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s15888-1> a ontolex:LexicalSense ;
+    skos:definition "建物や施設を新たに建てること。"@ja ;
+    kg:japaneseEquivalent "建設"@ja ;
+    kg:englishEquivalent "construction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s15888-2> a ontolex:LexicalSense ;
+    skos:definition "国や組織を新たに設けること。"@ja ;
+    kg:japaneseEquivalent "建設"@ja ;
+    kg:englishEquivalent "establishment; foundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25253> a ontolex:Word ;
+    rdfs:label "건조물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25253> ;
+    kg:japaneseForm "建造物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "けんぞうぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25253> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E9%80%A0%E7%89%A9> ;
+    kg:jmdictEntry "1257490" ;
+    kg:japaneseLexeme wd:L1553950 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25253-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25253> a ontolex:Form ;
+    ontolex:writtenRep "건조물"@ko, "建造物"@ko-Hani ;
+    ontolex:phoneticRep "건ː조물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25253-1> a ontolex:LexicalSense ;
+    skos:definition "大きく建てた家や物件。"@ja ;
+    kg:japaneseEquivalent "建造物"@ja, "建築物"@ja, "建物"@ja ;
+    kg:englishEquivalent "construction; structure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w21990> a ontolex:Word ;
+    rdfs:label "건국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f21990> ;
+    kg:japaneseForm "建国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "けんこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21990> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E5%9B%BD> ;
+    kg:jmdictEntry "1257380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s21990-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f21990> a ontolex:Form ;
+    ontolex:writtenRep "건국"@ko, "建國"@ko-Hani ;
+    ontolex:phoneticRep "건ː국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s21990-1> a ontolex:LexicalSense ;
+    skos:definition "国を建てること。また、国が建てられること。"@ja ;
+    kg:japaneseEquivalent "建国"@ja ;
+    kg:englishEquivalent "establishment of a country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25203> a ontolex:Word ;
+    rdfs:label "건재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25203> ;
+    kg:japaneseForm "建材"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji> ;
+    kg:japaneseReading "けんざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25203> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E6%9D%90> ;
+    kg:jmdictEntry "1257400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25203-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25203> a ontolex:Form ;
+    ontolex:writtenRep "건재"@ko, "建材"@ko-Hani ;
+    ontolex:phoneticRep "건ː재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25203-1> a ontolex:LexicalSense ;
+    skos:definition "「建築用資材」の略。"@ja ;
+    kg:japaneseEquivalent "建材"@ja ;
+    kg:englishEquivalent "construction materials"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23621> a ontolex:Word ;
+    rdfs:label "건립"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23621> ;
+    kg:japaneseForm "建立"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> ;
+    kg:japaneseReading "こんりゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23621> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AB%8B> ;
+    kg:jmdictEntry "1257550" ;
+    kg:japaneseLexeme wd:L1221714 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23621-1>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23621-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23621> a ontolex:Form ;
+    ontolex:writtenRep "건립"@ko, "建立"@ko-Hani ;
+    ontolex:phoneticRep "걸ː립"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23621-1> a ontolex:LexicalSense ;
+    skos:definition "銅像、建物、塔、記念碑などを作りたてること。"@ja ;
+    kg:japaneseEquivalent "建立"@ja ;
+    kg:englishEquivalent "building; construction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23621-2> a ontolex:LexicalSense ;
+    skos:definition "機関、組織、会合などを新たに作ること。"@ja ;
+    kg:japaneseEquivalent "建立"@ja ;
+    kg:englishEquivalent "establishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23928> a ontolex:Word ;
+    rdfs:label "건의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23928> ;
+    kg:japaneseForm "建議"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji> ;
+    kg:japaneseReading "けんぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23928> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%AD%B0> ;
+    kg:jmdictEntry "1257360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23928-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23928> a ontolex:Form ;
+    ontolex:writtenRep "건의"@ko, "建議"@ko-Hani ;
+    ontolex:phoneticRep "거ː늬 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23928-1> a ontolex:LexicalSense ;
+    skos:definition "ある問題について意見や希望事項を提示すること。また、その意見や希望事項。"@ja ;
+    kg:japaneseEquivalent "建議"@ja, "申し立て"@ja ;
+    kg:englishEquivalent "proposal; suggestion; recommendation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w21933> a ontolex:Word ;
+    rdfs:label "건군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f21933> ;
+    kg:japaneseForm "建軍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    kg:japaneseReading "けんぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21933> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%BB%8D> ;
+    kg:jmdictEntry "2831922" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s21933-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f21933> a ontolex:Form ;
+    ontolex:writtenRep "건군"@ko, "建軍"@ko-Hani ;
+    ontolex:phoneticRep "건ː군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s21933-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊を初めて組織すること。"@ja ;
+    kg:japaneseEquivalent "建軍"@ja ;
+    kg:englishEquivalent "founding of the military"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25240> a ontolex:Word ;
+    rdfs:label "건조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25240> ;
+    kg:japaneseForm "建造"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji> ;
+    kg:japaneseReading "けんぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25240> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E9%80%A0> ;
+    kg:jmdictEntry "1257480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25240-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25240> a ontolex:Form ;
+    ontolex:writtenRep "건조"@ko, "建造"@ko-Hani ;
+    ontolex:phoneticRep "건ː조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25240-1> a ontolex:LexicalSense ;
+    skos:definition "建築物や船などを設計して造ること。"@ja ;
+    kg:japaneseEquivalent "建造"@ja ;
+    kg:englishEquivalent "construction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25213> a ontolex:Word ;
+    rdfs:label "건재상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25213> ;
+    kg:japaneseForm "建材商"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji> ;
+    kg:japaneseReading "けんざいしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25213> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25213-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25213> a ontolex:Form ;
+    ontolex:writtenRep "건재상"@ko, "建材商"@ko-Hani ;
+    ontolex:phoneticRep "건ː재상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25213-1> a ontolex:LexicalSense ;
+    skos:definition "建築に使われる材料を販売する店。また、その商売をする人。"@ja ;
+    kg:japaneseEquivalent "建材店"@ja, "建材商"@ja ;
+    kg:englishEquivalent "building materials dealer; building materials trader"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w601839> a ontolex:Word ;
+    rdfs:label "건물주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f601839> ;
+    kg:japaneseForm "建物主"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601839> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s601839-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f601839> a ontolex:Form ;
+    ontolex:writtenRep "건물주"@ko, "建物主"@ko-Hani ;
+    ontolex:phoneticRep "건ː물쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s601839-1> a ontolex:LexicalSense ;
+    skos:definition "建物を所有する人。"@ja ;
+    kg:japaneseEquivalent "建物の持ち主"@ja, "建物の所有者"@ja ;
+    kg:englishEquivalent "building owner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25319> a ontolex:Word ;
+    rdfs:label "건축사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25319> ;
+    kg:japaneseForm "建築士"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58EB#kanji> ;
+    kg:japaneseReading "けんちくし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25319> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AF%89%E5%A3%AB> ;
+    kg:jmdictEntry "1714320" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565615> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25319-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25319> a ontolex:Form ;
+    ontolex:writtenRep "건축사"@ko, "建築士"@ko-Hani ;
+    ontolex:phoneticRep "건ː축싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25319-1> a ontolex:LexicalSense ;
+    skos:definition "国家資格を有して建築物の設計や工事監理などの仕事をする人。"@ja ;
+    kg:japaneseEquivalent "建築士"@ja ;
+    kg:englishEquivalent "qualified architect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25339> a ontolex:Word ;
+    rdfs:label "건축학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25339> ;
+    kg:japaneseForm "建築学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "けんちくがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25339> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AF%89%E5%AD%A6> ;
+    kg:jmdictEntry "1630730" ;
+    ontolex:denotes wd:Q831154 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25339-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25339> a ontolex:Form ;
+    ontolex:writtenRep "건축학"@ko, "建築學"@ko-Hani ;
+    ontolex:phoneticRep "건ː추칵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25339-1> a ontolex:LexicalSense ;
+    skos:definition "建築に関する理論や技術、芸術としての建築を研究する学問。"@ja ;
+    kg:japaneseEquivalent "建築学"@ja ;
+    kg:englishEquivalent "architecture; construction engineering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25323> a ontolex:Word ;
+    rdfs:label "건축가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25323> ;
+    kg:japaneseForm "建築家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "けんちくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25323> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AF%89%E5%AE%B6> ;
+    kg:jmdictEntry "1257510" ;
+    ontolex:denotes wd:Q42973 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565601> ;
+    kg:japaneseLexeme wd:L1828330 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25323-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25323> a ontolex:Form ;
+    ontolex:writtenRep "건축가"@ko, "建築家"@ko-Hani ;
+    ontolex:phoneticRep "건ː축까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25323-1> a ontolex:LexicalSense ;
+    skos:definition "専門的な知識と技術を持って建築関係の仕事をする人。"@ja ;
+    kg:japaneseEquivalent "建築家"@ja ;
+    kg:englishEquivalent "architect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25342> a ontolex:Word ;
+    rdfs:label "건축재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25342> ;
+    kg:japaneseForm "建築材"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6750#kanji> ;
+    kg:japaneseReading "けんちくざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25342> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25342-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25342> a ontolex:Form ;
+    ontolex:writtenRep "건축재"@ko, "建築材"@ko-Hani ;
+    ontolex:phoneticRep "건ː축째"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25342-1> a ontolex:LexicalSense ;
+    skos:definition "建築に用いられる色々な材料。"@ja ;
+    kg:japaneseEquivalent "建築材"@ja, "建築材料"@ja ;
+    kg:englishEquivalent "building materials"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25349> a ontolex:Word ;
+    rdfs:label "건축업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25349> ;
+    kg:japaneseForm "建築業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "けんちくぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25349> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AF%89%E6%A5%AD> ;
+    kg:jmdictEntry "1934170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25349-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25349> a ontolex:Form ;
+    ontolex:writtenRep "건축업"@ko, "建築業"@ko-Hani ;
+    ontolex:phoneticRep "건ː추겁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25349-1> a ontolex:LexicalSense ;
+    skos:definition "建築を専門にする職業や事業。"@ja ;
+    kg:japaneseEquivalent "建築業"@ja ;
+    kg:englishEquivalent "construction industry; building industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25313> a ontolex:Word ;
+    rdfs:label "건축법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25313> ;
+    kg:japaneseForm "建築法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "けんちくほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25313> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25313-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25313> a ontolex:Form ;
+    ontolex:writtenRep "건축법"@ko, "建築法"@ko-Hani ;
+    ontolex:phoneticRep "건ː축뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25313-1> a ontolex:LexicalSense ;
+    skos:definition "建築物の敷地や構造・設備などの基準と建築物の用途を規定した法律。"@ja ;
+    kg:japaneseEquivalent "建築法"@ja, "建築基準法"@ja ;
+    kg:englishEquivalent "building laws"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25279> a ontolex:Word ;
+    rdfs:label "건축물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25279> ;
+    kg:japaneseForm "建築物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "けんちくぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25279> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AF%89%E7%89%A9> ;
+    kg:jmdictEntry "1714330" ;
+    ontolex:denotes wd:Q41176 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565595> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25279-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25279> a ontolex:Form ;
+    ontolex:writtenRep "건축물"@ko, "建築物"@ko-Hani ;
+    ontolex:phoneticRep "건ː충물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25279-1> a ontolex:LexicalSense ;
+    skos:definition "土地の上に造った建物や施設。"@ja ;
+    kg:japaneseEquivalent "建築物"@ja ;
+    kg:englishEquivalent "building; structure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25316> a ontolex:Word ;
+    rdfs:label "건축미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25316> ;
+    kg:japaneseForm "建築美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "けんちくび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25316> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25316-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25316> a ontolex:Form ;
+    ontolex:writtenRep "건축미"@ko, "建築美"@ko-Hani ;
+    ontolex:phoneticRep "건ː충미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25316-1> a ontolex:LexicalSense ;
+    skos:definition "建築物が持つ美しさ。"@ja ;
+    kg:japaneseEquivalent "建築美"@ja ;
+    kg:englishEquivalent "architectural beauty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23659> a ontolex:Word ;
+    rdfs:label "건설업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23659> ;
+    kg:japaneseForm "建設業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "けんせつぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23659> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%A8%AD%E6%A5%AD> ;
+    kg:jmdictEntry "1714290" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565549> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23659-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23659> a ontolex:Form ;
+    ontolex:writtenRep "건설업"@ko, "建設業"@ko-Hani ;
+    ontolex:phoneticRep "건ː서럽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23659-1> a ontolex:LexicalSense ;
+    skos:definition "建物を建てたり道を造ったりする工事およびそれに付随する業務を請け負う事業。"@ja ;
+    kg:japaneseEquivalent "建設業"@ja ;
+    kg:englishEquivalent "construction industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23696> a ontolex:Word ;
+    rdfs:label "건설적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23696> ;
+    kg:japaneseForm "建設的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けんせつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23696> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%A8%AD%E7%9A%84> ;
+    kg:jmdictEntry "1257460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23696-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23696> a ontolex:Form ;
+    ontolex:writtenRep "건설적"@ko, "建設的"@ko-Hani ;
+    ontolex:phoneticRep "건ː설쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23696-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄をより新しく発展できる方向に導いていくこと。"@ja ;
+    kg:japaneseEquivalent "建設的"@ja ;
+    kg:englishEquivalent "being constructive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23687> a ontolex:Word ;
+    rdfs:label "건설적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23687> ;
+    kg:japaneseForm "建設的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "けんせつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23687> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%A8%AD%E7%9A%84> ;
+    kg:jmdictEntry "1257460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23687-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23687> a ontolex:Form ;
+    ontolex:writtenRep "건설적"@ko, "建設的"@ko-Hani ;
+    ontolex:phoneticRep "건ː설쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23687-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄をより新しく発展できる方向に導いていくさま。"@ja ;
+    kg:japaneseEquivalent "建設的"@ja ;
+    kg:englishEquivalent "constructive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23930> a ontolex:Word ;
+    rdfs:label "건의문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23930> ;
+    kg:japaneseForm "建議文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "けんぎぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23930> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23930-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23930> a ontolex:Form ;
+    ontolex:writtenRep "건의문"@ko, "建議文"@ko-Hani ;
+    ontolex:phoneticRep "거ː늬문 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23930-1> a ontolex:LexicalSense ;
+    skos:definition "意見や要望を書いた文章。"@ja ;
+    kg:japaneseEquivalent "建議文"@ja ;
+    kg:englishEquivalent "proposal; suggestion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23931> a ontolex:Word ;
+    rdfs:label "건의서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23931> ;
+    kg:japaneseForm "建議書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "けんぎしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23931> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%AD%B0%E6%9B%B8> ;
+    kg:jmdictEntry "2861717" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23931-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23931> a ontolex:Form ;
+    ontolex:writtenRep "건의서"@ko, "建議書"@ko-Hani ;
+    ontolex:phoneticRep "거ː늬서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23931-1> a ontolex:LexicalSense ;
+    skos:definition "意見や要望を書いた文書。"@ja ;
+    kg:japaneseEquivalent "建議書"@ja ;
+    kg:englishEquivalent "petition; proposal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23932> a ontolex:Word ;
+    rdfs:label "건의안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23932> ;
+    kg:japaneseForm "建議案"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:japaneseReading "けんぎあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23932> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%AD%B0%E6%A1%88> ;
+    kg:jmdictEntry "1714400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23932-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23932> a ontolex:Form ;
+    ontolex:writtenRep "건의안"@ko, "建議案"@ko-Hani ;
+    ontolex:phoneticRep "거ː늬안"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23932-1> a ontolex:LexicalSense ;
+    skos:definition "意見や要望をまとめて会議で討議できるように出した案件。"@ja ;
+    kg:japaneseEquivalent "建議案"@ja ;
+    kg:englishEquivalent "proposition; proposal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w600527> a ontolex:MultiwordExpression ;
+    rdfs:label "건국 신화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f600527> ;
+    kg:japaneseForm "建国神話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/795E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "けんこくしんわ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600527> ;
+    ontolex:denotes wd:Q11486634 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s600527-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f600527> a ontolex:Form ;
+    ontolex:writtenRep "건국 신화"@ko, "建國神話"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s600527-1> a ontolex:LexicalSense ;
+    skos:definition "国の起源や国が建てられる内容の話。"@ja ;
+    kg:japaneseEquivalent "建国神話"@ja ;
+    kg:englishEquivalent "founding myth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25270> a ontolex:MultiwordExpression ;
+    rdfs:label "건축 양식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25270> ;
+    kg:japaneseForm "建築様式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/69D8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "けんちくようしき"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25270> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E7%AF%89%E6%A7%98%E5%BC%8F> ;
+    kg:jmdictEntry "2409620" ;
+    ontolex:denotes wd:Q32880 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25270-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25270> a ontolex:Form ;
+    ontolex:writtenRep "건축 양식"@ko, "建築樣式"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25270-1> a ontolex:LexicalSense ;
+    skos:definition "一定の地域や時代の建築物において共通して現われる模様と方式。"@ja ;
+    kg:japaneseEquivalent "建築様式"@ja ;
+    kg:englishEquivalent "architectural style"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25266> a ontolex:MultiwordExpression ;
+    rdfs:label "건축 설계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25266> ;
+    kg:japaneseForm "建築設計"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A08#kanji> ;
+    kg:japaneseReading "けんちくせっけい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25266> ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565611> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25266-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25266> a ontolex:Form ;
+    ontolex:writtenRep "건축 설계"@ko, "建築設計"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25266-1> a ontolex:LexicalSense ;
+    skos:definition "建築のための実際の計画を構想し、それを図面や簡略な説明で表示して関連書類を作成すること。"@ja ;
+    kg:japaneseEquivalent "建築設計"@ja ;
+    kg:englishEquivalent "architectural design"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w601842> a ontolex:Word ;
+    rdfs:label "건설업체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f601842> ;
+    kg:japaneseForm "建設業体"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601842> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s601842-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f601842> a ontolex:Form ;
+    ontolex:writtenRep "건설업체"@ko, "建設業體"@ko-Hani ;
+    ontolex:phoneticRep "건ː서럽체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s601842-1> a ontolex:LexicalSense ;
+    skos:definition "建設業を営む事業や企業。"@ja ;
+    kg:japaneseEquivalent "建設業者"@ja ;
+    kg:englishEquivalent "construction company"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w23670> a ontolex:Word ;
+    rdfs:label "건설업자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f23670> ;
+    kg:japaneseForm "建設業者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "けんせつぎょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23670> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E8%A8%AD%E6%A5%AD%E8%80%85> ;
+    kg:jmdictEntry "2095750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s23670-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f23670> a ontolex:Form ;
+    ontolex:writtenRep "건설업자"@ko, "建設業者"@ko-Hani ;
+    ontolex:phoneticRep "건ː서럽짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s23670-1> a ontolex:LexicalSense ;
+    skos:definition "建設業を経営する人。"@ja ;
+    kg:japaneseEquivalent "建設業者"@ja ;
+    kg:englishEquivalent "builder; building contractor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#w25335> a ontolex:Word ;
+    rdfs:label "건평"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5EFA#f25335> ;
+    kg:japaneseForm "建坪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/576A#kanji> ;
+    kg:japaneseReading "たてつぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25335> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BB%BA%E5%9D%AA> ;
+    kg:jmdictEntry "1597100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5EFA#s25335-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#f25335> a ontolex:Form ;
+    ontolex:writtenRep "건평"@ko, "建坪"@ko-Hani ;
+    ontolex:phoneticRep "건ː평"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5EFA#s25335-1> a ontolex:LexicalSense ;
+    skos:definition "建築物の占める建築面積を「坪」で表した数値。"@ja ;
+    kg:japaneseEquivalent "建坪"@ja ;
+    kg:englishEquivalent "size in pyeong"@en .

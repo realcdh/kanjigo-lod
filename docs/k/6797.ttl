@@ -1,0 +1,75 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6797.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6797#kanji> a kg:Kanji ;
+    rdfs:label "林"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q3594987 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110790000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6797#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6797#r1> a kg:SoundPair ;
+    kg:onyomi "リン"@ja-Kana ;
+    kg:hangul "림"@ko ;
+    kg:wordCount 14 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" ;
+    kg:initialForm "임"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/6797#w72645> a ontolex:Word ;
+    rdfs:label "임업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6797#f72645> ;
+    kg:japaneseForm "林業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6797#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "りんぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72645> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%97%E6%A5%AD> ;
+    kg:jmdictEntry "1555470" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569483> ;
+    kg:japaneseLexeme wd:L1524892 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6797#s72645-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6797#f72645> a ontolex:Form ;
+    ontolex:writtenRep "임업"@ko, "林業"@ko-Hani ;
+    ontolex:phoneticRep "이멉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6797#s72645-1> a ontolex:LexicalSense ;
+    skos:definition "森林の維持・造成を行い、それを経済的に利用する産業。"@ja ;
+    kg:japaneseEquivalent "林業"@ja ;
+    kg:englishEquivalent "forestry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6797#w72644> a ontolex:Word ;
+    rdfs:label "임야"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6797#f72644> ;
+    kg:japaneseForm "林野"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6797#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CE#kanji> ;
+    kg:japaneseReading "りんや"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72644> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%97%E9%87%8E> ;
+    kg:jmdictEntry "1838510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569539> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6797#s72644-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6797#f72644> a ontolex:Form ;
+    ontolex:writtenRep "임야"@ko, "林野"@ko-Hani ;
+    ontolex:phoneticRep "이먀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6797#s72644-1> a ontolex:LexicalSense ;
+    skos:definition "森林と野原。"@ja ;
+    kg:japaneseEquivalent "林野"@ja ;
+    kg:englishEquivalent "forest and field"@en .

@@ -1,0 +1,364 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/70B9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> a kg:Kanji ;
+    rdfs:label "点"@ja ;
+    kg:koreanForm "點"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553265 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121160000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/70B9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#r1> a kg:SoundPair ;
+    kg:onyomi "テン"@ja-Kana ;
+    kg:hangul "점"@ko ;
+    kg:wordCount 87 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w70868> a ontolex:Word ;
+    rdfs:label "점심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f70868> ;
+    kg:japaneseForm "点心"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "てんしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70868> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E5%BF%83> ;
+    kg:jmdictEntry "1582160" ;
+    kg:japaneseLexeme wd:L1414053 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s70868-1>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s70868-2> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f70868> a ontolex:Form ;
+    ontolex:writtenRep "점심"@ko, "點心"@ko-Hani ;
+    ontolex:phoneticRep "점ː심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s70868-1> a ontolex:LexicalSense ;
+    skos:definition "朝と夕方の間に食べる食事。"@ja ;
+    kg:japaneseEquivalent "昼"@ja, "昼食"@ja, "昼飯"@ja, "ランチ"@ja ;
+    kg:englishEquivalent "lunch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s70868-2> a ontolex:LexicalSense ;
+    skos:definition "太陽が一番高く位置する、朝と夕方の中間。"@ja ;
+    kg:japaneseEquivalent "昼"@ja ;
+    kg:englishEquivalent "afternoon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w70866> a ontolex:Word ;
+    rdfs:label "점수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f70866> ;
+    kg:japaneseForm "点数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "てんすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70866> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E6%95%B0> ;
+    kg:jmdictEntry "1441660" ;
+    kg:japaneseLexeme wd:L1414064 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s70866-1>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s70866-2> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f70866> a ontolex:Form ;
+    ontolex:writtenRep "점수"@ko, "點數"@ko-Hani ;
+    ontolex:phoneticRep "점쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s70866-1> a ontolex:LexicalSense ;
+    skos:definition "成績を表す数字。"@ja ;
+    kg:japaneseEquivalent "点数"@ja ;
+    kg:englishEquivalent "score"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s70866-2> a ontolex:LexicalSense ;
+    skos:definition "品物の数。"@ja ;
+    kg:japaneseEquivalent "点数"@ja ;
+    kg:englishEquivalent "the number of items"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w26896> a ontolex:Word ;
+    rdfs:label "점심시간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f26896> ;
+    kg:japaneseForm "点心時間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26896> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s26896-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f26896> a ontolex:Form ;
+    ontolex:writtenRep "점심시간"@ko, "點心時間"@ko-Hani ;
+    ontolex:phoneticRep "점ː심씨간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s26896-1> a ontolex:LexicalSense ;
+    skos:definition "昼食をとるための時間。"@ja ;
+    kg:japaneseEquivalent "昼休み"@ja, "ランチタイム"@ja ;
+    kg:englishEquivalent "lunchtime"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w62380> a ontolex:Word ;
+    rdfs:label "점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f62380> ;
+    kg:japaneseForm "点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "てん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62380> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9> ;
+    kg:jmdictEntry "1441390" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-1>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-2>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-3>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-4>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-5> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f62380> a ontolex:Form ;
+    ontolex:writtenRep "점"@ko, "點"@ko-Hani ;
+    ontolex:phoneticRep "점"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-1> a ontolex:LexicalSense ;
+    skos:definition "小さくて丸く打った印。"@ja ;
+    kg:japaneseEquivalent "点"@ja, "ぽち"@ja ;
+    kg:englishEquivalent "point; dot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-2> a ontolex:LexicalSense ;
+    skos:definition "人の皮膚や動物の毛などにみられる、違う色の小さくて丸い斑。"@ja ;
+    kg:japaneseEquivalent "黒子"@ja ;
+    kg:englishEquivalent "spot; speck"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-3> a ontolex:LexicalSense ;
+    skos:definition "数字を書く時、1以上の数字とそれより小さい数字を区別するために打つ符号。"@ja ;
+    kg:japaneseEquivalent "点"@ja ;
+    kg:englishEquivalent "point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-4> a ontolex:LexicalSense ;
+    skos:definition "句点、読点などの符号。"@ja ;
+    kg:japaneseEquivalent "点"@ja ;
+    kg:englishEquivalent "punctuation mark"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62380-5> a ontolex:LexicalSense ;
+    skos:definition "全体の中で特定の部分。"@ja ;
+    kg:japaneseEquivalent "点"@ja ;
+    kg:englishEquivalent "thing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w62381> a ontolex:Word ;
+    rdfs:label "점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f62381> ;
+    kg:japaneseForm "点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "てん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62381> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9> ;
+    kg:jmdictEntry "1441390" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-1>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-2>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-3>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-4>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-5>, <https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-6> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f62381> a ontolex:Form ;
+    ontolex:writtenRep "점"@ko, "點"@ko-Hani ;
+    ontolex:phoneticRep "점"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-1> a ontolex:LexicalSense ;
+    skos:definition "成績や点数を表す単位。"@ja ;
+    kg:japaneseEquivalent "点"@ja ;
+    kg:englishEquivalent "point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-2> a ontolex:LexicalSense ;
+    skos:definition "絵、陶磁器などの作品を数える単位。"@ja ;
+    kg:japaneseEquivalent "点"@ja ;
+    kg:englishEquivalent "piece"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-3> a ontolex:LexicalSense ;
+    skos:definition "ごくわずかな量を表す語。"@ja ;
+    kg:japaneseEquivalent "点"@ja, "片"@ja ;
+    kg:englishEquivalent "jeom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-4> a ontolex:LexicalSense ;
+    skos:definition "肉の切れ端を数える単位。"@ja ;
+    kg:japaneseEquivalent "片"@ja, "切れ"@ja ;
+    kg:englishEquivalent "piece; slice"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-5> a ontolex:LexicalSense ;
+    skos:definition "液体のしたたりの数を数える単位。"@ja ;
+    kg:japaneseEquivalent "滴"@ja ;
+    kg:englishEquivalent "drop"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s62381-6> a ontolex:LexicalSense ;
+    skos:definition "囲碁で、碁盤に並べた石や相手から取った石を数える単位。"@ja ;
+    kg:japaneseEquivalent "目"@ja ;
+    kg:englishEquivalent "stone; piece"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w31715> a ontolex:Word ;
+    rdfs:label "점검"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f31715> ;
+    kg:japaneseForm "点検"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/691C#kanji> ;
+    kg:japaneseReading "てんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31715> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E6%A4%9C> ;
+    kg:jmdictEntry "1441540" ;
+    kg:japaneseLexeme wd:L1414059 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s31715-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f31715> a ontolex:Form ;
+    ontolex:writtenRep "점검"@ko, "點檢"@ko-Hani ;
+    ontolex:phoneticRep "점검"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s31715-1> a ontolex:LexicalSense ;
+    skos:definition "一つ一つ検査すること。また、その検査。"@ja ;
+    kg:japaneseEquivalent "点検"@ja ;
+    kg:englishEquivalent "inspection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w91577> a ontolex:Word ;
+    rdfs:label "점호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f91577> ;
+    kg:japaneseForm "点呼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547C#kanji> ;
+    kg:japaneseReading "てんこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91577> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E5%91%BC> ;
+    kg:jmdictEntry "1441550" ;
+    kg:japaneseLexeme wd:L1414056 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s91577-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f91577> a ontolex:Form ;
+    ontolex:writtenRep "점호"@ko, "點呼"@ko-Hani ;
+    ontolex:phoneticRep "점호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s91577-1> a ontolex:LexicalSense ;
+    skos:definition "一人一人名を呼んで、人員がそろっているかどうか調べること。"@ja ;
+    kg:japaneseEquivalent "点呼"@ja ;
+    kg:englishEquivalent "roll call"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w91559> a ontolex:Word ;
+    rdfs:label "점자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f91559> ;
+    kg:japaneseForm "点字"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B57#kanji> ;
+    kg:japaneseReading "てんじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91559> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E5%AD%97> ;
+    kg:jmdictEntry "1441590" ;
+    ontolex:denotes wd:Q79894 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572882> ;
+    kg:japaneseLexeme wd:L1414055 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s91559-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f91559> a ontolex:Form ;
+    ontolex:writtenRep "점자"@ko, "點字"@ko-Hani ;
+    ontolex:phoneticRep "점짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s91559-1> a ontolex:LexicalSense ;
+    skos:definition "指先の感覚で読めるように作られた盲人用の文字。"@ja ;
+    kg:japaneseEquivalent "点字"@ja ;
+    kg:englishEquivalent "braille"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w91578> a ontolex:Word ;
+    rdfs:label "점화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f91578> ;
+    kg:japaneseForm "点火"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706B#kanji> ;
+    kg:japaneseReading "てんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91578> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E7%81%AB> ;
+    kg:jmdictEntry "1441440" ;
+    ontolex:denotes wd:Q11217754 ;
+    kg:japaneseLexeme wd:L1319413 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s91578-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f91578> a ontolex:Form ;
+    ontolex:writtenRep "점화"@ko, "點火"@ko-Hani ;
+    ontolex:phoneticRep "점화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s91578-1> a ontolex:LexicalSense ;
+    skos:definition "火をつけること。"@ja ;
+    kg:japaneseEquivalent "点火"@ja ;
+    kg:englishEquivalent "lighting; turning on"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w77960> a ontolex:Word ;
+    rdfs:label "점등"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f77960> ;
+    kg:japaneseForm "点灯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/706F#kanji> ;
+    kg:japaneseReading "てんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77960> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E7%81%AF> ;
+    kg:jmdictEntry "1441740" ;
+    kg:japaneseLexeme wd:L1414061 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s77960-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f77960> a ontolex:Form ;
+    ontolex:writtenRep "점등"@ko, "點燈"@ko-Hani ;
+    ontolex:phoneticRep "점등"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s77960-1> a ontolex:LexicalSense ;
+    skos:definition "灯火をつけること。"@ja ;
+    kg:japaneseEquivalent "点灯"@ja ;
+    kg:englishEquivalent "lighting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w92051> a ontolex:Word ;
+    rdfs:label "점획"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f92051> ;
+    kg:japaneseForm "点画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "てんかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92051> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E7%94%BB> ;
+    kg:jmdictEntry "1441480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s92051-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f92051> a ontolex:Form ;
+    ontolex:writtenRep "점획"@ko, "點劃"@ko-Hani ;
+    ontolex:phoneticRep "점획"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s92051-1> a ontolex:LexicalSense ;
+    skos:definition "文字の点と画。"@ja ;
+    kg:japaneseEquivalent "点画"@ja ;
+    kg:englishEquivalent "dots and strokes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w91568> a ontolex:Word ;
+    rdfs:label "점철"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f91568> ;
+    kg:japaneseForm "点綴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB4#kanji> ;
+    kg:japaneseReading "てんてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91568> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E7%B6%B4> ;
+    kg:jmdictEntry "1582170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s91568-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f91568> a ontolex:Form ;
+    ontolex:writtenRep "점철"@ko, "點綴"@ko-Hani ;
+    ontolex:phoneticRep "점철"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s91568-1> a ontolex:LexicalSense ;
+    skos:definition "関連のある状況や事実などがつながり合っていること。また、それをつづり合わせること。"@ja ;
+    kg:japaneseEquivalent "点綴"@ja ;
+    kg:englishEquivalent "being dotted"@en .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#w91549> a ontolex:Word ;
+    rdfs:label "점선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/70B9#f91549> ;
+    kg:japaneseForm "点線"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji> ;
+    kg:japaneseReading "てんせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91549> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%82%B9%E7%B7%9A> ;
+    kg:jmdictEntry "1441690" ;
+    kg:japaneseLexeme wd:L1414063 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/70B9#s91549-1> .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#f91549> a ontolex:Form ;
+    ontolex:writtenRep "점선"@ko, "點線"@ko-Hani ;
+    ontolex:phoneticRep "점선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/70B9#s91549-1> a ontolex:LexicalSense ;
+    skos:definition "点や短い線が並んでいる線。"@ja ;
+    kg:japaneseEquivalent "点線"@ja ;
+    kg:englishEquivalent "dotted line"@en .

@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8170.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8170#kanji> a kg:Kanji ;
+    rdfs:label "腰"@ja ;
+    skos:exactMatch wd:Q55814565 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8170#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8170#r1> a kg:SoundPair ;
+    kg:onyomi "ヨウ"@ja-Kana ;
+    kg:hangul "요"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8170#w68914> a ontolex:Word ;
+    rdfs:label "요통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8170#f68914> ;
+    kg:japaneseForm "腰痛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8170#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75DB#kanji> ;
+    kg:japaneseReading "ようつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68914> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%85%B0%E7%97%9B> ;
+    kg:jmdictEntry "1288430" ;
+    ontolex:denotes wd:Q852163 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574378> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8170#s68914-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8170#f68914> a ontolex:Form ;
+    ontolex:writtenRep "요통"@ko, "腰痛"@ko-Hani ;
+    ontolex:phoneticRep "요통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8170#s68914-1> a ontolex:LexicalSense ;
+    skos:definition "腰と尻の部位が痛い症状。"@ja ;
+    kg:japaneseEquivalent "腰痛"@ja ;
+    kg:englishEquivalent "backache; lumbago"@en .

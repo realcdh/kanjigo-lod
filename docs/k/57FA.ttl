@@ -1,0 +1,756 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/57FA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/57FA#kanji> a kg:Kanji ;
+    rdfs:label "基"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901253 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150300000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/57FA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 32 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w62448> a ontolex:Word ;
+    rdfs:label "기본"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f62448> ;
+    kg:japaneseForm "基本"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji> ;
+    kg:japaneseReading "きほん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62448> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC> ;
+    kg:jmdictEntry "1219190" ;
+    kg:japaneseLexeme wd:L1352760 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s62448-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s62448-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f62448> a ontolex:Form ;
+    ontolex:writtenRep "기본"@ko, "基本"@ko-Hani ;
+    ontolex:phoneticRep "기본"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s62448-1> a ontolex:LexicalSense ;
+    skos:definition "何かをする前に、最初に行うべきこと。また、無ければならないこと。"@ja ;
+    kg:japaneseEquivalent "基本"@ja, "基礎"@ja ;
+    kg:englishEquivalent "basics; prerequisite; essential"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s62448-2> a ontolex:LexicalSense ;
+    skos:definition "何かを達成する上で、最も中心になり、重要であること。"@ja ;
+    kg:japaneseEquivalent "基本"@ja, "基礎"@ja ;
+    kg:englishEquivalent "basic; fundamental"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w61091> a ontolex:Word ;
+    rdfs:label "기준"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f61091> ;
+    kg:japaneseForm "基準"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E96#kanji> ;
+    kg:japaneseReading "きじゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61091> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%BA%96> ;
+    kg:jmdictEntry "1591210" ;
+    kg:japaneseLexeme wd:L1345364 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s61091-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f61091> a ontolex:Form ;
+    ontolex:writtenRep "기준"@ko, "基準"@ko-Hani ;
+    ontolex:phoneticRep "기준"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s61091-1> a ontolex:LexicalSense ;
+    skos:definition "区別したり程度を判断するため、それと比較できるように定めた対象や目安。"@ja ;
+    kg:japaneseEquivalent "基準"@ja ;
+    kg:englishEquivalent "standard; basis; criterion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w40062> a ontolex:Word ;
+    rdfs:label "기반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f40062> ;
+    kg:japaneseForm "基盤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76E4#kanji> ;
+    kg:japaneseReading "きばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40062> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E7%9B%A4> ;
+    kg:jmdictEntry "1219160", "1219170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s40062-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f40062> a ontolex:Form ;
+    ontolex:writtenRep "기반"@ko, "基盤"@ko-Hani ;
+    ontolex:phoneticRep "기반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s40062-1> a ontolex:LexicalSense ;
+    skos:definition "何かをするために基礎になる土台。"@ja ;
+    kg:japaneseEquivalent "基盤"@ja, "土台"@ja ;
+    kg:englishEquivalent "basis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w63780> a ontolex:Word ;
+    rdfs:label "기초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f63780> ;
+    kg:japaneseForm "基礎"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/790E#kanji> ;
+    kg:japaneseReading "きそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63780> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E7%A4%8E> ;
+    kg:jmdictEntry "1219060" ;
+    ontolex:denotes wd:Q191360 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566005> ;
+    kg:japaneseLexeme wd:L1347028 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s63780-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s63780-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f63780> a ontolex:Form ;
+    ontolex:writtenRep "기초"@ko, "基礎"@ko-Hani ;
+    ontolex:phoneticRep "기초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s63780-1> a ontolex:LexicalSense ;
+    skos:definition "物事の基本になること。"@ja ;
+    kg:japaneseEquivalent "基礎"@ja, "大本"@ja ;
+    kg:englishEquivalent "base; foundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s63780-2> a ontolex:LexicalSense ;
+    skos:definition "建物や橋を建てるとき、その重量を支えるために作った土台。"@ja ;
+    kg:japaneseEquivalent "基礎"@ja, "基"@ja ;
+    kg:englishEquivalent "base; groundwork"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23649> a ontolex:Word ;
+    rdfs:label "기본형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23649> ;
+    kg:japaneseForm "基本形"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    kg:japaneseReading "きほんけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23649> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC%E5%BD%A2> ;
+    kg:jmdictEntry "2546560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23649-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s23649-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23649> a ontolex:Form ;
+    ontolex:writtenRep "기본형"@ko, "基本形"@ko-Hani ;
+    ontolex:phoneticRep "기본형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23649-1> a ontolex:LexicalSense ;
+    skos:definition "基本となる形や形式。"@ja ;
+    kg:japaneseEquivalent "基本形"@ja ;
+    kg:englishEquivalent "basic form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23649-2> a ontolex:LexicalSense ;
+    skos:definition "動詞や形容詞のように語尾が変わる単語の基本となる形。"@ja ;
+    kg:japaneseEquivalent "基本形"@ja ;
+    kg:englishEquivalent "root"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w32507> a ontolex:Word ;
+    rdfs:label "기본적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f32507> ;
+    kg:japaneseForm "基本的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きほんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32507> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC%E7%9A%84> ;
+    kg:jmdictEntry "1219260" ;
+    kg:japaneseLexeme wd:L1554671 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s32507-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f32507> a ontolex:Form ;
+    ontolex:writtenRep "기본적"@ko, "基本的"@ko-Hani ;
+    ontolex:phoneticRep "기본적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s32507-1> a ontolex:LexicalSense ;
+    skos:definition "根本や基礎となるもの。"@ja ;
+    kg:japaneseEquivalent "基本的"@ja, "根本的"@ja, "本質的"@ja ;
+    kg:englishEquivalent "being fundamental; being basic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w32506> a ontolex:Word ;
+    rdfs:label "기본적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f32506> ;
+    kg:japaneseForm "基本的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きほんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32506> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC%E7%9A%84> ;
+    kg:jmdictEntry "1219260" ;
+    kg:japaneseLexeme wd:L1554671 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s32506-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f32506> a ontolex:Form ;
+    ontolex:writtenRep "기본적"@ko, "基本的"@ko-Hani ;
+    ontolex:phoneticRep "기본적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s32506-1> a ontolex:LexicalSense ;
+    skos:definition "根本や基礎となるさま。"@ja ;
+    kg:japaneseEquivalent "基本的"@ja ;
+    kg:englishEquivalent "basic; fundamental"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w32497> a ontolex:Word ;
+    rdfs:label "기독교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f32497> ;
+    kg:japaneseForm "基督教"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7763#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji> ;
+    kg:japaneseReading "きりすときょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32497> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E7%9D%A3%E6%95%99> ;
+    kg:jmdictEntry "1042530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s32497-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f32497> a ontolex:Form ;
+    ontolex:writtenRep "기독교"@ko, "基督敎"@ko-Hani ;
+    ontolex:phoneticRep "기독꾜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s32497-1> a ontolex:LexicalSense ;
+    skos:definition "天地万物を創造した唯一の神を信じ、神の子のイエス・キリストを救世主として信奉する宗教。"@ja ;
+    kg:japaneseEquivalent "キリスト教"@ja ;
+    kg:englishEquivalent "Christianity; Christian religion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w32528> a ontolex:Word ;
+    rdfs:label "기초적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f32528> ;
+    kg:japaneseForm "基礎的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/790E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きそてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32528> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E7%A4%8E%E7%9A%84> ;
+    kg:jmdictEntry "1756790" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s32528-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f32528> a ontolex:Form ;
+    ontolex:writtenRep "기초적"@ko, "基礎的"@ko-Hani ;
+    ontolex:phoneticRep "기초적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s32528-1> a ontolex:LexicalSense ;
+    skos:definition "物事などの基本となること。"@ja ;
+    kg:japaneseEquivalent "基礎的"@ja ;
+    kg:englishEquivalent "basic; elementary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w32527> a ontolex:Word ;
+    rdfs:label "기초적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f32527> ;
+    kg:japaneseForm "基礎的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/790E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きそてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32527> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E7%A4%8E%E7%9A%84> ;
+    kg:jmdictEntry "1756790" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s32527-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f32527> a ontolex:Form ;
+    ontolex:writtenRep "기초적"@ko, "基礎的"@ko-Hani ;
+    ontolex:phoneticRep "기초적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s32527-1> a ontolex:LexicalSense ;
+    skos:definition "物事などの基本となるさま。"@ja ;
+    kg:japaneseEquivalent "基礎的"@ja ;
+    kg:englishEquivalent "basic; elementary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23648> a ontolex:Word ;
+    rdfs:label "기본요금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23648> ;
+    kg:japaneseForm "基本料金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "きほんりょうきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23648> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC%E6%96%99%E9%87%91> ;
+    kg:jmdictEntry "2144830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23648-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23648> a ontolex:Form ;
+    ontolex:writtenRep "기본요금"@ko, "基本料金"@ko-Hani ;
+    ontolex:phoneticRep "기본뇨금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23648-1> a ontolex:LexicalSense ;
+    skos:definition "ある施設やサービスなどを利用するために、必ず出さなければならない最小限の料金。"@ja ;
+    kg:japaneseEquivalent "基本料金"@ja ;
+    kg:englishEquivalent "basic charge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23647> a ontolex:Word ;
+    rdfs:label "기본예절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23647> ;
+    kg:japaneseForm "基本礼節"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23647> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23647-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23647> a ontolex:Form ;
+    ontolex:writtenRep "기본예절"@ko, "基本禮節"@ko-Hani ;
+    ontolex:phoneticRep "기본녜절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23647-1> a ontolex:LexicalSense ;
+    skos:definition "日常生活において、誰もが守らなければならない基本的な礼儀。"@ja ;
+    kg:japaneseEquivalent "基本礼儀"@ja ;
+    kg:englishEquivalent "basic manners"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w38018> a ontolex:Word ;
+    rdfs:label "기지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f38018> ;
+    kg:japaneseForm "基地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "きち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38018> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E5%9C%B0> ;
+    kg:jmdictEntry "1219110" ;
+    kg:japaneseLexeme wd:L1143873 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s38018-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f38018> a ontolex:Form ;
+    ontolex:writtenRep "기지"@ko, "基地"@ko-Hani ;
+    ontolex:phoneticRep "기지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s38018-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊や探検隊などが泊まりながら活動できるように必要な施設を設けた場所。"@ja ;
+    kg:japaneseEquivalent "基地"@ja, "本部"@ja, "本拠"@ja ;
+    kg:englishEquivalent "station"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23856> a ontolex:Word ;
+    rdfs:label "기층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23856> ;
+    kg:japaneseForm "基層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "きそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23856> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E5%B1%A4> ;
+    kg:jmdictEntry "2411380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23856-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23856> a ontolex:Form ;
+    ontolex:writtenRep "기층"@ko, "基層"@ko-Hani ;
+    ontolex:phoneticRep "기층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23856-1> a ontolex:LexicalSense ;
+    skos:definition "社会や組織、勢力などの基礎を成す層。"@ja ;
+    kg:japaneseEquivalent "基層"@ja, "根幹"@ja, "根底"@ja ;
+    kg:englishEquivalent "foundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w40166> a ontolex:Word ;
+    rdfs:label "기간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f40166> ;
+    kg:japaneseForm "基幹"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E79#kanji> ;
+    kg:japaneseReading "きかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40166> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E5%B9%B9> ;
+    kg:jmdictEntry "1219010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s40166-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f40166> a ontolex:Form ;
+    ontolex:writtenRep "기간"@ko, "基幹"@ko-Hani ;
+    ontolex:phoneticRep "기간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s40166-1> a ontolex:LexicalSense ;
+    skos:definition "ある分野で最も基本となり中心をなす部分。"@ja ;
+    kg:japaneseEquivalent "基幹"@ja, "中枢"@ja, "核心"@ja ;
+    kg:englishEquivalent "backbone; mainstay"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23800> a ontolex:Word ;
+    rdfs:label "기저"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23800> ;
+    kg:japaneseForm "基底"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E95#kanji> ;
+    kg:japaneseReading "きてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23800> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E5%BA%95> ;
+    kg:jmdictEntry "1219140" ;
+    kg:japaneseLexeme wd:L1827242 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23800-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s23800-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23800> a ontolex:Form ;
+    ontolex:writtenRep "기저"@ko, "基底"@ko-Hani ;
+    ontolex:phoneticRep "기저"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23800-1> a ontolex:LexicalSense ;
+    skos:definition "あるものの底となる部分。"@ja ;
+    kg:japaneseEquivalent "基底"@ja ;
+    kg:englishEquivalent "base; basis; foundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23800-2> a ontolex:LexicalSense ;
+    skos:definition "基礎として物事を導いていく根本となること。"@ja ;
+    kg:japaneseEquivalent "底面"@ja ;
+    kg:englishEquivalent "base"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w90240> a ontolex:Word ;
+    rdfs:label "기조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f90240> ;
+    kg:japaneseForm "基調"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ABF#kanji> ;
+    kg:japaneseReading "きちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90240> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E8%AA%BF> ;
+    kg:jmdictEntry "1219130" ;
+    kg:japaneseLexeme wd:L1347624 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s90240-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s90240-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f90240> a ontolex:Form ;
+    ontolex:writtenRep "기조"@ko, "基調"@ko-Hani ;
+    ontolex:phoneticRep "기조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s90240-1> a ontolex:LexicalSense ;
+    skos:definition "思想・作品・学説などで、一貫して流れる基本的な傾向や方向。"@ja ;
+    kg:japaneseEquivalent "基調"@ja ;
+    kg:englishEquivalent "basic tendency; basic direction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s90240-2> a ontolex:LexicalSense ;
+    skos:definition "時勢や経済情勢の基本的な動き。"@ja ;
+    kg:japaneseEquivalent "基調"@ja ;
+    kg:englishEquivalent "basic trend; flow"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w38772> a ontolex:Word ;
+    rdfs:label "기금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f38772> ;
+    kg:japaneseForm "基金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ききん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38772> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E9%87%91> ;
+    kg:jmdictEntry "1219020" ;
+    ontolex:denotes wd:Q2620430 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565783> ;
+    kg:japaneseLexeme wd:L1343143 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s38772-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f38772> a ontolex:Form ;
+    ontolex:writtenRep "기금"@ko, "基金"@ko-Hani ;
+    ontolex:phoneticRep "기금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s38772-1> a ontolex:LexicalSense ;
+    skos:definition "公共の目的や事業、行事などに使うために集めた金。"@ja ;
+    kg:japaneseEquivalent "基金"@ja, "ファンド"@ja ;
+    kg:englishEquivalent "fund"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w38016> a ontolex:Word ;
+    rdfs:label "기지국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f38016> ;
+    kg:japaneseForm "基地局"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C40#kanji> ;
+    kg:japaneseReading "きちきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38016> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E5%9C%B0%E5%B1%80> ;
+    kg:jmdictEntry "1756690" ;
+    ontolex:denotes wd:Q1379116 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s38016-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f38016> a ontolex:Form ;
+    ontolex:writtenRep "기지국"@ko, "基地局"@ko-Hani ;
+    ontolex:phoneticRep "기지국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s38016-1> a ontolex:LexicalSense ;
+    skos:definition "携帯電話のような移動体通信のために、電波をやりとりする機関。"@ja ;
+    kg:japaneseEquivalent "基地局"@ja ;
+    kg:englishEquivalent "base station"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23605> a ontolex:Word ;
+    rdfs:label "기본기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23605> ;
+    kg:japaneseForm "基本技"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6280#kanji> ;
+    kg:japaneseReading "きほんぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23605> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23605-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23605> a ontolex:Form ;
+    ontolex:writtenRep "기본기"@ko, "基本技"@ko-Hani ;
+    ontolex:phoneticRep "기본기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23605-1> a ontolex:LexicalSense ;
+    skos:definition "何かを学んだり、物事を行うとき最も基礎になる技術。"@ja ;
+    kg:japaneseEquivalent "基本技術"@ja, "基本の技"@ja, "基本技"@ja ;
+    kg:englishEquivalent "basic skills"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w40072> a ontolex:Word ;
+    rdfs:label "기본권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f40072> ;
+    kg:japaneseForm "基本権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "きほんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40072> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC%E6%A8%A9> ;
+    kg:jmdictEntry "2408960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s40072-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f40072> a ontolex:Form ;
+    ontolex:writtenRep "기본권"@ko, "基本權"@ko-Hani ;
+    ontolex:phoneticRep "기본꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s40072-1> a ontolex:LexicalSense ;
+    skos:definition "人間として持つ基本的な権利。"@ja ;
+    kg:japaneseEquivalent "基本権"@ja ;
+    kg:englishEquivalent "basic human rights"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w600860> a ontolex:Word ;
+    rdfs:label "기본법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f600860> ;
+    kg:japaneseForm "基本法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "きほんほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600860> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC%E6%B3%95> ;
+    kg:jmdictEntry "2069530" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565731> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s600860-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s600860-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f600860> a ontolex:Form ;
+    ontolex:writtenRep "기본법"@ko, "基本法"@ko-Hani ;
+    ontolex:phoneticRep "기본뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s600860-1> a ontolex:LexicalSense ;
+    skos:definition "他の諸法の基本となる法律。"@ja ;
+    kg:japaneseEquivalent "基本法"@ja ;
+    kg:englishEquivalent "fundamental law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s600860-2> a ontolex:LexicalSense ;
+    skos:definition "憲法など国家の基本組織を定める法律。"@ja ;
+    kg:japaneseEquivalent "基本法"@ja ;
+    kg:englishEquivalent "fundamental law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23599> a ontolex:Word ;
+    rdfs:label "기본급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23599> ;
+    kg:japaneseForm "基本給"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji> ;
+    kg:japaneseReading "きほんきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23599> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%9C%AC%E7%B5%A6> ;
+    kg:jmdictEntry "1756680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23599-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23599> a ontolex:Form ;
+    ontolex:writtenRep "기본급"@ko, "基本給"@ko-Hani ;
+    ontolex:phoneticRep "기본급"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23599-1> a ontolex:LexicalSense ;
+    skos:definition "全体賃金の中で、様々な手当が含まれていない一定額の給与。"@ja ;
+    kg:japaneseEquivalent "基本給"@ja ;
+    kg:englishEquivalent "base pay"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w38042> a ontolex:Word ;
+    rdfs:label "기준점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f38042> ;
+    kg:japaneseForm "基準点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E96#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "きじゅんてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38042> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%BA%96%E7%82%B9> ;
+    kg:jmdictEntry "1932620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s38042-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s38042-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f38042> a ontolex:Form ;
+    ontolex:writtenRep "기준점"@ko, "基準點"@ko-Hani ;
+    ontolex:phoneticRep "기준쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s38042-1> a ontolex:LexicalSense ;
+    skos:definition "測定したり、数量を数えるとき、基準となる点。"@ja ;
+    kg:japaneseEquivalent "基準点"@ja ;
+    kg:englishEquivalent "datum point; fiducial point; reference point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s38042-2> a ontolex:LexicalSense ;
+    skos:definition "何かを評価したり、決定するときに基準となる考えや事実。"@ja ;
+    kg:japaneseEquivalent "基準点"@ja ;
+    kg:englishEquivalent "basis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23813> a ontolex:Word ;
+    rdfs:label "기준선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23813> ;
+    kg:japaneseForm "基準線"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E96#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji> ;
+    kg:japaneseReading "きじゅんせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23813> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%BA%96%E7%B7%9A> ;
+    kg:jmdictEntry "2782920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23813-1>, <https://realcdh.github.io/kanjigo-lod/k/57FA#s23813-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23813> a ontolex:Form ;
+    ontolex:writtenRep "기준선"@ko, "基準線"@ko-Hani ;
+    ontolex:phoneticRep "기준선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23813-1> a ontolex:LexicalSense ;
+    skos:definition "何かを測ったり、描くときに基準となる線。"@ja ;
+    kg:japaneseEquivalent "基準線"@ja ;
+    kg:englishEquivalent "base line; datum line"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23813-2> a ontolex:LexicalSense ;
+    skos:definition "物事の基準となる考えや事実。"@ja ;
+    kg:japaneseEquivalent "基準線"@ja ;
+    kg:englishEquivalent "base line"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w38043> a ontolex:Word ;
+    rdfs:label "기준량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f38043> ;
+    kg:japaneseForm "基準量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E96#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "きじゅんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38043> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s38043-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f38043> a ontolex:Form ;
+    ontolex:writtenRep "기준량"@ko, "基準量"@ko-Hani ;
+    ontolex:phoneticRep "기준냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s38043-1> a ontolex:LexicalSense ;
+    skos:definition "何かの適当な量を決める時、基準になる量。"@ja ;
+    kg:japaneseEquivalent "基準量"@ja ;
+    kg:englishEquivalent "standard amount"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w40167> a ontolex:Word ;
+    rdfs:label "기간산업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f40167> ;
+    kg:japaneseForm "基幹産業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E79#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "きかんさんぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40167> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E5%B9%B9%E7%94%A3%E6%A5%AD> ;
+    kg:jmdictEntry "1756720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s40167-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f40167> a ontolex:Form ;
+    ontolex:writtenRep "기간산업"@ko, "基幹産業"@ko-Hani ;
+    ontolex:phoneticRep "기간사넙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s40167-1> a ontolex:LexicalSense ;
+    skos:definition "鉄鋼、電気、石油など一国経済の基盤となる産業。"@ja ;
+    kg:japaneseEquivalent "基幹産業"@ja, "キーインダストリー"@ja ;
+    kg:englishEquivalent "key industries; basic industries"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w37955> a ontolex:Word ;
+    rdfs:label "기독교인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f37955> ;
+    kg:japaneseForm "基督教人"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7763#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37955> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s37955-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f37955> a ontolex:Form ;
+    ontolex:writtenRep "기독교인"@ko, "基督敎人"@ko-Hani ;
+    ontolex:phoneticRep "기독꾜인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s37955-1> a ontolex:LexicalSense ;
+    skos:definition "キリスト教を信じる人。"@ja ;
+    kg:japaneseEquivalent "キリスト教徒"@ja, "クリスチャン"@ja ;
+    kg:englishEquivalent "Christian"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w38445> a ontolex:Word ;
+    rdfs:label "기초화장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f38445> ;
+    kg:japaneseForm "基礎化粧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/790E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CA7#kanji> ;
+    kg:japaneseReading "きそけしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38445> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s38445-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f38445> a ontolex:Form ;
+    ontolex:writtenRep "기초화장"@ko, "基礎化粧"@ko-Hani ;
+    ontolex:phoneticRep "기초화장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s38445-1> a ontolex:LexicalSense ;
+    skos:definition "肌を整え、色調化粧を効果的にするための基本化粧。"@ja ;
+    kg:japaneseEquivalent "基礎化粧"@ja, "ベースメイク"@ja ;
+    kg:englishEquivalent "make-up base"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w23812> a ontolex:Word ;
+    rdfs:label "기조연설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f23812> ;
+    kg:japaneseForm "基調演説"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ABF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F14#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji> ;
+    kg:japaneseReading "きちょうえんぜつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23812> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E8%AA%BF%E6%BC%94%E8%AA%AC> ;
+    kg:jmdictEntry "2348550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s23812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f23812> a ontolex:Form ;
+    ontolex:writtenRep "기조연설"@ko, "基調演說"@ko-Hani ;
+    ontolex:phoneticRep "기조연설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s23812-1> a ontolex:LexicalSense ;
+    skos:definition "国会や学会などで重要な人物が参加者の前で、会議の趣旨や方向、政策などを説明するもの。"@ja ;
+    kg:japaneseEquivalent "基調演説"@ja ;
+    kg:englishEquivalent "keynote speech"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w601543> a ontolex:MultiwordExpression ;
+    rdfs:label "기초 대사량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f601543> ;
+    kg:japaneseForm "基礎代謝量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/790E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B1D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "きそたいしゃりょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601543> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E7%A4%8E%E4%BB%A3%E8%AC%9D%E9%87%8F> ;
+    kg:jmdictEntry "2872906" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s601543-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f601543> a ontolex:Form ;
+    ontolex:writtenRep "기초 대사량"@ko, "基礎代謝量"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s601543-1> a ontolex:LexicalSense ;
+    skos:definition "生命を維持するために必要な最小限のエネルギー量。"@ja ;
+    kg:japaneseEquivalent "基礎代謝量"@ja ;
+    kg:englishEquivalent "basal metabolic rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#w600316> a ontolex:Word ;
+    rdfs:label "기준치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57FA#f600316> ;
+    kg:japaneseForm "基準値"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E96#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5024#kanji> ;
+    kg:japaneseReading "きじゅんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600316> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%BA%E6%BA%96%E5%80%A4> ;
+    kg:jmdictEntry "2348490" ;
+    ontolex:denotes wd:Q1626599 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57FA#s600316-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#f600316> a ontolex:Form ;
+    ontolex:writtenRep "기준치"@ko, "基準値"@ko-Hani ;
+    ontolex:phoneticRep "기준치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57FA#s600316-1> a ontolex:LexicalSense ;
+    skos:definition "正か否かを見分ける目安となる数値。"@ja ;
+    kg:japaneseEquivalent "基準値"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .

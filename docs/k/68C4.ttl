@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/68C4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/68C4#kanji> a kg:Kanji ;
+    rdfs:label "棄"@ja ;
+    skos:exactMatch wd:Q55765836 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/68C4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/68C4#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/68C4#w40158> a ontolex:Word ;
+    rdfs:label "기각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/68C4#f40158> ;
+    kg:japaneseForm "棄却"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/68C4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5374#kanji> ;
+    kg:japaneseReading "ききゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40158> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%84%E5%8D%B4> ;
+    kg:jmdictEntry "1220660" ;
+    kg:japaneseLexeme wd:L1342961 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/68C4#s40158-1> .
+<https://realcdh.github.io/kanjigo-lod/k/68C4#f40158> a ontolex:Form ;
+    ontolex:writtenRep "기각"@ko, "棄却"@ko-Hani ;
+    ontolex:phoneticRep "기각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/68C4#s40158-1> a ontolex:LexicalSense ;
+    skos:definition "裁判所が法的に提起された問題や案件などを、理由がないと判断して受け入れないと決めること。"@ja ;
+    kg:japaneseEquivalent "棄却"@ja, "却下"@ja, "放棄"@ja ;
+    kg:englishEquivalent "dismissal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/68C4#w38769> a ontolex:Word ;
+    rdfs:label "기권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/68C4#f38769> ;
+    kg:japaneseForm "棄権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/68C4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "きけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=38769> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%84%E6%A8%A9> ;
+    kg:jmdictEntry "1220670" ;
+    kg:japaneseLexeme wd:L1343795 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/68C4#s38769-1> .
+<https://realcdh.github.io/kanjigo-lod/k/68C4#f38769> a ontolex:Form ;
+    ontolex:writtenRep "기권"@ko, "棄權"@ko-Hani ;
+    ontolex:phoneticRep "기꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/68C4#s38769-1> a ontolex:LexicalSense ;
+    skos:definition "投票、選挙、競技などに参加できる権利を自ら捨てること。"@ja ;
+    kg:japaneseEquivalent "棄権"@ja, "放棄"@ja, "断念"@ja ;
+    kg:englishEquivalent "waiving"@en .

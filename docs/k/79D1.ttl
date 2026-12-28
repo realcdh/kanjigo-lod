@@ -1,0 +1,383 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/79D1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> a kg:Kanji ;
+    rdfs:label "科"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552692 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120070000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/79D1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#r1> a kg:SoundPair ;
+    kg:onyomi "カ"@ja-Kana ;
+    kg:hangul "과"@ko ;
+    kg:wordCount 63 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21353> a ontolex:Word ;
+    rdfs:label "과학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21353> ;
+    kg:japaneseForm "科学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "かがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21353> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E5%AD%A6> ;
+    kg:jmdictEntry "1192700" ;
+    ontolex:denotes wd:Q336 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571322> ;
+    kg:japaneseLexeme wd:L711788 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21353-1>, <https://realcdh.github.io/kanjigo-lod/k/79D1#s21353-2> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21353> a ontolex:Form ;
+    ontolex:writtenRep "과학"@ko, "科學"@ko-Hani ;
+    ontolex:phoneticRep "과학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21353-1> a ontolex:LexicalSense ;
+    skos:definition "自然で起きる現象を研究する学問。"@ja ;
+    kg:japaneseEquivalent "科学"@ja, "サイエンス"@ja ;
+    kg:englishEquivalent "science"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21353-2> a ontolex:LexicalSense ;
+    skos:definition "自然と人間社会の真理や法則を究めようとする学問。"@ja ;
+    kg:japaneseEquivalent "科学"@ja, "サイエンス"@ja ;
+    kg:englishEquivalent "science"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w60198> a ontolex:Word ;
+    rdfs:label "과목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f60198> ;
+    kg:japaneseForm "科目"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76EE#kanji> ;
+    kg:japaneseReading "かもく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60198> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E7%9B%AE> ;
+    kg:jmdictEntry "1590600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s60198-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f60198> a ontolex:Form ;
+    ontolex:writtenRep "과목"@ko, "科目"@ko-Hani ;
+    ontolex:phoneticRep "과목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s60198-1> a ontolex:LexicalSense ;
+    skos:definition "教えたり、学ぶ知識を分野別に分類したもの。"@ja ;
+    kg:japaneseEquivalent "科目"@ja, "課目"@ja ;
+    kg:englishEquivalent "subject"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w18289> a ontolex:Word ;
+    rdfs:label "과장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f18289> ;
+    kg:japaneseForm "科長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "かちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18289> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s18289-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f18289> a ontolex:Form ;
+    ontolex:writtenRep "과장"@ko, "科長"@ko-Hani ;
+    ontolex:phoneticRep "과장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s18289-1> a ontolex:LexicalSense ;
+    skos:definition "大学や病院などで、一科の責任者。"@ja ;
+    kg:japaneseEquivalent "科長"@ja ;
+    kg:englishEquivalent "head; chief; director; supervisor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21720> a ontolex:Word ;
+    rdfs:label "과학책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21720> ;
+    kg:japaneseForm "科学冊"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/518A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21720> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21720-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21720> a ontolex:Form ;
+    ontolex:writtenRep "과학책"@ko, "科學冊"@ko-Hani ;
+    ontolex:phoneticRep "과학책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21720-1> a ontolex:LexicalSense ;
+    skos:definition "科学に関する考えや知識が記されている本。"@ja ;
+    kg:japaneseEquivalent "科学の本"@ja ;
+    kg:englishEquivalent "science book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21715> a ontolex:Word ;
+    rdfs:label "과학화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21715> ;
+    kg:japaneseForm "科学化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "かがくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21715> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21715-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21715> a ontolex:Form ;
+    ontolex:writtenRep "과학화"@ko, "科學化"@ko-Hani ;
+    ontolex:phoneticRep "과하콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21715-1> a ontolex:LexicalSense ;
+    skos:definition "科学的な体系や方法を整えていること。または整えさせること。"@ja ;
+    kg:japaneseEquivalent "科学化"@ja ;
+    kg:englishEquivalent "using the scientific method"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21531> a ontolex:Word ;
+    rdfs:label "과학성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21531> ;
+    kg:japaneseForm "科学性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "かがくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21531> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21531-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21531> a ontolex:Form ;
+    ontolex:writtenRep "과학성"@ko, "科學性"@ko-Hani ;
+    ontolex:phoneticRep "과학썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21531-1> a ontolex:LexicalSense ;
+    skos:definition "科学的な面から見た正確性や妥当性。"@ja ;
+    kg:japaneseEquivalent "科学性"@ja ;
+    kg:englishEquivalent "being scientifically accurate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21645> a ontolex:Word ;
+    rdfs:label "과학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21645> ;
+    kg:japaneseForm "科学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21645> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "1192760" ;
+    kg:japaneseLexeme wd:L1523307 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21645-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21645> a ontolex:Form ;
+    ontolex:writtenRep "과학적"@ko, "科學的"@ko-Hani ;
+    ontolex:phoneticRep "과학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21645-1> a ontolex:LexicalSense ;
+    skos:definition "科学の論理や体系に合っていること。"@ja ;
+    kg:japaneseEquivalent "科学的"@ja ;
+    kg:englishEquivalent "being scientific"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21652> a ontolex:Word ;
+    rdfs:label "과학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21652> ;
+    kg:japaneseForm "科学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21652> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "1192760" ;
+    kg:japaneseLexeme wd:L1523307 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21652-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21652> a ontolex:Form ;
+    ontolex:writtenRep "과학적"@ko, "科學的"@ko-Hani ;
+    ontolex:phoneticRep "과학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21652-1> a ontolex:LexicalSense ;
+    skos:definition "科学の論理や体系に合っているさま。"@ja ;
+    kg:japaneseEquivalent "科学的"@ja ;
+    kg:englishEquivalent "scientific"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21640> a ontolex:Word ;
+    rdfs:label "과학자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21640> ;
+    kg:japaneseForm "科学者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "かがくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21640> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E5%AD%A6%E8%80%85> ;
+    kg:jmdictEntry "1192750" ;
+    ontolex:denotes wd:Q901 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564437> ;
+    kg:japaneseLexeme wd:L1831460 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21640-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21640> a ontolex:Form ;
+    ontolex:writtenRep "과학자"@ko, "科學者"@ko-Hani ;
+    ontolex:phoneticRep "과학짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21640-1> a ontolex:LexicalSense ;
+    skos:definition "科学を専門的に研究する人。"@ja ;
+    kg:japaneseEquivalent "科学者"@ja ;
+    kg:englishEquivalent "scientist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21528> a ontolex:Word ;
+    rdfs:label "과학관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21528> ;
+    kg:japaneseForm "科学館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "かがくかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21528> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E5%AD%A6%E9%A4%A8> ;
+    kg:jmdictEntry "2714820" ;
+    ontolex:denotes wd:Q588140 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21528-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21528> a ontolex:Form ;
+    ontolex:writtenRep "과학관"@ko, "科學館"@ko-Hani ;
+    ontolex:phoneticRep "과학꽌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21528-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人々が見学できるように科学に関する様々なものを展示している所。"@ja ;
+    kg:japaneseEquivalent "科学館"@ja ;
+    kg:englishEquivalent "science museum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w42313> a ontolex:Word ;
+    rdfs:label "과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f42313> ;
+    kg:japaneseForm "科"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> ;
+    kg:japaneseReading "か"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42313> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91> ;
+    kg:jmdictEntry "1192680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s42313-1>, <https://realcdh.github.io/kanjigo-lod/k/79D1#s42313-2>, <https://realcdh.github.io/kanjigo-lod/k/79D1#s42313-3> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f42313> a ontolex:Form ;
+    ontolex:writtenRep "과"@ko, "科"@ko-Hani ;
+    ontolex:phoneticRep "과"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s42313-1> a ontolex:LexicalSense ;
+    skos:definition "学校や病院などで、学科や専門的な研究分野を区分する単位。"@ja ;
+    kg:japaneseEquivalent "科"@ja ;
+    kg:englishEquivalent "department; major"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s42313-2> a ontolex:LexicalSense ;
+    skos:definition "学科や専門分野などを示す語。"@ja ;
+    kg:japaneseEquivalent "科"@ja ;
+    kg:englishEquivalent "department"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s42313-3> a ontolex:LexicalSense ;
+    skos:definition "生物の分類段階の一つで「目」の下、「属」の上にある段階。"@ja ;
+    kg:japaneseEquivalent "科"@ja ;
+    kg:englishEquivalent "family"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w23954> a ontolex:Word ;
+    rdfs:label "과거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f23954> ;
+    kg:japaneseForm "科挙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji> ;
+    kg:japaneseReading "かきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23954> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E6%8C%99> ;
+    kg:jmdictEntry "1192770" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564772> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s23954-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f23954> a ontolex:Form ;
+    ontolex:writtenRep "과거"@ko, "科擧"@ko-Hani ;
+    ontolex:phoneticRep "과거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s23954-1> a ontolex:LexicalSense ;
+    skos:definition "高麗(コリョ)時代と朝鮮(チョソン)時代に実施された、官吏を選ぶための国家試験。"@ja ;
+    kg:japaneseEquivalent "科挙"@ja ;
+    kg:englishEquivalent "gwageo; civil service examination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w25584> a ontolex:Word ;
+    rdfs:label "과료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f25584> ;
+    kg:japaneseForm "科料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "かりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A7%91%E6%96%99> ;
+    kg:jmdictEntry "1192780" ;
+    ontolex:denotes wd:Q8015648 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s25584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f25584> a ontolex:Form ;
+    ontolex:writtenRep "과료"@ko, "科料"@ko-Hani ;
+    ontolex:phoneticRep "과료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s25584-1> a ontolex:LexicalSense ;
+    skos:definition "軽い犯罪に科す少ない金額の罰金。"@ja ;
+    kg:japaneseEquivalent "科料"@ja ;
+    kg:englishEquivalent "fine; penalty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w21542> a ontolex:Word ;
+    rdfs:label "과학도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f21542> ;
+    kg:japaneseForm "科学徒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F92#kanji> ;
+    kg:japaneseReading "かがくと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21542> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s21542-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f21542> a ontolex:Form ;
+    ontolex:writtenRep "과학도"@ko, "科學徒"@ko-Hani ;
+    ontolex:phoneticRep "과학또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s21542-1> a ontolex:LexicalSense ;
+    skos:definition "科学を専門に学び研究する人。"@ja ;
+    kg:japaneseEquivalent "科学徒"@ja ;
+    kg:englishEquivalent "scientist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w25227> a ontolex:Word ;
+    rdfs:label "과거제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f25227> ;
+    kg:japaneseForm "科挙制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "かきょせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25227> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s25227-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f25227> a ontolex:Form ;
+    ontolex:writtenRep "과거제"@ko, "科擧制"@ko-Hani ;
+    ontolex:phoneticRep "과거제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s25227-1> a ontolex:LexicalSense ;
+    skos:definition "高麗(コリョ)時代と朝鮮(チョソン)時代に試験を行って官吏を選んだ制度。"@ja ;
+    kg:japaneseEquivalent "科挙制"@ja ;
+    kg:englishEquivalent "gwageoje; civil service examination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#w600049> a ontolex:MultiwordExpression ;
+    rdfs:label "과거 제도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/79D1#f600049> ;
+    kg:japaneseForm "科挙制度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "かきょせいど"@ja-Hira ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600049> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/79D1#s600049-1> .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#f600049> a ontolex:Form ;
+    ontolex:writtenRep "과거 제도"@ko, "科擧制度"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/79D1#s600049-1> a ontolex:LexicalSense ;
+    skos:definition "高麗(コリョ)時代と朝鮮(チョソン)時代に実施された、官吏を選ぶための国家試験。"@ja ;
+    kg:japaneseEquivalent "科挙制度"@ja ;
+    kg:englishEquivalent "civil service examination"@en .

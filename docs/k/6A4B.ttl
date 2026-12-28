@@ -1,0 +1,104 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A4B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#kanji> a kg:Kanji ;
+    rdfs:label "橋"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54873132 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130370000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6A4B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "교"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#w30689> a ontolex:Word ;
+    rdfs:label "교량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A4B#f30689> ;
+    kg:japaneseForm "橋梁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6881#kanji> ;
+    kg:japaneseReading "きょうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30689> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A9%8B%E6%A2%81> ;
+    kg:jmdictEntry "1237460" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567253> ;
+    kg:japaneseLexeme wd:L1370289 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A4B#s30689-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#f30689> a ontolex:Form ;
+    ontolex:writtenRep "교량"@ko, "橋梁"@ko-Hani ;
+    ontolex:phoneticRep "교량"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#s30689-1> a ontolex:LexicalSense ;
+    skos:definition "人や車が通れるように河川や海に設置した橋。"@ja ;
+    kg:japaneseEquivalent "橋梁"@ja ;
+    kg:englishEquivalent "bridge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#w30886> a ontolex:Word ;
+    rdfs:label "교각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A4B#f30886> ;
+    kg:japaneseForm "橋脚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/811A#kanji> ;
+    kg:japaneseReading "きょうきゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30886> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A9%8B%E8%84%9A> ;
+    kg:jmdictEntry "1237420" ;
+    ontolex:denotes wd:Q335297 ;
+    kg:japaneseLexeme wd:L1524990 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A4B#s30886-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#f30886> a ontolex:Form ;
+    ontolex:writtenRep "교각"@ko, "橋脚"@ko-Hani ;
+    ontolex:phoneticRep "교각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#s30886-1> a ontolex:LexicalSense ;
+    skos:definition "橋げたを支える柱。"@ja ;
+    kg:japaneseEquivalent "橋脚"@ja ;
+    kg:englishEquivalent "bridge pier"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#w30684> a ontolex:Word ;
+    rdfs:label "교두보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A4B#f30684> ;
+    kg:japaneseForm "橋頭堡"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5821#kanji> ;
+    kg:japaneseReading "きょうとうほ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30684> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A9%8B%E9%A0%AD%E5%A0%A1> ;
+    kg:jmdictEntry "1237450" ;
+    ontolex:denotes wd:Q996524 ;
+    kg:japaneseLexeme wd:L1829580 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A4B#s30684-1>, <https://realcdh.github.io/kanjigo-lod/k/6A4B#s30684-2>, <https://realcdh.github.io/kanjigo-lod/k/6A4B#s30684-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#f30684> a ontolex:Form ;
+    ontolex:writtenRep "교두보"@ko, "橋頭堡"@ko-Hani ;
+    ontolex:phoneticRep "교두보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#s30684-1> a ontolex:LexicalSense ;
+    skos:definition "戦争中に敵に橋を奪われないよう、守るために積んだ施設物。"@ja ;
+    kg:japaneseEquivalent "橋頭堡"@ja ;
+    kg:englishEquivalent "bridgehead"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#s30684-2> a ontolex:LexicalSense ;
+    skos:definition "敵軍が占領している海辺や川岸のある区域を確保して設けた小さい陣地。"@ja ;
+    kg:japaneseEquivalent "橋頭堡"@ja ;
+    kg:englishEquivalent "bridgehead; beachhead"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A4B#s30684-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) ある事から次の段階へ進むための足場。"@ja ;
+    kg:japaneseEquivalent "橋頭堡"@ja, "足がかり"@ja ;
+    kg:englishEquivalent "foothold; springboard"@en .

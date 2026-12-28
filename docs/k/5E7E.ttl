@@ -1,0 +1,155 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E7E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#kanji> a kg:Kanji ;
+    rdfs:label "幾"@ja ;
+    skos:exactMatch wd:Q55414119 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5E7E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "기"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#w26196> a ontolex:Word ;
+    rdfs:label "기하학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7E#f26196> ;
+    kg:japaneseForm "幾何学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F55#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "きかがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26196> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BE%E4%BD%95%E5%AD%A6> ;
+    kg:jmdictEntry "1220020" ;
+    ontolex:denotes wd:Q8087 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565738> ;
+    kg:japaneseLexeme wd:L1549011 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7E#s26196-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#f26196> a ontolex:Form ;
+    ontolex:writtenRep "기하학"@ko, "幾何學"@ko-Hani ;
+    ontolex:phoneticRep "기하학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#s26196-1> a ontolex:LexicalSense ;
+    skos:definition "点、線、面、立体の模様や大きさ、位置などに関して研究する学問。"@ja ;
+    kg:japaneseEquivalent "幾何学"@ja, "ジオメトリー"@ja ;
+    kg:englishEquivalent "geometry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#w601545> a ontolex:Word ;
+    rdfs:label "기하학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7E#f601545> ;
+    kg:japaneseForm "幾何学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F55#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きかがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601545> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BE%E4%BD%95%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "2123670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7E#s601545-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#f601545> a ontolex:Form ;
+    ontolex:writtenRep "기하학적"@ko, "幾何學的"@ko-Hani ;
+    ontolex:phoneticRep "기하학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#s601545-1> a ontolex:LexicalSense ;
+    skos:definition "点、線、面、立体の形や大きさ、位置などについて研究する学問に基づくもの。 または、そのような学問に関連するもの。"@ja ;
+    kg:japaneseEquivalent "幾何学的"@ja ;
+    kg:englishEquivalent "geometric"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#w601546> a ontolex:Word ;
+    rdfs:label "기하학적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7E#f601546> ;
+    kg:japaneseForm "幾何学的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F55#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きかがくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601546> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BE%E4%BD%95%E5%AD%A6%E7%9A%84> ;
+    kg:jmdictEntry "2123670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7E#s601546-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#f601546> a ontolex:Form ;
+    ontolex:writtenRep "기하학적"@ko, "幾何學的"@ko-Hani ;
+    ontolex:phoneticRep "기하학쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#s601546-1> a ontolex:LexicalSense ;
+    skos:definition "点、線、面、立体の形や大きさ、位置などについて研究する学問に基づく。 または、そのような学問に関連するさま。"@ja ;
+    kg:japaneseEquivalent "幾何学的"@ja ;
+    kg:englishEquivalent "geometric"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#w26193> a ontolex:Word ;
+    rdfs:label "기하급수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7E#f26193> ;
+    kg:japaneseForm "幾何級数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F55#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "きかきゅうすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26193> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BE%E4%BD%95%E7%B4%9A%E6%95%B0> ;
+    kg:jmdictEntry "1779900" ;
+    kg:japaneseLexeme wd:L1262449 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7E#s26193-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#f26193> a ontolex:Form ;
+    ontolex:writtenRep "기하급수"@ko, "幾何級數"@ko-Hani ;
+    ontolex:phoneticRep "기하급쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#s26193-1> a ontolex:LexicalSense ;
+    skos:definition "数や量が非常に速い速度で多くなること。"@ja ;
+    kg:japaneseEquivalent "幾何級数"@ja ;
+    kg:englishEquivalent "geometric progression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#w26195> a ontolex:Word ;
+    rdfs:label "기하급수적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7E#f26195> ;
+    kg:japaneseForm "幾何級数的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F55#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きかきゅうすうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26195> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BE%E4%BD%95%E7%B4%9A%E6%95%B0%E7%9A%84> ;
+    kg:jmdictEntry "2198180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7E#s26195-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#f26195> a ontolex:Form ;
+    ontolex:writtenRep "기하급수적"@ko, "幾何級數的"@ko-Hani ;
+    ontolex:phoneticRep "기하급쑤적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#s26195-1> a ontolex:LexicalSense ;
+    skos:definition "数や量が非常に速い速度で多くなること。"@ja ;
+    kg:japaneseEquivalent "幾何級数的"@ja ;
+    kg:englishEquivalent "geometric progression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#w26194> a ontolex:Word ;
+    rdfs:label "기하급수적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E7E#f26194> ;
+    kg:japaneseForm "幾何級数的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E7E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F55#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きかきゅうすうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26194> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B9%BE%E4%BD%95%E7%B4%9A%E6%95%B0%E7%9A%84> ;
+    kg:jmdictEntry "2198180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E7E#s26194-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#f26194> a ontolex:Form ;
+    ontolex:writtenRep "기하급수적"@ko, "幾何級數的"@ko-Hani ;
+    ontolex:phoneticRep "기하급쑤적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E7E#s26194-1> a ontolex:LexicalSense ;
+    skos:definition "数や量が非常に速い速度で多くなるさま。"@ja ;
+    kg:japaneseEquivalent "幾何級数的"@ja ;
+    kg:englishEquivalent "geometrically progressing"@en .

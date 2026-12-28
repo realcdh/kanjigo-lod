@@ -1,0 +1,74 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FD8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#kanji> a kg:Kanji ;
+    rdfs:label "忘"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918694 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161700000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5FD8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#r1> a kg:SoundPair ;
+    kg:onyomi "ボウ"@ja-Kana ;
+    kg:hangul "망"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#w51603> a ontolex:Word ;
+    rdfs:label "망각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FD8#f51603> ;
+    kg:japaneseForm "忘却"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FD8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5374#kanji> ;
+    kg:japaneseReading "ぼうきゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51603> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%98%E5%8D%B4> ;
+    kg:jmdictEntry "1519260" ;
+    ontolex:denotes wd:Q1377840 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/032551434> ;
+    kg:japaneseLexeme wd:L1227032 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FD8#s51603-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#f51603> a ontolex:Form ;
+    ontolex:writtenRep "망각"@ko, "忘却"@ko-Hani ;
+    ontolex:phoneticRep "망각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#s51603-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や内容を忘れてしまうこと。"@ja ;
+    kg:japaneseEquivalent "忘却"@ja ;
+    kg:englishEquivalent "oblivion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#w51616> a ontolex:Word ;
+    rdfs:label "망년회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FD8#f51616> ;
+    kg:japaneseForm "忘年会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FD8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "ぼうねんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51616> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%98%E5%B9%B4%E4%BC%9A> ;
+    kg:jmdictEntry "1519280" ;
+    kg:japaneseLexeme wd:L1518785 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FD8#s51616-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#f51616> a ontolex:Form ;
+    ontolex:writtenRep "망년회"@ko, "忘年會"@ko-Hani ;
+    ontolex:phoneticRep "망년회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FD8#s51616-1> a ontolex:LexicalSense ;
+    skos:definition "年が暮れるころ、一年間の苦労や心労を忘れて新年を迎えようという趣旨で催す宴会。"@ja ;
+    kg:japaneseEquivalent "忘年会"@ja ;
+    kg:englishEquivalent "year-end party"@en .

@@ -1,0 +1,11 @@
+# 漢字は同じなのに訳語がちがう、初級と中級の語
+PREFIX kg: <https://realcdh.github.io/kanjigo-lod/vocab#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?漢字 ?韓国語 (GROUP_CONCAT(DISTINCT ?訳; separator="、") AS ?日本語の訳) WHERE {
+  ?w kg:matchType kg:ShiftedMeaning ; kg:level ?レベル ;
+     kg:japaneseForm ?漢字 ; rdfs:label ?韓国語 ; ontolex:sense/kg:japaneseEquivalent ?訳 .
+  FILTER(?レベル IN ("初級"@ja, "中級"@ja) && STRLEN(?漢字) >= 2)
+} GROUP BY ?w ?漢字 ?韓国語 ORDER BY ?漢字

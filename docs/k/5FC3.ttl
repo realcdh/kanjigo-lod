@@ -1,0 +1,844 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FC3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> a kg:Kanji ;
+    rdfs:label "心"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q22947588 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120840000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5FC3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#r1> a kg:SoundPair ;
+    kg:onyomi "シン"@ja-Kana ;
+    kg:hangul "심"@ko ;
+    kg:wordCount 155 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w16463> a ontolex:Word ;
+    rdfs:label "심정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f16463> ;
+    kg:japaneseForm "心情"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60C5#kanji> ;
+    kg:japaneseReading "しんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16463> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E6%83%85> ;
+    kg:jmdictEntry "1360720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s16463-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s16463-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f16463> a ontolex:Form ;
+    ontolex:writtenRep "심정"@ko, "心情"@ko-Hani ;
+    ontolex:phoneticRep "심정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s16463-1> a ontolex:LexicalSense ;
+    skos:definition "心の中にある感情や思い。"@ja ;
+    kg:japaneseEquivalent "心情"@ja ;
+    kg:englishEquivalent "feeling; thought"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s16463-2> a ontolex:LexicalSense ;
+    skos:definition "気を遣う態度。"@ja ;
+    kg:japaneseEquivalent "心情"@ja, "心遣い"@ja ;
+    kg:englishEquivalent "temper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w65005> a ontolex:Word ;
+    rdfs:label "심리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f65005> ;
+    kg:japaneseForm "心理"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji> ;
+    kg:japaneseReading "しんり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65005> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%90%86> ;
+    kg:jmdictEntry "1361000" ;
+    kg:japaneseLexeme wd:L1310823 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s65005-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s65005-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f65005> a ontolex:Form ;
+    ontolex:writtenRep "심리"@ko, "心理"@ko-Hani ;
+    ontolex:phoneticRep "심니"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s65005-1> a ontolex:LexicalSense ;
+    skos:definition "心の動きや意識の状態。"@ja ;
+    kg:japaneseEquivalent "心理"@ja ;
+    kg:englishEquivalent "mentality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s65005-2> a ontolex:LexicalSense ;
+    skos:definition "人間と動物の心の状態や行動を研究する学問。"@ja ;
+    kg:japaneseEquivalent "心理"@ja, "心理学"@ja ;
+    kg:englishEquivalent "psychology"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w16451> a ontolex:Word ;
+    rdfs:label "심장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f16451> ;
+    kg:japaneseForm "心臓"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81D3#kanji> ;
+    kg:japaneseReading "しんぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16451> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%87%93> ;
+    kg:jmdictEntry "1360770" ;
+    ontolex:denotes wd:Q1072 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571194> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s16451-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s16451-2>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s16451-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f16451> a ontolex:Form ;
+    ontolex:writtenRep "심장"@ko, "心臟"@ko-Hani ;
+    ontolex:phoneticRep "심장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s16451-1> a ontolex:LexicalSense ;
+    skos:definition "血液を全身に送る器官。"@ja ;
+    kg:japaneseEquivalent "心臓"@ja ;
+    kg:englishEquivalent "heart"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s16451-2> a ontolex:LexicalSense ;
+    skos:definition "中心になるところを比喩的にいう語。"@ja ;
+    kg:japaneseEquivalent "心臓"@ja, "中心"@ja ;
+    kg:englishEquivalent "heart"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s16451-3> a ontolex:LexicalSense ;
+    skos:definition "人の心を比喩的にいう語。"@ja ;
+    kg:japaneseEquivalent "心"@ja, "度胸"@ja, "ハート"@ja ;
+    kg:englishEquivalent "heart"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w16437> a ontolex:Word ;
+    rdfs:label "심리적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f16437> ;
+    kg:japaneseForm "心理的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しんりてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16437> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%90%86%E7%9A%84> ;
+    kg:jmdictEntry "1793630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s16437-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f16437> a ontolex:Form ;
+    ontolex:writtenRep "심리적"@ko, "心理的"@ko-Hani ;
+    ontolex:phoneticRep "심니적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s16437-1> a ontolex:LexicalSense ;
+    skos:definition "心の状態と関連すること。"@ja ;
+    kg:japaneseEquivalent "心理的"@ja ;
+    kg:englishEquivalent "psychological"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w16434> a ontolex:Word ;
+    rdfs:label "심리적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f16434> ;
+    kg:japaneseForm "心理的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しんりてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16434> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%90%86%E7%9A%84> ;
+    kg:jmdictEntry "1793630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s16434-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f16434> a ontolex:Form ;
+    ontolex:writtenRep "심리적"@ko, "心理的"@ko-Hani ;
+    ontolex:phoneticRep "심니적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s16434-1> a ontolex:LexicalSense ;
+    skos:definition "心の状態に関するさま。"@ja ;
+    kg:japaneseEquivalent "心理的"@ja ;
+    kg:englishEquivalent "mental"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66180> a ontolex:Word ;
+    rdfs:label "심장병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66180> ;
+    kg:japaneseForm "心臓病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "しんぞうびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66180> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%87%93%E7%97%85> ;
+    kg:jmdictEntry "1793880" ;
+    ontolex:denotes wd:Q190805 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571196> ;
+    kg:japaneseLexeme wd:L1828617 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66180-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66180> a ontolex:Form ;
+    ontolex:writtenRep "심장병"@ko, "心臟病"@ko-Hani ;
+    ontolex:phoneticRep "심장뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66180-1> a ontolex:LexicalSense ;
+    skos:definition "心臓に生じる色々な病気。"@ja ;
+    kg:japaneseEquivalent "心臓病"@ja ;
+    kg:englishEquivalent "heart disease"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66178> a ontolex:MultiwordExpression ;
+    rdfs:label "심장 마비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66178> ;
+    kg:japaneseForm "心臓麻痺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9EBB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75FA#kanji> ;
+    kg:japaneseReading "しんぞうまひ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66178> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%87%93%E9%BA%BB%E7%97%BA> ;
+    kg:jmdictEntry "1793890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66178-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66178> a ontolex:Form ;
+    ontolex:writtenRep "심장 마비"@ko, "心臟痲痹"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66178-1> a ontolex:LexicalSense ;
+    skos:definition "心臓が急に動かなくなること。"@ja ;
+    kg:japaneseEquivalent "心臓麻痺"@ja ;
+    kg:englishEquivalent "heart failure; heart attack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w91868> a ontolex:Word ;
+    rdfs:label "심"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f91868> ;
+    kg:japaneseForm "心"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji> ;
+    kg:japaneseReading "しん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91868> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83> ;
+    kg:jmdictEntry "1595125" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-2>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-3>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-4>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-5> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f91868> a ontolex:Form ;
+    ontolex:writtenRep "심"@ko, "心"@ko-Hani ;
+    ontolex:phoneticRep "심"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-1> a ontolex:LexicalSense ;
+    skos:definition "穀物の粉の生地を小さく丸めたもの。"@ja ;
+    kg:englishEquivalent "dumpling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-2> a ontolex:LexicalSense ;
+    skos:definition "植物の中心にある固い部分。"@ja ;
+    kg:japaneseEquivalent "心"@ja, "芯"@ja ;
+    kg:englishEquivalent "core; string; fiber"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-3> a ontolex:LexicalSense ;
+    skos:definition "上着の襟や肩を固くするために中に入れる布地。"@ja ;
+    kg:japaneseEquivalent "心"@ja, "芯"@ja, "心地"@ja, "芯地"@ja ;
+    kg:englishEquivalent "interlining"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-4> a ontolex:LexicalSense ;
+    skos:definition "鉛筆、ペンなどの筆記用具の中に入っている、字を書くのに用いられる部分。"@ja ;
+    kg:japaneseEquivalent "心"@ja, "芯"@ja ;
+    kg:englishEquivalent "lead; refill"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91868-5> a ontolex:LexicalSense ;
+    skos:definition "ろうそくの中に入っている、火を灯すひも状のもの。"@ja ;
+    kg:japaneseEquivalent "心"@ja, "芯"@ja, "灯心"@ja, "灯芯"@ja ;
+    kg:englishEquivalent "wick"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66188> a ontolex:Word ;
+    rdfs:label "심중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66188> ;
+    kg:japaneseForm "心中"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    kg:japaneseReading "しんちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66188> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E4%B8%AD> ;
+    kg:jmdictEntry "1609980" ;
+    kg:japaneseLexeme wd:L1369334 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66188-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66188> a ontolex:Form ;
+    ontolex:writtenRep "심중"@ko, "心中"@ko-Hani ;
+    ontolex:phoneticRep "심중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66188-1> a ontolex:LexicalSense ;
+    skos:definition "表に現れない心の深いところ。"@ja ;
+    kg:japaneseEquivalent "心中"@ja ;
+    kg:englishEquivalent "one´s intention; one´s inmost thoughts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66252> a ontolex:Word ;
+    rdfs:label "심경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66252> ;
+    kg:japaneseForm "心境"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji> ;
+    kg:japaneseReading "しんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66252> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E5%A2%83> ;
+    kg:jmdictEntry "1360630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66252-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66252> a ontolex:Form ;
+    ontolex:writtenRep "심경"@ko, "心境"@ko-Hani ;
+    ontolex:phoneticRep "심경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66252-1> a ontolex:LexicalSense ;
+    skos:definition "心の状態。"@ja ;
+    kg:japaneseEquivalent "心境"@ja ;
+    kg:englishEquivalent "mental state; mind; feelings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66195> a ontolex:Word ;
+    rdfs:label "심지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66195> ;
+    kg:japaneseForm "心志"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD7#kanji> ;
+    kg:japaneseReading "しんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66195> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66195-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66195> a ontolex:Form ;
+    ontolex:writtenRep "심지"@ko, "心志"@ko-Hani ;
+    ontolex:phoneticRep "심지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66195-1> a ontolex:LexicalSense ;
+    skos:definition "心の中に持っている意志。"@ja ;
+    kg:japaneseEquivalent "心志"@ja, "意志"@ja, "志"@ja ;
+    kg:englishEquivalent "determination; will; mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66024> a ontolex:Word ;
+    rdfs:label "심사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66024> ;
+    kg:japaneseForm "心思"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/601D#kanji> ;
+    kg:japaneseReading "しんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66024> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66024-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66024-2>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66024-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66024> a ontolex:Form ;
+    ontolex:writtenRep "심사"@ko, "心思"@ko-Hani ;
+    ontolex:phoneticRep "심사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66024-1> a ontolex:LexicalSense ;
+    skos:definition "ある物事への感情・心。"@ja ;
+    kg:japaneseEquivalent "心思"@ja, "心"@ja, "思い"@ja, "考え"@ja ;
+    kg:englishEquivalent "feeling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66024-2> a ontolex:LexicalSense ;
+    skos:definition "気に入らなくて邪魔したり、困らせようとする気持ち。"@ja ;
+    kg:japaneseEquivalent "悪意"@ja, "意地悪さ"@ja ;
+    kg:englishEquivalent "grudge"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66024-3> a ontolex:LexicalSense ;
+    skos:definition "何かをしようとする理由・意図。"@ja ;
+    kg:japaneseEquivalent "考え"@ja, "意図"@ja ;
+    kg:englishEquivalent "aim; intent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66137> a ontolex:Word ;
+    rdfs:label "심성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66137> ;
+    kg:japaneseForm "心性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "しんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66137> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E6%80%A7> ;
+    kg:jmdictEntry "1793420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66137-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66137> a ontolex:Form ;
+    ontolex:writtenRep "심성"@ko, "心性"@ko-Hani ;
+    ontolex:phoneticRep "심성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66137-1> a ontolex:LexicalSense ;
+    skos:definition "生まれつきの心遣い。"@ja ;
+    kg:japaneseEquivalent "心性"@ja ;
+    kg:englishEquivalent "nature; disposition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66225> a ontolex:Word ;
+    rdfs:label "심려"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66225> ;
+    kg:japaneseForm "心慮"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/616E#kanji> ;
+    kg:japaneseReading "しんりょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66225> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E6%85%AE> ;
+    kg:jmdictEntry "2856080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66225-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66225> a ontolex:Form ;
+    ontolex:writtenRep "심려"@ko, "心慮"@ko-Hani ;
+    ontolex:phoneticRep "심녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66225-1> a ontolex:LexicalSense ;
+    skos:definition "心の中で非常に心配すること。また、その心配。"@ja ;
+    kg:japaneseEquivalent "心配"@ja ;
+    kg:englishEquivalent "worry; care; anxiety; concerns"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w91914> a ontolex:Word ;
+    rdfs:label "심회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f91914> ;
+    kg:japaneseForm "心懐"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/61D0#kanji> ;
+    kg:japaneseReading "しんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91914> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91914-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f91914> a ontolex:Form ;
+    ontolex:writtenRep "심회"@ko, "心懷"@ko-Hani ;
+    ontolex:phoneticRep "심회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91914-1> a ontolex:LexicalSense ;
+    skos:definition "心の中に持っている思いや気持ち。"@ja ;
+    kg:japaneseEquivalent "心懐"@ja ;
+    kg:englishEquivalent "emotion; feeling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66245> a ontolex:Word ;
+    rdfs:label "심기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66245> ;
+    kg:japaneseForm "心気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "しんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66245> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E6%B0%97> ;
+    kg:jmdictEntry "1360620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66245-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66245> a ontolex:Form ;
+    ontolex:writtenRep "심기"@ko, "心氣"@ko-Hani ;
+    ontolex:phoneticRep "심기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66245-1> a ontolex:LexicalSense ;
+    skos:definition "心から感じる気持ち。"@ja ;
+    kg:japaneseEquivalent "心気"@ja ;
+    kg:englishEquivalent "humor; mood; mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66135> a ontolex:Word ;
+    rdfs:label "심상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66135> ;
+    kg:japaneseForm "心状"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    kg:japaneseReading "しんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66135> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66135> a ontolex:Form ;
+    ontolex:writtenRep "심상"@ko, "心狀"@ko-Hani ;
+    ontolex:phoneticRep "심상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66135-1> a ontolex:LexicalSense ;
+    skos:definition "心や感情の状態。"@ja ;
+    kg:japaneseEquivalent "心状"@ja ;
+    kg:englishEquivalent "state of one's mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66226> a ontolex:Word ;
+    rdfs:label "심금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66226> ;
+    kg:japaneseForm "心琴"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7434#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66226> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66226-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66226> a ontolex:Form ;
+    ontolex:writtenRep "심금"@ko, "心琴"@ko-Hani ;
+    ontolex:phoneticRep "심금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66226-1> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）外部の刺激を受けて動く心。"@ja ;
+    kg:japaneseEquivalent "心の琴線"@ja ;
+    kg:englishEquivalent "heartstrings; deepest emotions"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66183> a ontolex:Word ;
+    rdfs:label "심적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66183> ;
+    kg:japaneseForm "心的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66183> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%9A%84> ;
+    kg:jmdictEntry "1360870" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66183-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66183> a ontolex:Form ;
+    ontolex:writtenRep "심적"@ko, "心的"@ko-Hani ;
+    ontolex:phoneticRep "심쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66183-1> a ontolex:LexicalSense ;
+    skos:definition "心と関連すること。"@ja ;
+    kg:japaneseEquivalent "心的"@ja ;
+    kg:englishEquivalent "being mental; being psychological"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66185> a ontolex:Word ;
+    rdfs:label "심적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66185> ;
+    kg:japaneseForm "心的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66185> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%9A%84> ;
+    kg:jmdictEntry "1360870" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66185-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66185> a ontolex:Form ;
+    ontolex:writtenRep "심적"@ko, "心的"@ko-Hani ;
+    ontolex:phoneticRep "심쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66185-1> a ontolex:LexicalSense ;
+    skos:definition "心と関連するさま。"@ja ;
+    kg:japaneseEquivalent "心的"@ja ;
+    kg:englishEquivalent "mental; psychological"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w91901> a ontolex:Word ;
+    rdfs:label "심폐"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f91901> ;
+    kg:japaneseForm "心肺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji> ;
+    kg:japaneseReading "しんぱい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91901> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%82%BA> ;
+    kg:jmdictEntry "2657500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91901-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f91901> a ontolex:Form ;
+    ontolex:writtenRep "심폐"@ko, "心肺"@ko-Hani ;
+    ontolex:phoneticRep "심폐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91901-1> a ontolex:LexicalSense ;
+    skos:definition "心臓と肺。"@ja ;
+    kg:japaneseEquivalent "心肺"@ja ;
+    kg:englishEquivalent "heart-lung"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66021> a ontolex:Word ;
+    rdfs:label "심복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66021> ;
+    kg:japaneseForm "心腹"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8179#kanji> ;
+    kg:japaneseReading "しんぷく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66021> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%85%B9> ;
+    kg:jmdictEntry "1793700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66021-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66021> a ontolex:Form ;
+    ontolex:writtenRep "심복"@ko, "心腹"@ko-Hani ;
+    ontolex:phoneticRep "심복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66021-1> a ontolex:LexicalSense ;
+    skos:definition "信頼して事を任せられる人。"@ja ;
+    kg:japaneseEquivalent "心腹"@ja ;
+    kg:englishEquivalent "one´s confidant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w91915> a ontolex:Word ;
+    rdfs:label "심혈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f91915> ;
+    kg:japaneseForm "心血"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8840#kanji> ;
+    kg:japaneseReading "しんけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91915> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%A1%80> ;
+    kg:jmdictEntry "1360650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91915-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91915-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f91915> a ontolex:Form ;
+    ontolex:writtenRep "심혈"@ko, "心血"@ko-Hani ;
+    ontolex:phoneticRep "심혈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91915-1> a ontolex:LexicalSense ;
+    skos:definition "心臓の血。"@ja ;
+    kg:japaneseEquivalent "心血"@ja ;
+    kg:englishEquivalent "cardiac blood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91915-2> a ontolex:LexicalSense ;
+    skos:definition "心と力。"@ja ;
+    kg:japaneseEquivalent "心血"@ja ;
+    kg:englishEquivalent "heart and soul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66140> a ontolex:Word ;
+    rdfs:label "심술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66140> ;
+    kg:japaneseForm "心術"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "しんじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66140> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%A1%93> ;
+    kg:jmdictEntry "2854562" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66140-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66140-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66140> a ontolex:Form ;
+    ontolex:writtenRep "심술"@ko, "心術"@ko-Hani ;
+    ontolex:phoneticRep "심술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66140-1> a ontolex:LexicalSense ;
+    skos:definition "特別な理由もなく嫌がらせを言ったり意地を張ったりする気持ち。"@ja ;
+    kg:japaneseEquivalent "意地悪"@ja ;
+    kg:englishEquivalent "bad temper; perversity; cantankerousness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66140-2> a ontolex:LexicalSense ;
+    skos:definition "人を困らせたり、人の失敗を望む気持ち。"@ja ;
+    kg:japaneseEquivalent "意地悪"@ja ;
+    kg:englishEquivalent "bad temper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66190> a ontolex:Word ;
+    rdfs:label "심증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66190> ;
+    kg:japaneseForm "心証"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji> ;
+    kg:japaneseReading "しんしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66190> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%A8%BC> ;
+    kg:jmdictEntry "1595150" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571147> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66190-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66190> a ontolex:Form ;
+    ontolex:writtenRep "심증"@ko, "心證"@ko-Hani ;
+    ontolex:phoneticRep "심증"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66190-1> a ontolex:LexicalSense ;
+    skos:definition "あることが事実だと信じる心。"@ja ;
+    kg:japaneseEquivalent "心証"@ja ;
+    kg:englishEquivalent "conviction; strong belief"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66153> a ontolex:Word ;
+    rdfs:label "심신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66153> ;
+    kg:japaneseForm "心身"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EAB#kanji> ;
+    kg:japaneseReading "しんしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66153> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%BA%AB> ;
+    kg:jmdictEntry "1360750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66153-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66153> a ontolex:Form ;
+    ontolex:writtenRep "심신"@ko, "心身"@ko-Hani ;
+    ontolex:phoneticRep "심신"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66153-1> a ontolex:LexicalSense ;
+    skos:definition "心と体。"@ja ;
+    kg:japaneseEquivalent "心身"@ja ;
+    kg:englishEquivalent "body and soul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w91899> a ontolex:Word ;
+    rdfs:label "심취"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f91899> ;
+    kg:japaneseForm "心酔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9154#kanji> ;
+    kg:japaneseReading "しんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91899> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E9%85%94> ;
+    kg:jmdictEntry "1360760" ;
+    kg:japaneseLexeme wd:L1531080 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s91899-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f91899> a ontolex:Form ;
+    ontolex:writtenRep "심취"@ko, "心醉"@ko-Hani ;
+    ontolex:phoneticRep "심취"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s91899-1> a ontolex:LexicalSense ;
+    skos:definition "何かに深くはまって、それを大変好むようになること。"@ja ;
+    kg:japaneseEquivalent "心酔"@ja ;
+    kg:englishEquivalent "fascination; infatuation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66013> a ontolex:Word ;
+    rdfs:label "심령"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66013> ;
+    kg:japaneseForm "心霊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/970A#kanji> ;
+    kg:japaneseReading "しんれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66013> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E9%9C%8A> ;
+    kg:jmdictEntry "1361060" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66013-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66013-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66013> a ontolex:Form ;
+    ontolex:writtenRep "심령"@ko, "心靈"@ko-Hani ;
+    ontolex:phoneticRep "심녕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66013-1> a ontolex:LexicalSense ;
+    skos:definition "人間の心や精神。"@ja ;
+    kg:japaneseEquivalent "魂"@ja, "霊魂"@ja ;
+    kg:englishEquivalent "mind; spirit; soul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66013-2> a ontolex:LexicalSense ;
+    skos:definition "主に人間の魂と関係のある、科学的に説明できない現象。"@ja ;
+    kg:japaneseEquivalent "心霊"@ja, "霊魂"@ja ;
+    kg:englishEquivalent "being psychic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w89586> a ontolex:Word ;
+    rdfs:label "심부전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f89586> ;
+    kg:japaneseForm "心不全"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5168#kanji> ;
+    kg:japaneseReading "しんふぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89586> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E4%B8%8D%E5%85%A8> ;
+    kg:jmdictEntry "1360950" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571034> ;
+    kg:japaneseLexeme wd:L1828589 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s89586-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f89586> a ontolex:Form ;
+    ontolex:writtenRep "심부전"@ko, "心不全"@ko-Hani ;
+    ontolex:phoneticRep "심부전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s89586-1> a ontolex:LexicalSense ;
+    skos:definition "心臓の収縮運動が非正常になって体の各部位に血を十分送れなくなり、呼吸困難などの症状を引き起こす病状。"@ja ;
+    kg:japaneseEquivalent "心不全"@ja ;
+    kg:englishEquivalent "cardiac insufficiency; heart failure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66015> a ontolex:Word ;
+    rdfs:label "심리학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66015> ;
+    kg:japaneseForm "心理学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "しんりがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66015> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%90%86%E5%AD%A6> ;
+    kg:jmdictEntry "1361010" ;
+    ontolex:denotes wd:Q9418 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571100> ;
+    kg:japaneseLexeme wd:L1234064 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66015-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66015> a ontolex:Form ;
+    ontolex:writtenRep "심리학"@ko, "心理學"@ko-Hani ;
+    ontolex:phoneticRep "심니학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66015-1> a ontolex:LexicalSense ;
+    skos:definition "人間や動物の意識と行動を研究する学問。"@ja ;
+    kg:japaneseEquivalent "心理学"@ja ;
+    kg:englishEquivalent "psychology"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66014> a ontolex:Word ;
+    rdfs:label "심리전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66014> ;
+    kg:japaneseForm "心理戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "しんりせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66014> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%90%86%E6%88%A6> ;
+    kg:jmdictEntry "1361040" ;
+    ontolex:denotes wd:Q163698 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66014-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66014> a ontolex:Form ;
+    ontolex:writtenRep "심리전"@ko, "心理戰"@ko-Hani ;
+    ontolex:phoneticRep "심니전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66014-1> a ontolex:LexicalSense ;
+    skos:definition "武力で攻撃せず相手の精神や心を弱める戦い。"@ja ;
+    kg:japaneseEquivalent "心理戦"@ja ;
+    kg:englishEquivalent "mind game; psywar"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66182> a ontolex:Word ;
+    rdfs:label "심장부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66182> ;
+    kg:japaneseForm "心臓部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81D3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "しんぞうぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66182> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E8%87%93%E9%83%A8> ;
+    kg:jmdictEntry "1360790" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66182-1>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66182-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66182> a ontolex:Form ;
+    ontolex:writtenRep "심장부"@ko, "心臟部"@ko-Hani ;
+    ontolex:phoneticRep "심장부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66182-1> a ontolex:LexicalSense ;
+    skos:definition "心臓のある部位。"@ja ;
+    kg:japaneseEquivalent "心臓部"@ja ;
+    kg:englishEquivalent "heart"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66182-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）その位置や役割などが最も重要だったり、中心になる部分。"@ja ;
+    kg:japaneseEquivalent "心臓部"@ja ;
+    kg:englishEquivalent "heart; heartland"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w66244> a ontolex:Word ;
+    rdfs:label "심기일전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f66244> ;
+    kg:japaneseForm "心機一転"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji> ;
+    kg:japaneseReading "しんきいってん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66244> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E6%A9%9F%E4%B8%80%E8%BB%A2> ;
+    kg:jmdictEntry "1793810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s66244-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f66244> a ontolex:Form ;
+    ontolex:writtenRep "심기일전"@ko, "心機一轉"@ko-Hani ;
+    ontolex:phoneticRep "심기일쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s66244-1> a ontolex:LexicalSense ;
+    skos:definition "ある動機で今まで持っていた考えや心持ちを捨てて完全に変わること。"@ja ;
+    kg:japaneseEquivalent "心機一転"@ja ;
+    kg:englishEquivalent "one's mind taking a new turn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w600466> a ontolex:Word ;
+    rdfs:label "심리학자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f600466> ;
+    kg:japaneseForm "心理学者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "しんりがくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600466> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%83%E7%90%86%E5%AD%A6%E8%80%85> ;
+    kg:jmdictEntry "1361020" ;
+    ontolex:denotes wd:Q212980 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571102> ;
+    kg:japaneseLexeme wd:L1828598 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s600466-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f600466> a ontolex:Form ;
+    ontolex:writtenRep "심리학자"@ko, "心理學者"@ko-Hani ;
+    ontolex:phoneticRep "심니학짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s600466-1> a ontolex:LexicalSense ;
+    skos:definition "心理学を専門的に研究する人。"@ja ;
+    kg:japaneseEquivalent "心理学者"@ja ;
+    kg:englishEquivalent "psychologist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#w600467> a ontolex:MultiwordExpression ;
+    rdfs:label "심폐 소생술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FC3#f600467> ;
+    kg:japaneseForm "心肺蘇生術"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8607#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600467> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FC3#s600467-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#f600467> a ontolex:Form ;
+    ontolex:writtenRep "심폐 소생술"@ko, "心肺蘇生術"@ko-Hani ;
+    ontolex:phoneticRep "심폐 소생술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FC3#s600467-1> a ontolex:LexicalSense ;
+    skos:definition "心臓と肺の動きが止まった状態を正常に回復させる処置方法。"@ja ;
+    kg:japaneseEquivalent "心肺蘇生法"@ja ;
+    kg:englishEquivalent "cardiopulmonary resuscitation"@en .

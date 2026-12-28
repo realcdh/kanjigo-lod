@@ -1,0 +1,387 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6620.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6620#kanji> a kg:Kanji ;
+    rdfs:label "映"@ja ;
+    kg:koreanForm "暎"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911380 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160060000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6620#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#r1> a kg:SoundPair ;
+    kg:onyomi "エイ"@ja-Kana ;
+    kg:hangul "영"@ko ;
+    kg:wordCount 26 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w71624> a ontolex:Word ;
+    rdfs:label "영화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f71624> ;
+    kg:japaneseForm "映画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "えいが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71624> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB> ;
+    kg:jmdictEntry "1173720" ;
+    ontolex:denotes wd:Q11424 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561772> ;
+    kg:japaneseLexeme wd:L587826 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s71624-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f71624> a ontolex:Form ;
+    ontolex:writtenRep "영화"@ko, "映畫"@ko-Hani ;
+    ontolex:phoneticRep "영화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s71624-1> a ontolex:LexicalSense ;
+    skos:definition "一定の意味を持って動く対象を撮影し、映写機を利用してスクリーンに映し出して見せる総合芸術。"@ja ;
+    kg:japaneseEquivalent "映画"@ja ;
+    kg:englishEquivalent "film; movie"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w14113> a ontolex:Word ;
+    rdfs:label "영화관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f14113> ;
+    kg:japaneseForm "映画館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "えいがかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14113> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E9%A4%A8> ;
+    kg:jmdictEntry "1173750" ;
+    ontolex:denotes wd:Q41253 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561780> ;
+    kg:japaneseLexeme wd:L641890 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s14113-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f14113> a ontolex:Form ;
+    ontolex:writtenRep "영화관"@ko, "映畫館"@ko-Hani ;
+    ontolex:phoneticRep "영화관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s14113-1> a ontolex:LexicalSense ;
+    skos:definition "多くの観客が一緒に見られるように、施設をそろえて映画を上映する所。"@ja ;
+    kg:japaneseEquivalent "映画館"@ja, "映画劇場"@ja ;
+    kg:englishEquivalent "movie theater"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w14115> a ontolex:Word ;
+    rdfs:label "영화배우"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f14115> ;
+    kg:japaneseForm "映画俳優"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FF3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/512A#kanji> ;
+    kg:japaneseReading "えいがはいゆう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14115> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E4%BF%B3%E5%84%AA> ;
+    kg:jmdictEntry "1930590" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561779> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s14115-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f14115> a ontolex:Form ;
+    ontolex:writtenRep "영화배우"@ko, "映畫俳優"@ko-Hani ;
+    ontolex:phoneticRep "영화배우"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s14115-1> a ontolex:LexicalSense ;
+    skos:definition "映画に出演して演技をする人。"@ja ;
+    kg:japaneseEquivalent "映画俳優"@ja ;
+    kg:englishEquivalent "film actor; movie actress"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w14134> a ontolex:Word ;
+    rdfs:label "영상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f14134> ;
+    kg:japaneseForm "映像"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji> ;
+    kg:japaneseReading "えいぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14134> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E5%83%8F> ;
+    kg:jmdictEntry "1173800" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01168059> ;
+    kg:japaneseLexeme wd:L1326844 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s14134-1>, <https://realcdh.github.io/kanjigo-lod/k/6620#s14134-2>, <https://realcdh.github.io/kanjigo-lod/k/6620#s14134-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f14134> a ontolex:Form ;
+    ontolex:writtenRep "영상"@ko, "映像"@ko-Hani ;
+    ontolex:phoneticRep "영상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s14134-1> a ontolex:LexicalSense ;
+    skos:definition "映画、テレビなどの画面に現れる像。"@ja ;
+    kg:japaneseEquivalent "映像"@ja ;
+    kg:englishEquivalent "picture; image"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s14134-2> a ontolex:LexicalSense ;
+    skos:definition "頭の中に思い浮かんだ、ものの形。"@ja ;
+    kg:japaneseEquivalent "映像"@ja ;
+    kg:englishEquivalent "image"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s14134-3> a ontolex:LexicalSense ;
+    skos:definition "目に見える、ものの形。"@ja ;
+    kg:japaneseEquivalent "映像"@ja ;
+    kg:englishEquivalent "image"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w601079> a ontolex:Word ;
+    rdfs:label "영화인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f601079> ;
+    kg:japaneseForm "映画人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "えいがじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601079> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E4%BA%BA> ;
+    kg:jmdictEntry "2828160" ;
+    kg:japaneseLexeme wd:L1829355 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s601079-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f601079> a ontolex:Form ;
+    ontolex:writtenRep "영화인"@ko, "映畫人"@ko-Hani ;
+    ontolex:phoneticRep "영화인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s601079-1> a ontolex:LexicalSense ;
+    skos:definition "映画関係の仕事をする人。"@ja ;
+    kg:japaneseEquivalent "映画人"@ja, "映画関係者"@ja ;
+    kg:englishEquivalent "movie people"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w22086> a ontolex:Word ;
+    rdfs:label "영화사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f22086> ;
+    kg:japaneseForm "映画社"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "えいがしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22086> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E7%A4%BE> ;
+    kg:jmdictEntry "1173760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s22086-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f22086> a ontolex:Form ;
+    ontolex:writtenRep "영화사"@ko, "映畫社"@ko-Hani ;
+    ontolex:phoneticRep "영화사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s22086-1> a ontolex:LexicalSense ;
+    skos:definition "映画の製作・販売・配給などの仕事をする会社。"@ja ;
+    kg:japaneseEquivalent "映画会社"@ja ;
+    kg:englishEquivalent "film company; film distribution company; filmmaker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w601753> a ontolex:MultiwordExpression ;
+    rdfs:label "영상 통화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f601753> ;
+    kg:japaneseForm "映像通話"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601753> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s601753-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f601753> a ontolex:Form ;
+    ontolex:writtenRep "영상 통화"@ko, "映像通話"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s601753-1> a ontolex:LexicalSense ;
+    skos:definition "画面で相手の顔を見ながらの通話。"@ja ;
+    kg:japaneseEquivalent "ビデオ通話"@ja ;
+    kg:englishEquivalent "video call"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w68544> a ontolex:Word ;
+    rdfs:label "영화감독"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f68544> ;
+    kg:japaneseForm "映画監督"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7763#kanji> ;
+    kg:japaneseReading "えいがかんとく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68544> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E7%9B%A3%E7%9D%A3> ;
+    kg:jmdictEntry "1173740" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561781> ;
+    kg:japaneseLexeme wd:L1235360 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s68544-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f68544> a ontolex:Form ;
+    ontolex:writtenRep "영화감독"@ko, "映畫監督"@ko-Hani ;
+    ontolex:phoneticRep "영화감독"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s68544-1> a ontolex:LexicalSense ;
+    skos:definition "映画を製作する時、演技・撮影・録音・編集などを統括して指揮する人。"@ja ;
+    kg:japaneseEquivalent "映画監督"@ja, "ディレクター"@ja ;
+    kg:englishEquivalent "movie director"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w68548> a ontolex:MultiwordExpression ;
+    rdfs:label "영화 음악"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f68548> ;
+    kg:japaneseForm "映画音楽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji> ;
+    kg:japaneseReading "えいがおんがく"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68548> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E9%9F%B3%E6%A5%BD> ;
+    kg:jmdictEntry "1607510" ;
+    ontolex:denotes wd:Q492264 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561783> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s68548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f68548> a ontolex:Form ;
+    ontolex:writtenRep "영화 음악"@ko, "映畫音樂"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s68548-1> a ontolex:LexicalSense ;
+    skos:definition "映画のために製作されたり、映画の中で使用された音楽。"@ja ;
+    kg:japaneseEquivalent "映画音楽"@ja, "サウンドトラック"@ja ;
+    kg:englishEquivalent "film music"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w68400> a ontolex:Word ;
+    rdfs:label "영상물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f68400> ;
+    kg:japaneseForm "映像物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "えいぞうぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68400> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s68400-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f68400> a ontolex:Form ;
+    ontolex:writtenRep "영상물"@ko, "映像物"@ko-Hani ;
+    ontolex:phoneticRep "영상물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s68400-1> a ontolex:LexicalSense ;
+    skos:definition "映画・テレビなどのスクリーン・画面を通して伝達される作品。"@ja ;
+    kg:japaneseEquivalent "映像物"@ja, "映像ソフト"@ja ;
+    kg:englishEquivalent "video; picture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w68401> a ontolex:Word ;
+    rdfs:label "영상미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f68401> ;
+    kg:japaneseForm "映像美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "えいぞうび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68401> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s68401-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f68401> a ontolex:Form ;
+    ontolex:writtenRep "영상미"@ko, "映像美"@ko-Hani ;
+    ontolex:phoneticRep "영상미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s68401-1> a ontolex:LexicalSense ;
+    skos:definition "映画・テレビなどのスクリーン・画面によって表現される美しさ。"@ja ;
+    kg:japaneseEquivalent "映像美"@ja ;
+    kg:englishEquivalent "visual beauty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w68399> a ontolex:Word ;
+    rdfs:label "영사기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f68399> ;
+    kg:japaneseForm "映写機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "えいしゃき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68399> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E5%86%99%E6%A9%9F> ;
+    kg:jmdictEntry "1173790" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561873> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s68399-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f68399> a ontolex:Form ;
+    ontolex:writtenRep "영사기"@ko, "映寫機"@ko-Hani ;
+    ontolex:phoneticRep "영사기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s68399-1> a ontolex:LexicalSense ;
+    skos:definition "光源やレンズなどを利用して映画のフィルムの画像をスクリーンに拡大して映す機械。"@ja ;
+    kg:japaneseEquivalent "映写機"@ja ;
+    kg:englishEquivalent "projector"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w22081> a ontolex:Word ;
+    rdfs:label "영화광"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f22081> ;
+    kg:japaneseForm "映画狂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72C2#kanji> ;
+    kg:japaneseReading "えいがきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22081> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E7%8B%82> ;
+    kg:jmdictEntry "1860980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s22081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f22081> a ontolex:Form ;
+    ontolex:writtenRep "영화광"@ko, "映畫狂"@ko-Hani ;
+    ontolex:phoneticRep "영화광"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s22081-1> a ontolex:LexicalSense ;
+    skos:definition "映画に狂っていると言われるほどの映画愛好家。"@ja ;
+    kg:japaneseEquivalent "映画狂"@ja, "映画ファン"@ja, "映画マニア"@ja, "映画オタク"@ja ;
+    kg:englishEquivalent "movie buff; cinephile"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w68546> a ontolex:Word ;
+    rdfs:label "영화계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f68546> ;
+    kg:japaneseForm "映画界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "えいがかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68546> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E7%95%8C> ;
+    kg:jmdictEntry "1799940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s68546-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f68546> a ontolex:Form ;
+    ontolex:writtenRep "영화계"@ko, "映畫界"@ko-Hani ;
+    ontolex:phoneticRep "영화계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s68546-1> a ontolex:LexicalSense ;
+    skos:definition "映画関連の仕事をする人たちの活動分野。"@ja ;
+    kg:japaneseEquivalent "映画界"@ja ;
+    kg:englishEquivalent "movie world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w14119> a ontolex:Word ;
+    rdfs:label "영화제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f14119> ;
+    kg:japaneseForm "映画祭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/796D#kanji> ;
+    kg:japaneseReading "えいがさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14119> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%98%A0%E7%94%BB%E7%A5%AD> ;
+    kg:jmdictEntry "1930580" ;
+    ontolex:denotes wd:Q220505 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00617149> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s14119-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f14119> a ontolex:Form ;
+    ontolex:writtenRep "영화제"@ko, "映畫祭"@ko-Hani ;
+    ontolex:phoneticRep "영화제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s14119-1> a ontolex:LexicalSense ;
+    skos:definition "一定期間の間、多くの映画作品を上映し、役者や作品などに数々の賞を与える行事。"@ja ;
+    kg:japaneseEquivalent "映画祭"@ja ;
+    kg:englishEquivalent "film festival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6620#w601985> a ontolex:MultiwordExpression ;
+    rdfs:label "영상 회의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6620#f601985> ;
+    kg:japaneseForm "映像会議"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6620#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji> ;
+    kg:japaneseReading "えいぞうかいぎ"@ja-Hira ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601985> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6620#s601985-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6620#f601985> a ontolex:Form ;
+    ontolex:writtenRep "영상 회의"@ko, "暎像會議"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6620#s601985-1> a ontolex:LexicalSense ;
+    skos:definition "ネットワークでつながった通信機器の画面で相手を見ながら行う会議。"@ja ;
+    kg:japaneseEquivalent "テレビ会議"@ja, "映像会議"@ja ;
+    kg:englishEquivalent "video conference"@en .

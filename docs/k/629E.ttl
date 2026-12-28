@@ -1,0 +1,65 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/629E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/629E#kanji> a kg:Kanji ;
+    rdfs:label "択"@ja ;
+    kg:koreanForm "擇"@ko-Hani ;
+    skos:exactMatch wd:Q55414501 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/629E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/629E#r1> a kg:SoundPair ;
+    kg:onyomi "タク"@ja-Kana ;
+    kg:hangul "택"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/629E#w80835> a ontolex:Word ;
+    rdfs:label "택일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/629E#f80835> ;
+    kg:japaneseForm "択一"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/629E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji> ;
+    kg:japaneseReading "たくいつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80835> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8A%9E%E4%B8%80> ;
+    kg:jmdictEntry "1415810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/629E#s80835-1> .
+<https://realcdh.github.io/kanjigo-lod/k/629E#f80835> a ontolex:Form ;
+    ontolex:writtenRep "택일"@ko, "擇一"@ko-Hani ;
+    ontolex:phoneticRep "태길"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/629E#s80835-1> a ontolex:LexicalSense ;
+    skos:definition "複数のものの中から一つを選ぶこと。"@ja ;
+    kg:japaneseEquivalent "択一"@ja ;
+    kg:englishEquivalent "selecting one; choosing one"@en .
+<https://realcdh.github.io/kanjigo-lod/k/629E#w80843> a ontolex:Word ;
+    rdfs:label "택일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/629E#f80843> ;
+    kg:japaneseForm "択日"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/629E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80843> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/629E#s80843-1> .
+<https://realcdh.github.io/kanjigo-lod/k/629E#f80843> a ontolex:Form ;
+    ontolex:writtenRep "택일"@ko, "擇日"@ko-Hani ;
+    ontolex:phoneticRep "태길"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/629E#s80843-1> a ontolex:LexicalSense ;
+    skos:definition "大事な行事を行う前に、吉日を選んで決めること。また、その日。"@ja ;
+    kg:japaneseEquivalent "日取り"@ja ;
+    kg:englishEquivalent "choice of an auspicious day; chosen date"@en .

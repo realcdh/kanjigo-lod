@@ -1,0 +1,456 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A3C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji> a kg:Kanji ;
+    rdfs:label "証"@ja ;
+    kg:koreanForm "證"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901448 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151020000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A3C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "증"@ko ;
+    kg:wordCount 59 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w27745> a ontolex:Word ;
+    rdfs:label "증거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f27745> ;
+    kg:japaneseForm "証拠"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/62E0#kanji> ;
+    kg:japaneseReading "しょうこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27745> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%8B%A0> ;
+    kg:jmdictEntry "1351600" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572108> ;
+    kg:japaneseLexeme wd:L1554837 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s27745-1>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#s27745-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f27745> a ontolex:Form ;
+    ontolex:writtenRep "증거"@ko, "證據"@ko-Hani ;
+    ontolex:phoneticRep "증거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s27745-1> a ontolex:LexicalSense ;
+    skos:definition "ある出来事や事実を確認できる根拠。"@ja ;
+    kg:japaneseEquivalent "証拠"@ja, "証"@ja, "印"@ja ;
+    kg:englishEquivalent "evidence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s27745-2> a ontolex:LexicalSense ;
+    skos:definition "裁判において事実認定のために必要なもの。"@ja ;
+    kg:japaneseEquivalent "証拠"@ja ;
+    kg:englishEquivalent "evidence; proof"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77514> a ontolex:Word ;
+    rdfs:label "증명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77514> ;
+    kg:japaneseForm "証明"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji> ;
+    kg:japaneseReading "しょうめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77514> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%98%8E> ;
+    kg:jmdictEntry "1351680" ;
+    kg:japaneseLexeme wd:L1549062 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77514-1>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77514-2>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77514-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77514> a ontolex:Form ;
+    ontolex:writtenRep "증명"@ko, "證明"@ko-Hani ;
+    ontolex:phoneticRep "증명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77514-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄や内容や判断の真偽を、証拠を挙げて明らかにすること。"@ja ;
+    kg:japaneseEquivalent "証明"@ja ;
+    kg:englishEquivalent "verification; testification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77514-2> a ontolex:LexicalSense ;
+    skos:definition "ある事柄が真実であることを明らかにする文書。"@ja ;
+    kg:japaneseEquivalent "証明"@ja ;
+    kg:englishEquivalent "paper; certificate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77514-3> a ontolex:LexicalSense ;
+    skos:definition "数学および論理学で、ある命題や判断の真偽を、根本原理から導いて明らかにする。"@ja ;
+    kg:japaneseEquivalent "証明"@ja, "論証"@ja ;
+    kg:englishEquivalent "proving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77537> a ontolex:Word ;
+    rdfs:label "증명서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77537> ;
+    kg:japaneseForm "証明書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "しょうめいしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77537> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%98%8E%E6%9B%B8> ;
+    kg:jmdictEntry "1351700" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/031561523> ;
+    kg:japaneseLexeme wd:L1549063 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77537-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77537> a ontolex:Form ;
+    ontolex:writtenRep "증명서"@ko, "證明書"@ko-Hani ;
+    ontolex:phoneticRep "증명서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77537-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄が真実であることを明らかにする文書。"@ja ;
+    kg:japaneseEquivalent "証明書"@ja ;
+    kg:englishEquivalent "certificate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77534> a ontolex:Word ;
+    rdfs:label "증명사진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77534> ;
+    kg:japaneseForm "証明写真"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/771F#kanji> ;
+    kg:japaneseReading "しょうめいしゃしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77534> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%98%8E%E5%86%99%E7%9C%9F> ;
+    kg:jmdictEntry "2445560" ;
+    ontolex:denotes wd:Q904029 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77534-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77534> a ontolex:Form ;
+    ontolex:writtenRep "증명사진"@ko, "證明寫眞"@ko-Hani ;
+    ontolex:phoneticRep "증명사진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77534-1> a ontolex:LexicalSense ;
+    skos:definition "証明書や書類などに貼付する小さいサイズの顔写真。"@ja ;
+    kg:japaneseEquivalent "証明写真"@ja ;
+    kg:englishEquivalent "identification picture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w91636> a ontolex:Word ;
+    rdfs:label "증인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f91636> ;
+    kg:japaneseForm "証人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "しょうにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91636> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E4%BA%BA> ;
+    kg:jmdictEntry "1351660" ;
+    ontolex:denotes wd:Q196939 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572267> ;
+    kg:japaneseLexeme wd:L1220819 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s91636-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f91636> a ontolex:Form ;
+    ontolex:writtenRep "증인"@ko, "證人"@ko-Hani ;
+    ontolex:phoneticRep "증인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s91636-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実を証明したり証言する人。"@ja ;
+    kg:japaneseEquivalent "証人"@ja ;
+    kg:englishEquivalent "witness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w91664> a ontolex:Word ;
+    rdfs:label "증후"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f91664> ;
+    kg:japaneseForm "証候"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5019#kanji> ;
+    kg:japaneseReading "しょうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91664> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s91664-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f91664> a ontolex:Form ;
+    ontolex:writtenRep "증후"@ko, "證候"@ko-Hani ;
+    ontolex:phoneticRep "증후"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s91664-1> a ontolex:LexicalSense ;
+    skos:definition "ある出来事において、証拠になるような兆し。"@ja ;
+    kg:japaneseEquivalent "証候"@ja ;
+    kg:englishEquivalent "sign; trace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w27746> a ontolex:Word ;
+    rdfs:label "증권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f27746> ;
+    kg:japaneseForm "証券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "しょうけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27746> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E5%88%B8> ;
+    kg:jmdictEntry "1351610" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572094> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s27746-1>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#s27746-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f27746> a ontolex:Form ;
+    ontolex:writtenRep "증권"@ko, "證券"@ko-Hani ;
+    ontolex:phoneticRep "증꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s27746-1> a ontolex:LexicalSense ;
+    skos:definition "証拠になる文書や書類。"@ja ;
+    kg:japaneseEquivalent "証券"@ja ;
+    kg:englishEquivalent "legal paper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s27746-2> a ontolex:LexicalSense ;
+    skos:definition "法律で、株式や手形などのような財産法上の権利を表す文書。"@ja ;
+    kg:japaneseEquivalent "証券"@ja ;
+    kg:englishEquivalent "security"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77670> a ontolex:Word ;
+    rdfs:label "증시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77670> ;
+    kg:japaneseForm "証市"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77670> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77670-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77670> a ontolex:Form ;
+    ontolex:writtenRep "증시"@ko, "證市"@ko-Hani ;
+    ontolex:phoneticRep "증시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77670-1> a ontolex:LexicalSense ;
+    skos:definition "「証券市場｣の略。"@ja ;
+    kg:englishEquivalent "stock market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77645> a ontolex:Word ;
+    rdfs:label "증빙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77645> ;
+    kg:japaneseForm "証憑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6191#kanji> ;
+    kg:japaneseReading "しょうひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77645> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%86%91> ;
+    kg:jmdictEntry "2018130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77645-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77645> a ontolex:Form ;
+    ontolex:writtenRep "증빙"@ko, "證憑"@ko-Hani ;
+    ontolex:phoneticRep "증빙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77645-1> a ontolex:LexicalSense ;
+    skos:definition "信用できる根拠とすること。また、その証拠。"@ja ;
+    kg:japaneseEquivalent "証憑"@ja, "証拠"@ja ;
+    kg:englishEquivalent "evidence; proof"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77657> a ontolex:Word ;
+    rdfs:label "증서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77657> ;
+    kg:japaneseForm "証書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "しょうしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77657> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%9B%B8> ;
+    kg:jmdictEntry "1351650" ;
+    ontolex:denotes wd:Q196756 ;
+    kg:japaneseLexeme wd:L1313819 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77657-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77657> a ontolex:Form ;
+    ontolex:writtenRep "증서"@ko, "證書"@ko-Hani ;
+    ontolex:phoneticRep "증서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77657-1> a ontolex:LexicalSense ;
+    skos:definition "権利・義務・事実などを証明するための文書。"@ja ;
+    kg:japaneseEquivalent "証書"@ja ;
+    kg:englishEquivalent "certificate; letter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w91662> a ontolex:Word ;
+    rdfs:label "증표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f91662> ;
+    kg:japaneseForm "証票"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7968#kanji> ;
+    kg:japaneseReading "しょうひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91662> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E7%A5%A8> ;
+    kg:jmdictEntry "1654690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s91662-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f91662> a ontolex:Form ;
+    ontolex:writtenRep "증표"@ko, "證票"@ko-Hani ;
+    ontolex:phoneticRep "증표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s91662-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄や事件を証明したり、証拠になる書き付け。"@ja ;
+    kg:japaneseEquivalent "証票"@ja ;
+    kg:englishEquivalent "token; indication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w91623> a ontolex:Word ;
+    rdfs:label "증언"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f91623> ;
+    kg:japaneseForm "証言"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A00#kanji> ;
+    kg:japaneseReading "しょうげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91623> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E8%A8%80> ;
+    kg:jmdictEntry "1351640" ;
+    ontolex:denotes wd:Q1196258 ;
+    kg:japaneseLexeme wd:L1520325 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s91623-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f91623> a ontolex:Form ;
+    ontolex:writtenRep "증언"@ko, "證言"@ko-Hani ;
+    ontolex:phoneticRep "증언"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s91623-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実を証明すること。また、その話。"@ja ;
+    kg:japaneseEquivalent "証言"@ja ;
+    kg:englishEquivalent "testimony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w91637> a ontolex:Word ;
+    rdfs:label "증인석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f91637> ;
+    kg:japaneseForm "証人席"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2D#kanji> ;
+    kg:japaneseReading "しょうにんせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91637> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E4%BA%BA%E5%B8%AD> ;
+    kg:jmdictEntry "1707040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s91637-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f91637> a ontolex:Form ;
+    ontolex:writtenRep "증인석"@ko, "證人席"@ko-Hani ;
+    ontolex:phoneticRep "증인석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s91637-1> a ontolex:LexicalSense ;
+    skos:definition "法廷などで、証人が座れるように用意された席。"@ja ;
+    kg:japaneseEquivalent "証人席"@ja ;
+    kg:englishEquivalent "witness stand"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w27749> a ontolex:Word ;
+    rdfs:label "증권사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f27749> ;
+    kg:japaneseForm "証券社"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27749> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s27749-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f27749> a ontolex:Form ;
+    ontolex:writtenRep "증권사"@ko, "證券社"@ko-Hani ;
+    ontolex:phoneticRep "증꿘사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s27749-1> a ontolex:LexicalSense ;
+    skos:definition "投資者の代わりに証券の売買取引をするなど、金融商品取引業を営む会社。"@ja ;
+    kg:japaneseEquivalent "証券会社"@ja ;
+    kg:englishEquivalent "brokerage firm; trading firm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77411> a ontolex:Word ;
+    rdfs:label "증권가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77411> ;
+    kg:japaneseForm "証券街"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji> ;
+    kg:japaneseReading "しょうけんがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77411> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77411-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77411> a ontolex:Form ;
+    ontolex:writtenRep "증권가"@ko, "證券街"@ko-Hani ;
+    ontolex:phoneticRep "증꿘가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77411-1> a ontolex:LexicalSense ;
+    skos:definition "株式などの証券を取引する施設が集まっているところ。また、そのような社会。"@ja ;
+    kg:japaneseEquivalent "証券街"@ja ;
+    kg:englishEquivalent "financial district"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77409> a ontolex:Word ;
+    rdfs:label "증거품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77409> ;
+    kg:japaneseForm "証拠品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/62E0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "しょうこひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77409> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%8B%A0%E5%93%81> ;
+    kg:jmdictEntry "2186690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77409-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77409> a ontolex:Form ;
+    ontolex:writtenRep "증거품"@ko, "證據品"@ko-Hani ;
+    ontolex:phoneticRep "증거품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77409-1> a ontolex:LexicalSense ;
+    skos:definition "ある出来事や事実を確認できる根拠となるもの。"@ja ;
+    kg:japaneseEquivalent "証拠"@ja, "証拠品"@ja, "証し"@ja, "印"@ja ;
+    kg:englishEquivalent "evidence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77408> a ontolex:Word ;
+    rdfs:label "증거물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77408> ;
+    kg:japaneseForm "証拠物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/62E0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "しょうこぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77408> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E6%8B%A0%E7%89%A9> ;
+    kg:jmdictEntry "2656410" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77408-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77408> a ontolex:Form ;
+    ontolex:writtenRep "증거물"@ko, "證據物"@ko-Hani ;
+    ontolex:phoneticRep "증거물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77408-1> a ontolex:LexicalSense ;
+    skos:definition "ある出来事や事実を確認できる根拠となるもの。"@ja ;
+    kg:japaneseEquivalent "証拠"@ja, "証拠物"@ja, "証し"@ja, "印"@ja ;
+    kg:englishEquivalent "evidence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w77410> a ontolex:MultiwordExpression ;
+    rdfs:label "증권 시장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f77410> ;
+    kg:japaneseForm "証券市場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "しょうけんしじょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77410> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BC%E5%88%B8%E5%B8%82%E5%A0%B4> ;
+    kg:jmdictEntry "1707060" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572098> ;
+    kg:japaneseLexeme wd:L1832801 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s77410-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f77410> a ontolex:Form ;
+    ontolex:writtenRep "증권 시장"@ko, "證券市場"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s77410-1> a ontolex:LexicalSense ;
+    skos:definition "証券を発行し、その売買取引を行う市場。"@ja ;
+    kg:japaneseEquivalent "証券市場"@ja ;
+    kg:englishEquivalent "stock market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#w90855> a ontolex:MultiwordExpression ;
+    rdfs:label "증권 거래소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3C#f90855> ;
+    kg:japaneseForm "証券去来所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53BB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90855> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3C#s90855-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#f90855> a ontolex:Form ;
+    ontolex:writtenRep "증권 거래소"@ko, "證券去來所"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8A3C#s90855-1> a ontolex:LexicalSense ;
+    skos:definition "証券の売買取引を行う施設。"@ja ;
+    kg:japaneseEquivalent "証券取引所"@ja ;
+    kg:englishEquivalent "stock exchange"@en .

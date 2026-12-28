@@ -1,0 +1,198 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F2B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji> a kg:Kanji ;
+    rdfs:label "漫"@ja ;
+    skos:exactMatch wd:Q55765916 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6F2B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#r1> a kg:SoundPair ;
+    kg:onyomi "マン"@ja-Kana ;
+    kg:hangul "만"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w53033> a ontolex:Word ;
+    rdfs:label "만화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f53033> ;
+    kg:japaneseForm "漫画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "まんが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53033> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%AB%E7%94%BB> ;
+    kg:jmdictEntry "1526920" ;
+    ontolex:denotes wd:Q1004 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567438> ;
+    kg:japaneseLexeme wd:L625358 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s53033-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f53033> a ontolex:Form ;
+    ontolex:writtenRep "만화"@ko, "漫畫"@ko-Hani ;
+    ontolex:phoneticRep "만ː화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s53033-1> a ontolex:LexicalSense ;
+    skos:definition "人生・社会または想像の中の話を面白く表現した絵。また、そのような絵を本にしたもの。"@ja ;
+    kg:japaneseEquivalent "漫画"@ja ;
+    kg:englishEquivalent "comics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w53042> a ontolex:Word ;
+    rdfs:label "만화책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f53042> ;
+    kg:japaneseForm "漫画冊"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/518A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53042> ;
+    kg:koreanLexeme wd:L1260077 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s53042-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f53042> a ontolex:Form ;
+    ontolex:writtenRep "만화책"@ko, "漫畫冊"@ko-Hani ;
+    ontolex:phoneticRep "만ː화책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s53042-1> a ontolex:LexicalSense ;
+    skos:definition "漫画でつづった本。"@ja ;
+    kg:japaneseEquivalent "漫画"@ja ;
+    kg:englishEquivalent "comic book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w53041> a ontolex:MultiwordExpression ;
+    rdfs:label "만화 영화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f53041> ;
+    kg:japaneseForm "漫画映画"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6620#kanji> ;
+    kg:japaneseReading "まんがえいが"@ja-Hira ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53041> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%AB%E7%94%BB%E6%98%A0%E7%94%BB> ;
+    kg:jmdictEntry "2711850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s53041-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f53041> a ontolex:Form ;
+    ontolex:writtenRep "만화 영화"@ko, "漫畫映畫"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s53041-1> a ontolex:LexicalSense ;
+    skos:definition "複数の静止画像をコマ撮りなどによって連続して変化するもののように作った映画。"@ja ;
+    kg:japaneseEquivalent "アニメーション"@ja, "アニメ"@ja, "動画"@ja ;
+    kg:englishEquivalent "animation; cartoon film"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w15861> a ontolex:Word ;
+    rdfs:label "만화가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f15861> ;
+    kg:japaneseForm "漫画家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "まんがか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15861> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%AB%E7%94%BB%E5%AE%B6> ;
+    kg:jmdictEntry "1811920" ;
+    ontolex:denotes wd:Q109517242 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567439> ;
+    kg:japaneseLexeme wd:L1096293 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s15861-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f15861> a ontolex:Form ;
+    ontolex:writtenRep "만화가"@ko, "漫畫家"@ko-Hani ;
+    ontolex:phoneticRep "만ː화가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s15861-1> a ontolex:LexicalSense ;
+    skos:definition "漫画を描くことを職業とする人。"@ja ;
+    kg:japaneseEquivalent "漫画家"@ja ;
+    kg:englishEquivalent "cartoonist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w53040> a ontolex:Word ;
+    rdfs:label "만화방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f53040> ;
+    kg:japaneseForm "漫画房"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    kg:japaneseReading "まんふぁぱん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53040> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s53040-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f53040> a ontolex:Form ;
+    ontolex:writtenRep "만화방"@ko, "漫畫房"@ko-Hani ;
+    ontolex:phoneticRep "만ː화방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s53040-1> a ontolex:LexicalSense ;
+    skos:definition "有料で漫画の貸し出しや店内閲覧のサービスを提供する所。"@ja ;
+    kg:japaneseEquivalent "漫画房"@ja, "漫画喫茶"@ja ;
+    kg:englishEquivalent "comic book rental shop"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w53011> a ontolex:Word ;
+    rdfs:label "만평"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f53011> ;
+    kg:japaneseForm "漫評"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A55#kanji> ;
+    kg:japaneseReading "まんぴょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53011> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%AB%E8%A9%95> ;
+    kg:jmdictEntry "1811970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s53011-1>, <https://realcdh.github.io/kanjigo-lod/k/6F2B#s53011-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f53011> a ontolex:Form ;
+    ontolex:writtenRep "만평"@ko, "漫評"@ko-Hani ;
+    ontolex:phoneticRep "만ː평"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s53011-1> a ontolex:LexicalSense ;
+    skos:definition "一定の形式や体系を整えず、人物や社会を自由に批判する文。"@ja ;
+    kg:japaneseEquivalent "漫評"@ja, "戯評"@ja ;
+    kg:englishEquivalent "criticism; comment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s53011-2> a ontolex:LexicalSense ;
+    skos:definition "人物や社会を風刺して批判する内容の漫画。"@ja ;
+    kg:japaneseEquivalent "漫評"@ja, "戯評"@ja ;
+    kg:englishEquivalent "satirical cartoon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w50310> a ontolex:Word ;
+    rdfs:label "만담"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f50310> ;
+    kg:japaneseForm "漫談"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji> ;
+    kg:japaneseReading "まんだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=50310> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%AB%E8%AB%87> ;
+    kg:jmdictEntry "1526940" ;
+    kg:japaneseLexeme wd:L1291009 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s50310-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f50310> a ontolex:Form ;
+    ontolex:writtenRep "만담"@ko, "漫談"@ko-Hani ;
+    ontolex:phoneticRep "만ː담"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s50310-1> a ontolex:LexicalSense ;
+    skos:definition "主に2人組になって、面白くて才気あふれる言葉を交わしながら世間を風刺する話。"@ja ;
+    kg:japaneseEquivalent "漫談"@ja ;
+    kg:englishEquivalent "comic talk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#w50321> a ontolex:Word ;
+    rdfs:label "만담가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F2B#f50321> ;
+    kg:japaneseForm "漫談家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F2B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AC7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "まんだんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=50321> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%AB%E8%AB%87%E5%AE%B6> ;
+    kg:jmdictEntry "1812010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F2B#s50321-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#f50321> a ontolex:Form ;
+    ontolex:writtenRep "만담가"@ko, "漫談家"@ko-Hani ;
+    ontolex:phoneticRep "만ː담가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F2B#s50321-1> a ontolex:LexicalSense ;
+    skos:definition "面白く才気あふれる言葉を交わしながら世間を風刺する話がうまい人、または、それを職業とする人。"@ja ;
+    kg:japaneseEquivalent "漫談家"@ja ;
+    kg:englishEquivalent "comedian"@en .

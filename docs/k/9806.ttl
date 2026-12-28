@@ -1,0 +1,421 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9806.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9806#kanji> a kg:Kanji ;
+    rdfs:label "順"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879878 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140970000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9806#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#r1> a kg:SoundPair ;
+    kg:onyomi "ジュン"@ja-Kana ;
+    kg:hangul "순"@ko ;
+    kg:wordCount 25 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64563> a ontolex:Word ;
+    rdfs:label "순서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64563> ;
+    kg:japaneseForm "順序"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E8F#kanji> ;
+    kg:japaneseReading "じゅんじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64563> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%86%E5%BA%8F> ;
+    kg:jmdictEntry "1342340" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00576343> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64563-1>, <https://realcdh.github.io/kanjigo-lod/k/9806#s64563-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64563> a ontolex:Form ;
+    ontolex:writtenRep "순서"@ko, "順序"@ko-Hani ;
+    ontolex:phoneticRep "순ː서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64563-1> a ontolex:LexicalSense ;
+    skos:definition "ある基準に従って、前後・左右・上下などに並べられる関係。"@ja ;
+    kg:japaneseEquivalent "順序"@ja, "手順"@ja, "段取り"@ja ;
+    kg:englishEquivalent "order; sequence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64563-2> a ontolex:LexicalSense ;
+    skos:definition "物事を行う手順。または、行われる手順。"@ja ;
+    kg:japaneseEquivalent "順序"@ja, "手順"@ja, "段取り"@ja ;
+    kg:englishEquivalent "procedure; process"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w15799> a ontolex:Word ;
+    rdfs:label "순위"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f15799> ;
+    kg:japaneseForm "順位"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F4D#kanji> ;
+    kg:japaneseReading "じゅんい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15799> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%86%E4%BD%8D> ;
+    kg:jmdictEntry "1342260" ;
+    kg:japaneseLexeme wd:L1574995 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s15799-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f15799> a ontolex:Form ;
+    ontolex:writtenRep "순위"@ko, "順位"@ko-Hani ;
+    ontolex:phoneticRep "수ː뉘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s15799-1> a ontolex:LexicalSense ;
+    skos:definition "ある基準によって順番を表す位置、または地位。"@ja ;
+    kg:japaneseEquivalent "順位"@ja ;
+    kg:englishEquivalent "ranking"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w65130> a ontolex:Word ;
+    rdfs:label "순차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f65130> ;
+    kg:japaneseForm "順次"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B21#kanji> ;
+    kg:japaneseReading "じゅんじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65130> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%86%E6%AC%A1> ;
+    kg:jmdictEntry "1342330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s65130-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f65130> a ontolex:Form ;
+    ontolex:writtenRep "순차"@ko, "順次"@ko-Hani ;
+    ontolex:phoneticRep "순ː차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65130-1> a ontolex:LexicalSense ;
+    skos:definition "回ってくる順番。"@ja ;
+    kg:japaneseEquivalent "逐次"@ja ;
+    kg:englishEquivalent "turn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64901> a ontolex:Word ;
+    rdfs:label "순번"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64901> ;
+    kg:japaneseForm "順番"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji> ;
+    kg:japaneseReading "じゅんばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64901> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%86%E7%95%AA> ;
+    kg:jmdictEntry "1342390" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64901-1>, <https://realcdh.github.io/kanjigo-lod/k/9806#s64901-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64901> a ontolex:Form ;
+    ontolex:writtenRep "순번"@ko, "順番"@ko-Hani ;
+    ontolex:phoneticRep "순ː번"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64901-1> a ontolex:LexicalSense ;
+    skos:definition "順序に従って、次々にその事に当たること。"@ja ;
+    kg:japaneseEquivalent "順番"@ja, "順序"@ja ;
+    kg:englishEquivalent "turn; go"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64901-2> a ontolex:LexicalSense ;
+    skos:definition "順序通りに付けられた番号。"@ja ;
+    kg:japaneseEquivalent "順番"@ja, "順序"@ja ;
+    kg:englishEquivalent "number in order"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64902> a ontolex:Word ;
+    rdfs:label "순번제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64902> ;
+    kg:japaneseForm "順番制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "じゅんばんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64902> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64902-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64902> a ontolex:Form ;
+    ontolex:writtenRep "순번제"@ko, "順番制"@ko-Hani ;
+    ontolex:phoneticRep "순ː번제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64902-1> a ontolex:LexicalSense ;
+    skos:definition "順を追って仕事をする制度。"@ja ;
+    kg:japaneseEquivalent "順番制"@ja ;
+    kg:englishEquivalent "rotating system"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w65122> a ontolex:Word ;
+    rdfs:label "순종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f65122> ;
+    kg:japaneseForm "順従"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F93#kanji> ;
+    kg:japaneseReading "じゅんじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65122> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s65122-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f65122> a ontolex:Form ;
+    ontolex:writtenRep "순종"@ko, "順從"@ko-Hani ;
+    ontolex:phoneticRep "순ː종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65122-1> a ontolex:LexicalSense ;
+    skos:definition "運命や他人の言葉などに素直に従うこと。"@ja ;
+    kg:japaneseEquivalent "従順"@ja, "順従"@ja ;
+    kg:englishEquivalent "obedience; submission"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64582> a ontolex:Word ;
+    rdfs:label "순응"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64582> ;
+    kg:japaneseForm "順応"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FDC#kanji> ;
+    kg:japaneseReading "じゅんのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64582> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%86%E5%BF%9C> ;
+    kg:jmdictEntry "1342280" ;
+    ontolex:denotes wd:Q419763 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64582-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64582> a ontolex:Form ;
+    ontolex:writtenRep "순응"@ko, "順應"@ko-Hani ;
+    ontolex:phoneticRep "수ː능"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64582-1> a ontolex:LexicalSense ;
+    skos:definition "環境や変化に馴染んだり、体系、命令などに素直に従うこと。"@ja ;
+    kg:japaneseEquivalent "順応"@ja ;
+    kg:englishEquivalent "adaptation; adjustment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64887> a ontolex:Word ;
+    rdfs:label "순리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64887> ;
+    kg:japaneseForm "順理"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64887> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64887-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64887> a ontolex:Form ;
+    ontolex:writtenRep "순리"@ko, "順理"@ko-Hani ;
+    ontolex:phoneticRep "술ː리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64887-1> a ontolex:LexicalSense ;
+    skos:definition "当然な道理や筋道。"@ja ;
+    kg:japaneseEquivalent "道理"@ja ;
+    kg:englishEquivalent "reason"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64904> a ontolex:Word ;
+    rdfs:label "순산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64904> ;
+    kg:japaneseForm "順産"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64904> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64904-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64904> a ontolex:Form ;
+    ontolex:writtenRep "순산"@ko, "順産"@ko-Hani ;
+    ontolex:phoneticRep "순ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64904-1> a ontolex:LexicalSense ;
+    skos:definition "無事に子を産むこと。"@ja ;
+    kg:japaneseEquivalent "安産"@ja ;
+    kg:englishEquivalent "safe delivery; easy labor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w65139> a ontolex:Word ;
+    rdfs:label "순항"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f65139> ;
+    kg:japaneseForm "順航"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/822A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65139> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s65139-1>, <https://realcdh.github.io/kanjigo-lod/k/9806#s65139-2>, <https://realcdh.github.io/kanjigo-lod/k/9806#s65139-3> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f65139> a ontolex:Form ;
+    ontolex:writtenRep "순항"@ko, "順航"@ko-Hani ;
+    ontolex:phoneticRep "순ː항"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65139-1> a ontolex:LexicalSense ;
+    skos:definition "船や飛行機が目的地に向かって問題なく順調に進むこと。"@ja ;
+    kg:japaneseEquivalent "順風満帆"@ja ;
+    kg:englishEquivalent "cruising"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65139-2> a ontolex:LexicalSense ;
+    skos:definition "風や潮流などにのって船や飛行機などが順調に進むこと。"@ja ;
+    kg:japaneseEquivalent "順風満帆"@ja ;
+    kg:englishEquivalent "cruising"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65139-3> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）物事や状況などが順調に進むこと。"@ja ;
+    kg:japaneseEquivalent "順風満帆"@ja ;
+    kg:englishEquivalent "going smoothly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w65141> a ontolex:Word ;
+    rdfs:label "순행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f65141> ;
+    kg:japaneseForm "順行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "じゅんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%86%E8%A1%8C> ;
+    kg:jmdictEntry "1342320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s65141-1>, <https://realcdh.github.io/kanjigo-lod/k/9806#s65141-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f65141> a ontolex:Form ;
+    ontolex:writtenRep "순행"@ko, "順行"@ko-Hani ;
+    ontolex:phoneticRep "순ː행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65141-1> a ontolex:LexicalSense ;
+    skos:definition "順序に従って進むこと。"@ja ;
+    kg:japaneseEquivalent "順行"@ja ;
+    kg:englishEquivalent "going in order"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65141-2> a ontolex:LexicalSense ;
+    skos:definition "逆らわずに進むこと。"@ja ;
+    kg:japaneseEquivalent "順行"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w65138> a ontolex:Word ;
+    rdfs:label "순풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f65138> ;
+    kg:japaneseForm "順風"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    kg:japaneseReading "じゅんぷう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65138> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%86%E9%A2%A8> ;
+    kg:jmdictEntry "1580200" ;
+    kg:japaneseLexeme wd:L1328833 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s65138-1>, <https://realcdh.github.io/kanjigo-lod/k/9806#s65138-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f65138> a ontolex:Form ;
+    ontolex:writtenRep "순풍"@ko, "順風"@ko-Hani ;
+    ontolex:phoneticRep "순ː풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65138-1> a ontolex:LexicalSense ;
+    skos:definition "和やかに吹く風。"@ja ;
+    kg:japaneseEquivalent "順風"@ja ;
+    kg:englishEquivalent "breeze"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65138-2> a ontolex:LexicalSense ;
+    skos:definition "船が進む方向に吹く風。"@ja ;
+    kg:japaneseEquivalent "順風"@ja, "追い風"@ja ;
+    kg:englishEquivalent "fair wind; favorable wind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64579> a ontolex:Word ;
+    rdfs:label "순위권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64579> ;
+    kg:japaneseForm "順位圏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F4D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/570F#kanji> ;
+    kg:japaneseReading "じゅんいけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64579> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64579-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64579> a ontolex:Form ;
+    ontolex:writtenRep "순위권"@ko, "順位圈"@ko-Hani ;
+    ontolex:phoneticRep "수ː뉘꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64579-1> a ontolex:LexicalSense ;
+    skos:definition "試合や大会などで定まった順位の中に入る範囲。"@ja ;
+    kg:japaneseEquivalent "順位圏"@ja ;
+    kg:englishEquivalent "being ranked in the top range"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64868> a ontolex:Word ;
+    rdfs:label "순기능"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64868> ;
+    kg:japaneseForm "順機能"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80FD#kanji> ;
+    kg:japaneseReading "じゅんきのう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64868> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64868-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64868> a ontolex:Form ;
+    ontolex:writtenRep "순기능"@ko, "順機能"@ko-Hani ;
+    ontolex:phoneticRep "순ː기능"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64868-1> a ontolex:LexicalSense ;
+    skos:definition "本来の目的通り働くプラスの機能。"@ja ;
+    kg:japaneseEquivalent "順機能"@ja ;
+    kg:englishEquivalent "virtuous function; good effect"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w65132> a ontolex:Word ;
+    rdfs:label "순차적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f65132> ;
+    kg:japaneseForm "順次的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65132> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s65132-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f65132> a ontolex:Form ;
+    ontolex:writtenRep "순차적"@ko, "順次的"@ko-Hani ;
+    ontolex:phoneticRep "순ː차적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65132-1> a ontolex:LexicalSense ;
+    skos:definition "順を追って順番通りやること。"@ja ;
+    kg:japaneseEquivalent "逐次的"@ja ;
+    kg:englishEquivalent "being sequential"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w65131> a ontolex:Word ;
+    rdfs:label "순차적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f65131> ;
+    kg:japaneseForm "順次的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B21#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65131> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s65131-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f65131> a ontolex:Form ;
+    ontolex:writtenRep "순차적"@ko, "順次的"@ko-Hani ;
+    ontolex:phoneticRep "순ː차적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s65131-1> a ontolex:LexicalSense ;
+    skos:definition "順を追って順番通りやるさま。"@ja ;
+    kg:japaneseEquivalent "逐次的"@ja ;
+    kg:englishEquivalent "sequential; consecutive"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64889> a ontolex:Word ;
+    rdfs:label "순리적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64889> ;
+    kg:japaneseForm "順理的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64889> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64889-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64889> a ontolex:Form ;
+    ontolex:writtenRep "순리적"@ko, "順理的"@ko-Hani ;
+    ontolex:phoneticRep "술ː리적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64889-1> a ontolex:LexicalSense ;
+    skos:definition "当然な道理や筋道に素直に従うこと。"@ja ;
+    kg:japaneseEquivalent "合理的"@ja, "論理的"@ja ;
+    kg:englishEquivalent "being natural; being reasonable"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9806#w64890> a ontolex:Word ;
+    rdfs:label "순리적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9806#f64890> ;
+    kg:japaneseForm "順理的"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9806#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64890> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9806#s64890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9806#f64890> a ontolex:Form ;
+    ontolex:writtenRep "순리적"@ko, "順理的"@ko-Hani ;
+    ontolex:phoneticRep "술ː리적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9806#s64890-1> a ontolex:LexicalSense ;
+    skos:definition "当然な道理や筋道に素直に従うさま。"@ja ;
+    kg:japaneseEquivalent "合理的"@ja, "論理的"@ja ;
+    kg:englishEquivalent "natural; reasonable"@en .

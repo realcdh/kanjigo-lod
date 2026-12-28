@@ -1,0 +1,581 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/571F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/571F#kanji> a kg:Kanji ;
+    rdfs:label "土"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q54552072 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110640000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/571F#r1>, <https://realcdh.github.io/kanjigo-lod/k/571F#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#r1> a kg:SoundPair ;
+    kg:onyomi "ド"@ja-Kana ;
+    kg:hangul "토"@ko ;
+    kg:wordCount 35 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/571F#r2> a kg:SoundPair ;
+    kg:onyomi "ト"@ja-Kana ;
+    kg:hangul "토"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w30214> a ontolex:Word ;
+    rdfs:label "토요일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f30214> ;
+    kg:japaneseForm "土曜日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "どようび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30214> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E6%9B%9C%E6%97%A5> ;
+    kg:jmdictEntry "1445590" ;
+    ontolex:denotes wd:Q131 ;
+    kg:koreanLexeme wd:L991853 ;
+    kg:japaneseLexeme wd:L640273 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s30214-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f30214> a ontolex:Form ;
+    ontolex:writtenRep "토요일"@ko, "土曜日"@ko-Hani ;
+    ontolex:phoneticRep "토요일"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s30214-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日を基準とした１週間の6日目。"@ja ;
+    kg:japaneseEquivalent "土曜日"@ja, "土曜"@ja ;
+    kg:englishEquivalent "Saturday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w90013> a ontolex:Word ;
+    rdfs:label "토"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f90013> ;
+    kg:japaneseForm "土"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji> ;
+    kg:japaneseReading "ど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90013> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F> ;
+    kg:jmdictEntry "2248580" ;
+    kg:koreanLexeme wd:L732857 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s90013-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f90013> a ontolex:Form ;
+    ontolex:writtenRep "토"@ko, "土"@ko-Hani ;
+    ontolex:phoneticRep "토"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s90013-1> a ontolex:LexicalSense ;
+    skos:definition "月曜日を基準とした１週間の6日目。"@ja ;
+    kg:japaneseEquivalent "土"@ja, "土曜"@ja, "土曜日"@ja ;
+    kg:englishEquivalent "Saturday"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80649> a ontolex:Word ;
+    rdfs:label "토속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80649> ;
+    kg:japaneseForm "土俗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji> ;
+    kg:japaneseReading "どぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80649> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E4%BF%97> ;
+    kg:jmdictEntry "1445440" ;
+    kg:japaneseLexeme wd:L1414131 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80649-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80649> a ontolex:Form ;
+    ontolex:writtenRep "토속"@ko, "土俗"@ko-Hani ;
+    ontolex:phoneticRep "토속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80649-1> a ontolex:LexicalSense ;
+    skos:definition "その土地の特別な習慣や風俗。"@ja ;
+    kg:japaneseEquivalent "土俗"@ja ;
+    kg:englishEquivalent "folkways; local customs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80320> a ontolex:Word ;
+    rdfs:label "토란"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80320> ;
+    kg:japaneseForm "土卵"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5375#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80320> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80320-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80320> a ontolex:Form ;
+    ontolex:writtenRep "토란"@ko, "土卵"@ko-Hani ;
+    ontolex:phoneticRep "토란"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80320-1> a ontolex:LexicalSense ;
+    skos:definition "高さは80～120㎝で、厚くて大きい盾状の葉を持つ植物。地中にある球茎を食用とする。"@ja ;
+    kg:japaneseEquivalent "里芋"@ja ;
+    kg:englishEquivalent "taro"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w49282> a ontolex:Word ;
+    rdfs:label "토대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f49282> ;
+    kg:japaneseForm "土台"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    kg:japaneseReading "どだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49282> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E5%8F%B0> ;
+    kg:jmdictEntry "1445450" ;
+    kg:japaneseLexeme wd:L1414485 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s49282-1>, <https://realcdh.github.io/kanjigo-lod/k/571F#s49282-2> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f49282> a ontolex:Form ;
+    ontolex:writtenRep "토대"@ko, "土臺"@ko-Hani ;
+    ontolex:phoneticRep "토대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s49282-1> a ontolex:LexicalSense ;
+    skos:definition "建築物の最も下の支えの部分。"@ja ;
+    kg:japaneseEquivalent "土台"@ja, "基礎"@ja, "礎"@ja ;
+    kg:englishEquivalent "foundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s49282-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)物事の基礎となるもの。"@ja ;
+    kg:japaneseEquivalent "基"@ja, "土台"@ja, "基盤"@ja, "礎"@ja ;
+    kg:englishEquivalent "foundation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80184> a ontolex:Word ;
+    rdfs:label "토기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80184> ;
+    kg:japaneseForm "土器"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    kg:japaneseReading "どき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80184> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E5%99%A8> ;
+    kg:jmdictEntry "1445310" ;
+    ontolex:denotes wd:Q1377111 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561645> ;
+    kg:japaneseLexeme wd:L1414401 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80184-1>, <https://realcdh.github.io/kanjigo-lod/k/571F#s80184-2> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80184> a ontolex:Form ;
+    ontolex:writtenRep "토기"@ko, "土器"@ko-Hani ;
+    ontolex:phoneticRep "토기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80184-1> a ontolex:LexicalSense ;
+    skos:definition "昔、原始時代に使っていた、粘土で作った器。"@ja ;
+    kg:japaneseEquivalent "土器"@ja ;
+    kg:englishEquivalent "earthenware"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80184-2> a ontolex:LexicalSense ;
+    skos:definition "粘土で作って光沢剤を塗らずに焼いた、素焼きの器。"@ja ;
+    kg:japaneseEquivalent "土器"@ja ;
+    kg:englishEquivalent "unglazed container"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80879> a ontolex:Word ;
+    rdfs:label "토지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80879> ;
+    kg:japaneseForm "土地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "とち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80879> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E5%9C%B0> ;
+    kg:jmdictEntry "1445470" ;
+    ontolex:denotes wd:Q3498346 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573422> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80879-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80879> a ontolex:Form ;
+    ontolex:writtenRep "토지"@ko, "土地"@ko-Hani ;
+    ontolex:phoneticRep "토지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80879-1> a ontolex:LexicalSense ;
+    skos:definition "人間が生活や活動に利用する地面。"@ja ;
+    kg:japaneseEquivalent "地"@ja, "土地"@ja ;
+    kg:englishEquivalent "land; lot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80623> a ontolex:Word ;
+    rdfs:label "토성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80623> ;
+    kg:japaneseForm "土城"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57CE#kanji> ;
+    kg:japaneseReading "どじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80623> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80623-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80623> a ontolex:Form ;
+    ontolex:writtenRep "토성"@ko, "土城"@ko-Hani ;
+    ontolex:phoneticRep "토성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80623-1> a ontolex:LexicalSense ;
+    skos:definition "土で築き上げた城。"@ja ;
+    kg:japaneseEquivalent "土城"@ja ;
+    kg:englishEquivalent "wall of earth; mud wall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80850> a ontolex:Word ;
+    rdfs:label "토양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80850> ;
+    kg:japaneseForm "土壌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58CC#kanji> ;
+    kg:japaneseReading "どじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80850> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E5%A3%8C> ;
+    kg:jmdictEntry "1445380" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561744> ;
+    kg:japaneseLexeme wd:L1414490 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80850-1>, <https://realcdh.github.io/kanjigo-lod/k/571F#s80850-2>, <https://realcdh.github.io/kanjigo-lod/k/571F#s80850-3> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80850> a ontolex:Form ;
+    ontolex:writtenRep "토양"@ko, "土壤"@ko-Hani ;
+    ontolex:phoneticRep "토양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80850-1> a ontolex:LexicalSense ;
+    skos:definition "地球上の表面を覆っている、小さい粒からなる物質。"@ja ;
+    kg:japaneseEquivalent "土壌"@ja, "土"@ja ;
+    kg:englishEquivalent "soil; earth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80850-2> a ontolex:LexicalSense ;
+    skos:definition "植物を生育させる土。"@ja ;
+    kg:japaneseEquivalent "土壌"@ja, "土"@ja ;
+    kg:englishEquivalent "soil; earth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80850-3> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)物事や活動が行われる下地。"@ja ;
+    kg:japaneseEquivalent "土壌"@ja, "基盤"@ja ;
+    kg:englishEquivalent "foundation; base"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80181> a ontolex:Word ;
+    rdfs:label "토건"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80181> ;
+    kg:japaneseForm "土建"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EFA#kanji> ;
+    kg:japaneseReading "どけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80181> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E5%BB%BA> ;
+    kg:jmdictEntry "2785370" ;
+    kg:koreanLexeme wd:L1474381 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80181-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80181> a ontolex:Form ;
+    ontolex:writtenRep "토건"@ko, "土建"@ko-Hani ;
+    ontolex:phoneticRep "토건"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80181-1> a ontolex:LexicalSense ;
+    skos:definition "土木と建築。"@ja ;
+    kg:japaneseEquivalent "土建"@ja ;
+    kg:englishEquivalent "civil engineering and architecture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80587> a ontolex:Word ;
+    rdfs:label "토방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80587> ;
+    kg:japaneseForm "土房"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80587> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80587-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80587> a ontolex:Form ;
+    ontolex:writtenRep "토방"@ko, "土房"@ko-Hani ;
+    ontolex:phoneticRep "토방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80587-1> a ontolex:LexicalSense ;
+    skos:definition "部屋にあがる前の、やや高くて平たくて地面のまま利用する床。"@ja ;
+    kg:japaneseEquivalent "土間"@ja, "土場"@ja ;
+    kg:englishEquivalent "tobang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80620> a ontolex:Word ;
+    rdfs:label "토성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80620> ;
+    kg:japaneseForm "土星"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/661F#kanji> ;
+    kg:japaneseReading "どせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80620> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E6%98%9F> ;
+    kg:jmdictEntry "1445400" ;
+    ontolex:denotes wd:Q193 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561718> ;
+    kg:japaneseLexeme wd:L20437 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80620-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80620> a ontolex:Form ;
+    ontolex:writtenRep "토성"@ko, "土星"@ko-Hani ;
+    ontolex:phoneticRep "토성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80620-1> a ontolex:LexicalSense ;
+    skos:definition "太陽から6番目の惑星。"@ja ;
+    kg:japaneseEquivalent "土星"@ja ;
+    kg:englishEquivalent "Saturn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80563> a ontolex:Word ;
+    rdfs:label "토목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80563> ;
+    kg:japaneseForm "土木"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji> ;
+    kg:japaneseReading "どぼく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80563> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E6%9C%A8> ;
+    kg:jmdictEntry "1445570" ;
+    kg:japaneseLexeme wd:L1414124 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80563-1>, <https://realcdh.github.io/kanjigo-lod/k/571F#s80563-2> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80563> a ontolex:Form ;
+    ontolex:writtenRep "토목"@ko, "土木"@ko-Hani ;
+    ontolex:phoneticRep "토목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80563-1> a ontolex:LexicalSense ;
+    skos:definition "土と木。"@ja ;
+    kg:japaneseEquivalent "土木"@ja ;
+    kg:englishEquivalent "soil and tree"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80563-2> a ontolex:LexicalSense ;
+    skos:definition "地面や河川などを開発して道路・橋梁・トンネル・堤防などを建設する工事。"@ja ;
+    kg:japaneseEquivalent "土木"@ja, "土木工事"@ja ;
+    kg:englishEquivalent "civil engineering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80913> a ontolex:Word ;
+    rdfs:label "토착"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80913> ;
+    kg:japaneseForm "土着"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji> ;
+    kg:japaneseReading "どちゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80913> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E7%9D%80> ;
+    kg:jmdictEntry "1445500" ;
+    kg:japaneseLexeme wd:L1414357 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80913-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80913> a ontolex:Form ;
+    ontolex:writtenRep "토착"@ko, "土着"@ko-Hani ;
+    ontolex:phoneticRep "토착"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80913-1> a ontolex:LexicalSense ;
+    skos:definition "先祖代々にわたって同じ土地に住んでいること。また、その土地に住み着くこと。"@ja ;
+    kg:japaneseEquivalent "土着"@ja, "地付き"@ja, "地着き"@ja ;
+    kg:englishEquivalent "being native; being indigenous; settling down"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80868> a ontolex:Word ;
+    rdfs:label "토종"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80868> ;
+    kg:japaneseForm "土種"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A2E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80868> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80868-1>, <https://realcdh.github.io/kanjigo-lod/k/571F#s80868-2> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80868> a ontolex:Form ;
+    ontolex:writtenRep "토종"@ko, "土種"@ko-Hani ;
+    ontolex:phoneticRep "토종"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80868-1> a ontolex:LexicalSense ;
+    skos:definition "昔からその地域で栽培、または飼育されている品種。"@ja ;
+    kg:japaneseEquivalent "在来種"@ja ;
+    kg:englishEquivalent "native; indigenous"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80868-2> a ontolex:LexicalSense ;
+    skos:definition "先祖代々にわたって同じ土地に住み着いている人。"@ja ;
+    kg:japaneseEquivalent "土地っ子"@ja, "生え抜き"@ja, "生粋"@ja ;
+    kg:englishEquivalent "native"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80182> a ontolex:Word ;
+    rdfs:label "토굴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80182> ;
+    kg:japaneseForm "土窟"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A9F#kanji> ;
+    kg:japaneseReading "どくつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80182> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80182-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80182> a ontolex:Form ;
+    ontolex:writtenRep "토굴"@ko, "土窟"@ko-Hani ;
+    ontolex:phoneticRep "토굴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80182-1> a ontolex:LexicalSense ;
+    skos:definition "土を深く掘って、洞穴のようにつくった大きな穴。"@ja ;
+    kg:japaneseEquivalent "土窟"@ja, "洞窟"@ja, "洞穴"@ja ;
+    kg:englishEquivalent "cave; cavern"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w81159> a ontolex:Word ;
+    rdfs:label "토호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f81159> ;
+    kg:japaneseForm "土豪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8C6A#kanji> ;
+    kg:japaneseReading "どごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81159> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E8%B1%AA> ;
+    kg:jmdictEntry "1956730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s81159-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f81159> a ontolex:Form ;
+    ontolex:writtenRep "토호"@ko, "土豪"@ko-Hani ;
+    ontolex:phoneticRep "토호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s81159-1> a ontolex:LexicalSense ;
+    skos:definition "ある地方に土着して勢力を伸ばした豪族。"@ja ;
+    kg:japaneseEquivalent "土豪"@ja ;
+    kg:englishEquivalent "landed proprietor; powerful local resident"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80884> a ontolex:Word ;
+    rdfs:label "토질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80884> ;
+    kg:japaneseForm "土質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "どしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80884> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E8%B3%AA> ;
+    kg:jmdictEntry "1702420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80884-1>, <https://realcdh.github.io/kanjigo-lod/k/571F#s80884-2> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80884> a ontolex:Form ;
+    ontolex:writtenRep "토질"@ko, "土質"@ko-Hani ;
+    ontolex:phoneticRep "토질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80884-1> a ontolex:LexicalSense ;
+    skos:definition "土の性質。"@ja ;
+    kg:japaneseEquivalent "土質"@ja ;
+    kg:englishEquivalent "quality of soil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80884-2> a ontolex:LexicalSense ;
+    skos:definition "土を構成する物質。"@ja ;
+    kg:japaneseEquivalent "土質"@ja ;
+    kg:englishEquivalent "soil component"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80655> a ontolex:Word ;
+    rdfs:label "토속적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80655> ;
+    kg:japaneseForm "土俗的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "どぞくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80655> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80655-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80655> a ontolex:Form ;
+    ontolex:writtenRep "토속적"@ko, "土俗的"@ko-Hani ;
+    ontolex:phoneticRep "토속쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80655-1> a ontolex:LexicalSense ;
+    skos:definition "その土地の特別な習慣や風俗に似ているもの。"@ja ;
+    kg:japaneseEquivalent "土俗的"@ja ;
+    kg:englishEquivalent "being folksy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80653> a ontolex:Word ;
+    rdfs:label "토속적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80653> ;
+    kg:japaneseForm "土俗的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "どぞくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80653> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80653-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80653> a ontolex:Form ;
+    ontolex:writtenRep "토속적"@ko, "土俗的"@ko-Hani ;
+    ontolex:phoneticRep "토속쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80653-1> a ontolex:LexicalSense ;
+    skos:definition "その土地の特別な習慣や風俗に似ているさま。"@ja ;
+    kg:japaneseEquivalent "土俗的"@ja ;
+    kg:englishEquivalent "folksy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80617> a ontolex:Word ;
+    rdfs:label "토산품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80617> ;
+    kg:japaneseForm "土産品"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "みやげひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80617> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E7%94%A3%E5%93%81> ;
+    kg:jmdictEntry "2186700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80617-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80617> a ontolex:Form ;
+    ontolex:writtenRep "토산품"@ko, "土産品"@ko-Hani ;
+    ontolex:phoneticRep "토산품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80617-1> a ontolex:LexicalSense ;
+    skos:definition "特にその地域で生産・収穫される物品。"@ja ;
+    kg:japaneseEquivalent "土産"@ja, "特産品"@ja ;
+    kg:englishEquivalent "products of a place; local produce"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w80616> a ontolex:Word ;
+    rdfs:label "토산물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f80616> ;
+    kg:japaneseForm "土産物"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "みやげもの"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80616> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E7%94%A3%E7%89%A9> ;
+    kg:jmdictEntry "2097290" ;
+    kg:japaneseLexeme wd:L740232 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s80616-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f80616> a ontolex:Form ;
+    ontolex:writtenRep "토산물"@ko, "土産物"@ko-Hani ;
+    ontolex:phoneticRep "토산물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s80616-1> a ontolex:LexicalSense ;
+    skos:definition "特にその地域で生産・収穫される産品。"@ja ;
+    kg:japaneseEquivalent "土産"@ja, "特産物"@ja ;
+    kg:englishEquivalent "products of a place; local produce"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w81111> a ontolex:Word ;
+    rdfs:label "토착화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f81111> ;
+    kg:japaneseForm "土着化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "どちゃくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81111> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s81111-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f81111> a ontolex:Form ;
+    ontolex:writtenRep "토착화"@ko, "土着化"@ko-Hani ;
+    ontolex:phoneticRep "토차콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s81111-1> a ontolex:LexicalSense ;
+    skos:definition "ある制度や風習、思想などがその地域に合うように変わり、根付くこと。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "土着化"@ja, "ナチュラリゼーション"@ja ;
+    kg:englishEquivalent "naturalization; localization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/571F#w85593> a ontolex:MultiwordExpression ;
+    rdfs:label "토목 공사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/571F#f85593> ;
+    kg:japaneseForm "土木工事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/571F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "どぼくこうじ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85593> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B> ;
+    kg:jmdictEntry "1702100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/571F#s85593-1> .
+<https://realcdh.github.io/kanjigo-lod/k/571F#f85593> a ontolex:Form ;
+    ontolex:writtenRep "토목 공사"@ko, "土木工事"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/571F#s85593-1> a ontolex:LexicalSense ;
+    skos:definition "地面や河川などを開発して建設する工事。"@ja ;
+    kg:japaneseEquivalent "土木"@ja, "土木工事"@ja ;
+    kg:englishEquivalent "civil engineering project"@en .

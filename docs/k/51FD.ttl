@@ -1,0 +1,71 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51FD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51FD#kanji> a kg:Kanji ;
+    rdfs:label "函"@ja ;
+    skos:exactMatch wd:Q109738128 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/51FD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "함"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#w84255> a ontolex:Word ;
+    rdfs:label "함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51FD#f84255> ;
+    kg:japaneseForm "函"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51FD#kanji> ;
+    kg:japaneseReading "はこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84255> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BD> ;
+    kg:jmdictEntry "1585650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51FD#s84255-1>, <https://realcdh.github.io/kanjigo-lod/k/51FD#s84255-2> .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#f84255> a ontolex:Form ;
+    ontolex:writtenRep "함"@ko, "函"@ko-Hani ;
+    ontolex:phoneticRep "함ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#s84255-1> a ontolex:LexicalSense ;
+    skos:definition "衣服や物などを入れるための方形の器。"@ja ;
+    kg:japaneseEquivalent "箱"@ja ;
+    kg:englishEquivalent "box; chest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#s84255-2> a ontolex:LexicalSense ;
+    skos:definition "結婚するとき、新郎側が反物と求婚の内容を書いた書状を入れて新婦側に送る函。"@ja ;
+    kg:japaneseEquivalent "函"@ja ;
+    kg:englishEquivalent "ham"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#w84285> a ontolex:Word ;
+    rdfs:label "함수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51FD#f84285> ;
+    kg:japaneseForm "函数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "かんすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84285> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BD%E6%95%B0> ;
+    kg:jmdictEntry "1590880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51FD#s84285-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#f84285> a ontolex:Form ;
+    ontolex:writtenRep "함수"@ko, "函數"@ko-Hani ;
+    ontolex:phoneticRep "함ː쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51FD#s84285-1> a ontolex:LexicalSense ;
+    skos:definition "二つの変数（xとｙ）の間に、ある対応関係があって、一つの変数（x）の値の変化につれて、もう一つの変数（ｙ）の値が定まることを表す数式。"@ja ;
+    kg:japaneseEquivalent "関数"@ja, "函数"@ja ;
+    kg:englishEquivalent "function"@en .

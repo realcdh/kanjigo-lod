@@ -1,0 +1,164 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FF5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji> a kg:Kanji ;
+    rdfs:label "念"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884195 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141530000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5FF5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#r1> a kg:SoundPair ;
+    kg:onyomi "ネン"@ja-Kana ;
+    kg:hangul "념"@ko ;
+    kg:wordCount 49 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" ;
+    kg:initialForm "염"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#w67621> a ontolex:Word ;
+    rdfs:label "염불"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FF5#f67621> ;
+    kg:japaneseForm "念仏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ECF#kanji> ;
+    kg:japaneseReading "ねんぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67621> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%B5%E4%BB%8F> ;
+    kg:jmdictEntry "1469470" ;
+    ontolex:denotes wd:Q1315754 ;
+    kg:japaneseLexeme wd:L1313919 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FF5#s67621-1>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#s67621-2>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#s67621-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#f67621> a ontolex:Form ;
+    ontolex:writtenRep "염불"@ko, "念佛"@ko-Hani ;
+    ontolex:phoneticRep "염ː불"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s67621-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で、仏の姿や徳を心中に思い浮かべて、阿弥陀仏 (あみだぶつ)などの仏の名を口で唱えること。"@ja ;
+    kg:japaneseEquivalent "念仏"@ja ;
+    kg:englishEquivalent "prayer to Buddha; Buddhist invocation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s67621-2> a ontolex:LexicalSense ;
+    skos:definition "仏教で、仏経を唱えること。"@ja ;
+    kg:japaneseEquivalent "念仏"@ja ;
+    kg:englishEquivalent "chanting of the Buddhist scriptures"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s67621-3> a ontolex:LexicalSense ;
+    skos:definition "同じことを繰り返して言うことを比喩的に言う語。"@ja ;
+    kg:englishEquivalent "repetition of the name of Amitabha"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#w14111> a ontolex:Word ;
+    rdfs:label "염려"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FF5#f14111> ;
+    kg:japaneseForm "念慮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/616E#kanji> ;
+    kg:japaneseReading "ねんりょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14111> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FF5#s14111-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#f14111> a ontolex:Form ;
+    ontolex:writtenRep "염려"@ko, "念慮"@ko-Hani ;
+    ontolex:phoneticRep "염ː녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s14111-1> a ontolex:LexicalSense ;
+    skos:definition "これから起こることについて不安に思い、心配すること。また、その心配。"@ja ;
+    kg:japaneseEquivalent "念慮"@ja, "思慮"@ja, "心配"@ja, "気がかり"@ja ;
+    kg:englishEquivalent "concern; worry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#w21841> a ontolex:Word ;
+    rdfs:label "염주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FF5#f21841> ;
+    kg:japaneseForm "念珠"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/73E0#kanji> ;
+    kg:japaneseReading "ねんじゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21841> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%B5%E7%8F%A0> ;
+    kg:jmdictEntry "1469420" ;
+    kg:japaneseLexeme wd:L1313832 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FF5#s21841-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#f21841> a ontolex:Form ;
+    ontolex:writtenRep "염주"@ko, "念珠"@ko-Hani ;
+    ontolex:phoneticRep "염ː주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s21841-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で、阿弥陀仏を呼んだり念仏を唱えたりする時、手に掛けて回しながら玉の数を数える、小さい玉をつないだ輪状の仏具。"@ja ;
+    kg:japaneseEquivalent "数珠"@ja, "念珠"@ja ;
+    kg:englishEquivalent "Buddhist rosary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#w67614> a ontolex:Word ;
+    rdfs:label "염두"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FF5#f67614> ;
+    kg:japaneseForm "念頭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji> ;
+    kg:japaneseReading "ねんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67614> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%B5%E9%A0%AD> ;
+    kg:jmdictEntry "1469440" ;
+    kg:japaneseLexeme wd:L1313883 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FF5#s67614-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#f67614> a ontolex:Form ;
+    ontolex:writtenRep "염두"@ko, "念頭"@ko-Hani ;
+    ontolex:phoneticRep "염ː두"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s67614-1> a ontolex:LexicalSense ;
+    skos:definition "胸のうち。"@ja ;
+    kg:japaneseEquivalent "念頭"@ja ;
+    kg:englishEquivalent "mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#w67645> a ontolex:Word ;
+    rdfs:label "염원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FF5#f67645> ;
+    kg:japaneseForm "念願"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9858#kanji> ;
+    kg:japaneseReading "ねんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67645> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BF%B5%E9%A1%98> ;
+    kg:jmdictEntry "1469390" ;
+    kg:japaneseLexeme wd:L1313807 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FF5#s67645-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#f67645> a ontolex:Form ;
+    ontolex:writtenRep "염원"@ko, "念願"@ko-Hani ;
+    ontolex:phoneticRep "여ː뭔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s67645-1> a ontolex:LexicalSense ;
+    skos:definition "切に思い、強く望むこと。"@ja ;
+    kg:japaneseEquivalent "念願"@ja ;
+    kg:englishEquivalent "wish; cherished dream"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#w21813> a ontolex:Word ;
+    rdfs:label "염려증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5FF5#f21813> ;
+    kg:japaneseForm "念慮症"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/616E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21813> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5FF5#s21813-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#f21813> a ontolex:Form ;
+    ontolex:writtenRep "염려증"@ko, "念慮症"@ko-Hani ;
+    ontolex:phoneticRep "염ː녀쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5FF5#s21813-1> a ontolex:LexicalSense ;
+    skos:definition "細々したことまで気にかけて敏感になり、非常に心配する症状。"@ja ;
+    kg:japaneseEquivalent "心配性"@ja, "不安症"@ja, "不安障害"@ja ;
+    kg:englishEquivalent "neurosis"@en .

@@ -1,0 +1,78 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5974.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5974#kanji> a kg:Kanji ;
+    rdfs:label "奴"@ja ;
+    skos:exactMatch wd:Q55407999 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5974#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5974#r1> a kg:SoundPair ;
+    kg:onyomi "ド"@ja-Kana ;
+    kg:hangul "노"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5974#w42879> a ontolex:Word ;
+    rdfs:label "노예"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5974#f42879> ;
+    kg:japaneseForm "奴隷"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5974#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96B7#kanji> ;
+    kg:japaneseReading "どれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42879> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%B4%E9%9A%B7> ;
+    kg:jmdictEntry "1445650" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561689> ;
+    kg:japaneseLexeme wd:L1414568 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5974#s42879-1>, <https://realcdh.github.io/kanjigo-lod/k/5974#s42879-2>, <https://realcdh.github.io/kanjigo-lod/k/5974#s42879-3> .
+<https://realcdh.github.io/kanjigo-lod/k/5974#f42879> a ontolex:Form ;
+    ontolex:writtenRep "노예"@ko, "奴隷"@ko-Hani ;
+    ontolex:phoneticRep "노예"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5974#s42879-1> a ontolex:LexicalSense ;
+    skos:definition "昔、物のように売買されて他人に言われるとおりに働く者。"@ja ;
+    kg:japaneseEquivalent "奴隷"@ja ;
+    kg:englishEquivalent "slave"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5974#s42879-2> a ontolex:LexicalSense ;
+    skos:definition "人間としての基本的な権利や自由を奪われ、自分の考えや行動を主張できない者。"@ja ;
+    kg:japaneseEquivalent "奴隷"@ja ;
+    kg:englishEquivalent "slave"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5974#s42879-3> a ontolex:LexicalSense ;
+    skos:definition "人格を捨ててまで、良くない目的から抜け出せずにいる者。"@ja ;
+    kg:japaneseEquivalent "奴隷"@ja ;
+    kg:englishEquivalent "slave"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5974#w42863> a ontolex:Word ;
+    rdfs:label "노비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5974#f42863> ;
+    kg:japaneseForm "奴婢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5974#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A62#kanji> ;
+    kg:japaneseReading "ぬひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=42863> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A5%B4%E5%A9%A2> ;
+    kg:jmdictEntry "2844276" ;
+    ontolex:denotes wd:Q1146808 ;
+    kg:japaneseLexeme wd:L1310103 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5974#s42863-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5974#f42863> a ontolex:Form ;
+    ontolex:writtenRep "노비"@ko, "奴婢"@ko-Hani ;
+    ontolex:phoneticRep "노비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5974#s42863-1> a ontolex:LexicalSense ;
+    skos:definition "昔、人の家で代々に下働きをする身分に属した人。"@ja ;
+    kg:japaneseEquivalent "奴婢"@ja ;
+    kg:englishEquivalent "slave"@en .

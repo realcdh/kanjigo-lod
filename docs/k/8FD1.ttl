@@ -1,0 +1,758 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8FD1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji> a kg:Kanji ;
+    rdfs:label "近"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552826 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120330000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8FD1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#r1> a kg:SoundPair ;
+    kg:onyomi "キン"@ja-Kana ;
+    kg:hangul "근"@ko ;
+    kg:wordCount 41 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w62061> a ontolex:Word ;
+    rdfs:label "근처"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f62061> ;
+    kg:japaneseForm "近処"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51E6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62061> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s62061-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f62061> a ontolex:Form ;
+    ontolex:writtenRep "근처"@ko, "近處"@ko-Hani ;
+    ontolex:phoneticRep "근ː처"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s62061-1> a ontolex:LexicalSense ;
+    skos:definition "ある場所・物・人から近いところ。"@ja ;
+    kg:japaneseEquivalent "近所"@ja, "近く"@ja, "近辺"@ja, "付近"@ja ;
+    kg:englishEquivalent "vicinity; neighborhood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33020> a ontolex:Word ;
+    rdfs:label "근대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33020> ;
+    kg:japaneseForm "近代"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji> ;
+    kg:japaneseReading "きんだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33020> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E4%BB%A3> ;
+    kg:jmdictEntry "1242420" ;
+    ontolex:denotes wd:Q6495391 ;
+    kg:japaneseLexeme wd:L711248 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33020-1>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33020-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33020> a ontolex:Form ;
+    ontolex:writtenRep "근대"@ko, "近代"@ko-Hani ;
+    ontolex:phoneticRep "근ː대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33020-1> a ontolex:LexicalSense ;
+    skos:definition "現代の特徴が現れ始めた近い過去の時代。"@ja ;
+    kg:japaneseEquivalent "近代"@ja ;
+    kg:englishEquivalent "modern times"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33020-2> a ontolex:LexicalSense ;
+    skos:definition "中世と現代の間の時代。"@ja ;
+    kg:japaneseEquivalent "近代"@ja ;
+    kg:englishEquivalent "modern times"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35633> a ontolex:Word ;
+    rdfs:label "근방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35633> ;
+    kg:japaneseForm "近方"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35633> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35633-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35633> a ontolex:Form ;
+    ontolex:writtenRep "근방"@ko, "近方"@ko-Hani ;
+    ontolex:phoneticRep "근ː방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35633-1> a ontolex:LexicalSense ;
+    skos:definition "近いところ。"@ja ;
+    kg:japaneseEquivalent "近所"@ja, "辺り"@ja ;
+    kg:englishEquivalent "vicinity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w37172> a ontolex:Word ;
+    rdfs:label "근래"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f37172> ;
+    kg:japaneseForm "近来"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji> ;
+    kg:japaneseReading "きんらい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37172> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E6%9D%A5> ;
+    kg:jmdictEntry "1242560" ;
+    kg:japaneseLexeme wd:L1374863 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s37172-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f37172> a ontolex:Form ;
+    ontolex:writtenRep "근래"@ko, "近來"@ko-Hani ;
+    ontolex:phoneticRep "글ː래"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s37172-1> a ontolex:LexicalSense ;
+    skos:definition "近いこのごろ。"@ja ;
+    kg:japaneseEquivalent "近来"@ja, "近頃"@ja, "最近"@ja, "この頃"@ja ;
+    kg:englishEquivalent "recent days; recent years"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w37169> a ontolex:Word ;
+    rdfs:label "근교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f37169> ;
+    kg:japaneseForm "近郊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90CA#kanji> ;
+    kg:japaneseReading "きんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37169> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E9%83%8A> ;
+    kg:jmdictEntry "1242290" ;
+    kg:japaneseLexeme wd:L1372695 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s37169-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f37169> a ontolex:Form ;
+    ontolex:writtenRep "근교"@ko, "近郊"@ko-Hani ;
+    ontolex:phoneticRep "근ː교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s37169-1> a ontolex:LexicalSense ;
+    skos:definition "都市から近いところにある町外れの地域。"@ja ;
+    kg:japaneseEquivalent "近郊"@ja, "郊外地"@ja, "町外れ"@ja ;
+    kg:englishEquivalent "suburb; outskirts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33009> a ontolex:Word ;
+    rdfs:label "근거리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33009> ;
+    kg:japaneseForm "近距離"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E2#kanji> ;
+    kg:japaneseReading "きんきょり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33009> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%B7%9D%E9%9B%A2> ;
+    kg:jmdictEntry "1242250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33009-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33009> a ontolex:Form ;
+    ontolex:writtenRep "근거리"@ko, "近距離"@ko-Hani ;
+    ontolex:phoneticRep "근ː거리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33009-1> a ontolex:LexicalSense ;
+    skos:definition "近い距離。"@ja ;
+    kg:japaneseEquivalent "近距離"@ja ;
+    kg:englishEquivalent "short distance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w32602> a ontolex:Word ;
+    rdfs:label "근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f32602> ;
+    kg:japaneseForm "近"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32602> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s32602-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f32602> a ontolex:Form ;
+    ontolex:writtenRep "근"@ko, "近"@ko-Hani ;
+    ontolex:phoneticRep "근ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s32602-1> a ontolex:LexicalSense ;
+    skos:definition "その数量に殆ど近い状態にあるさま。"@ja ;
+    kg:japaneseEquivalent "ほぼ"@ja ;
+    kg:englishEquivalent "about"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w31473> a ontolex:Word ;
+    rdfs:label "근세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f31473> ;
+    kg:japaneseForm "近世"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji> ;
+    kg:japaneseReading "きんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31473> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E4%B8%96> ;
+    kg:jmdictEntry "1242390" ;
+    ontolex:denotes wd:Q5308718 ;
+    kg:japaneseLexeme wd:L711247 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s31473-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f31473> a ontolex:Form ;
+    ontolex:writtenRep "근세"@ko, "近世"@ko-Hani ;
+    ontolex:phoneticRep "근ː세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s31473-1> a ontolex:LexicalSense ;
+    skos:definition "歴史学の時代区分のひとつで、中世と近代の中間時代。"@ja ;
+    kg:japaneseEquivalent "近世"@ja ;
+    kg:englishEquivalent "early modern times"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33006> a ontolex:Word ;
+    rdfs:label "근간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33006> ;
+    kg:japaneseForm "近刊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/520A#kanji> ;
+    kg:japaneseReading "きんかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33006> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E5%88%8A> ;
+    kg:jmdictEntry "1242210" ;
+    kg:japaneseLexeme wd:L1372620 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33006-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33006> a ontolex:Form ;
+    ontolex:writtenRep "근간"@ko, "近刊"@ko-Hani ;
+    ontolex:phoneticRep "근ː간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33006-1> a ontolex:LexicalSense ;
+    skos:definition "最近出版されること。また、その書物。"@ja ;
+    kg:japaneseEquivalent "近刊"@ja ;
+    kg:englishEquivalent "recent publication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35926> a ontolex:Word ;
+    rdfs:label "근년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35926> ;
+    kg:japaneseForm "近年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "きんねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35926> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E5%B9%B4> ;
+    kg:jmdictEntry "1242510" ;
+    kg:japaneseLexeme wd:L1374407 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35926-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35926> a ontolex:Form ;
+    ontolex:writtenRep "근년"@ko, "近年"@ko-Hani ;
+    ontolex:phoneticRep "근ː년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35926-1> a ontolex:LexicalSense ;
+    skos:definition "最近の数年間。"@ja ;
+    kg:japaneseEquivalent "近年"@ja ;
+    kg:englishEquivalent "recent years"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w32826> a ontolex:Word ;
+    rdfs:label "근접"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f32826> ;
+    kg:japaneseForm "近接"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63A5#kanji> ;
+    kg:japaneseReading "きんせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32826> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E6%8E%A5> ;
+    kg:jmdictEntry "1242400" ;
+    kg:japaneseLexeme wd:L1374054 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s32826-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f32826> a ontolex:Form ;
+    ontolex:writtenRep "근접"@ko, "近接"@ko-Hani ;
+    ontolex:phoneticRep "근ː접"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s32826-1> a ontolex:LexicalSense ;
+    skos:definition "近くにあるか、近寄ること。"@ja ;
+    kg:japaneseEquivalent "近接"@ja ;
+    kg:englishEquivalent "proximity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33016> a ontolex:Word ;
+    rdfs:label "근경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33016> ;
+    kg:japaneseForm "近景"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/666F#kanji> ;
+    kg:japaneseReading "きんけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33016> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E6%99%AF> ;
+    kg:jmdictEntry "1780650" ;
+    kg:japaneseLexeme wd:L1327962 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33016-1>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33016-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33016> a ontolex:Form ;
+    ontolex:writtenRep "근경"@ko, "近景"@ko-Hani ;
+    ontolex:phoneticRep "근ː경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33016-1> a ontolex:LexicalSense ;
+    skos:definition "近くに見える景色。"@ja ;
+    kg:japaneseEquivalent "近景"@ja ;
+    kg:englishEquivalent "close-range view"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33016-2> a ontolex:LexicalSense ;
+    skos:definition "写真や絵画などで、近くの方でとられたり、描かれたもの。"@ja ;
+    kg:japaneseEquivalent "近景"@ja ;
+    kg:englishEquivalent "close-range picture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35944> a ontolex:Word ;
+    rdfs:label "근동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35944> ;
+    kg:japaneseForm "近東"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6771#kanji> ;
+    kg:japaneseReading "きんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35944> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E6%9D%B1> ;
+    kg:jmdictEntry "1242480" ;
+    ontolex:denotes wd:Q48214 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35944-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35944> a ontolex:Form ;
+    ontolex:writtenRep "근동"@ko, "近東"@ko-Hani ;
+    ontolex:phoneticRep "근ː동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35944-1> a ontolex:LexicalSense ;
+    skos:definition "欧州と近い、アジアの西側の地域。"@ja ;
+    kg:japaneseEquivalent "近東"@ja ;
+    kg:englishEquivalent "Near East"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w32479> a ontolex:Word ;
+    rdfs:label "근황"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f32479> ;
+    kg:japaneseForm "近況"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CC1#kanji> ;
+    kg:japaneseReading "きんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32479> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E6%B3%81> ;
+    kg:jmdictEntry "1242260" ;
+    kg:japaneseLexeme wd:L1372659 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s32479-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f32479> a ontolex:Form ;
+    ontolex:writtenRep "근황"@ko, "近況"@ko-Hani ;
+    ontolex:phoneticRep "근ː황"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s32479-1> a ontolex:LexicalSense ;
+    skos:definition "ある人の最近の状況。"@ja ;
+    kg:japaneseEquivalent "近況"@ja, "近状"@ja, "現状"@ja ;
+    kg:englishEquivalent "recent news"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w85039> a ontolex:Word ;
+    rdfs:label "근해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f85039> ;
+    kg:japaneseForm "近海"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji> ;
+    kg:japaneseReading "きんかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85039> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E6%B5%B7> ;
+    kg:jmdictEntry "1242200" ;
+    kg:japaneseLexeme wd:L1372614 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s85039-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f85039> a ontolex:Form ;
+    ontolex:writtenRep "근해"@ko, "近海"@ko-Hani ;
+    ontolex:phoneticRep "근ː해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s85039-1> a ontolex:LexicalSense ;
+    skos:definition "陸地に近い海。"@ja ;
+    kg:japaneseEquivalent "近海"@ja ;
+    kg:englishEquivalent "coastal waters; adjoining seas; near seas"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w31791> a ontolex:Word ;
+    rdfs:label "근시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f31791> ;
+    kg:japaneseForm "近視"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8996#kanji> ;
+    kg:japaneseReading "きんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31791> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%A6%96> ;
+    kg:jmdictEntry "1242320" ;
+    ontolex:denotes wd:Q168403 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565874> ;
+    kg:japaneseLexeme wd:L1372834 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s31791-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f31791> a ontolex:Form ;
+    ontolex:writtenRep "근시"@ko, "近視"@ko-Hani ;
+    ontolex:phoneticRep "근ː시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s31791-1> a ontolex:LexicalSense ;
+    skos:definition "近い所にあるものはよく見えるが、遠い所にあるものは鮮明に見えない視力。また、そのような目。"@ja ;
+    kg:japaneseEquivalent "近視"@ja ;
+    kg:englishEquivalent "nearsightedness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33503> a ontolex:Word ;
+    rdfs:label "근친"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33503> ;
+    kg:japaneseForm "近親"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89AA#kanji> ;
+    kg:japaneseReading "きんしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33503> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%A6%AA> ;
+    kg:jmdictEntry "1242360" ;
+    kg:japaneseLexeme wd:L1373573 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33503-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33503> a ontolex:Form ;
+    ontolex:writtenRep "근친"@ko, "近親"@ko-Hani ;
+    ontolex:phoneticRep "근ː친"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33503-1> a ontolex:LexicalSense ;
+    skos:definition "血縁の近い親類。"@ja ;
+    kg:japaneseEquivalent "近親"@ja ;
+    kg:englishEquivalent "close relative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33007> a ontolex:Word ;
+    rdfs:label "근간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33007> ;
+    kg:japaneseForm "近間"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "ちかま"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33007> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E9%96%93> ;
+    kg:jmdictEntry "1780670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33007-1>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33007-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33007> a ontolex:Form ;
+    ontolex:writtenRep "근간"@ko, "近間"@ko-Hani ;
+    ontolex:phoneticRep "근ː간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33007-1> a ontolex:LexicalSense ;
+    skos:definition "ちょっと前から今までのとても短い間。"@ja ;
+    kg:japaneseEquivalent "そのうち"@ja, "近いうち"@ja ;
+    kg:englishEquivalent "these days; nowadays; lately"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33007-2> a ontolex:LexicalSense ;
+    skos:definition "近い将来。"@ja ;
+    kg:japaneseEquivalent "そのうち"@ja, "近いうち"@ja ;
+    kg:englishEquivalent "soon; shortly; coming"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35952> a ontolex:Word ;
+    rdfs:label "근린"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35952> ;
+    kg:japaneseForm "近隣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96A3#kanji> ;
+    kg:japaneseReading "きんりん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35952> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E9%9A%A3> ;
+    kg:jmdictEntry "1242570" ;
+    kg:japaneseLexeme wd:L1375048 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35952-1>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35952-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35952> a ontolex:Form ;
+    ontolex:writtenRep "근린"@ko, "近鄰"@ko-Hani ;
+    ontolex:phoneticRep "글ː린"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35952-1> a ontolex:LexicalSense ;
+    skos:definition "隣近所。"@ja ;
+    kg:japaneseEquivalent "近隣"@ja ;
+    kg:englishEquivalent "neighborhood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35952-2> a ontolex:LexicalSense ;
+    skos:definition "近い地域。"@ja ;
+    kg:japaneseEquivalent "近隣"@ja ;
+    kg:englishEquivalent "vicinity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35943> a ontolex:Word ;
+    rdfs:label "근대화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35943> ;
+    kg:japaneseForm "近代化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "きんだいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35943> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E4%BB%A3%E5%8C%96> ;
+    kg:jmdictEntry "1242430" ;
+    ontolex:denotes wd:Q878526 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565810> ;
+    kg:japaneseLexeme wd:L1833150 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35943-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35943> a ontolex:Form ;
+    ontolex:writtenRep "근대화"@ko, "近代化"@ko-Hani ;
+    ontolex:phoneticRep "근ː대화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35943-1> a ontolex:LexicalSense ;
+    skos:definition "社会や文化などが近代の特性を受け入れて発展すること。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "近代化"@ja ;
+    kg:englishEquivalent "modernization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33710> a ontolex:Word ;
+    rdfs:label "근대사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33710> ;
+    kg:japaneseForm "近代史"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji> ;
+    kg:japaneseReading "きんだいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33710> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E4%BB%A3%E5%8F%B2> ;
+    kg:jmdictEntry "1242450" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33710-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33710> a ontolex:Form ;
+    ontolex:writtenRep "근대사"@ko, "近代史"@ko-Hani ;
+    ontolex:phoneticRep "근ː대사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33710-1> a ontolex:LexicalSense ;
+    skos:definition "中世と現代の間の時代の歴史。"@ja ;
+    kg:japaneseEquivalent "近代史"@ja ;
+    kg:englishEquivalent "modern history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35935> a ontolex:Word ;
+    rdfs:label "근대식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35935> ;
+    kg:japaneseForm "近代式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "きんだいしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35935> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35935-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35935> a ontolex:Form ;
+    ontolex:writtenRep "근대식"@ko, "近代式"@ko-Hani ;
+    ontolex:phoneticRep "근ː대식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35935-1> a ontolex:LexicalSense ;
+    skos:definition "近代の発展具合に合う方式。"@ja ;
+    kg:japaneseEquivalent "近代式"@ja ;
+    kg:englishEquivalent "being modern"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35933> a ontolex:Word ;
+    rdfs:label "근대성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35933> ;
+    kg:japaneseForm "近代性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "きんだいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35933> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35933-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35933> a ontolex:Form ;
+    ontolex:writtenRep "근대성"@ko, "近代性"@ko-Hani ;
+    ontolex:phoneticRep "근ː대썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35933-1> a ontolex:LexicalSense ;
+    skos:definition "近代の特性。"@ja ;
+    kg:japaneseEquivalent "近代性"@ja ;
+    kg:englishEquivalent "modernity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35940> a ontolex:Word ;
+    rdfs:label "근대적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35940> ;
+    kg:japaneseForm "近代的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きんだいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35940> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E4%BB%A3%E7%9A%84> ;
+    kg:jmdictEntry "1242460" ;
+    kg:japaneseLexeme wd:L1523300 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35940-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35940> a ontolex:Form ;
+    ontolex:writtenRep "근대적"@ko, "近代的"@ko-Hani ;
+    ontolex:phoneticRep "근ː대적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35940-1> a ontolex:LexicalSense ;
+    skos:definition "近代の特性があること。または、過去とは違う新しいこと。"@ja ;
+    kg:japaneseEquivalent "近代的"@ja ;
+    kg:englishEquivalent "being modern"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35939> a ontolex:Word ;
+    rdfs:label "근대적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35939> ;
+    kg:japaneseForm "近代的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きんだいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35939> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E4%BB%A3%E7%9A%84> ;
+    kg:jmdictEntry "1242460" ;
+    kg:japaneseLexeme wd:L1523300 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35939-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35939> a ontolex:Form ;
+    ontolex:writtenRep "근대적"@ko, "近代的"@ko-Hani ;
+    ontolex:phoneticRep "근ː대적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35939-1> a ontolex:LexicalSense ;
+    skos:definition "近代の特性があるさま。または、過去とは違う新しいさま。"@ja ;
+    kg:japaneseEquivalent "近代的"@ja ;
+    kg:englishEquivalent "modern"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w35630> a ontolex:Word ;
+    rdfs:label "근사치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f35630> ;
+    kg:japaneseForm "近似値"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F3C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5024#kanji> ;
+    kg:japaneseReading "きんじち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E4%BC%BC%E5%80%A4> ;
+    kg:jmdictEntry "1242340" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565894> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s35630-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f35630> a ontolex:Form ;
+    ontolex:writtenRep "근사치"@ko, "近似値"@ko-Hani ;
+    ontolex:phoneticRep "근ː사치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s35630-1> a ontolex:LexicalSense ;
+    skos:definition "ある基準に近い値や状態。"@ja ;
+    kg:japaneseEquivalent "近似値"@ja ;
+    kg:englishEquivalent "approximate value"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w32200> a ontolex:Word ;
+    rdfs:label "근위대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f32200> ;
+    kg:japaneseForm "近衛隊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/885B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/968A#kanji> ;
+    kg:japaneseReading "このえたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32200> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s32200-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f32200> a ontolex:Form ;
+    ontolex:writtenRep "근위대"@ko, "近衛隊"@ko-Hani ;
+    ontolex:phoneticRep "그ː뉘대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s32200-1> a ontolex:LexicalSense ;
+    skos:definition "王を近くで保護する軍隊。"@ja ;
+    kg:japaneseEquivalent "近衛隊"@ja ;
+    kg:englishEquivalent "royal guard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w31818> a ontolex:Word ;
+    rdfs:label "근시안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f31818> ;
+    kg:japaneseForm "近視眼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/773C#kanji> ;
+    kg:japaneseReading "きんしがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31818> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%A6%96%E7%9C%BC> ;
+    kg:jmdictEntry "1780610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s31818-1>, <https://realcdh.github.io/kanjigo-lod/k/8FD1#s31818-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f31818> a ontolex:Form ;
+    ontolex:writtenRep "근시안"@ko, "近視眼"@ko-Hani ;
+    ontolex:phoneticRep "근ː시안"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s31818-1> a ontolex:LexicalSense ;
+    skos:definition "近いところのものはよく見えるが、遠いところのものはよく見えない目。"@ja ;
+    kg:japaneseEquivalent "近視眼"@ja ;
+    kg:englishEquivalent "myopia; nearsightedness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s31818-2> a ontolex:LexicalSense ;
+    skos:definition "未来を予測したり、物の全体をみる知恵がなく、目先の部分的な現象だけをみること。またはその人。"@ja ;
+    kg:japaneseEquivalent "近視眼"@ja ;
+    kg:englishEquivalent "shortsightedness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w85868> a ontolex:Word ;
+    rdfs:label "근친혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f85868> ;
+    kg:japaneseForm "近親婚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji> ;
+    kg:japaneseReading "きんしんこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85868> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%A6%AA%E5%A9%9A> ;
+    kg:jmdictEntry "1242370" ;
+    ontolex:denotes wd:Q846902 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s85868-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f85868> a ontolex:Form ;
+    ontolex:writtenRep "근친혼"@ko, "近親婚"@ko-Hani ;
+    ontolex:phoneticRep "근ː친혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s85868-1> a ontolex:LexicalSense ;
+    skos:definition "近い親戚同士の結婚。"@ja ;
+    kg:japaneseEquivalent "近親婚"@ja, "近親結婚"@ja ;
+    kg:englishEquivalent "intermarriage; marriage between close relations"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w31825> a ontolex:Word ;
+    rdfs:label "근시안적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f31825> ;
+    kg:japaneseForm "近視眼的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/773C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きんしがんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31825> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%A6%96%E7%9C%BC%E7%9A%84> ;
+    kg:jmdictEntry "2119480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s31825-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f31825> a ontolex:Form ;
+    ontolex:writtenRep "근시안적"@ko, "近視眼的"@ko-Hani ;
+    ontolex:phoneticRep "근ː시안적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s31825-1> a ontolex:LexicalSense ;
+    skos:definition "未来を見通せず、物事の全体を見る智恵がなく、目先の、部分的な現象だけを見ること。"@ja ;
+    kg:japaneseEquivalent "近視眼的"@ja ;
+    kg:englishEquivalent "being shortsighted; being nearsighted"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w31820> a ontolex:Word ;
+    rdfs:label "근시안적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f31820> ;
+    kg:japaneseForm "近視眼的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8996#kanji>, <https://realcdh.github.io/kanjigo-lod/k/773C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きんしがんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31820> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%A6%96%E7%9C%BC%E7%9A%84> ;
+    kg:jmdictEntry "2119480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s31820-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f31820> a ontolex:Form ;
+    ontolex:writtenRep "근시안적"@ko, "近視眼的"@ko-Hani ;
+    ontolex:phoneticRep "근ː시안적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s31820-1> a ontolex:LexicalSense ;
+    skos:definition "未来を見通せず、物事の全体を見る智恵がなく、目先の、部分的な現象だけを見るさま。"@ja ;
+    kg:japaneseEquivalent "近視眼的"@ja ;
+    kg:englishEquivalent "short-sighted"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#w33506> a ontolex:Word ;
+    rdfs:label "근친상간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8FD1#f33506> ;
+    kg:japaneseForm "近親相姦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8FD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59E6#kanji> ;
+    kg:japaneseReading "きんしんそうかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=33506> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BF%91%E8%A6%AA%E7%9B%B8%E5%A7%A6> ;
+    kg:jmdictEntry "1242380" ;
+    ontolex:denotes wd:Q127683 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565876> ;
+    kg:japaneseLexeme wd:L1833156 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8FD1#s33506-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#f33506> a ontolex:Form ;
+    ontolex:writtenRep "근친상간"@ko, "近親相姦"@ko-Hani ;
+    ontolex:phoneticRep "근ː친상간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8FD1#s33506-1> a ontolex:LexicalSense ;
+    skos:definition "血縁の近い親類関係の男女が性的関係を結ぶこと。"@ja ;
+    kg:japaneseEquivalent "近親相姦"@ja ;
+    kg:englishEquivalent "incest"@en .

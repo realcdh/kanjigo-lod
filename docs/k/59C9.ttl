@@ -1,0 +1,97 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/59C9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/59C9#kanji> a kg:Kanji ;
+    rdfs:label "姉"@ja ;
+    kg:koreanForm "姊"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552918 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120660000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/59C9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "자"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#w24775> a ontolex:Word ;
+    rdfs:label "자매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59C9#f24775> ;
+    kg:japaneseForm "姉妹"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59C9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/59B9#kanji> ;
+    kg:japaneseReading "しまい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24775> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A7%89%E5%A6%B9> ;
+    kg:jmdictEntry "1579490" ;
+    ontolex:denotes wd:Q595094 ;
+    kg:japaneseLexeme wd:L406337 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59C9#s24775-1>, <https://realcdh.github.io/kanjigo-lod/k/59C9#s24775-2>, <https://realcdh.github.io/kanjigo-lod/k/59C9#s24775-3> .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#f24775> a ontolex:Form ;
+    ontolex:writtenRep "자매"@ko, "姊妹"@ko-Hani ;
+    ontolex:phoneticRep "자매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#s24775-1> a ontolex:LexicalSense ;
+    skos:definition "姉と妹。"@ja ;
+    kg:japaneseEquivalent "姉妹"@ja ;
+    kg:englishEquivalent "sisters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#s24775-2> a ontolex:LexicalSense ;
+    skos:definition "同じ系統だったり、親善・交流などの近い関係だったりすること。"@ja ;
+    kg:japaneseEquivalent "姉妹"@ja ;
+    kg:englishEquivalent "sisterhood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#s24775-3> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、信者の間で女性信者を指す語。"@ja ;
+    kg:englishEquivalent "sister"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#w91137> a ontolex:Word ;
+    rdfs:label "자형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59C9#f91137> ;
+    kg:japaneseForm "姉兄"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59C9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5144#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91137> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59C9#s91137-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#f91137> a ontolex:Form ;
+    ontolex:writtenRep "자형"@ko, "姊兄"@ko-Hani ;
+    ontolex:phoneticRep "자형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#s91137-1> a ontolex:LexicalSense ;
+    skos:definition "姉の夫を指したり呼ぶ語。"@ja ;
+    kg:japaneseEquivalent "義兄"@ja ;
+    kg:englishEquivalent "one's brother-in-law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#w73543> a ontolex:Word ;
+    rdfs:label "자모회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/59C9#f73543> ;
+    kg:japaneseForm "姉母会"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/59C9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73543> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/59C9#s73543-1> .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#f73543> a ontolex:Form ;
+    ontolex:writtenRep "자모회"@ko, "姊母會"@ko-Hani ;
+    ontolex:phoneticRep "자모회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/59C9#s73543-1> a ontolex:LexicalSense ;
+    skos:definition "幼稚園や小学校に通う子供の母親で構成される会。"@ja ;
+    kg:japaneseEquivalent "PTA"@ja ;
+    kg:englishEquivalent "maternal association"@en .

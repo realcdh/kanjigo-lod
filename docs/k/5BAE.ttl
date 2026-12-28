@@ -1,0 +1,205 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BAE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> a kg:Kanji ;
+    rdfs:label "宮"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54873095 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130340000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BAE#r1>, <https://realcdh.github.io/kanjigo-lod/k/5BAE#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#r1> a kg:SoundPair ;
+    kg:onyomi "キュウ"@ja-Kana ;
+    kg:hangul "궁"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#r2> a kg:SoundPair ;
+    kg:onyomi "グウ"@ja-Kana ;
+    kg:hangul "궁"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w36122> a ontolex:Word ;
+    rdfs:label "궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f36122> ;
+    kg:japaneseForm "宮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> ;
+    kg:japaneseReading "きゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36122> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%AE> ;
+    kg:jmdictEntry "2081060" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s36122-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f36122> a ontolex:Form ;
+    ontolex:writtenRep "궁"@ko, "宮"@ko-Hani ;
+    ontolex:phoneticRep "궁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s36122-1> a ontolex:LexicalSense ;
+    skos:definition "一国の王が住む建物。"@ja ;
+    kg:japaneseEquivalent "宮"@ja ;
+    kg:englishEquivalent "palace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w34842> a ontolex:Word ;
+    rdfs:label "궁중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f34842> ;
+    kg:japaneseForm "宮中"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    kg:japaneseReading "きゅうちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34842> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%AE%E4%B8%AD> ;
+    kg:jmdictEntry "1228450" ;
+    kg:japaneseLexeme wd:L1360142 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s34842-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f34842> a ontolex:Form ;
+    ontolex:writtenRep "궁중"@ko, "宮中"@ko-Hani ;
+    ontolex:phoneticRep "궁중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s34842-1> a ontolex:LexicalSense ;
+    skos:definition "王が生活している場所の中。"@ja ;
+    kg:japaneseEquivalent "宮中"@ja ;
+    kg:englishEquivalent "Inside the place where the king lives."@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w37293> a ontolex:Word ;
+    rdfs:label "궁체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f37293> ;
+    kg:japaneseForm "宮体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "きゅうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37293> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s37293-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f37293> a ontolex:Form ;
+    ontolex:writtenRep "궁체"@ko, "宮體"@ko-Hani ;
+    ontolex:phoneticRep "궁체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s37293-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代に宮女の間で書かれた字体。"@ja ;
+    kg:japaneseEquivalent "宮体"@ja ;
+    kg:englishEquivalent "gungche; calligraphy used in the palace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w37300> a ontolex:Word ;
+    rdfs:label "궁합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f37300> ;
+    kg:japaneseForm "宮合"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37300> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s37300-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f37300> a ontolex:Form ;
+    ontolex:writtenRep "궁합"@ko, "宮合"@ko-Hani ;
+    ontolex:phoneticRep "궁합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s37300-1> a ontolex:LexicalSense ;
+    skos:definition "男女の相性の良し悪しを調べる占い。または、そのように占った結果。"@ja ;
+    kg:japaneseEquivalent "男女の相性"@ja ;
+    kg:englishEquivalent "gunghap; marital compatibility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w34854> a ontolex:Word ;
+    rdfs:label "궁정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f34854> ;
+    kg:japaneseForm "宮廷"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EF7#kanji> ;
+    kg:japaneseReading "きゅうてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34854> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%AE%E5%BB%B7> ;
+    kg:jmdictEntry "1228460" ;
+    kg:japaneseLexeme wd:L1360144 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s34854-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f34854> a ontolex:Form ;
+    ontolex:writtenRep "궁정"@ko, "宮廷"@ko-Hani ;
+    ontolex:phoneticRep "궁정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s34854-1> a ontolex:LexicalSense ;
+    skos:definition "一国の王が住む家。"@ja ;
+    kg:japaneseEquivalent "宮廷"@ja ;
+    kg:englishEquivalent "palace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w34856> a ontolex:Word ;
+    rdfs:label "궁전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f34856> ;
+    kg:japaneseForm "宮殿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BBF#kanji> ;
+    kg:japaneseReading "きゅうでん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34856> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%AE%E6%AE%BF> ;
+    kg:jmdictEntry "1228470" ;
+    ontolex:denotes wd:Q16560 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567319> ;
+    kg:japaneseLexeme wd:L1367868 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s34856-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f34856> a ontolex:Form ;
+    ontolex:writtenRep "궁전"@ko, "宮殿"@ko-Hani ;
+    ontolex:phoneticRep "궁전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s34856-1> a ontolex:LexicalSense ;
+    skos:definition "一国の王が住む家。"@ja ;
+    kg:japaneseEquivalent "宮殿"@ja ;
+    kg:englishEquivalent "palace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w36118> a ontolex:Word ;
+    rdfs:label "궁궐"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f36118> ;
+    kg:japaneseForm "宮闕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95D5#kanji> ;
+    kg:japaneseReading "きゅうけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36118> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%AE%E9%97%95> ;
+    kg:jmdictEntry "2556980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s36118-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f36118> a ontolex:Form ;
+    ontolex:writtenRep "궁궐"@ko, "宮闕"@ko-Hani ;
+    ontolex:phoneticRep "궁궐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s36118-1> a ontolex:LexicalSense ;
+    skos:definition "一国の王が住む建物。"@ja ;
+    kg:japaneseEquivalent "宮闕"@ja ;
+    kg:englishEquivalent "palace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#w34878> a ontolex:Word ;
+    rdfs:label "궁녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BAE#f34878> ;
+    kg:japaneseForm "宮女"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    kg:japaneseReading "きゅうじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34878> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%AE%E5%A5%B3> ;
+    kg:jmdictEntry "2838273" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BAE#s34878-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#f34878> a ontolex:Form ;
+    ontolex:writtenRep "궁녀"@ko, "宮女"@ko-Hani ;
+    ontolex:phoneticRep "궁녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BAE#s34878-1> a ontolex:LexicalSense ;
+    skos:definition "昔、宮中で王やその家族に仕える侍女。"@ja ;
+    kg:japaneseEquivalent "宮女"@ja ;
+    kg:englishEquivalent "gungnyeo; court lady"@en .

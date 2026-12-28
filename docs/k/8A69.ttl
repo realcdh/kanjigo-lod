@@ -1,0 +1,377 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A69.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A69#kanji> a kg:Kanji ;
+    rdfs:label "詩"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874260 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130670000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A69#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "시"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w15954> a ontolex:Word ;
+    rdfs:label "시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f15954> ;
+    kg:japaneseForm "詩"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji> ;
+    kg:japaneseReading "し"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15954> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9> ;
+    kg:jmdictEntry "1929950" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570860> ;
+    kg:japaneseLexeme wd:L1130353 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s15954-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f15954> a ontolex:Form ;
+    ontolex:writtenRep "시"@ko, "詩"@ko-Hani ;
+    ontolex:phoneticRep "시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s15954-1> a ontolex:LexicalSense ;
+    skos:definition "書き手の思いと気持ちをリズムのある形式で表現した文学作品。"@ja ;
+    kg:japaneseEquivalent "詩"@ja ;
+    kg:englishEquivalent "poem; poetry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w59250> a ontolex:Word ;
+    rdfs:label "시인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f59250> ;
+    kg:japaneseForm "詩人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "しじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59250> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E4%BA%BA> ;
+    kg:jmdictEntry "1312220" ;
+    ontolex:denotes wd:Q49757 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571341> ;
+    kg:japaneseLexeme wd:L1832817 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s59250-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f59250> a ontolex:Form ;
+    ontolex:writtenRep "시인"@ko, "詩人"@ko-Hani ;
+    ontolex:phoneticRep "시인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s59250-1> a ontolex:LexicalSense ;
+    skos:definition "専門的に詩を作る人。"@ja ;
+    kg:japaneseEquivalent "詩人"@ja ;
+    kg:englishEquivalent "poet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w13982> a ontolex:Word ;
+    rdfs:label "시집"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f13982> ;
+    kg:japaneseForm "詩集"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji> ;
+    kg:japaneseReading "ししゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13982> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E9%9B%86> ;
+    kg:jmdictEntry "1312190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s13982-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f13982> a ontolex:Form ;
+    ontolex:writtenRep "시집"@ko, "詩集"@ko-Hani ;
+    ontolex:phoneticRep "시집"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s13982-1> a ontolex:LexicalSense ;
+    skos:definition "数編の詩を集めて作った本。"@ja ;
+    kg:japaneseEquivalent "詩集"@ja ;
+    kg:englishEquivalent "poetic works; book of poetry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w66041> a ontolex:Word ;
+    rdfs:label "시작"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f66041> ;
+    kg:japaneseForm "詩作"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F5C#kanji> ;
+    kg:japaneseReading "しさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66041> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E4%BD%9C> ;
+    kg:jmdictEntry "1816690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s66041-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f66041> a ontolex:Form ;
+    ontolex:writtenRep "시작"@ko, "詩作"@ko-Hani ;
+    ontolex:phoneticRep "시작"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s66041-1> a ontolex:LexicalSense ;
+    skos:definition "詩を作ること。また、その詩。"@ja ;
+    kg:japaneseEquivalent "詩作"@ja ;
+    kg:englishEquivalent "writing a poem"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w65841> a ontolex:Word ;
+    rdfs:label "시구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f65841> ;
+    kg:japaneseForm "詩句"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji> ;
+    kg:japaneseReading "しく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65841> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E5%8F%A5> ;
+    kg:jmdictEntry "1312170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s65841-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f65841> a ontolex:Form ;
+    ontolex:writtenRep "시구"@ko, "詩句"@ko-Hani ;
+    ontolex:phoneticRep "시꾸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s65841-1> a ontolex:LexicalSense ;
+    skos:definition "詩の文句。"@ja ;
+    kg:japaneseEquivalent "詩句"@ja ;
+    kg:englishEquivalent "phrase in a poem"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w85247> a ontolex:Word ;
+    rdfs:label "시상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f85247> ;
+    kg:japaneseForm "詩想"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/60F3#kanji> ;
+    kg:japaneseReading "しそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85247> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E6%83%B3> ;
+    kg:jmdictEntry "1816750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s85247-1>, <https://realcdh.github.io/kanjigo-lod/k/8A69#s85247-2>, <https://realcdh.github.io/kanjigo-lod/k/8A69#s85247-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f85247> a ontolex:Form ;
+    ontolex:writtenRep "시상"@ko, "詩想"@ko-Hani ;
+    ontolex:phoneticRep "시상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s85247-1> a ontolex:LexicalSense ;
+    skos:definition "詩を書くときにそのもとになるような思考。"@ja ;
+    kg:japaneseEquivalent "詩想"@ja ;
+    kg:englishEquivalent "idea for poems"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s85247-2> a ontolex:LexicalSense ;
+    skos:definition "詩に表れている感情・思想。"@ja ;
+    kg:japaneseEquivalent "詩想"@ja ;
+    kg:englishEquivalent "ideas expressed in poems; feeling evoked by poems"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s85247-3> a ontolex:LexicalSense ;
+    skos:definition "詩的な考え。"@ja ;
+    kg:japaneseEquivalent "詩想"@ja ;
+    kg:englishEquivalent "poetic ideas"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w66303> a ontolex:Word ;
+    rdfs:label "시문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f66303> ;
+    kg:japaneseForm "詩文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "しぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66303> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E6%96%87> ;
+    kg:jmdictEntry "1816660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s66303-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f66303> a ontolex:Form ;
+    ontolex:writtenRep "시문"@ko, "詩文"@ko-Hani ;
+    ontolex:phoneticRep "시문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s66303-1> a ontolex:LexicalSense ;
+    skos:definition "詩と散文。"@ja ;
+    kg:japaneseEquivalent "詩文"@ja ;
+    kg:englishEquivalent "literature; literary works"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w65826> a ontolex:Word ;
+    rdfs:label "시가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f65826> ;
+    kg:japaneseForm "詩歌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    kg:japaneseReading "しいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65826> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E6%AD%8C> ;
+    kg:jmdictEntry "1579540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s65826-1>, <https://realcdh.github.io/kanjigo-lod/k/8A69#s65826-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f65826> a ontolex:Form ;
+    ontolex:writtenRep "시가"@ko, "詩歌"@ko-Hani ;
+    ontolex:phoneticRep "시가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s65826-1> a ontolex:LexicalSense ;
+    skos:definition "作者の考えたことや感じたことを韻律の持つ文章の形で表現した文学。"@ja ;
+    kg:japaneseEquivalent "詩歌"@ja ;
+    kg:englishEquivalent "poetry; poem"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s65826-2> a ontolex:LexicalSense ;
+    skos:definition "詩と歌。"@ja ;
+    kg:japaneseEquivalent "詩歌"@ja ;
+    kg:englishEquivalent "poems and songs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w65766> a ontolex:Word ;
+    rdfs:label "시화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f65766> ;
+    kg:japaneseForm "詩画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "しが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65766> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s65766-1>, <https://realcdh.github.io/kanjigo-lod/k/8A69#s65766-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f65766> a ontolex:Form ;
+    ontolex:writtenRep "시화"@ko, "詩畫"@ko-Hani ;
+    ontolex:phoneticRep "시화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s65766-1> a ontolex:LexicalSense ;
+    skos:definition "詩と絵。"@ja ;
+    kg:englishEquivalent "poetry and painting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s65766-2> a ontolex:LexicalSense ;
+    skos:definition "詩が書いてある絵。"@ja ;
+    kg:japaneseEquivalent "詩画"@ja ;
+    kg:englishEquivalent "painting added with a poem"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w66045> a ontolex:Word ;
+    rdfs:label "시적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f66045> ;
+    kg:japaneseForm "詩的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "してき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66045> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E7%9A%84> ;
+    kg:jmdictEntry "1312230" ;
+    kg:japaneseLexeme wd:L1233389 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s66045-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f66045> a ontolex:Form ;
+    ontolex:writtenRep "시적"@ko, "詩的"@ko-Hani ;
+    ontolex:phoneticRep "시쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s66045-1> a ontolex:LexicalSense ;
+    skos:definition "詩の趣を持っていること。"@ja ;
+    kg:japaneseEquivalent "詩的"@ja ;
+    kg:englishEquivalent "being poetic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w66046> a ontolex:Word ;
+    rdfs:label "시적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f66046> ;
+    kg:japaneseForm "詩的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "してき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66046> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E7%9A%84> ;
+    kg:jmdictEntry "1312230" ;
+    kg:japaneseLexeme wd:L1233389 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s66046-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f66046> a ontolex:Form ;
+    ontolex:writtenRep "시적"@ko, "詩的"@ko-Hani ;
+    ontolex:phoneticRep "시쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s66046-1> a ontolex:LexicalSense ;
+    skos:definition "詩の趣を持っているさま。"@ja ;
+    kg:japaneseEquivalent "詩的"@ja ;
+    kg:englishEquivalent "poetic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w66604> a ontolex:Word ;
+    rdfs:label "시비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f66604> ;
+    kg:japaneseForm "詩碑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7891#kanji> ;
+    kg:japaneseReading "しひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66604> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E7%A2%91> ;
+    kg:jmdictEntry "1816770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s66604-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f66604> a ontolex:Form ;
+    ontolex:writtenRep "시비"@ko, "詩碑"@ko-Hani ;
+    ontolex:phoneticRep "시비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s66604-1> a ontolex:LexicalSense ;
+    skos:definition "詩を刻んだ石碑。"@ja ;
+    kg:japaneseEquivalent "詩碑"@ja ;
+    kg:englishEquivalent "monument with a poem"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w65754> a ontolex:Word ;
+    rdfs:label "시행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f65754> ;
+    kg:japaneseForm "詩行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "しぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65754> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E8%A1%8C> ;
+    kg:jmdictEntry "2395460" ;
+    kg:japaneseLexeme wd:L1832820 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s65754-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f65754> a ontolex:Form ;
+    ontolex:writtenRep "시행"@ko, "詩行"@ko-Hani ;
+    ontolex:phoneticRep "시행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s65754-1> a ontolex:LexicalSense ;
+    skos:definition "詩の一つ一つの列。"@ja ;
+    kg:japaneseEquivalent "詩行"@ja ;
+    kg:englishEquivalent "line"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w66001> a ontolex:Word ;
+    rdfs:label "시어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f66001> ;
+    kg:japaneseForm "詩語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "しご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66001> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E8%AA%9E> ;
+    kg:jmdictEntry "1816790" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s66001-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f66001> a ontolex:Form ;
+    ontolex:writtenRep "시어"@ko, "詩語"@ko-Hani ;
+    ontolex:phoneticRep "시어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s66001-1> a ontolex:LexicalSense ;
+    skos:definition "詩に使う言葉。また、詩にある言葉。"@ja ;
+    kg:japaneseEquivalent "詩語"@ja ;
+    kg:englishEquivalent "poetic diction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#w66332> a ontolex:Word ;
+    rdfs:label "시론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A69#f66332> ;
+    kg:japaneseForm "詩論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "しろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66332> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A9%A9%E8%AB%96> ;
+    kg:jmdictEntry "1816830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A69#s66332-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#f66332> a ontolex:Form ;
+    ontolex:writtenRep "시론"@ko, "詩論"@ko-Hani ;
+    ontolex:phoneticRep "시론"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A69#s66332-1> a ontolex:LexicalSense ;
+    skos:definition "詩に対する理論。また、その評論。"@ja ;
+    kg:japaneseEquivalent "詩論"@ja ;
+    kg:englishEquivalent "essay on a poem"@en .

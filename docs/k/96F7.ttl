@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96F7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/96F7#kanji> a kg:Kanji ;
+    rdfs:label "雷"@ja ;
+    skos:exactMatch wd:Q55814484 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/96F7#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/96F7#r1> a kg:SoundPair ;
+    kg:onyomi "ライ"@ja-Kana ;
+    kg:hangul "뢰"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" ;
+    kg:initialForm "뇌"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/96F7#w24453> a ontolex:Word ;
+    rdfs:label "뇌성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96F7#f24453> ;
+    kg:japaneseForm "雷声"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji> ;
+    kg:japaneseReading "らいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24453> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%B7%E5%A3%B0> ;
+    kg:jmdictEntry "2683640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96F7#s24453-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96F7#f24453> a ontolex:Form ;
+    ontolex:writtenRep "뇌성"@ko, "雷聲"@ko-Hani ;
+    ontolex:phoneticRep "뇌성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96F7#s24453-1> a ontolex:LexicalSense ;
+    skos:definition "稲妻が走った後、空が騒がしく鳴る音。"@ja ;
+    kg:japaneseEquivalent "雷鳴"@ja, "雷声"@ja ;
+    kg:englishEquivalent "peal of thunder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/96F7#w24448> a ontolex:Word ;
+    rdfs:label "뇌관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/96F7#f24448> ;
+    kg:japaneseForm "雷管"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/96F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BA1#kanji> ;
+    kg:japaneseReading "らいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24448> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%9B%B7%E7%AE%A1> ;
+    kg:jmdictEntry "1548430" ;
+    kg:japaneseLexeme wd:L1833757 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/96F7#s24448-1> .
+<https://realcdh.github.io/kanjigo-lod/k/96F7#f24448> a ontolex:Form ;
+    ontolex:writtenRep "뇌관"@ko, "雷管"@ko-Hani ;
+    ontolex:phoneticRep "뇌관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/96F7#s24448-1> a ontolex:LexicalSense ;
+    skos:definition "爆弾や弾丸の火薬に火をつけるために用いられる、金属で作った管。"@ja ;
+    kg:japaneseEquivalent "雷管"@ja ;
+    kg:englishEquivalent "detonator"@en .

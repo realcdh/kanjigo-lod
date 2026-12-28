@@ -1,0 +1,671 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/753B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/753B#kanji> a kg:Kanji ;
+    rdfs:label "画"@ja ;
+    kg:koreanForm "畫"@ko-Hani, "劃"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552703 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120110000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/753B#r1>, <https://realcdh.github.io/kanjigo-lod/k/753B#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#r1> a kg:SoundPair ;
+    kg:onyomi "ガ"@ja-Kana ;
+    kg:hangul "화"@ko ;
+    kg:wordCount 72 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/753B#r2> a kg:SoundPair ;
+    kg:onyomi "カク"@ja-Kana ;
+    kg:hangul "획"@ko ;
+    kg:wordCount 30 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w73228> a ontolex:Word ;
+    rdfs:label "화가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f73228> ;
+    kg:japaneseForm "画家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "がか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73228> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%AE%B6> ;
+    kg:jmdictEntry "1197120" ;
+    ontolex:denotes wd:Q1028181 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562159> ;
+    kg:japaneseLexeme wd:L1326941 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s73228-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f73228> a ontolex:Form ;
+    ontolex:writtenRep "화가"@ko, "畫家"@ko-Hani ;
+    ontolex:phoneticRep "화ː가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s73228-1> a ontolex:LexicalSense ;
+    skos:definition "絵を専門的に描く人。"@ja ;
+    kg:japaneseEquivalent "画家"@ja, "絵かき"@ja ;
+    kg:englishEquivalent "painter; artist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w91689> a ontolex:Word ;
+    rdfs:label "화면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f91689> ;
+    kg:japaneseForm "画面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "がめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91689> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E9%9D%A2> ;
+    kg:jmdictEntry "1197610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s91689-1>, <https://realcdh.github.io/kanjigo-lod/k/753B#s91689-2> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f91689> a ontolex:Form ;
+    ontolex:writtenRep "화면"@ko, "畫面"@ko-Hani ;
+    ontolex:phoneticRep "화ː면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s91689-1> a ontolex:LexicalSense ;
+    skos:definition "一幅の絵や写真が描かれている面。"@ja ;
+    kg:japaneseEquivalent "画面"@ja ;
+    kg:englishEquivalent "picture; image"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s91689-2> a ontolex:LexicalSense ;
+    skos:definition "映画が映る幕やテレビなどに現れる映像、またはその映像が現れる面。"@ja ;
+    kg:japaneseEquivalent "画面"@ja ;
+    kg:englishEquivalent "image; screen; monitor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w88015> a ontolex:MultiwordExpression ;
+    rdfs:label "화상 전화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f88015> ;
+    kg:japaneseForm "画像電話"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88015> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s88015-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f88015> a ontolex:Form ;
+    ontolex:writtenRep "화상 전화"@ko, "畫像電話"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88015-1> a ontolex:LexicalSense ;
+    skos:definition "画面を通じて相手の顔を見ながら通話できる電話。"@ja ;
+    kg:japaneseEquivalent "テレビ電話"@ja ;
+    kg:englishEquivalent "video call; video calling phone"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w90608> a ontolex:Word ;
+    rdfs:label "획"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f90608> ;
+    kg:japaneseForm "画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "かく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90608> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB> ;
+    kg:jmdictEntry "1197050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s90608-1>, <https://realcdh.github.io/kanjigo-lod/k/753B#s90608-2> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f90608> a ontolex:Form ;
+    ontolex:writtenRep "획"@ko, "劃"@ko-Hani ;
+    ontolex:phoneticRep "획"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s90608-1> a ontolex:LexicalSense ;
+    skos:definition "文字を書いたり絵を描いたりする時、一筆で書く線や点。"@ja ;
+    kg:japaneseEquivalent "画"@ja ;
+    kg:englishEquivalent "stroke"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s90608-2> a ontolex:LexicalSense ;
+    skos:definition "文字を書いたり絵を描いたりする時、一筆で書く線や点を数える単位。"@ja ;
+    kg:japaneseEquivalent "画"@ja ;
+    kg:englishEquivalent "stroke"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w88003> a ontolex:Word ;
+    rdfs:label "화백"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f88003> ;
+    kg:japaneseForm "画伯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F2F#kanji> ;
+    kg:japaneseReading "がはく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88003> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E4%BC%AF> ;
+    kg:jmdictEntry "1197500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s88003-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f88003> a ontolex:Form ;
+    ontolex:writtenRep "화백"@ko, "畫伯"@ko-Hani ;
+    ontolex:phoneticRep "화ː백"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88003-1> a ontolex:LexicalSense ;
+    skos:definition "画家を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "画伯"@ja ;
+    kg:englishEquivalent "painter; artist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w88014> a ontolex:Word ;
+    rdfs:label "화상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f88014> ;
+    kg:japaneseForm "画像"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji> ;
+    kg:japaneseReading "がぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88014> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%83%8F> ;
+    kg:jmdictEntry "1197390" ;
+    kg:japaneseLexeme wd:L1407367 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s88014-1>, <https://realcdh.github.io/kanjigo-lod/k/753B#s88014-2>, <https://realcdh.github.io/kanjigo-lod/k/753B#s88014-3>, <https://realcdh.github.io/kanjigo-lod/k/753B#s88014-4> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f88014> a ontolex:Form ;
+    ontolex:writtenRep "화상"@ko, "畫像"@ko-Hani ;
+    ontolex:phoneticRep "화ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88014-1> a ontolex:LexicalSense ;
+    skos:definition "人の顔を絵に描いた姿。"@ja ;
+    kg:japaneseEquivalent "画像"@ja ;
+    kg:englishEquivalent "picture; portrait"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88014-2> a ontolex:LexicalSense ;
+    skos:definition "人の顔を俗にいう語。"@ja ;
+    kg:japaneseEquivalent "面"@ja ;
+    kg:englishEquivalent "face; look"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88014-3> a ontolex:LexicalSense ;
+    skos:definition "気に入らない人を卑しめていう語。"@ja ;
+    kg:englishEquivalent "fool; idiot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88014-4> a ontolex:LexicalSense ;
+    skos:definition "テレビ・コンピューター・携帯電話などの画面に現れる姿。"@ja ;
+    kg:japaneseEquivalent "画像"@ja ;
+    kg:englishEquivalent "video; image"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w88007> a ontolex:Word ;
+    rdfs:label "화보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f88007> ;
+    kg:japaneseForm "画報"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5831#kanji> ;
+    kg:japaneseReading "がほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88007> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%A0%B1> ;
+    kg:jmdictEntry "1197580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s88007-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f88007> a ontolex:Form ;
+    ontolex:writtenRep "화보"@ko, "畫報"@ko-Hani ;
+    ontolex:phoneticRep "화ː보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88007-1> a ontolex:LexicalSense ;
+    skos:definition "何かを絵に描いたり、写真に撮ったりして印刷した紙や本。"@ja ;
+    kg:japaneseEquivalent "画報"@ja ;
+    kg:englishEquivalent "poster; art print; collection of pictures; book of photos"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w87974> a ontolex:Word ;
+    rdfs:label "화단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f87974> ;
+    kg:japaneseForm "画壇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58C7#kanji> ;
+    kg:japaneseReading "がだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87974> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%A3%87> ;
+    kg:jmdictEntry "1197430" ;
+    kg:japaneseLexeme wd:L1408129 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s87974-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f87974> a ontolex:Form ;
+    ontolex:writtenRep "화단"@ko, "畫壇"@ko-Hani ;
+    ontolex:phoneticRep "화ː단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s87974-1> a ontolex:LexicalSense ;
+    skos:definition "画家らが活動する社会。"@ja ;
+    kg:japaneseEquivalent "画壇"@ja ;
+    kg:englishEquivalent "art world; art circle; art community"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w89068> a ontolex:Word ;
+    rdfs:label "획정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f89068> ;
+    kg:japaneseForm "画定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "かくてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89068> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%AE%9A> ;
+    kg:jmdictEntry "1197480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s89068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f89068> a ontolex:Form ;
+    ontolex:writtenRep "획정"@ko, "劃定"@ko-Hani ;
+    ontolex:phoneticRep "획쩡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s89068-1> a ontolex:LexicalSense ;
+    skos:definition "区切りをつけてはっきりと定めること。"@ja ;
+    kg:japaneseEquivalent "画定"@ja ;
+    kg:englishEquivalent "demarcation; drawing a line; defining a boundary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w89315> a ontolex:Word ;
+    rdfs:label "화실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f89315> ;
+    kg:japaneseForm "画室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "がしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89315> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%AE%A4> ;
+    kg:jmdictEntry "1197230" ;
+    kg:japaneseLexeme wd:L1406865 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s89315-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f89315> a ontolex:Form ;
+    ontolex:writtenRep "화실"@ko, "畫室"@ko-Hani ;
+    ontolex:phoneticRep "화ː실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s89315-1> a ontolex:LexicalSense ;
+    skos:definition "画家や彫刻家が絵を描いたり、彫刻したりするなどの作業をするところ。"@ja ;
+    kg:japaneseEquivalent "画室"@ja, "アトリエ"@ja ;
+    kg:englishEquivalent "atelier; art studio"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w87704> a ontolex:Word ;
+    rdfs:label "화폭"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f87704> ;
+    kg:japaneseForm "画幅"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E45#kanji> ;
+    kg:japaneseReading "がふく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87704> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%B9%85> ;
+    kg:jmdictEntry "1197570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s87704-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f87704> a ontolex:Form ;
+    ontolex:writtenRep "화폭"@ko, "畫幅"@ko-Hani ;
+    ontolex:phoneticRep "화ː폭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s87704-1> a ontolex:LexicalSense ;
+    skos:definition "絵を描いた布や紙。"@ja ;
+    kg:japaneseEquivalent "画幅"@ja ;
+    kg:englishEquivalent "canvas"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w87982> a ontolex:Word ;
+    rdfs:label "화랑"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f87982> ;
+    kg:japaneseForm "画廊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5ECA#kanji> ;
+    kg:japaneseReading "がろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87982> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E5%BB%8A> ;
+    kg:jmdictEntry "1197640" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562253> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s87982-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f87982> a ontolex:Form ;
+    ontolex:writtenRep "화랑"@ko, "畫廊"@ko-Hani ;
+    ontolex:phoneticRep "화ː랑"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s87982-1> a ontolex:LexicalSense ;
+    skos:definition "絵や美術作品などを展示したり、売ったりするところ。"@ja ;
+    kg:japaneseEquivalent "画廊"@ja ;
+    kg:englishEquivalent "gallery"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w88002> a ontolex:Word ;
+    rdfs:label "화방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f88002> ;
+    kg:japaneseForm "画房"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    kg:japaneseReading "がぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88002> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E6%88%BF> ;
+    kg:jmdictEntry "2537970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s88002-1>, <https://realcdh.github.io/kanjigo-lod/k/753B#s88002-2> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f88002> a ontolex:Form ;
+    ontolex:writtenRep "화방"@ko, "畫房"@ko-Hani ;
+    ontolex:phoneticRep "화ː방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88002-1> a ontolex:LexicalSense ;
+    skos:definition "画家や彫刻家が絵を描いたり、彫刻を彫ったりするなど、作業をする部屋。"@ja ;
+    kg:japaneseEquivalent "画室"@ja, "工房"@ja, "アトリエ"@ja ;
+    kg:englishEquivalent "atelier; art studio"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88002-2> a ontolex:LexicalSense ;
+    skos:definition "絵を描くのに必要な道具や絵の具などを売る店。"@ja ;
+    kg:japaneseEquivalent "画材店"@ja ;
+    kg:englishEquivalent "art supply store; art material shop"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w90612> a ontolex:Word ;
+    rdfs:label "획수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f90612> ;
+    kg:japaneseForm "画数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "かくすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90612> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E6%95%B0> ;
+    kg:jmdictEntry "1197320" ;
+    kg:japaneseLexeme wd:L1555181 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s90612-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f90612> a ontolex:Form ;
+    ontolex:writtenRep "획수"@ko, "劃數"@ko-Hani ;
+    ontolex:phoneticRep "획쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s90612-1> a ontolex:LexicalSense ;
+    skos:definition "漢字の画の数。"@ja ;
+    kg:japaneseEquivalent "画数"@ja ;
+    kg:englishEquivalent "number of strokes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w86867> a ontolex:Word ;
+    rdfs:label "화필"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f86867> ;
+    kg:japaneseForm "画筆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B46#kanji> ;
+    kg:japaneseReading "がひつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86867> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E7%AD%86> ;
+    kg:jmdictEntry "1197520" ;
+    ontolex:denotes wd:Q193897 ;
+    kg:japaneseLexeme wd:L1327612 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s86867-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f86867> a ontolex:Form ;
+    ontolex:writtenRep "화필"@ko, "畫筆"@ko-Hani ;
+    ontolex:phoneticRep "화ː필"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s86867-1> a ontolex:LexicalSense ;
+    skos:definition "絵を描くときに用いる筆。"@ja ;
+    kg:japaneseEquivalent "画筆"@ja, "絵筆"@ja ;
+    kg:englishEquivalent "painting brush; brush"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w89370> a ontolex:Word ;
+    rdfs:label "획책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f89370> ;
+    kg:japaneseForm "画策"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji> ;
+    kg:japaneseReading "かくさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89370> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E7%AD%96> ;
+    kg:jmdictEntry "1197210" ;
+    kg:japaneseLexeme wd:L1021233 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s89370-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f89370> a ontolex:Form ;
+    ontolex:writtenRep "획책"@ko, "劃策"@ko-Hani ;
+    ontolex:phoneticRep "획책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s89370-1> a ontolex:LexicalSense ;
+    skos:definition "ある事を企んだり図ること。また、そのはかりごと。"@ja ;
+    kg:japaneseEquivalent "画策"@ja ;
+    kg:englishEquivalent "plot; scheme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w601829> a ontolex:Word ;
+    rdfs:label "화소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f601829> ;
+    kg:japaneseForm "画素"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D20#kanji> ;
+    kg:japaneseReading "がそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601829> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E7%B4%A0> ;
+    kg:jmdictEntry "1197380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s601829-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f601829> a ontolex:Form ;
+    ontolex:writtenRep "화소"@ko, "畫素"@ko-Hani ;
+    ontolex:phoneticRep "화:소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s601829-1> a ontolex:LexicalSense ;
+    skos:definition "テレビや写真伝送で、画面を構成している面積の最小単位。"@ja ;
+    kg:japaneseEquivalent "画素"@ja, "ピクセル"@ja ;
+    kg:englishEquivalent "pixel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w88008> a ontolex:Word ;
+    rdfs:label "화보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f88008> ;
+    kg:japaneseForm "画譜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B5C#kanji> ;
+    kg:japaneseReading "がふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88008> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E8%AD%9C> ;
+    kg:jmdictEntry "1197550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s88008-1>, <https://realcdh.github.io/kanjigo-lod/k/753B#s88008-2> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f88008> a ontolex:Form ;
+    ontolex:writtenRep "화보"@ko, "畫譜"@ko-Hani ;
+    ontolex:phoneticRep "화ː보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88008-1> a ontolex:LexicalSense ;
+    skos:definition "絵を集めて作った本。"@ja ;
+    kg:japaneseEquivalent "画譜"@ja, "画集"@ja ;
+    kg:englishEquivalent "art book; book of paintings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s88008-2> a ontolex:LexicalSense ;
+    skos:definition "画家の系統や伝統などを収めた本。"@ja ;
+    kg:japaneseEquivalent "画譜"@ja ;
+    kg:englishEquivalent "geneaological record of artists"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w87603> a ontolex:Word ;
+    rdfs:label "화집"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f87603> ;
+    kg:japaneseForm "画集"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji> ;
+    kg:japaneseReading "がしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87603> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E9%9B%86> ;
+    kg:jmdictEntry "1197260" ;
+    ontolex:denotes wd:Q548408 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s87603-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f87603> a ontolex:Form ;
+    ontolex:writtenRep "화집"@ko, "畫集"@ko-Hani ;
+    ontolex:phoneticRep "화ː집"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s87603-1> a ontolex:LexicalSense ;
+    skos:definition "絵を集めて編んだ本。"@ja ;
+    kg:japaneseEquivalent "画集"@ja ;
+    kg:englishEquivalent "art book; book of paintings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w86865> a ontolex:Word ;
+    rdfs:label "화풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f86865> ;
+    kg:japaneseForm "画風"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    kg:japaneseReading "がふう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=86865> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E9%A2%A8> ;
+    kg:jmdictEntry "1197560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s86865-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f86865> a ontolex:Form ;
+    ontolex:writtenRep "화풍"@ko, "畫風"@ko-Hani ;
+    ontolex:phoneticRep "화ː풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s86865-1> a ontolex:LexicalSense ;
+    skos:definition "絵を描く独特の方式や様式。"@ja ;
+    kg:japaneseEquivalent "画風"@ja ;
+    kg:englishEquivalent "style of painting; method of painting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w89064> a ontolex:Word ;
+    rdfs:label "획일화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f89064> ;
+    kg:japaneseForm "画一化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "かくいつか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89064> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E4%B8%80%E5%8C%96> ;
+    kg:jmdictEntry "1197080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s89064-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f89064> a ontolex:Form ;
+    ontolex:writtenRep "획일화"@ko, "劃一化"@ko-Hani ;
+    ontolex:phoneticRep "회길화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s89064-1> a ontolex:LexicalSense ;
+    skos:definition "何もかも一様で、違いがなくなること。また、何もかも一様で、違いをなくすこと。"@ja ;
+    kg:japaneseEquivalent "画一化"@ja ;
+    kg:englishEquivalent "uniformity; standardization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w90614> a ontolex:Word ;
+    rdfs:label "획일적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f90614> ;
+    kg:japaneseForm "画一的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かくいつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90614> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E4%B8%80%E7%9A%84> ;
+    kg:jmdictEntry "1197100" ;
+    kg:japaneseLexeme wd:L1830988 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s90614-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f90614> a ontolex:Form ;
+    ontolex:writtenRep "획일적"@ko, "劃一的"@ko-Hani ;
+    ontolex:phoneticRep "회길쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s90614-1> a ontolex:LexicalSense ;
+    skos:definition "何もかも一様で、違いがないこと。"@ja ;
+    kg:japaneseEquivalent "画一的"@ja ;
+    kg:englishEquivalent "being uniform; being monolithic; being standardized"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w90613> a ontolex:Word ;
+    rdfs:label "획일적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f90613> ;
+    kg:japaneseForm "画一的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かくいつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90613> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E4%B8%80%E7%9A%84> ;
+    kg:jmdictEntry "1197100" ;
+    kg:japaneseLexeme wd:L1830988 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s90613-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f90613> a ontolex:Form ;
+    ontolex:writtenRep "획일적"@ko, "劃一的"@ko-Hani ;
+    ontolex:phoneticRep "회길쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s90613-1> a ontolex:LexicalSense ;
+    skos:definition "何もかも一様で、違いがないさま。"@ja ;
+    kg:japaneseEquivalent "画一的"@ja ;
+    kg:englishEquivalent "uniform; monolithic; standardized"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w87544> a ontolex:Word ;
+    rdfs:label "화선지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f87544> ;
+    kg:japaneseForm "画宣紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87544> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s87544-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f87544> a ontolex:Form ;
+    ontolex:writtenRep "화선지"@ko, "畫宣紙"@ko-Hani ;
+    ontolex:phoneticRep "화ː선지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s87544-1> a ontolex:LexicalSense ;
+    skos:definition "文字を書いたり絵を描いたりするときに使う、すいて作った紙。"@ja ;
+    kg:japaneseEquivalent "画仙紙"@ja ;
+    kg:englishEquivalent "hwaseonji"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w93426> a ontolex:Word ;
+    rdfs:label "획기적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f93426> ;
+    kg:japaneseForm "画期的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かっきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93426> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E6%9C%9F%E7%9A%84> ;
+    kg:jmdictEntry "1590470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s93426-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f93426> a ontolex:Form ;
+    ontolex:writtenRep "획기적"@ko, "劃期的"@ko-Hani ;
+    ontolex:phoneticRep "획끼적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s93426-1> a ontolex:LexicalSense ;
+    skos:definition "ある過程や分野においてまったく新しい時代をひらくほど、以前のこととはっきり区分されること。"@ja ;
+    kg:japaneseEquivalent "画期的"@ja ;
+    kg:englishEquivalent "being groundbreaking; being epoch-making; being revolutionary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w93427> a ontolex:Word ;
+    rdfs:label "획기적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f93427> ;
+    kg:japaneseForm "画期的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かっきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93427> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E6%9C%9F%E7%9A%84> ;
+    kg:jmdictEntry "1590470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s93427-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f93427> a ontolex:Form ;
+    ontolex:writtenRep "획기적"@ko, "劃期的"@ko-Hani ;
+    ontolex:phoneticRep "획끼적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s93427-1> a ontolex:LexicalSense ;
+    skos:definition "ある過程や分野においてまったく新しい時代をひらくほど、以前のこととはっきり区分されるさま。"@ja ;
+    kg:japaneseEquivalent "画期的"@ja ;
+    kg:englishEquivalent "groundbreaking; epoch-making; revolutionary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w90615> a ontolex:Word ;
+    rdfs:label "획일주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f90615> ;
+    kg:japaneseForm "画一主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "かくいつしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90615> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%BB%E4%B8%80%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1197090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s90615-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f90615> a ontolex:Form ;
+    ontolex:writtenRep "획일주의"@ko, "劃一主義"@ko-Hani ;
+    ontolex:phoneticRep "회길주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s90615-1> a ontolex:LexicalSense ;
+    skos:definition "違いを認めずに、何もかも決まった基準に合わせて同じようにしようとする傾向。"@ja ;
+    kg:japaneseEquivalent "画一主義"@ja, "コンフォーミズム"@ja ;
+    kg:englishEquivalent "conformism; standardization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/753B#w601986> a ontolex:MultiwordExpression ;
+    rdfs:label "화상 회의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/753B#f601986> ;
+    kg:japaneseForm "画像会議"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji> ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601986> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/753B#s601986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/753B#f601986> a ontolex:Form ;
+    ontolex:writtenRep "화상 회의"@ko, "畫像會議"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/753B#s601986-1> a ontolex:LexicalSense ;
+    skos:definition "ネットワークでつながった通信機器の画面で相手を見ながら行う会議。"@ja ;
+    kg:japaneseEquivalent "テレビ会議"@ja, "Web会議"@ja ;
+    kg:englishEquivalent "video conference"@en .

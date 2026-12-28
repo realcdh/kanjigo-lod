@@ -1,0 +1,132 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/74B0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/74B0#kanji> a kg:Kanji ;
+    rdfs:label "環"@ja ;
+    skos:exactMatch wd:Q55765964 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/74B0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "환"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#w49093> a ontolex:Word ;
+    rdfs:label "환경"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/74B0#f49093> ;
+    kg:japaneseForm "環境"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/74B0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji> ;
+    kg:japaneseReading "かんきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49093> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%92%B0%E5%A2%83> ;
+    kg:jmdictEntry "1213280" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564905> ;
+    kg:japaneseLexeme wd:L1220791 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/74B0#s49093-1>, <https://realcdh.github.io/kanjigo-lod/k/74B0#s49093-2>, <https://realcdh.github.io/kanjigo-lod/k/74B0#s49093-3> .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#f49093> a ontolex:Form ;
+    ontolex:writtenRep "환경"@ko, "環境"@ko-Hani ;
+    ontolex:phoneticRep "환경"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#s49093-1> a ontolex:LexicalSense ;
+    skos:definition "人を含む全ての生物に影響を与える自然の生態や条件。"@ja ;
+    kg:japaneseEquivalent "環境"@ja ;
+    kg:englishEquivalent "environment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#s49093-2> a ontolex:LexicalSense ;
+    skos:definition "人間に影響を与える周りの条件や状況。"@ja ;
+    kg:japaneseEquivalent "環境"@ja ;
+    kg:englishEquivalent "condition; situation; circumstances"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#s49093-3> a ontolex:LexicalSense ;
+    skos:definition "人間が生活する周りの状態。"@ja ;
+    kg:japaneseEquivalent "環境"@ja ;
+    kg:englishEquivalent "environment; situation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#w600775> a ontolex:MultiwordExpression ;
+    rdfs:label "환경 보호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/74B0#f600775> ;
+    kg:japaneseForm "環境保護"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/74B0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B77#kanji> ;
+    kg:japaneseReading "かんきょうほご"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600775> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%92%B0%E5%A2%83%E4%BF%9D%E8%AD%B7> ;
+    kg:jmdictEntry "1666040" ;
+    ontolex:denotes wd:Q832237 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/74B0#s600775-1> .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#f600775> a ontolex:Form ;
+    ontolex:writtenRep "환경 보호"@ko, "環境保護"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#s600775-1> a ontolex:LexicalSense ;
+    skos:definition "自然環境が破壊されたり汚染されることを防ぎ、よく管理してきれいに維持すること。"@ja ;
+    kg:japaneseEquivalent "環境保護"@ja, "環境保全"@ja ;
+    kg:englishEquivalent "environmental protection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#w87276> a ontolex:MultiwordExpression ;
+    rdfs:label "환경 오염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/74B0#f87276> ;
+    kg:japaneseForm "環境汚染"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/74B0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/67D3#kanji> ;
+    kg:japaneseReading "かんきょうおせん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87276> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%92%B0%E5%A2%83%E6%B1%9A%E6%9F%93> ;
+    kg:jmdictEntry "1666030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/74B0#s87276-1> .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#f87276> a ontolex:Form ;
+    ontolex:writtenRep "환경 오염"@ko, "環境汚染"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#s87276-1> a ontolex:LexicalSense ;
+    skos:definition "資源開発によって自然が破壊されたり、自動車の排ガスや工場排水などで環境が汚れること。"@ja ;
+    kg:japaneseEquivalent "環境汚染"@ja ;
+    kg:englishEquivalent "environmental pollution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#w600776> a ontolex:Word ;
+    rdfs:label "환경적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/74B0#f600776> ;
+    kg:japaneseForm "環境的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/74B0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんきょうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600776> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/74B0#s600776-1> .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#f600776> a ontolex:Form ;
+    ontolex:writtenRep "환경적"@ko, "環境的"@ko-Hani ;
+    ontolex:phoneticRep "환경적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#s600776-1> a ontolex:LexicalSense ;
+    skos:definition "人を含む全ての生物に影響を与える自然の生態や条件、または、人間に影響を与える状況と関わること。"@ja ;
+    kg:japaneseEquivalent "環境的"@ja ;
+    kg:englishEquivalent "being environmental"@en .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#w87273> a ontolex:Word ;
+    rdfs:label "환경미화원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/74B0#f87273> ;
+    kg:japaneseForm "環境美化員"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/74B0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87273> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/74B0#s87273-1> .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#f87273> a ontolex:Form ;
+    ontolex:writtenRep "환경미화원"@ko, "環境美化員"@ko-Hani ;
+    ontolex:phoneticRep "환경미화원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/74B0#s87273-1> a ontolex:LexicalSense ;
+    skos:definition "街路や道路、公共建物などを掃除する人。"@ja ;
+    kg:japaneseEquivalent "道路清掃員"@ja ;
+    kg:englishEquivalent "cleaner"@en .

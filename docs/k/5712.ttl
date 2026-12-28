@@ -1,0 +1,153 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5712.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5712#kanji> a kg:Kanji ;
+    rdfs:label "園"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552688 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120040000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5712#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5712#r1> a kg:SoundPair ;
+    kg:onyomi "エン"@ja-Kana ;
+    kg:hangul "원"@ko ;
+    kg:wordCount 25 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5712#w70278> a ontolex:Word ;
+    rdfs:label "원장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5712#f70278> ;
+    kg:japaneseForm "園長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "えんちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70278> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%92%E9%95%B7> ;
+    kg:jmdictEntry "1176280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5712#s70278-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5712#f70278> a ontolex:Form ;
+    ontolex:writtenRep "원장"@ko, "園長"@ko-Hani ;
+    ontolex:phoneticRep "원장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5712#s70278-1> a ontolex:LexicalSense ;
+    skos:definition "幼稚園や動物園、植物園のように、「～園」という名称がつく機関の最高責任者。"@ja ;
+    kg:japaneseEquivalent "園長"@ja ;
+    kg:englishEquivalent "director; president"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5712#w70259> a ontolex:Word ;
+    rdfs:label "원예"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5712#f70259> ;
+    kg:japaneseForm "園芸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji> ;
+    kg:japaneseReading "えんげい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70259> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%92%E8%8A%B8> ;
+    kg:jmdictEntry "1176260" ;
+    ontolex:denotes wd:Q48803 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561945> ;
+    kg:japaneseLexeme wd:L1327811 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5712#s70259-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5712#f70259> a ontolex:Form ;
+    ontolex:writtenRep "원예"@ko, "園藝"@ko-Hani ;
+    ontolex:phoneticRep "워녜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5712#s70259-1> a ontolex:LexicalSense ;
+    skos:definition "野菜・果樹・草花などを植え育てること。"@ja ;
+    kg:japaneseEquivalent "園芸"@ja ;
+    kg:englishEquivalent "gardening; horticulture; floriculture"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5712#w70260> a ontolex:Word ;
+    rdfs:label "원예사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5712#f70260> ;
+    kg:japaneseForm "園芸師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "えんげいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70260> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5712#s70260-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5712#f70260> a ontolex:Form ;
+    ontolex:writtenRep "원예사"@ko, "園藝師"@ko-Hani ;
+    ontolex:phoneticRep "워녜사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5712#s70260-1> a ontolex:LexicalSense ;
+    skos:definition "野菜・果樹・草花などを植え育てることを職業とする人。"@ja ;
+    kg:japaneseEquivalent "園芸師"@ja ;
+    kg:englishEquivalent "gardener; horticulturist"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5712#w70261> a ontolex:Word ;
+    rdfs:label "원예업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5712#f70261> ;
+    kg:japaneseForm "園芸業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "えんげいぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70261> ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01190545> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5712#s70261-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5712#f70261> a ontolex:Form ;
+    ontolex:writtenRep "원예업"@ko, "園藝業"@ko-Hani ;
+    ontolex:phoneticRep "워녜업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5712#s70261-1> a ontolex:LexicalSense ;
+    skos:definition "野菜・果樹・草花などを植え育てて金を稼ぐこと。"@ja ;
+    kg:japaneseEquivalent "園芸業"@ja ;
+    kg:englishEquivalent "horticulture services"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5712#w69850> a ontolex:Word ;
+    rdfs:label "원두막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5712#f69850> ;
+    kg:japaneseForm "園頭幕"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E55#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69850> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5712#s69850-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5712#f69850> a ontolex:Form ;
+    ontolex:writtenRep "원두막"@ko, "園頭幕"@ko-Hani ;
+    ontolex:phoneticRep "원두막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5712#s69850-1> a ontolex:LexicalSense ;
+    skos:definition "畑を守るために周辺より高く建てた、柱と屋根があって壁はない建物。"@ja ;
+    kg:englishEquivalent "lookout hut on stilts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5712#w70258> a ontolex:MultiwordExpression ;
+    rdfs:label "원예 농업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5712#f70258> ;
+    kg:japaneseForm "園芸農業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5712#kanji>, <https://realcdh.github.io/kanjigo-lod/k/82B8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8FB2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "えんげいのうぎょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70258> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9C%92%E8%8A%B8%E8%BE%B2%E6%A5%AD> ;
+    kg:jmdictEntry "1973180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5712#s70258-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5712#f70258> a ontolex:Form ;
+    ontolex:writtenRep "원예 농업"@ko, "園藝農業"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5712#s70258-1> a ontolex:LexicalSense ;
+    skos:definition "野菜・果樹・草花などを植え育てる農業。"@ja ;
+    kg:japaneseEquivalent "園芸農業"@ja ;
+    kg:englishEquivalent "horticulture farming"@en .

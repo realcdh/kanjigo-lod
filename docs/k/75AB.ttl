@@ -1,0 +1,70 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/75AB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/75AB#kanji> a kg:Kanji ;
+    rdfs:label "疫"@ja ;
+    skos:exactMatch wd:Q55765975 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/75AB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/75AB#r1> a kg:SoundPair ;
+    kg:onyomi "エキ"@ja-Kana ;
+    kg:hangul "역"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/75AB#w23529> a ontolex:Word ;
+    rdfs:label "역학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/75AB#f23529> ;
+    kg:japaneseForm "疫学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/75AB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "えきがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23529> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%96%AB%E5%AD%A6> ;
+    kg:jmdictEntry "1175060" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561888> ;
+    kg:japaneseLexeme wd:L1831031 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/75AB#s23529-1> .
+<https://realcdh.github.io/kanjigo-lod/k/75AB#f23529> a ontolex:Form ;
+    ontolex:writtenRep "역학"@ko, "疫學"@ko-Hani ;
+    ontolex:phoneticRep "여칵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/75AB#s23529-1> a ontolex:LexicalSense ;
+    skos:definition "伝染病の予防と治療のために、伝染病の原因や特徴などを研究する医学の一分野。"@ja ;
+    kg:japaneseEquivalent "疫学"@ja ;
+    kg:englishEquivalent "epidemiology"@en .
+<https://realcdh.github.io/kanjigo-lod/k/75AB#w22825> a ontolex:Word ;
+    rdfs:label "역병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/75AB#f22825> ;
+    kg:japaneseForm "疫病"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/75AB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C5#kanji> ;
+    kg:japaneseReading "えきびょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22825> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%96%AB%E7%97%85> ;
+    kg:jmdictEntry "1576550" ;
+    kg:japaneseLexeme wd:L1327326 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/75AB#s22825-1> .
+<https://realcdh.github.io/kanjigo-lod/k/75AB#f22825> a ontolex:Form ;
+    ontolex:writtenRep "역병"@ko, "疫病"@ko-Hani ;
+    ontolex:phoneticRep "역뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/75AB#s22825-1> a ontolex:LexicalSense ;
+    skos:definition "治療しにくい悪性の伝染病。"@ja ;
+    kg:japaneseEquivalent "疫病"@ja, "流行病"@ja, "流行り病"@ja ;
+    kg:englishEquivalent "epidemic; plague"@en .

@@ -1,0 +1,795 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/897F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/897F#kanji> a kg:Kanji ;
+    rdfs:label "西"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q20128404 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120890000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/897F#r1>, <https://realcdh.github.io/kanjigo-lod/k/897F#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "서"@ko ;
+    kg:wordCount 35 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/897F#r2> a kg:SoundPair ;
+    kg:onyomi "サイ"@ja-Kana ;
+    kg:hangul "서"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62528> a ontolex:Word ;
+    rdfs:label "서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62528> ;
+    kg:japaneseForm "西"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji> ;
+    kg:japaneseReading "にし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62528> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF> ;
+    kg:jmdictEntry "1380840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62528-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62528> a ontolex:Form ;
+    ontolex:writtenRep "서"@ko, "西"@ko-Hani ;
+    ontolex:phoneticRep "서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62528-1> a ontolex:LexicalSense ;
+    skos:definition "東西南北の四方位の一つで、日が沈む方向。"@ja ;
+    kg:japaneseEquivalent "西"@ja ;
+    kg:englishEquivalent "west"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62961> a ontolex:Word ;
+    rdfs:label "서북"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62961> ;
+    kg:japaneseForm "西北"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5317#kanji> ;
+    kg:japaneseReading "せいほく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62961> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E5%8C%97> ;
+    kg:jmdictEntry "1381070" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62961-1>, <https://realcdh.github.io/kanjigo-lod/k/897F#s62961-2> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62961> a ontolex:Form ;
+    ontolex:writtenRep "서북"@ko, "西北"@ko-Hani ;
+    ontolex:phoneticRep "서북"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62961-1> a ontolex:LexicalSense ;
+    skos:definition "西と北。または西と北の間。"@ja ;
+    kg:japaneseEquivalent "西北"@ja ;
+    kg:englishEquivalent "northwest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62961-2> a ontolex:LexicalSense ;
+    skos:definition "黃海道、平安道、咸鏡道地方。"@ja ;
+    kg:japaneseEquivalent "西北"@ja ;
+    kg:englishEquivalent "northwestern regions of Korea"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62668> a ontolex:Word ;
+    rdfs:label "서남"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62668> ;
+    kg:japaneseForm "西南"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5357#kanji> ;
+    kg:japaneseReading "せいなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62668> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E5%8D%97> ;
+    kg:jmdictEntry "1380990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62668-1>, <https://realcdh.github.io/kanjigo-lod/k/897F#s62668-2> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62668> a ontolex:Form ;
+    ontolex:writtenRep "서남"@ko, "西南"@ko-Hani ;
+    ontolex:phoneticRep "서남"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62668-1> a ontolex:LexicalSense ;
+    skos:definition "西と南。"@ja ;
+    kg:japaneseEquivalent "西南"@ja, "南西"@ja ;
+    kg:englishEquivalent "west and south"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62668-2> a ontolex:LexicalSense ;
+    skos:definition "西と南の間。"@ja ;
+    kg:japaneseEquivalent "西南"@ja, "南西"@ja ;
+    kg:englishEquivalent "southwest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w66942> a ontolex:Word ;
+    rdfs:label "서양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f66942> ;
+    kg:japaneseForm "西洋"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji> ;
+    kg:japaneseReading "せいよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66942> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B4%8B> ;
+    kg:jmdictEntry "1381100" ;
+    ontolex:denotes wd:Q1365619 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s66942-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f66942> a ontolex:Form ;
+    ontolex:writtenRep "서양"@ko, "西洋"@ko-Hani ;
+    ontolex:phoneticRep "서양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s66942-1> a ontolex:LexicalSense ;
+    skos:definition "ヨーロッパとアメリカ地域。"@ja ;
+    kg:japaneseEquivalent "西洋"@ja, "欧米"@ja ;
+    kg:englishEquivalent "Occident"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w69797> a ontolex:Word ;
+    rdfs:label "서해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f69797> ;
+    kg:japaneseForm "西海"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji> ;
+    kg:japaneseReading "さいかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69797> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s69797-1>, <https://realcdh.github.io/kanjigo-lod/k/897F#s69797-2> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f69797> a ontolex:Form ;
+    ontolex:writtenRep "서해"@ko, "西海"@ko-Hani ;
+    ontolex:phoneticRep "서해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s69797-1> a ontolex:LexicalSense ;
+    skos:definition "西にある海。"@ja ;
+    kg:japaneseEquivalent "西海"@ja ;
+    kg:englishEquivalent "western sea"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s69797-2> a ontolex:LexicalSense ;
+    skos:definition "韓国と中国に囲まれている海。韓半島の西側にある。"@ja ;
+    kg:japaneseEquivalent "西海"@ja ;
+    kg:englishEquivalent "Seohae"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w16610> a ontolex:Word ;
+    rdfs:label "서부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f16610> ;
+    kg:japaneseForm "西部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "せいぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16610> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E9%83%A8> ;
+    kg:jmdictEntry "1381040" ;
+    kg:japaneseLexeme wd:L1519951 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s16610-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f16610> a ontolex:Form ;
+    ontolex:writtenRep "서부"@ko, "西部"@ko-Hani ;
+    ontolex:phoneticRep "서부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s16610-1> a ontolex:LexicalSense ;
+    skos:definition "ある地域の西よりの部分。"@ja ;
+    kg:japaneseEquivalent "西部"@ja ;
+    kg:englishEquivalent "west"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w90709> a ontolex:Word ;
+    rdfs:label "서문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f90709> ;
+    kg:japaneseForm "西門"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9580#kanji> ;
+    kg:japaneseReading "にしもん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90709> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s90709-1>, <https://realcdh.github.io/kanjigo-lod/k/897F#s90709-2> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f90709> a ontolex:Form ;
+    ontolex:writtenRep "서문"@ko, "西門"@ko-Hani ;
+    ontolex:phoneticRep "서문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s90709-1> a ontolex:LexicalSense ;
+    skos:definition "西側にある門。"@ja ;
+    kg:japaneseEquivalent "西門"@ja ;
+    kg:englishEquivalent "west gate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s90709-2> a ontolex:LexicalSense ;
+    skos:definition "城の西側にある門。"@ja ;
+    kg:japaneseEquivalent "西門"@ja ;
+    kg:englishEquivalent "west gate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w78113> a ontolex:Word ;
+    rdfs:label "서풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f78113> ;
+    kg:japaneseForm "西風"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    kg:japaneseReading "せいふう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78113> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E9%A2%A8> ;
+    kg:jmdictEntry "1381060" ;
+    kg:japaneseLexeme wd:L1523899 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s78113-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f78113> a ontolex:Form ;
+    ontolex:writtenRep "서풍"@ko, "西風"@ko-Hani ;
+    ontolex:phoneticRep "서풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s78113-1> a ontolex:LexicalSense ;
+    skos:definition "西の方角から吹いてくる風。"@ja ;
+    kg:japaneseEquivalent "西風"@ja ;
+    kg:englishEquivalent "west wind; westerly wind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62989> a ontolex:Word ;
+    rdfs:label "서북방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62989> ;
+    kg:japaneseForm "西北方"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5317#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    kg:japaneseReading "せいほくほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62989> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62989> a ontolex:Form ;
+    ontolex:writtenRep "서북방"@ko, "西北方"@ko-Hani ;
+    ontolex:phoneticRep "서북빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62989-1> a ontolex:LexicalSense ;
+    skos:definition "西と北の中間の方角。"@ja ;
+    kg:japaneseEquivalent "西北方"@ja ;
+    kg:englishEquivalent "northwest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62992> a ontolex:Word ;
+    rdfs:label "서북풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62992> ;
+    kg:japaneseForm "西北風"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5317#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62992> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62992-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62992> a ontolex:Form ;
+    ontolex:writtenRep "서북풍"@ko, "西北風"@ko-Hani ;
+    ontolex:phoneticRep "서북풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62992-1> a ontolex:LexicalSense ;
+    skos:definition "西と北の間から吹いてくる風。"@ja ;
+    kg:japaneseEquivalent "西北の風"@ja ;
+    kg:englishEquivalent "northwestern wind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w16611> a ontolex:Word ;
+    rdfs:label "서양인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f16611> ;
+    kg:japaneseForm "西洋人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "せいようじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16611> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B4%8B%E4%BA%BA> ;
+    kg:jmdictEntry "1381120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s16611-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f16611> a ontolex:Form ;
+    ontolex:writtenRep "서양인"@ko, "西洋人"@ko-Hani ;
+    ontolex:phoneticRep "서양인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s16611-1> a ontolex:LexicalSense ;
+    skos:definition "欧米諸国の人。"@ja ;
+    kg:japaneseEquivalent "西洋人"@ja, "欧米人"@ja ;
+    kg:englishEquivalent "westerner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w78126> a ontolex:Word ;
+    rdfs:label "서해안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f78126> ;
+    kg:japaneseForm "西海岸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5CB8#kanji> ;
+    kg:japaneseReading "にしかいがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78126> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B5%B7%E5%B2%B8> ;
+    kg:jmdictEntry "1380910" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s78126-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f78126> a ontolex:Form ;
+    ontolex:writtenRep "서해안"@ko, "西海岸"@ko-Hani ;
+    ontolex:phoneticRep "서해안"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s78126-1> a ontolex:LexicalSense ;
+    skos:definition "西側にある海岸。"@ja ;
+    kg:japaneseEquivalent "西海岸"@ja ;
+    kg:englishEquivalent "seohaean"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w65569> a ontolex:Word ;
+    rdfs:label "서편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f65569> ;
+    kg:japaneseForm "西便"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65569> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s65569-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f65569> a ontolex:Form ;
+    ontolex:writtenRep "서편"@ko, "西便"@ko-Hani ;
+    ontolex:phoneticRep "서편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s65569-1> a ontolex:LexicalSense ;
+    skos:definition "西の方。"@ja ;
+    kg:japaneseEquivalent "西方"@ja, "西側"@ja ;
+    kg:englishEquivalent "west"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w78128> a ontolex:Word ;
+    rdfs:label "서향"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f78128> ;
+    kg:japaneseForm "西向"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5411#kanji> ;
+    kg:japaneseReading "にしむき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78128> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E5%90%91%E3%81%8D> ;
+    kg:jmdictEntry "1380960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s78128-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f78128> a ontolex:Form ;
+    ontolex:writtenRep "서향"@ko, "西向"@ko-Hani ;
+    ontolex:phoneticRep "서향"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s78128-1> a ontolex:LexicalSense ;
+    skos:definition "西の方に向いていること。また、西の方角。"@ja ;
+    kg:japaneseEquivalent "西向き"@ja ;
+    kg:englishEquivalent "west exposure; facing west"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62904> a ontolex:Word ;
+    rdfs:label "서방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62904> ;
+    kg:japaneseForm "西方"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    kg:japaneseReading "せいほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62904> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%96%B9> ;
+    kg:jmdictEntry "1580920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62904-1>, <https://realcdh.github.io/kanjigo-lod/k/897F#s62904-2>, <https://realcdh.github.io/kanjigo-lod/k/897F#s62904-3>, <https://realcdh.github.io/kanjigo-lod/k/897F#s62904-4> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62904> a ontolex:Form ;
+    ontolex:writtenRep "서방"@ko, "西方"@ko-Hani ;
+    ontolex:phoneticRep "서방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62904-1> a ontolex:LexicalSense ;
+    skos:definition "東西南北の四方位の一つで、日が沈む方向。"@ja ;
+    kg:japaneseEquivalent "西方"@ja, "西側"@ja ;
+    kg:englishEquivalent "west"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62904-2> a ontolex:LexicalSense ;
+    skos:definition "西の地域。"@ja ;
+    kg:japaneseEquivalent "西方"@ja, "西側"@ja ;
+    kg:englishEquivalent "western district"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62904-3> a ontolex:LexicalSense ;
+    skos:definition "ヨーロッパ西部の自由主義国家。"@ja ;
+    kg:japaneseEquivalent "西側"@ja, "西欧"@ja, "西ヨーロッパ"@ja ;
+    kg:englishEquivalent "the West; western countries"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62904-4> a ontolex:LexicalSense ;
+    skos:definition "西の方に十万億の仏土を隔てた所にあるという、安楽で心配のない仏の住む世界。"@ja ;
+    kg:japaneseEquivalent "西方"@ja ;
+    kg:englishEquivalent "Pure Land in the West; Western Paradise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w16601> a ontolex:Word ;
+    rdfs:label "서구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f16601> ;
+    kg:japaneseForm "西欧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B27#kanji> ;
+    kg:japaneseReading "せいおう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16601> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%AC%A7> ;
+    kg:jmdictEntry "1380900" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s16601-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f16601> a ontolex:Form ;
+    ontolex:writtenRep "서구"@ko, "西歐"@ko-Hani ;
+    ontolex:phoneticRep "서구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s16601-1> a ontolex:LexicalSense ;
+    skos:definition "西洋を構成するヨーロッパと北アメリカ。"@ja ;
+    kg:japaneseEquivalent "西欧"@ja, "西洋"@ja ;
+    kg:englishEquivalent "Occident"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62665> a ontolex:Word ;
+    rdfs:label "서기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62665> ;
+    kg:japaneseForm "西紀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji> ;
+    kg:japaneseReading "せいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62665> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E7%B4%80> ;
+    kg:jmdictEntry "1612420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62665-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62665> a ontolex:Form ;
+    ontolex:writtenRep "서기"@ko, "西紀"@ko-Hani ;
+    ontolex:phoneticRep "서기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62665-1> a ontolex:LexicalSense ;
+    skos:definition "キリストが誕生した年を元年とする歴史が始まって以来。"@ja ;
+    kg:japaneseEquivalent "西暦"@ja, "西紀"@ja ;
+    kg:englishEquivalent "A.D."@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62987> a ontolex:Word ;
+    rdfs:label "서북부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62987> ;
+    kg:japaneseForm "西北部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5317#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "せいほくぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62987> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62987-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62987> a ontolex:Form ;
+    ontolex:writtenRep "서북부"@ko, "西北部"@ko-Hani ;
+    ontolex:phoneticRep "서북뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62987-1> a ontolex:LexicalSense ;
+    skos:definition "西と北の中間になる地域。"@ja ;
+    kg:japaneseEquivalent "西北部"@ja ;
+    kg:englishEquivalent "northwest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62630> a ontolex:Word ;
+    rdfs:label "서구인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62630> ;
+    kg:japaneseForm "西欧人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B27#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "せいおうじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%AC%A7%E4%BA%BA> ;
+    kg:jmdictEntry "2414310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62630-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62630> a ontolex:Form ;
+    ontolex:writtenRep "서구인"@ko, "西歐人"@ko-Hani ;
+    ontolex:phoneticRep "서구인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62630-1> a ontolex:LexicalSense ;
+    skos:definition "西洋の人。"@ja ;
+    kg:japaneseEquivalent "西欧人"@ja ;
+    kg:englishEquivalent "Westerner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62634> a ontolex:Word ;
+    rdfs:label "서구화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62634> ;
+    kg:japaneseForm "西欧化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B27#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "せいおうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62634> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%AC%A7%E5%8C%96> ;
+    kg:jmdictEntry "1766710" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62634-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62634> a ontolex:Form ;
+    ontolex:writtenRep "서구화"@ko, "西歐化"@ko-Hani ;
+    ontolex:phoneticRep "서구화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62634-1> a ontolex:LexicalSense ;
+    skos:definition "西洋人の文化や価値観に影響されて似ていくこと。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "西欧化"@ja ;
+    kg:englishEquivalent "westernization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62633> a ontolex:Word ;
+    rdfs:label "서구형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62633> ;
+    kg:japaneseForm "西欧型"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B27#kanji>, <https://realcdh.github.io/kanjigo-lod/k/578B#kanji> ;
+    kg:japaneseReading "せいおうがた"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62633> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62633-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62633> a ontolex:Form ;
+    ontolex:writtenRep "서구형"@ko, "西歐型"@ko-Hani ;
+    ontolex:phoneticRep "서구형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62633-1> a ontolex:LexicalSense ;
+    skos:definition "西洋のものと同一または類似した模様や類型。"@ja ;
+    kg:japaneseEquivalent "西欧型"@ja ;
+    kg:englishEquivalent "being western"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62629> a ontolex:Word ;
+    rdfs:label "서구식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62629> ;
+    kg:japaneseForm "西欧式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B27#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "せいおうしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62629> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62629-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62629> a ontolex:Form ;
+    ontolex:writtenRep "서구식"@ko, "西歐式"@ko-Hani ;
+    ontolex:phoneticRep "서구식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62629-1> a ontolex:LexicalSense ;
+    skos:definition "西欧の方式や考え方。"@ja ;
+    kg:japaneseEquivalent "西欧式"@ja, "西欧風"@ja ;
+    kg:englishEquivalent "western style"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62631> a ontolex:Word ;
+    rdfs:label "서구적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62631> ;
+    kg:japaneseForm "西欧的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B27#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいおうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62631> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62631-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62631> a ontolex:Form ;
+    ontolex:writtenRep "서구적"@ko, "西歐的"@ko-Hani ;
+    ontolex:phoneticRep "서구적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62631-1> a ontolex:LexicalSense ;
+    skos:definition "方式や考え、外貌などが西洋のものと同一または類似したこと。"@ja ;
+    kg:japaneseEquivalent "西欧的"@ja, "西欧風"@ja ;
+    kg:englishEquivalent "being western"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62632> a ontolex:Word ;
+    rdfs:label "서구적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62632> ;
+    kg:japaneseForm "西欧的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B27#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいおうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62632> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62632-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62632> a ontolex:Form ;
+    ontolex:writtenRep "서구적"@ko, "西歐的"@ko-Hani ;
+    ontolex:phoneticRep "서구적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62632-1> a ontolex:LexicalSense ;
+    skos:definition "方式や考え、外貌などが西洋のものと同一または類似しているさま。"@ja ;
+    kg:japaneseEquivalent "西欧的"@ja, "西欧風"@ja ;
+    kg:englishEquivalent "western"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62848> a ontolex:Word ;
+    rdfs:label "서양화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62848> ;
+    kg:japaneseForm "西洋化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "せいようか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62848> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B4%8B%E5%8C%96> ;
+    kg:jmdictEntry "1766720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62848-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62848> a ontolex:Form ;
+    ontolex:writtenRep "서양화"@ko, "西洋化"@ko-Hani ;
+    ontolex:phoneticRep "서양화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62848-1> a ontolex:LexicalSense ;
+    skos:definition "西洋の文化や生活様式に似ていくこと。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "西洋化"@ja, "西欧化"@ja ;
+    kg:englishEquivalent "westernization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62767> a ontolex:Word ;
+    rdfs:label "서양사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62767> ;
+    kg:japaneseForm "西洋史"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji> ;
+    kg:japaneseReading "せいようし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62767> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B4%8B%E5%8F%B2> ;
+    kg:jmdictEntry "1940630" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62767-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62767> a ontolex:Form ;
+    ontolex:writtenRep "서양사"@ko, "西洋史"@ko-Hani ;
+    ontolex:phoneticRep "서양사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62767-1> a ontolex:LexicalSense ;
+    skos:definition "西洋の歴史。"@ja ;
+    kg:japaneseEquivalent "西洋史"@ja ;
+    kg:englishEquivalent "Western history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62768> a ontolex:Word ;
+    rdfs:label "서양식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62768> ;
+    kg:japaneseForm "西洋式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "せいようしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62768> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B4%8B%E5%BC%8F> ;
+    kg:jmdictEntry "1766730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62768-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62768> a ontolex:Form ;
+    ontolex:writtenRep "서양식"@ko, "西洋式"@ko-Hani ;
+    ontolex:phoneticRep "서양식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62768-1> a ontolex:LexicalSense ;
+    skos:definition "欧米諸国の行動方式や生活様式。"@ja ;
+    kg:japaneseEquivalent "西洋式"@ja ;
+    kg:englishEquivalent "Western style; Occidental manner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62849> a ontolex:Word ;
+    rdfs:label "서양화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62849> ;
+    kg:japaneseForm "西洋画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "せいようが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62849> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B4%8B%E7%94%BB> ;
+    kg:jmdictEntry "1766740" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62849-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62849> a ontolex:Form ;
+    ontolex:writtenRep "서양화"@ko, "西洋畫"@ko-Hani ;
+    ontolex:phoneticRep "서양화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62849-1> a ontolex:LexicalSense ;
+    skos:definition "西洋で発生、発達した技法と材料によって描かれた絵画。"@ja ;
+    kg:japaneseEquivalent "西洋画"@ja, "洋画"@ja ;
+    kg:englishEquivalent "Western painting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62771> a ontolex:Word ;
+    rdfs:label "서양적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62771> ;
+    kg:japaneseForm "西洋的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいようてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62771> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62771-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62771> a ontolex:Form ;
+    ontolex:writtenRep "서양적"@ko, "西洋的"@ko-Hani ;
+    ontolex:phoneticRep "서양적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62771-1> a ontolex:LexicalSense ;
+    skos:definition "西洋固有の特徴があること。"@ja ;
+    kg:japaneseEquivalent "西洋的"@ja ;
+    kg:englishEquivalent "being Occidental"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62770> a ontolex:Word ;
+    rdfs:label "서양적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62770> ;
+    kg:japaneseForm "西洋的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せいようてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62770> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62770-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62770> a ontolex:Form ;
+    ontolex:writtenRep "서양적"@ko, "西洋的"@ko-Hani ;
+    ontolex:phoneticRep "서양적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62770-1> a ontolex:LexicalSense ;
+    skos:definition "西洋固有の特徴があるさま。"@ja ;
+    kg:japaneseEquivalent "西洋的"@ja ;
+    kg:englishEquivalent "Western; Occidental"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62959> a ontolex:Word ;
+    rdfs:label "서부극"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62959> ;
+    kg:japaneseForm "西部劇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5287#kanji> ;
+    kg:japaneseReading "せいぶげき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62959> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E9%83%A8%E5%8A%87> ;
+    kg:jmdictEntry "1381050" ;
+    ontolex:denotes wd:Q21590660 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01074408> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62959-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62959> a ontolex:Form ;
+    ontolex:writtenRep "서부극"@ko, "西部劇"@ko-Hani ;
+    ontolex:phoneticRep "서부극"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62959-1> a ontolex:LexicalSense ;
+    skos:definition "19世紀後半、米国の西部開拓時代を背景に、開拓者と悪党との対決を描いた映画や演劇。"@ja ;
+    kg:japaneseEquivalent "西部劇"@ja, "ウエスタン"@ja ;
+    kg:englishEquivalent "western film; horse opera"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62903> a ontolex:MultiwordExpression ;
+    rdfs:label "서방 세계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62903> ;
+    kg:japaneseForm "西方世界"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62903> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62903-1>, <https://realcdh.github.io/kanjigo-lod/k/897F#s62903-2> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62903> a ontolex:Form ;
+    ontolex:writtenRep "서방 세계"@ko, "西方世界"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62903-1> a ontolex:LexicalSense ;
+    skos:definition "資本主義や自由民主主義を取り入れた西ヨーロッパ諸国。"@ja ;
+    kg:japaneseEquivalent "西欧諸国"@ja, "西洋諸国"@ja ;
+    kg:englishEquivalent "the West"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62903-2> a ontolex:LexicalSense ;
+    skos:definition "人間界から西方に十万憶の仏土を隔てた所にあるという、安楽で心配事のない仏陀の世界。"@ja ;
+    kg:japaneseEquivalent "西方浄土"@ja ;
+    kg:englishEquivalent "the Western Paradise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62915> a ontolex:MultiwordExpression ;
+    rdfs:label "서방 정토"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62915> ;
+    kg:japaneseForm "西方浄土"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/571F#kanji> ;
+    kg:japaneseReading "さいほうじょうど"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62915> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%96%B9%E6%B5%84%E5%9C%9F> ;
+    kg:jmdictEntry "2031670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62915-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62915> a ontolex:Form ;
+    ontolex:writtenRep "서방 정토"@ko, "西方淨土"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62915-1> a ontolex:LexicalSense ;
+    skos:definition "人間界から西方に十万憶の仏土を隔てた所にあるという、安楽で心配事のない仏陀の世界。"@ja ;
+    kg:japaneseEquivalent "西方浄土"@ja ;
+    kg:englishEquivalent "the Western Paradise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62769> a ontolex:MultiwordExpression ;
+    rdfs:label "서양 의학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62769> ;
+    kg:japaneseForm "西洋医学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/533B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "せいよういがく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62769> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A5%BF%E6%B4%8B%E5%8C%BB%E5%AD%A6> ;
+    kg:jmdictEntry "2450580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62769-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62769> a ontolex:Form ;
+    ontolex:writtenRep "서양 의학"@ko, "西洋醫學"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62769-1> a ontolex:LexicalSense ;
+    skos:definition "西洋で発祥して発達した医学。"@ja ;
+    kg:japaneseEquivalent "西洋医学"@ja ;
+    kg:englishEquivalent "western medicine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/897F#w62850> a ontolex:Word ;
+    rdfs:label "서양화가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/897F#f62850> ;
+    kg:japaneseForm "西洋画家"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/897F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BB6#kanji> ;
+    kg:japaneseReading "せいようがか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62850> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/897F#s62850-1> .
+<https://realcdh.github.io/kanjigo-lod/k/897F#f62850> a ontolex:Form ;
+    ontolex:writtenRep "서양화가"@ko, "西洋畫家"@ko-Hani ;
+    ontolex:phoneticRep "서양화가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/897F#s62850-1> a ontolex:LexicalSense ;
+    skos:definition "西洋画を描くことを職業とする人。"@ja ;
+    kg:japaneseEquivalent "西洋画家"@ja ;
+    kg:englishEquivalent "painter of Western-style paintings"@en .

@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A3B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#kanji> a kg:Kanji ;
+    rdfs:label "註"@ja ;
+    skos:exactMatch wd:Q109762522 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A3B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#r1> a kg:SoundPair ;
+    kg:onyomi "チュウ"@ja-Kana ;
+    kg:hangul "주"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#w77130> a ontolex:Word ;
+    rdfs:label "주해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3B#f77130> ;
+    kg:japaneseForm "註解"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E3#kanji> ;
+    kg:japaneseReading "ちゅうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77130> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BB%E8%A7%A3> ;
+    kg:jmdictEntry "1426570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3B#s77130-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#f77130> a ontolex:Form ;
+    ontolex:writtenRep "주해"@ko, "註解"@ko-Hani ;
+    ontolex:phoneticRep "주ː해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#s77130-1> a ontolex:LexicalSense ;
+    skos:definition "本文の意味を分かりやすく説明すること。また、その説明。"@ja ;
+    kg:japaneseEquivalent "注解"@ja, "註解"@ja, "注釈"@ja, "註釈"@ja ;
+    kg:englishEquivalent "annotation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#w76957> a ontolex:Word ;
+    rdfs:label "주석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3B#f76957> ;
+    kg:japaneseForm "註釈"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91C8#kanji> ;
+    kg:japaneseReading "ちゅうしゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76957> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BB%E9%87%88> ;
+    kg:jmdictEntry "1426610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3B#s76957-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#f76957> a ontolex:Form ;
+    ontolex:writtenRep "주석"@ko, "註釋"@ko-Hani ;
+    ontolex:phoneticRep "주ː석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3B#s76957-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や文章の意味を分かりやすく解説すること。また、その文。"@ja ;
+    kg:japaneseEquivalent "注釈"@ja, "註釈"@ja ;
+    kg:englishEquivalent "annotation; note"@en .

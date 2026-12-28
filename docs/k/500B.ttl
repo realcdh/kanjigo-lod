@@ -1,0 +1,702 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/500B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/500B#kanji> a kg:Kanji ;
+    rdfs:label "個"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q3594933 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150560000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/500B#r1>, <https://realcdh.github.io/kanjigo-lod/k/500B#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#r1> a kg:SoundPair ;
+    kg:onyomi "コ"@ja-Kana ;
+    kg:hangul "개"@ko ;
+    kg:wordCount 30 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/500B#r2> a kg:SoundPair ;
+    kg:onyomi "カ"@ja-Kana ;
+    kg:hangul "개"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w17304> a ontolex:Word ;
+    rdfs:label "개월"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f17304> ;
+    kg:japaneseForm "個月"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6708#kanji> ;
+    kg:japaneseReading "かげつ"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17304> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E6%9C%88> ;
+    kg:jmdictEntry "1194480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s17304-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f17304> a ontolex:Form ;
+    ontolex:writtenRep "개월"@ko, "個月"@ko-Hani ;
+    ontolex:phoneticRep "개월"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s17304-1> a ontolex:LexicalSense ;
+    skos:definition "月数を数える単位。"@ja ;
+    kg:japaneseEquivalent "ヶ月"@ja ;
+    kg:englishEquivalent "month"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w60089> a ontolex:Word ;
+    rdfs:label "개인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f60089> ;
+    kg:japaneseForm "個人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "こじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60089> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA> ;
+    kg:jmdictEntry "1264770" ;
+    ontolex:denotes wd:Q795052 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s60089-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f60089> a ontolex:Form ;
+    ontolex:writtenRep "개인"@ko, "個人"@ko-Hani ;
+    ontolex:phoneticRep "개ː인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s60089-1> a ontolex:LexicalSense ;
+    skos:definition "ある団体や組織を成す一人一人。"@ja ;
+    kg:japaneseEquivalent "個人"@ja ;
+    kg:englishEquivalent "each person; individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w15770> a ontolex:Word ;
+    rdfs:label "개별"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f15770> ;
+    kg:japaneseForm "個別"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji> ;
+    kg:japaneseReading "こべつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15770> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E5%88%A5> ;
+    kg:jmdictEntry "1265000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s15770-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f15770> a ontolex:Form ;
+    ontolex:writtenRep "개별"@ko, "個別"@ko-Hani ;
+    ontolex:phoneticRep "개ː별"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s15770-1> a ontolex:LexicalSense ;
+    skos:definition "一つずつ別々になっている状態。"@ja ;
+    kg:japaneseEquivalent "個別"@ja ;
+    kg:englishEquivalent "being separate; being individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w64518> a ontolex:Word ;
+    rdfs:label "개국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f64518> ;
+    kg:japaneseForm "個国"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64518> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s64518-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f64518> a ontolex:Form ;
+    ontolex:writtenRep "개국"@ko, "個國"@ko-Hani ;
+    ontolex:phoneticRep "개국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s64518-1> a ontolex:LexicalSense ;
+    skos:definition "国を数える単位。"@ja ;
+    kg:japaneseEquivalent "ヶ国"@ja ;
+    kg:englishEquivalent "country; nation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w15788> a ontolex:Word ;
+    rdfs:label "개성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f15788> ;
+    kg:japaneseForm "個性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "こせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15788> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E6%80%A7> ;
+    kg:jmdictEntry "1264960" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00616797> ;
+    kg:japaneseLexeme wd:L1262786 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s15788-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f15788> a ontolex:Form ;
+    ontolex:writtenRep "개성"@ko, "個性"@ko-Hani ;
+    ontolex:phoneticRep "개ː성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s15788-1> a ontolex:LexicalSense ;
+    skos:definition "他のものと区別されるそのもの特有の特性。"@ja ;
+    kg:japaneseEquivalent "個性"@ja ;
+    kg:englishEquivalent "characteristic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26692> a ontolex:Word ;
+    rdfs:label "개인전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26692> ;
+    kg:japaneseForm "個人展"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C55#kanji> ;
+    kg:japaneseReading "こじんてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26692> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E5%B1%95> ;
+    kg:jmdictEntry "1264920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26692-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26692> a ontolex:Form ;
+    ontolex:writtenRep "개인전"@ko, "個人展"@ko-Hani ;
+    ontolex:phoneticRep "개ː인전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26692-1> a ontolex:LexicalSense ;
+    skos:definition "個人の作品だけを集めて開く展覧会。"@ja ;
+    kg:japaneseEquivalent "個展"@ja, "個人展覧会"@ja ;
+    kg:englishEquivalent "private exhibition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26695> a ontolex:Word ;
+    rdfs:label "개인차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26695> ;
+    kg:japaneseForm "個人差"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DEE#kanji> ;
+    kg:japaneseReading "こじんさ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26695> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E5%B7%AE> ;
+    kg:jmdictEntry "1264830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26695-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26695> a ontolex:Form ;
+    ontolex:writtenRep "개인차"@ko, "個人差"@ko-Hani ;
+    ontolex:phoneticRep "개ː인차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26695-1> a ontolex:LexicalSense ;
+    skos:definition "個人の能力や特性の差。"@ja ;
+    kg:japaneseEquivalent "個人差"@ja ;
+    kg:englishEquivalent "difference among individuals"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26693> a ontolex:Word ;
+    rdfs:label "개인전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26693> ;
+    kg:japaneseForm "個人戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "こじんせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26693> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E6%88%A6> ;
+    kg:jmdictEntry "2010110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26693-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26693> a ontolex:Form ;
+    ontolex:writtenRep "개인전"@ko, "個人戰"@ko-Hani ;
+    ontolex:phoneticRep "개ː인전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26693-1> a ontolex:LexicalSense ;
+    skos:definition "個人同士で勝負を決めるスポーツ競技。"@ja ;
+    kg:japaneseEquivalent "個人戦"@ja ;
+    kg:englishEquivalent "individual sport"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26685> a ontolex:Word ;
+    rdfs:label "개인기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26685> ;
+    kg:japaneseForm "個人技"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6280#kanji> ;
+    kg:japaneseReading "こじんぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26685> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E6%8A%80> ;
+    kg:jmdictEntry "2847877" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26685-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26685> a ontolex:Form ;
+    ontolex:writtenRep "개인기"@ko, "個人技"@ko-Hani ;
+    ontolex:phoneticRep "개ː인기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26685-1> a ontolex:LexicalSense ;
+    skos:definition "主に団体競技のスポーツで選手一人が保有している特別な技。"@ja ;
+    kg:japaneseEquivalent "個人技"@ja ;
+    kg:englishEquivalent "individual skills"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26691> a ontolex:Word ;
+    rdfs:label "개인적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26691> ;
+    kg:japaneseForm "個人的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こじんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26691> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E7%9A%84> ;
+    kg:jmdictEntry "1264890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26691-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26691> a ontolex:Form ;
+    ontolex:writtenRep "개인적"@ko, "個人的"@ko-Hani ;
+    ontolex:phoneticRep "개ː인적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26691-1> a ontolex:LexicalSense ;
+    skos:definition "個人が持っていること。また、個人と関係していること。"@ja ;
+    kg:japaneseEquivalent "個人的"@ja ;
+    kg:englishEquivalent "being individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26690> a ontolex:Word ;
+    rdfs:label "개인적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26690> ;
+    kg:japaneseForm "個人的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こじんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26690> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E7%9A%84> ;
+    kg:jmdictEntry "1264890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26690-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26690> a ontolex:Form ;
+    ontolex:writtenRep "개인적"@ko, "個人的"@ko-Hani ;
+    ontolex:phoneticRep "개ː인적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26690-1> a ontolex:LexicalSense ;
+    skos:definition "個人が持っているさま。また、個人と関係しているさま。"@ja ;
+    kg:japaneseEquivalent "個人的"@ja ;
+    kg:englishEquivalent "personal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26570> a ontolex:Word ;
+    rdfs:label "개성적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26570> ;
+    kg:japaneseForm "個性的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こせいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26570> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E6%80%A7%E7%9A%84> ;
+    kg:jmdictEntry "1264970" ;
+    kg:japaneseLexeme wd:L1565855 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26570-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26570> a ontolex:Form ;
+    ontolex:writtenRep "개성적"@ko, "個性的"@ko-Hani ;
+    ontolex:phoneticRep "개ː성적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26570-1> a ontolex:LexicalSense ;
+    skos:definition "他と比較して異なる特性を持っていること。"@ja ;
+    kg:japaneseEquivalent "個性的"@ja ;
+    kg:englishEquivalent "being characteristic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26569> a ontolex:Word ;
+    rdfs:label "개성적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26569> ;
+    kg:japaneseForm "個性的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こせいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26569> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E6%80%A7%E7%9A%84> ;
+    kg:jmdictEntry "1264970" ;
+    kg:japaneseLexeme wd:L1565855 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26569-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26569> a ontolex:Form ;
+    ontolex:writtenRep "개성적"@ko, "個性的"@ko-Hani ;
+    ontolex:phoneticRep "개ː성적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26569-1> a ontolex:LexicalSense ;
+    skos:definition "他と比較して異なる特性を持っているさま。"@ja ;
+    kg:japaneseEquivalent "個性的"@ja ;
+    kg:englishEquivalent "characteristic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w18521> a ontolex:MultiwordExpression ;
+    rdfs:label "개인 회사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f18521> ;
+    kg:japaneseForm "個人会社"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "こじんがいしゃ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18521> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s18521-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f18521> a ontolex:Form ;
+    ontolex:writtenRep "개인 회사"@ko, "個人會社"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s18521-1> a ontolex:LexicalSense ;
+    skos:definition "個人一人が資本や株式のすべてまたは殆どを所有している会社。"@ja ;
+    kg:japaneseEquivalent "個人会社"@ja ;
+    kg:englishEquivalent "private company"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w18519> a ontolex:Word ;
+    rdfs:label "개인행동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f18519> ;
+    kg:japaneseForm "個人行動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "こじんこうどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18519> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s18519-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f18519> a ontolex:Form ;
+    ontolex:writtenRep "개인행동"@ko, "個人行動"@ko-Hani ;
+    ontolex:phoneticRep "개ː인행동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s18519-1> a ontolex:LexicalSense ;
+    skos:definition "個人が団体から離れて一人で行う行動。"@ja ;
+    kg:japaneseEquivalent "個人行動"@ja ;
+    kg:englishEquivalent "personal behavior"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w18617> a ontolex:Word ;
+    rdfs:label "개중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f18617> ;
+    kg:japaneseForm "個中"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18617> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s18617-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f18617> a ontolex:Form ;
+    ontolex:writtenRep "개중"@ko, "個中"@ko-Hani ;
+    ontolex:phoneticRep "개ː중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s18617-1> a ontolex:LexicalSense ;
+    skos:definition "複数のものが存在している中。"@ja ;
+    kg:japaneseEquivalent "その中"@ja ;
+    kg:englishEquivalent "among"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w18682> a ontolex:Word ;
+    rdfs:label "개체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f18682> ;
+    kg:japaneseForm "個体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "こたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18682> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BD%93> ;
+    kg:jmdictEntry "1264980" ;
+    kg:japaneseLexeme wd:L1565585 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s18682-1>, <https://realcdh.github.io/kanjigo-lod/k/500B#s18682-2> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f18682> a ontolex:Form ;
+    ontolex:writtenRep "개체"@ko, "個體"@ko-Hani ;
+    ontolex:phoneticRep "개ː체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s18682-1> a ontolex:LexicalSense ;
+    skos:definition "全体をなす個々の存在。"@ja ;
+    kg:japaneseEquivalent "個体"@ja ;
+    kg:englishEquivalent "individual; entity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s18682-2> a ontolex:LexicalSense ;
+    skos:definition "一つの独立した生物体。"@ja ;
+    kg:japaneseEquivalent "個体"@ja ;
+    kg:englishEquivalent "individual organism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w23706> a ontolex:Word ;
+    rdfs:label "개년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f23706> ;
+    kg:japaneseForm "個年"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23706> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s23706-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f23706> a ontolex:Form ;
+    ontolex:writtenRep "개년"@ko, "個年"@ko-Hani ;
+    ontolex:phoneticRep "개년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s23706-1> a ontolex:LexicalSense ;
+    skos:definition "年数を数える単位。"@ja ;
+    kg:japaneseEquivalent "ヶ年"@ja ;
+    kg:englishEquivalent "year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26571> a ontolex:Word ;
+    rdfs:label "개소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26571> ;
+    kg:japaneseForm "個所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "かしょ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26571> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E6%89%80> ;
+    kg:jmdictEntry "1590250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26571-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26571> a ontolex:Form ;
+    ontolex:writtenRep "개소"@ko, "個所"@ko-Hani ;
+    ontolex:phoneticRep "개소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26571-1> a ontolex:LexicalSense ;
+    skos:definition "場所の数を数える単位。"@ja ;
+    kg:japaneseEquivalent "ヶ所"@ja ;
+    kg:englishEquivalent "gaeso"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26573> a ontolex:Word ;
+    rdfs:label "개수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26573> ;
+    kg:japaneseForm "個数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "こすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26573> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E6%95%B0> ;
+    kg:jmdictEntry "1593250" ;
+    kg:japaneseLexeme wd:L1825921 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26573-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26573> a ontolex:Form ;
+    ontolex:writtenRep "개수"@ko, "個數"@ko-Hani ;
+    ontolex:phoneticRep "개ː쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26573-1> a ontolex:LexicalSense ;
+    skos:definition "一つずつ数える物の数。"@ja ;
+    kg:japaneseEquivalent "個数"@ja ;
+    kg:englishEquivalent "number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w18602> a ontolex:Word ;
+    rdfs:label "개조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f18602> ;
+    kg:japaneseForm "個条"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6761#kanji> ;
+    kg:japaneseReading "かじょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18602> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E6%9D%A1> ;
+    kg:jmdictEntry "1194490" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s18602-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f18602> a ontolex:Form ;
+    ontolex:writtenRep "개조"@ko, "個條"@ko-Hani ;
+    ontolex:phoneticRep "개ː조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s18602-1> a ontolex:LexicalSense ;
+    skos:definition "法律や規定を成す個々の項目を数える単位。"@ja ;
+    kg:japaneseEquivalent "ヶ条"@ja ;
+    kg:englishEquivalent "article; clause"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w601836> a ontolex:Word ;
+    rdfs:label "개인별"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f601836> ;
+    kg:japaneseForm "個人別"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji> ;
+    kg:japaneseReading "こじんべつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601836> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s601836-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f601836> a ontolex:Form ;
+    ontolex:writtenRep "개인별"@ko, "個人別"@ko-Hani ;
+    ontolex:phoneticRep "개ː인별"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s601836-1> a ontolex:LexicalSense ;
+    skos:definition "個人によってそれぞれ分けておいたもの。"@ja ;
+    kg:japaneseEquivalent "個人別"@ja ;
+    kg:englishEquivalent "individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w15730> a ontolex:Word ;
+    rdfs:label "개개인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f15730> ;
+    kg:japaneseForm "個々人"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji> ;
+    kg:japaneseReading "ここじん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15730> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E5%80%8B%E4%BA%BA> ;
+    kg:jmdictEntry "1631010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s15730-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f15730> a ontolex:Form ;
+    ontolex:writtenRep "개개인"@ko, "個個人"@ko-Hani ;
+    ontolex:phoneticRep "개ː개인"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s15730-1> a ontolex:LexicalSense ;
+    skos:definition "一人一人。"@ja ;
+    kg:japaneseEquivalent "個個人"@ja, "一人一人"@ja ;
+    kg:englishEquivalent "each person; individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w23502> a ontolex:Word ;
+    rdfs:label "개별적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f23502> ;
+    kg:japaneseForm "個別的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こべつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23502> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E5%88%A5%E7%9A%84> ;
+    kg:jmdictEntry "2632110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s23502-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f23502> a ontolex:Form ;
+    ontolex:writtenRep "개별적"@ko, "個別的"@ko-Hani ;
+    ontolex:phoneticRep "개ː별쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s23502-1> a ontolex:LexicalSense ;
+    skos:definition "一つずつ個々に分けられていること。"@ja ;
+    kg:japaneseEquivalent "個別的"@ja ;
+    kg:englishEquivalent "being individual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w23499> a ontolex:Word ;
+    rdfs:label "개별적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f23499> ;
+    kg:japaneseForm "個別的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5225#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こべつてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23499> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E5%88%A5%E7%9A%84> ;
+    kg:jmdictEntry "2632110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s23499-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f23499> a ontolex:Form ;
+    ontolex:writtenRep "개별적"@ko, "個別的"@ko-Hani ;
+    ontolex:phoneticRep "개ː별쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s23499-1> a ontolex:LexicalSense ;
+    skos:definition "一つずつ個々に分けられているさま。"@ja ;
+    kg:japaneseEquivalent "個別的"@ja ;
+    kg:englishEquivalent "individual; each"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26568> a ontolex:Word ;
+    rdfs:label "개성미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26568> ;
+    kg:japaneseForm "個性美"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F8E#kanji> ;
+    kg:japaneseReading "こせいび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26568> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26568-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26568> a ontolex:Form ;
+    ontolex:writtenRep "개성미"@ko, "個性美"@ko-Hani ;
+    ontolex:phoneticRep "개ː성미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26568-1> a ontolex:LexicalSense ;
+    skos:definition "他とは区別される、固有の特性から感じられる美しさ。"@ja ;
+    kg:japaneseEquivalent "個性美"@ja ;
+    kg:englishEquivalent "unique beauty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26694> a ontolex:Word ;
+    rdfs:label "개인주의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26694> ;
+    kg:japaneseForm "個人主義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "こじんしゅぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26694> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E4%B8%BB%E7%BE%A9> ;
+    kg:jmdictEntry "1264850" ;
+    ontolex:denotes wd:Q171995 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566909> ;
+    kg:japaneseLexeme wd:L1825910 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26694-1>, <https://realcdh.github.io/kanjigo-lod/k/500B#s26694-2> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26694> a ontolex:Form ;
+    ontolex:writtenRep "개인주의"@ko, "個人主義"@ko-Hani ;
+    ontolex:phoneticRep "개ː인주의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26694-1> a ontolex:LexicalSense ;
+    skos:definition "国や社会より、個人の権利と利益をもっと重視する考え方や態度。"@ja ;
+    kg:japaneseEquivalent "個人主義"@ja, "インディビジュアリズム"@ja ;
+    kg:englishEquivalent "individualism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26694-2> a ontolex:LexicalSense ;
+    skos:definition "他人に配慮せず、自分のことだけを重要に考える態度。"@ja ;
+    kg:japaneseEquivalent "個人主義"@ja, "インディビジュアリズム"@ja ;
+    kg:englishEquivalent "individualism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w88178> a ontolex:Word ;
+    rdfs:label "개인위생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f88178> ;
+    kg:japaneseForm "個人衛生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/885B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "こじんえいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88178> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s88178-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f88178> a ontolex:Form ;
+    ontolex:writtenRep "개인위생"@ko, "個人衛生"@ko-Hani ;
+    ontolex:phoneticRep "개ː인위생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s88178-1> a ontolex:LexicalSense ;
+    skos:definition "個人の疾病をあらかじめ防ぎ、健康を守るための衛生。"@ja ;
+    kg:japaneseEquivalent "個人衛生"@ja ;
+    kg:englishEquivalent "personal hygiene"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w601837> a ontolex:Word ;
+    rdfs:label "개인주의적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f601837> ;
+    kg:japaneseForm "個人主義的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こじんしゅぎてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601837> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s601837-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f601837> a ontolex:Form ;
+    ontolex:writtenRep "개인주의적"@ko, "個人主義的"@ko-Hani ;
+    ontolex:phoneticRep "개ː인주의적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s601837-1> a ontolex:LexicalSense ;
+    skos:definition "個人主義に関係したり、個人主義の性格を帯びること。"@ja ;
+    kg:japaneseEquivalent "個人主義的"@ja ;
+    kg:englishEquivalent "being individualistic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w601838> a ontolex:Word ;
+    rdfs:label "개인주의적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f601838> ;
+    kg:japaneseForm "個人主義的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "こじんしゅぎてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601838> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s601838-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f601838> a ontolex:Form ;
+    ontolex:writtenRep "개인주의적"@ko, "個人主義的"@ko-Hani ;
+    ontolex:phoneticRep "개ː인주의적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s601838-1> a ontolex:LexicalSense ;
+    skos:definition "個人主義に関係したり、個人主義の性格を帯びる様。"@ja ;
+    kg:japaneseEquivalent "個人主義的"@ja ;
+    kg:englishEquivalent "individualistic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/500B#w26688> a ontolex:Word ;
+    rdfs:label "개인용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/500B#f26688> ;
+    kg:japaneseForm "個人用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/500B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EBA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "こじんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26688> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%80%8B%E4%BA%BA%E7%94%A8> ;
+    kg:jmdictEntry "1264950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/500B#s26688-1> .
+<https://realcdh.github.io/kanjigo-lod/k/500B#f26688> a ontolex:Form ;
+    ontolex:writtenRep "개인용"@ko, "個人用"@ko-Hani ;
+    ontolex:phoneticRep "개ː인뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/500B#s26688-1> a ontolex:LexicalSense ;
+    skos:definition "個人が一人で使うもの。"@ja ;
+    kg:japaneseEquivalent "個人用"@ja ;
+    kg:englishEquivalent "being personal; being for individual use"@en .

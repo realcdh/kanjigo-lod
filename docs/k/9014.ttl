@@ -1,0 +1,76 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9014.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9014#kanji> a kg:Kanji ;
+    rdfs:label "途"@ja ;
+    skos:exactMatch wd:Q55814897 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9014#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9014#r1> a kg:SoundPair ;
+    kg:onyomi "ト"@ja-Kana ;
+    kg:hangul "도"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9014#w46603> a ontolex:Word ;
+    rdfs:label "도중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9014#f46603> ;
+    kg:japaneseForm "途中"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9014#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    kg:japaneseReading "とちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=46603> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%94%E4%B8%AD> ;
+    kg:jmdictEntry "1582200" ;
+    kg:japaneseLexeme wd:L1556473 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9014#s46603-1>, <https://realcdh.github.io/kanjigo-lod/k/9014#s46603-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9014#f46603> a ontolex:Form ;
+    ontolex:writtenRep "도중"@ko, "途中"@ko-Hani ;
+    ontolex:phoneticRep "도ː중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9014#s46603-1> a ontolex:LexicalSense ;
+    skos:definition "道を行く間。"@ja ;
+    kg:japaneseEquivalent "途中"@ja ;
+    kg:englishEquivalent "being in the middle; being on the way"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9014#s46603-2> a ontolex:LexicalSense ;
+    skos:definition "進行中の物事の中間。"@ja ;
+    kg:japaneseEquivalent "途中"@ja, "中途"@ja ;
+    kg:englishEquivalent "being in the middle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9014#w46604> a ontolex:Word ;
+    rdfs:label "도중하차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9014#f46604> ;
+    kg:japaneseForm "途中下車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9014#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "とちゅうげしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=46604> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%94%E4%B8%AD%E4%B8%8B%E8%BB%8A> ;
+    kg:jmdictEntry "1444920" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9014#s46604-1>, <https://realcdh.github.io/kanjigo-lod/k/9014#s46604-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9014#f46604> a ontolex:Form ;
+    ontolex:writtenRep "도중하차"@ko, "途中下車"@ko-Hani ;
+    ontolex:phoneticRep "도ː중하차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9014#s46604-1> a ontolex:LexicalSense ;
+    skos:definition "目的地に到着する前に車から降りること。"@ja ;
+    kg:japaneseEquivalent "途中下車"@ja ;
+    kg:englishEquivalent "stopover; layover"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9014#s46604-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)途中でやめること。"@ja ;
+    kg:japaneseEquivalent "降板"@ja ;
+    kg:englishEquivalent "quit"@en .

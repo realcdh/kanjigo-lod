@@ -1,0 +1,339 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A2A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji> a kg:Kanji ;
+    rdfs:label "横"@ja ;
+    kg:koreanForm "橫"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54872765 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130150000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6A2A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#r1> a kg:SoundPair ;
+    kg:onyomi "オウ"@ja-Kana ;
+    kg:hangul "횡"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w73246> a ontolex:Word ;
+    rdfs:label "횡단보도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f73246> ;
+    kg:japaneseForm "横断歩道"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B69#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji> ;
+    kg:japaneseReading "おうだんほどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73246> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E6%96%AD%E6%AD%A9%E9%81%93> ;
+    kg:jmdictEntry "1180910" ;
+    ontolex:denotes wd:Q8010 ;
+    kg:japaneseLexeme wd:L1829314 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s73246-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f73246> a ontolex:Form ;
+    ontolex:writtenRep "횡단보도"@ko, "橫斷步道"@ko-Hani ;
+    ontolex:phoneticRep "횡단보도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s73246-1> a ontolex:LexicalSense ;
+    skos:definition "人が渡れるように道路上に示された道。"@ja ;
+    kg:japaneseEquivalent "横断歩道"@ja ;
+    kg:englishEquivalent "crosswalk; crossing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89106> a ontolex:Word ;
+    rdfs:label "횡액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89106> ;
+    kg:japaneseForm "横厄"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5384#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89106> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89106-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89106> a ontolex:Form ;
+    ontolex:writtenRep "횡액"@ko, "橫厄"@ko-Hani ;
+    ontolex:phoneticRep "횡액"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89106-1> a ontolex:LexicalSense ;
+    skos:definition "不意に降りかかる不幸。"@ja ;
+    kg:japaneseEquivalent "厄"@ja ;
+    kg:englishEquivalent "unexpected misfortune"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89512> a ontolex:Word ;
+    rdfs:label "횡단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89512> ;
+    kg:japaneseForm "横断"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji> ;
+    kg:japaneseReading "おうだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89512> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E6%96%AD> ;
+    kg:jmdictEntry "1180900" ;
+    kg:japaneseLexeme wd:L1329434 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89512-1>, <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89512-2>, <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89512-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89512> a ontolex:Form ;
+    ontolex:writtenRep "횡단"@ko, "橫斷"@ko-Hani ;
+    ontolex:phoneticRep "횡단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89512-1> a ontolex:LexicalSense ;
+    skos:definition "道路や川などを横に通りぬけること。"@ja ;
+    kg:japaneseEquivalent "横断"@ja ;
+    kg:englishEquivalent "crossing; traversing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89512-2> a ontolex:LexicalSense ;
+    skos:definition "大陸や大洋などを東西の方向に横に通り過ぎていくこと。"@ja ;
+    kg:japaneseEquivalent "横断"@ja ;
+    kg:englishEquivalent "crossing; traversing; going across"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89512-3> a ontolex:LexicalSense ;
+    skos:definition "横に断ち切ったり、切断したりすること。"@ja ;
+    kg:japaneseEquivalent "横断"@ja ;
+    kg:englishEquivalent "cutting transversely"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89092> a ontolex:Word ;
+    rdfs:label "횡포"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89092> ;
+    kg:japaneseForm "横暴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66B4#kanji> ;
+    kg:japaneseReading "おうぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89092> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E6%9A%B4> ;
+    kg:jmdictEntry "1181060" ;
+    kg:japaneseLexeme wd:L1329717 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89092-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89092> a ontolex:Form ;
+    ontolex:writtenRep "횡포"@ko, "橫暴"@ko-Hani ;
+    ontolex:phoneticRep "횡포"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89092-1> a ontolex:LexicalSense ;
+    skos:definition "自分勝手に振舞って、非常に乱暴であること。"@ja ;
+    kg:japaneseEquivalent "横暴"@ja ;
+    kg:englishEquivalent "tyranny; despotism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89407> a ontolex:Word ;
+    rdfs:label "횡사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89407> ;
+    kg:japaneseForm "横死"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B7B#kanji> ;
+    kg:japaneseReading "おうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89407> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E6%AD%BB> ;
+    kg:jmdictEntry "1180790" ;
+    kg:japaneseLexeme wd:L1020990 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89407-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89407> a ontolex:Form ;
+    ontolex:writtenRep "횡사"@ko, "橫死"@ko-Hani ;
+    ontolex:phoneticRep "횡사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89407-1> a ontolex:LexicalSense ;
+    skos:definition "思わぬ事故や自然災害などで死ぬこと。"@ja ;
+    kg:japaneseEquivalent "横死"@ja ;
+    kg:englishEquivalent "accidental death; unnatural death"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89103> a ontolex:Word ;
+    rdfs:label "횡적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89103> ;
+    kg:japaneseForm "横的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "おうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89103> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89103-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89103> a ontolex:Form ;
+    ontolex:writtenRep "횡적"@ko, "橫的"@ko-Hani ;
+    ontolex:phoneticRep "횡쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89103-1> a ontolex:LexicalSense ;
+    skos:definition "物事やものの関係が横につながっていること。"@ja ;
+    kg:japaneseEquivalent "横的"@ja ;
+    kg:englishEquivalent "being horizontal; being widthwise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89102> a ontolex:Word ;
+    rdfs:label "횡적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89102> ;
+    kg:japaneseForm "横的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "おうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89102> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89102-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89102> a ontolex:Form ;
+    ontolex:writtenRep "횡적"@ko, "橫的"@ko-Hani ;
+    ontolex:phoneticRep "횡쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89102-1> a ontolex:LexicalSense ;
+    skos:definition "物事や事柄の関係が横につながっているさま。"@ja ;
+    kg:japaneseEquivalent "横的"@ja ;
+    kg:englishEquivalent "horizontal; widthwise"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89094> a ontolex:Word ;
+    rdfs:label "횡행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89094> ;
+    kg:japaneseForm "横行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "おうこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89094> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E8%A1%8C> ;
+    kg:jmdictEntry "1180750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89094-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89094> a ontolex:Form ;
+    ontolex:writtenRep "횡행"@ko, "橫行"@ko-Hani ;
+    ontolex:phoneticRep "횡행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89094-1> a ontolex:LexicalSense ;
+    skos:definition "はばかることなく、好き勝手に振舞うこと。"@ja ;
+    kg:japaneseEquivalent "横行"@ja ;
+    kg:englishEquivalent "rampancy; prevalence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89104> a ontolex:Word ;
+    rdfs:label "횡재"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89104> ;
+    kg:japaneseForm "横財"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89104> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89104-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89104> a ontolex:Form ;
+    ontolex:writtenRep "횡재"@ko, "橫財"@ko-Hani ;
+    ontolex:phoneticRep "횡재"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89104-1> a ontolex:LexicalSense ;
+    skos:definition "何の努力もせずに、思いがけなく得た利益。また、その利益。"@ja ;
+    kg:japaneseEquivalent "儲け物"@ja, "目っけ物"@ja ;
+    kg:englishEquivalent "windfall; jackpot; bonanza"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89514> a ontolex:Word ;
+    rdfs:label "횡대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89514> ;
+    kg:japaneseForm "横隊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/968A#kanji> ;
+    kg:japaneseReading "おうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89514> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E9%9A%8A> ;
+    kg:jmdictEntry "1180880" ;
+    kg:japaneseLexeme wd:L1829544 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89514-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89514> a ontolex:Form ;
+    ontolex:writtenRep "횡대"@ko, "橫隊"@ko-Hani ;
+    ontolex:phoneticRep "횡대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89514-1> a ontolex:LexicalSense ;
+    skos:definition "横に並んだ隊形。"@ja ;
+    kg:japaneseEquivalent "横隊"@ja ;
+    kg:englishEquivalent "being in line; being abreast"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89097> a ontolex:Word ;
+    rdfs:label "횡령"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89097> ;
+    kg:japaneseForm "横領"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9818#kanji> ;
+    kg:japaneseReading "おうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89097> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E9%A0%98> ;
+    kg:jmdictEntry "1181130" ;
+    kg:japaneseLexeme wd:L1329961 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89097-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89097> a ontolex:Form ;
+    ontolex:writtenRep "횡령"@ko, "橫領"@ko-Hani ;
+    ontolex:phoneticRep "횡녕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89097-1> a ontolex:LexicalSense ;
+    skos:definition "他人の財物や公的な金を不法に横取りすること。"@ja ;
+    kg:japaneseEquivalent "横領"@ja ;
+    kg:englishEquivalent "embezzlement; misappropriation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89368> a ontolex:Word ;
+    rdfs:label "횡단로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89368> ;
+    kg:japaneseForm "横断路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "おうだんろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89368> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89368-1>, <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89368-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89368> a ontolex:Form ;
+    ontolex:writtenRep "횡단로"@ko, "橫斷路"@ko-Hani ;
+    ontolex:phoneticRep "횡단노"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89368-1> a ontolex:LexicalSense ;
+    skos:definition "道や道路などを渡る道。"@ja ;
+    kg:japaneseEquivalent "横断路"@ja ;
+    kg:englishEquivalent "crosscut road; shortcut"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89368-2> a ontolex:LexicalSense ;
+    skos:definition "大陸や海などを横切る道。"@ja ;
+    kg:japaneseEquivalent "横断路"@ja ;
+    kg:englishEquivalent "route for crossing; transverse route"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89369> a ontolex:Word ;
+    rdfs:label "횡단면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89369> ;
+    kg:japaneseForm "横断面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "おうだんめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89369> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A8%AA%E6%96%AD%E9%9D%A2> ;
+    kg:jmdictEntry "1719700" ;
+    ontolex:denotes wd:Q1604164 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89369-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89369> a ontolex:Form ;
+    ontolex:writtenRep "횡단면"@ko, "橫斷面"@ko-Hani ;
+    ontolex:phoneticRep "횡단면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89369-1> a ontolex:LexicalSense ;
+    skos:definition "物をその長さ方向に対し、垂直に切断した平面。"@ja ;
+    kg:japaneseEquivalent "横断面"@ja ;
+    kg:englishEquivalent "cross section"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#w89100> a ontolex:Word ;
+    rdfs:label "횡설수설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6A2A#f89100> ;
+    kg:japaneseForm "横説竪説"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6A2A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AEA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89100> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6A2A#s89100-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#f89100> a ontolex:Form ;
+    ontolex:writtenRep "횡설수설"@ko, "橫說竪說"@ko-Hani ;
+    ontolex:phoneticRep "횡설수설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6A2A#s89100-1> a ontolex:LexicalSense ;
+    skos:definition "つじつまが合わず、まとまりなく話すこと。"@ja ;
+    kg:japaneseEquivalent "支離滅裂"@ja, "しどろもどろ"@ja ;
+    kg:englishEquivalent "gibberish; babbling; rambling"@en .

@@ -1,0 +1,93 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D74.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D74#kanji> a kg:Kanji ;
+    rdfs:label "浴"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884575 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141880000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6D74#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#r1> a kg:SoundPair ;
+    kg:onyomi "ヨク"@ja-Kana ;
+    kg:hangul "욕"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#w67867> a ontolex:Word ;
+    rdfs:label "욕실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D74#f67867> ;
+    kg:japaneseForm "浴室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "よくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67867> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B4%E5%AE%A4> ;
+    kg:jmdictEntry "1547460" ;
+    ontolex:denotes wd:Q190771 ;
+    kg:japaneseLexeme wd:L1504346 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D74#s67867-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#f67867> a ontolex:Form ;
+    ontolex:writtenRep "욕실"@ko, "浴室"@ko-Hani ;
+    ontolex:phoneticRep "욕씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#s67867-1> a ontolex:LexicalSense ;
+    skos:definition "風呂を設けてある部屋。"@ja ;
+    kg:japaneseEquivalent "浴室"@ja, "風呂場"@ja, "湯殿"@ja ;
+    kg:englishEquivalent "bathroom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#w69034> a ontolex:Word ;
+    rdfs:label "욕조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D74#f69034> ;
+    kg:japaneseForm "浴槽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/69FD#kanji> ;
+    kg:japaneseReading "よくそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69034> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B4%E6%A7%BD> ;
+    kg:jmdictEntry "1547480" ;
+    ontolex:denotes wd:Q152095 ;
+    kg:japaneseLexeme wd:L1504347 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D74#s69034-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#f69034> a ontolex:Form ;
+    ontolex:writtenRep "욕조"@ko, "浴槽"@ko-Hani ;
+    ontolex:phoneticRep "욕쪼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#s69034-1> a ontolex:LexicalSense ;
+    skos:definition "入浴のために湯を湛える大きな入れ物。"@ja ;
+    kg:japaneseEquivalent "浴槽"@ja, "湯船"@ja, "湯槽"@ja ;
+    kg:englishEquivalent "bathtub"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#w69211> a ontolex:Word ;
+    rdfs:label "욕탕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D74#f69211> ;
+    kg:japaneseForm "浴湯"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E6F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69211> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D74#s69211-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#f69211> a ontolex:Form ;
+    ontolex:writtenRep "욕탕"@ko, "浴湯"@ko-Hani ;
+    ontolex:phoneticRep "욕탕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D74#s69211-1> a ontolex:LexicalSense ;
+    skos:definition "水で全身を洗うことができるように設けた施設や部屋。"@ja ;
+    kg:japaneseEquivalent "風呂"@ja ;
+    kg:englishEquivalent "bathhouse"@en .

@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63F6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63F6#kanji> a kg:Kanji ;
+    rdfs:label "揶"@ja ;
+    skos:exactMatch wd:Q109748491 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/63F6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/63F6#r1> a kg:SoundPair ;
+    kg:onyomi "ヤ"@ja-Kana ;
+    kg:hangul "야"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/63F6#w90063> a ontolex:Word ;
+    rdfs:label "야유"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63F6#f90063> ;
+    kg:japaneseForm "揶揄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63F6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63C4#kanji> ;
+    kg:japaneseReading "やゆ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90063> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%B6%E6%8F%84> ;
+    kg:jmdictEntry "1567640" ;
+    kg:japaneseLexeme wd:L1037537 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63F6#s90063-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63F6#f90063> a ontolex:Form ;
+    ontolex:writtenRep "야유"@ko, "揶揄"@ko-Hani ;
+    ontolex:phoneticRep "야ː유"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63F6#s90063-1> a ontolex:LexicalSense ;
+    skos:definition "人を笑いながらからかうこと。また、そのような言動。"@ja ;
+    kg:japaneseEquivalent "揶揄"@ja, "嘲弄"@ja ;
+    kg:englishEquivalent "jeer; booing and hissing"@en .

@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63A7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63A7#kanji> a kg:Kanji ;
+    rdfs:label "控"@ja ;
+    skos:exactMatch wd:Q55414652 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/63A7#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A7#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/63A7#w88794> a ontolex:Word ;
+    rdfs:label "공소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A7#f88794> ;
+    kg:japaneseForm "控訴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A34#kanji> ;
+    kg:japaneseReading "こうそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88794> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A7%E8%A8%B4> ;
+    kg:jmdictEntry "1279090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A7#s88794-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A7#f88794> a ontolex:Form ;
+    ontolex:writtenRep "공소"@ko, "控訴"@ko-Hani ;
+    ontolex:phoneticRep "공ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A7#s88794-1> a ontolex:LexicalSense ;
+    skos:definition "法律で、「항소（抗訴）」の前の用語。"@ja ;
+    kg:japaneseEquivalent "控訴"@ja, "上訴"@ja, "上告"@ja ;
+    kg:englishEquivalent "In law, the former term of &apos;hangso&apos; (appeal)."@en .
+<https://realcdh.github.io/kanjigo-lod/k/63A7#w23565> a ontolex:Word ;
+    rdfs:label "공제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63A7#f23565> ;
+    kg:japaneseForm "控除"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63A7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9664#kanji> ;
+    kg:japaneseReading "こうじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23565> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8E%A7%E9%99%A4> ;
+    kg:jmdictEntry "1279080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63A7#s23565-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63A7#f23565> a ontolex:Form ;
+    ontolex:writtenRep "공제"@ko, "控除"@ko-Hani ;
+    ontolex:phoneticRep "공ː제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63A7#s23565-1> a ontolex:LexicalSense ;
+    skos:definition "全体から一定の金額や数量を差し引くこと。"@ja ;
+    kg:japaneseEquivalent "控除"@ja ;
+    kg:englishEquivalent "deduction"@en .

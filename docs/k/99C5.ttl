@@ -1,0 +1,150 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/99C5.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/99C5#kanji> a kg:Kanji ;
+    rdfs:label "駅"@ja ;
+    kg:koreanForm "驛"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54872722 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130130000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/99C5#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#r1> a kg:SoundPair ;
+    kg:onyomi "エキ"@ja-Kana ;
+    kg:hangul "역"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#w70724> a ontolex:Word ;
+    rdfs:label "역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/99C5#f70724> ;
+    kg:japaneseForm "駅"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji> ;
+    kg:japaneseReading "えき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70724> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A7%85> ;
+    kg:jmdictEntry "1175140" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00561884> ;
+    kg:japaneseLexeme wd:L626555 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/99C5#s70724-1> .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#f70724> a ontolex:Form ;
+    ontolex:writtenRep "역"@ko, "驛"@ko-Hani ;
+    ontolex:phoneticRep "역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#s70724-1> a ontolex:LexicalSense ;
+    skos:definition "電車・列車などの発着する所。"@ja ;
+    kg:japaneseEquivalent "駅"@ja ;
+    kg:englishEquivalent "station; stop"@en .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#w22864> a ontolex:Word ;
+    rdfs:label "역전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/99C5#f22864> ;
+    kg:japaneseForm "駅前"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    kg:japaneseReading "えきまえ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22864> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A7%85%E5%89%8D> ;
+    kg:jmdictEntry "1175170" ;
+    kg:japaneseLexeme wd:L1555317 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/99C5#s22864-1> .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#f22864> a ontolex:Form ;
+    ontolex:writtenRep "역전"@ko, "驛前"@ko-Hani ;
+    ontolex:phoneticRep "역쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#s22864-1> a ontolex:LexicalSense ;
+    skos:definition "駅の出入り口の前あたり。"@ja ;
+    kg:japaneseEquivalent "駅前"@ja ;
+    kg:englishEquivalent "station plaza"@en .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#w22822> a ontolex:Word ;
+    rdfs:label "역무실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/99C5#f22822> ;
+    kg:japaneseForm "駅務室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "えきむしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22822> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/99C5#s22822-1> .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#f22822> a ontolex:Form ;
+    ontolex:writtenRep "역무실"@ko, "驛務室"@ko-Hani ;
+    ontolex:phoneticRep "영무실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#s22822-1> a ontolex:LexicalSense ;
+    skos:definition "駅で勤務する人々が仕事をする事務室。"@ja ;
+    kg:japaneseEquivalent "駅員室"@ja, "駅務室"@ja, "駅事務室"@ja ;
+    kg:englishEquivalent "station office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#w22852> a ontolex:Word ;
+    rdfs:label "역세권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/99C5#f22852> ;
+    kg:japaneseForm "駅勢圏"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/570F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22852> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/99C5#s22852-1> .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#f22852> a ontolex:Form ;
+    ontolex:writtenRep "역세권"@ko, "驛勢圈"@ko-Hani ;
+    ontolex:phoneticRep "역쎄꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#s22852-1> a ontolex:LexicalSense ;
+    skos:definition "電車や地下鉄の駅の近くに位置した、人通りの多い地域。"@ja ;
+    kg:japaneseEquivalent "駅の近く"@ja ;
+    kg:englishEquivalent "station district; area adjacent to a station"@en .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#w22818> a ontolex:Word ;
+    rdfs:label "역마살"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/99C5#f22818> ;
+    kg:japaneseForm "駅馬煞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/715E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22818> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/99C5#s22818-1> .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#f22818> a ontolex:Form ;
+    ontolex:writtenRep "역마살"@ko, "驛馬煞"@ko-Hani ;
+    ontolex:phoneticRep "영마쌀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#s22818-1> a ontolex:LexicalSense ;
+    skos:definition "一ケ所に住居が定まらず、あちらこちらを回りながら生きる運命。"@ja ;
+    kg:japaneseEquivalent "駅馬の運命"@ja ;
+    kg:englishEquivalent "itchy feet; wanderlust"@en .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#w600200> a ontolex:Word ;
+    rdfs:label "역무원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/99C5#f600200> ;
+    kg:japaneseForm "駅務員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "えきむいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600200> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/99C5#s600200-1> .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#f600200> a ontolex:Form ;
+    ontolex:writtenRep "역무원"@ko, "驛務員"@ko-Hani ;
+    ontolex:phoneticRep "영무원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/99C5#s600200-1> a ontolex:LexicalSense ;
+    skos:definition "鉄道の駅で案内、切符販売、搭乗券の確認などの仕事を担当する人。"@ja ;
+    kg:japaneseEquivalent "駅務員"@ja, "駅員"@ja ;
+    kg:englishEquivalent "train station worker"@en .

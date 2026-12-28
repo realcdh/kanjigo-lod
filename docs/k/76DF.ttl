@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/76DF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/76DF#kanji> a kg:Kanji ;
+    rdfs:label "盟"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918706 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161750000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/76DF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/76DF#r1> a kg:SoundPair ;
+    kg:onyomi "メイ"@ja-Kana ;
+    kg:hangul "맹"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/76DF#w55397> a ontolex:Word ;
+    rdfs:label "맹주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/76DF#f55397> ;
+    kg:japaneseForm "盟主"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/76DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "めいしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55397> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%9F%E4%B8%BB> ;
+    kg:jmdictEntry "1532660" ;
+    kg:japaneseLexeme wd:L1449984 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/76DF#s55397-1> .
+<https://realcdh.github.io/kanjigo-lod/k/76DF#f55397> a ontolex:Form ;
+    ontolex:writtenRep "맹주"@ko, "盟主"@ko-Hani ;
+    ontolex:phoneticRep "맹주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/76DF#s55397-1> a ontolex:LexicalSense ;
+    skos:definition "同盟を結んだ団体や個人の頭。"@ja ;
+    kg:japaneseEquivalent "盟主"@ja ;
+    kg:englishEquivalent "leader; leading power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/76DF#w55367> a ontolex:Word ;
+    rdfs:label "맹서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/76DF#f55367> ;
+    kg:japaneseForm "盟誓"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/76DF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A93#kanji> ;
+    kg:japaneseReading "めいせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55367> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/76DF#s55367-1> .
+<https://realcdh.github.io/kanjigo-lod/k/76DF#f55367> a ontolex:Form ;
+    ontolex:writtenRep "맹서"@ko, "盟誓"@ko-Hani ;
+    ontolex:phoneticRep "맹서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/76DF#s55367-1> a ontolex:LexicalSense ;
+    skos:definition "固く誓ったり、約束したりすること。"@ja ;
+    kg:japaneseEquivalent "盟誓"@ja ;
+    kg:englishEquivalent "pledge; oath; vow"@en .

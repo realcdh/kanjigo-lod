@@ -1,0 +1,125 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/899A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/899A#kanji> a kg:Kanji ;
+    rdfs:label "覚"@ja ;
+    kg:koreanForm "覺"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879239 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140250000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/899A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/899A#r1> a kg:SoundPair ;
+    kg:onyomi "カク"@ja-Kana ;
+    kg:hangul "각"@ko ;
+    kg:wordCount 32 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/899A#w16209> a ontolex:Word ;
+    rdfs:label "각오"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/899A#f16209> ;
+    kg:japaneseForm "覚悟"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/899A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/609F#kanji> ;
+    kg:japaneseReading "かくご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=16209> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%9A%E6%82%9F> ;
+    kg:jmdictEntry "1206080" ;
+    kg:japaneseLexeme wd:L1122378 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/899A#s16209-1> .
+<https://realcdh.github.io/kanjigo-lod/k/899A#f16209> a ontolex:Form ;
+    ontolex:writtenRep "각오"@ko, "覺悟"@ko-Hani ;
+    ontolex:phoneticRep "가고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/899A#s16209-1> a ontolex:LexicalSense ;
+    skos:definition "きたるべきつらいことを受けとめる心構え。"@ja ;
+    kg:japaneseEquivalent "覚悟"@ja ;
+    kg:englishEquivalent "determination; resolve"@en .
+<https://realcdh.github.io/kanjigo-lod/k/899A#w14896> a ontolex:Word ;
+    rdfs:label "각서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/899A#f14896> ;
+    kg:japaneseForm "覚書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/899A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "おぼえがき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14896> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%9A%E6%9B%B8> ;
+    kg:jmdictEntry "1589300" ;
+    kg:japaneseLexeme wd:L1079155 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/899A#s14896-1>, <https://realcdh.github.io/kanjigo-lod/k/899A#s14896-2> .
+<https://realcdh.github.io/kanjigo-lod/k/899A#f14896> a ontolex:Form ;
+    ontolex:writtenRep "각서"@ko, "覺書"@ko-Hani ;
+    ontolex:phoneticRep "각써"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/899A#s14896-1> a ontolex:LexicalSense ;
+    skos:definition "相手に対し約束を守ると記した文書。"@ja ;
+    kg:japaneseEquivalent "念書"@ja ;
+    kg:englishEquivalent "written vow"@en .
+<https://realcdh.github.io/kanjigo-lod/k/899A#s14896-2> a ontolex:LexicalSense ;
+    skos:definition "相手国に対する自国の意見や希望を記した外交文書。"@ja ;
+    kg:japaneseEquivalent "覚書"@ja ;
+    kg:englishEquivalent "memorandum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/899A#w14947> a ontolex:Word ;
+    rdfs:label "각성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/899A#f14947> ;
+    kg:japaneseForm "覚醒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/899A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9192#kanji> ;
+    kg:japaneseReading "かくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14947> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%9A%E9%86%92> ;
+    kg:jmdictEntry "1617560" ;
+    kg:japaneseLexeme wd:L1021291 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/899A#s14947-1>, <https://realcdh.github.io/kanjigo-lod/k/899A#s14947-2> .
+<https://realcdh.github.io/kanjigo-lod/k/899A#f14947> a ontolex:Form ;
+    ontolex:writtenRep "각성"@ko, "覺醒"@ko-Hani ;
+    ontolex:phoneticRep "각썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/899A#s14947-1> a ontolex:LexicalSense ;
+    skos:definition "失った意識を取り戻したり、正気に返ること。"@ja ;
+    kg:japaneseEquivalent "覚醒"@ja, "目覚め"@ja ;
+    kg:englishEquivalent "awakening; coming to one's sense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/899A#s14947-2> a ontolex:LexicalSense ;
+    skos:definition "過ちに気づき、目が覚めること。"@ja ;
+    kg:japaneseEquivalent "覚醒"@ja, "目覚め"@ja ;
+    kg:englishEquivalent "awakening; realization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/899A#w14988> a ontolex:Word ;
+    rdfs:label "각성제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/899A#f14988> ;
+    kg:japaneseForm "覚醒剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/899A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9192#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "かくせいざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14988> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%9A%E9%86%92%E5%89%A4> ;
+    kg:jmdictEntry "1609510" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564760> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/899A#s14988-1> .
+<https://realcdh.github.io/kanjigo-lod/k/899A#f14988> a ontolex:Form ;
+    ontolex:writtenRep "각성제"@ko, "覺醒劑"@ko-Hani ;
+    ontolex:phoneticRep "각썽제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/899A#s14988-1> a ontolex:LexicalSense ;
+    skos:definition "神経を刺激し、睡眠抑制や疲労感軽減などの作用がある薬物。"@ja ;
+    kg:japaneseEquivalent "覚醒剤"@ja ;
+    kg:englishEquivalent "stimulant"@en .

@@ -1,0 +1,307 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B50.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> a kg:Kanji ;
+    rdfs:label "子"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q54320711 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110270000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5B50#r1>, <https://realcdh.github.io/kanjigo-lod/k/5B50#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "자"@ko ;
+    kg:wordCount 81 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#r2> a kg:SoundPair ;
+    kg:onyomi "ス"@ja-Kana ;
+    kg:hangul "자"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w49308> a ontolex:Word ;
+    rdfs:label "자식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f49308> ;
+    kg:japaneseForm "子息"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/606F#kanji> ;
+    kg:japaneseReading "しそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49308> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E6%81%AF> ;
+    kg:jmdictEntry "1307980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s49308-1>, <https://realcdh.github.io/kanjigo-lod/k/5B50#s49308-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f49308> a ontolex:Form ;
+    ontolex:writtenRep "자식"@ko, "子息"@ko-Hani ;
+    ontolex:phoneticRep "자식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s49308-1> a ontolex:LexicalSense ;
+    skos:definition "息子と娘。または、息子か娘。"@ja ;
+    kg:japaneseEquivalent "子息"@ja, "子"@ja, "子供"@ja, "せがれ"@ja ;
+    kg:englishEquivalent "child; kid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s49308-2> a ontolex:LexicalSense ;
+    skos:definition "子供をいつくしんでいう語。"@ja ;
+    kg:japaneseEquivalent "野郎"@ja, "奴"@ja ;
+    kg:englishEquivalent "cutie pie"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w24770> a ontolex:Word ;
+    rdfs:label "자녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f24770> ;
+    kg:japaneseForm "子女"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    kg:japaneseReading "しじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24770> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E5%A5%B3> ;
+    kg:jmdictEntry "1307970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s24770-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f24770> a ontolex:Form ;
+    ontolex:writtenRep "자녀"@ko, "子女"@ko-Hani ;
+    ontolex:phoneticRep "자녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s24770-1> a ontolex:LexicalSense ;
+    skos:definition "父母が育てている息子や娘、または息子と娘。"@ja ;
+    kg:japaneseEquivalent "子女"@ja, "子供"@ja ;
+    kg:englishEquivalent "child"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73842> a ontolex:Word ;
+    rdfs:label "자손"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73842> ;
+    kg:japaneseForm "子孫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji> ;
+    kg:japaneseReading "しそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73842> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E5%AD%AB> ;
+    kg:jmdictEntry "1307990" ;
+    kg:japaneseLexeme wd:L1827621 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73842-1>, <https://realcdh.github.io/kanjigo-lod/k/5B50#s73842-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73842> a ontolex:Form ;
+    ontolex:writtenRep "자손"@ko, "子孫"@ko-Hani ;
+    ontolex:phoneticRep "자손"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73842-1> a ontolex:LexicalSense ;
+    skos:definition "子と孫。"@ja ;
+    kg:japaneseEquivalent "子孫"@ja ;
+    kg:englishEquivalent "sons and grandsons"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73842-2> a ontolex:LexicalSense ;
+    skos:definition "自分の世代から数世代が過ぎた後の子供をひっくるめて言う語。"@ja ;
+    kg:japaneseEquivalent "子孫"@ja ;
+    kg:englishEquivalent "posterity; offspring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73912> a ontolex:Word ;
+    rdfs:label "자궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73912> ;
+    kg:japaneseForm "子宮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> ;
+    kg:japaneseReading "しきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73912> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E5%AE%AE> ;
+    kg:jmdictEntry "1307830" ;
+    ontolex:denotes wd:Q9612 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570983> ;
+    kg:japaneseLexeme wd:L1827623 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73912-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73912> a ontolex:Form ;
+    ontolex:writtenRep "자궁"@ko, "子宮"@ko-Hani ;
+    ontolex:phoneticRep "자궁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73912-1> a ontolex:LexicalSense ;
+    skos:definition "赤ちゃんが生まれる前まで、着床して発育する女性の体中の器官。"@ja ;
+    kg:japaneseEquivalent "子宮"@ja ;
+    kg:englishEquivalent "womb"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73169> a ontolex:Word ;
+    rdfs:label "자제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73169> ;
+    kg:japaneseForm "子弟"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F1F#kanji> ;
+    kg:japaneseReading "してい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73169> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E5%BC%9F> ;
+    kg:jmdictEntry "1308000" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73169-1>, <https://realcdh.github.io/kanjigo-lod/k/5B50#s73169-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73169> a ontolex:Form ;
+    ontolex:writtenRep "자제"@ko, "子弟"@ko-Hani ;
+    ontolex:phoneticRep "자제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73169-1> a ontolex:LexicalSense ;
+    skos:definition "他人を敬って、その子息をいう語。"@ja ;
+    kg:japaneseEquivalent "令息"@ja, "御子息"@ja ;
+    kg:englishEquivalent "son"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73169-2> a ontolex:LexicalSense ;
+    skos:definition "他人を敬って、その家門の若者をいう語。"@ja ;
+    kg:englishEquivalent "child"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w92053> a ontolex:Word ;
+    rdfs:label "자식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f92053> ;
+    kg:japaneseForm "子息"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/606F#kanji> ;
+    kg:japaneseReading "しそく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92053> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E6%81%AF> ;
+    kg:jmdictEntry "1307980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s92053-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f92053> a ontolex:Form ;
+    ontolex:writtenRep "자식"@ko, "子息"@ko-Hani ;
+    ontolex:phoneticRep "자식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s92053-1> a ontolex:LexicalSense ;
+    skos:definition "「男」をへりくだっていう語。"@ja ;
+    kg:japaneseEquivalent "奴"@ja, "野郎"@ja ;
+    kg:englishEquivalent "chap"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w24797> a ontolex:Word ;
+    rdfs:label "자정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f24797> ;
+    kg:japaneseForm "子正"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B63#kanji> ;
+    kg:reorderedForm "正子"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24797> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s24797-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f24797> a ontolex:Form ;
+    ontolex:writtenRep "자정"@ko, "子正"@ko-Hani ;
+    ontolex:phoneticRep "자정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s24797-1> a ontolex:LexicalSense ;
+    skos:definition "真夜中の12時。"@ja ;
+    kg:japaneseEquivalent "正子"@ja, "午前零時"@ja ;
+    kg:englishEquivalent "midnight"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73144> a ontolex:Word ;
+    rdfs:label "자음"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73144> ;
+    kg:japaneseForm "子音"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji> ;
+    kg:japaneseReading "しいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 1 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73144> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E9%9F%B3> ;
+    kg:jmdictEntry "1307800" ;
+    ontolex:denotes wd:Q38035 ;
+    kg:japaneseLexeme wd:L1827634 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73144-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73144> a ontolex:Form ;
+    ontolex:writtenRep "자음"@ko, "子音"@ko-Hani ;
+    ontolex:phoneticRep "자음"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73144-1> a ontolex:LexicalSense ;
+    skos:definition "喉・口・舌などの発音器官に妨げられて発せられる音。"@ja ;
+    kg:japaneseEquivalent "子音"@ja ;
+    kg:englishEquivalent "consonant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73693> a ontolex:Word ;
+    rdfs:label "자회사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73693> ;
+    kg:japaneseForm "子会社"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793E#kanji> ;
+    kg:japaneseReading "こがいしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73693> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E4%BC%9A%E7%A4%BE> ;
+    kg:jmdictEntry "1307820" ;
+    ontolex:denotes wd:Q658255 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566141> ;
+    kg:japaneseLexeme wd:L1827617 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73693-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73693> a ontolex:Form ;
+    ontolex:writtenRep "자회사"@ko, "子會社"@ko-Hani ;
+    ontolex:phoneticRep "자회사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73693-1> a ontolex:LexicalSense ;
+    skos:definition "大きな会社と経済的な関係を結んで、その会社の支配を受ける会社。"@ja ;
+    kg:japaneseEquivalent "子会社"@ja ;
+    kg:englishEquivalent "subsidiary company; affiliated company; daughter firm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73151> a ontolex:Word ;
+    rdfs:label "자자손손"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73151> ;
+    kg:japaneseForm "子々孫々"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji> ;
+    kg:japaneseReading "ししそんそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73151> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E5%AD%90%E5%AD%AB%E5%AD%AB> ;
+    kg:jmdictEntry "1825230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73151-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73151> a ontolex:Form ;
+    ontolex:writtenRep "자자손손"@ko, "子子孫孫"@ko-Hani ;
+    ontolex:phoneticRep "자자손손"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73151-1> a ontolex:LexicalSense ;
+    skos:definition "子孫代代。"@ja ;
+    kg:japaneseEquivalent "子子孫孫"@ja ;
+    kg:englishEquivalent "descendants; posterity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73843> a ontolex:Word ;
+    rdfs:label "자손만대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73843> ;
+    kg:japaneseForm "子孫万代"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E07#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73843> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73843-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73843> a ontolex:Form ;
+    ontolex:writtenRep "자손만대"@ko, "子孫萬代"@ko-Hani ;
+    ontolex:phoneticRep "자손만대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73843-1> a ontolex:LexicalSense ;
+    skos:definition "代々血統を受け継ぐすべての子孫。"@ja ;
+    kg:japaneseEquivalent "子子孫孫"@ja ;
+    kg:englishEquivalent "being from one generation to another; being from ancestor to descendant"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#w73145> a ontolex:MultiwordExpression ;
+    rdfs:label "자음 동화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5B50#f73145> ;
+    kg:japaneseForm "子音同化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/97F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "しいんどうか"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73145> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5B50#s73145-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#f73145> a ontolex:Form ;
+    ontolex:writtenRep "자음 동화"@ko, "子音同化"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5B50#s73145-1> a ontolex:LexicalSense ;
+    skos:definition "音節の最後にある子音がその後にくる子音と会う時、ある一方が他方と似ている音に変わったり、互いに似て両方ともに変わったりする現象。"@ja ;
+    kg:japaneseEquivalent "子音同化"@ja ;
+    kg:englishEquivalent "consonant assimilation"@en .

@@ -1,0 +1,114 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5A2F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#kanji> a kg:Kanji ;
+    rdfs:label "娯"@ja ;
+    kg:koreanForm "娛"@ko-Hani ;
+    skos:exactMatch wd:Q55408438 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5A2F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#r1> a kg:SoundPair ;
+    kg:onyomi "ゴ"@ja-Kana ;
+    kg:hangul "오"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#w14142> a ontolex:Word ;
+    rdfs:label "오락"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5A2F#f14142> ;
+    kg:japaneseForm "娯楽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5A2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji> ;
+    kg:japaneseReading "ごらく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14142> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A8%AF%E6%A5%BD> ;
+    kg:jmdictEntry "1269290" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562549> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5A2F#s14142-1>, <https://realcdh.github.io/kanjigo-lod/k/5A2F#s14142-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#f14142> a ontolex:Form ;
+    ontolex:writtenRep "오락"@ko, "娛樂"@ko-Hani ;
+    ontolex:phoneticRep "오ː락"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#s14142-1> a ontolex:LexicalSense ;
+    skos:definition "余暇に気持ちを楽しくするために行う様々な遊び。"@ja ;
+    kg:japaneseEquivalent "娯楽"@ja ;
+    kg:englishEquivalent "entertainment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#s14142-2> a ontolex:LexicalSense ;
+    skos:definition "コンピューター電子ゲーム。"@ja ;
+    kg:japaneseEquivalent "娯楽"@ja ;
+    kg:englishEquivalent "video game; computer game"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#w68391> a ontolex:Word ;
+    rdfs:label "오락실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5A2F#f68391> ;
+    kg:japaneseForm "娯楽室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5A2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "ごらくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68391> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A8%AF%E6%A5%BD%E5%AE%A4> ;
+    kg:jmdictEntry "1269300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5A2F#s68391-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#f68391> a ontolex:Form ;
+    ontolex:writtenRep "오락실"@ko, "娛樂室"@ko-Hani ;
+    ontolex:phoneticRep "오ː락씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#s68391-1> a ontolex:LexicalSense ;
+    skos:definition "ゲームなどの娯楽に必要な機器を設置した場所。"@ja ;
+    kg:japaneseEquivalent "娯楽室"@ja, "ゲームルーム"@ja, "ゲームセンター"@ja ;
+    kg:englishEquivalent "game arcade; amusement arcade"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#w70167> a ontolex:Word ;
+    rdfs:label "오락성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5A2F#f70167> ;
+    kg:japaneseForm "娯楽性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5A2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ごらくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70167> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5A2F#s70167-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#f70167> a ontolex:Form ;
+    ontolex:writtenRep "오락성"@ko, "娛樂性"@ko-Hani ;
+    ontolex:phoneticRep "오ː락썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#s70167-1> a ontolex:LexicalSense ;
+    skos:definition "楽しむことで気分が愉快になる性質。"@ja ;
+    kg:japaneseEquivalent "娯楽性"@ja ;
+    kg:englishEquivalent "entertainment; amusement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#w68392> a ontolex:Word ;
+    rdfs:label "오락물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5A2F#f68392> ;
+    kg:japaneseForm "娯楽物"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5A2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/697D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68392> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5A2F#s68392-1>, <https://realcdh.github.io/kanjigo-lod/k/5A2F#s68392-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#f68392> a ontolex:Form ;
+    ontolex:writtenRep "오락물"@ko, "娛樂物"@ko-Hani ;
+    ontolex:phoneticRep "오ː랑물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#s68392-1> a ontolex:LexicalSense ;
+    skos:definition "空き時間に気分を楽しませるために使う物。"@ja ;
+    kg:japaneseEquivalent "遊び道具"@ja ;
+    kg:englishEquivalent "things for entertainment; playthings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5A2F#s68392-2> a ontolex:LexicalSense ;
+    skos:definition "興味と娯楽が中心になる芸能番組。"@ja ;
+    kg:japaneseEquivalent "バラエティ番組"@ja ;
+    kg:englishEquivalent "entertainment"@en .

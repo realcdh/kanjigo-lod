@@ -1,0 +1,449 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BBF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji> a kg:Kanji ;
+    rdfs:label "宿"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874428 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130870000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5BBF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#r1> a kg:SoundPair ;
+    kg:onyomi "シュク"@ja-Kana ;
+    kg:hangul "숙"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w65226> a ontolex:Word ;
+    rdfs:label "숙제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f65226> ;
+    kg:japaneseForm "宿題"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984C#kanji> ;
+    kg:japaneseReading "しゅくだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65226> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E9%A1%8C> ;
+    kg:jmdictEntry "1337270" ;
+    ontolex:denotes wd:Q753877 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572389> ;
+    kg:japaneseLexeme wd:L939942 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s65226-1>, <https://realcdh.github.io/kanjigo-lod/k/5BBF#s65226-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f65226> a ontolex:Form ;
+    ontolex:writtenRep "숙제"@ko, "宿題"@ko-Hani ;
+    ontolex:phoneticRep "숙쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s65226-1> a ontolex:LexicalSense ;
+    skos:definition "復習や予習のために児童・生徒に課される放課後の課題。"@ja ;
+    kg:japaneseEquivalent "宿題"@ja ;
+    kg:englishEquivalent "homework"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s65226-2> a ontolex:LexicalSense ;
+    skos:definition "深く考えてみたり解決しなければいけない問題。"@ja ;
+    kg:japaneseEquivalent "宿題"@ja ;
+    kg:englishEquivalent "task"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w65002> a ontolex:Word ;
+    rdfs:label "숙소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f65002> ;
+    kg:japaneseForm "宿所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "しゅくしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65002> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E6%89%80> ;
+    kg:jmdictEntry "1656760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s65002-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f65002> a ontolex:Form ;
+    ontolex:writtenRep "숙소"@ko, "宿所"@ko-Hani ;
+    ontolex:phoneticRep "숙쏘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s65002-1> a ontolex:LexicalSense ;
+    skos:definition "家ではなく臨時に泊まるところ。"@ja ;
+    kg:japaneseEquivalent "宿所"@ja ;
+    kg:englishEquivalent "lodging; accommodations"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64991> a ontolex:Word ;
+    rdfs:label "숙박"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64991> ;
+    kg:japaneseForm "宿泊"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CCA#kanji> ;
+    kg:japaneseReading "しゅくはく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64991> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E6%B3%8A> ;
+    kg:jmdictEntry "1337300" ;
+    ontolex:denotes wd:Q5056668 ;
+    kg:japaneseLexeme wd:L1530394 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64991-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64991> a ontolex:Form ;
+    ontolex:writtenRep "숙박"@ko, "宿泊"@ko-Hani ;
+    ontolex:phoneticRep "숙빡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64991-1> a ontolex:LexicalSense ;
+    skos:definition "旅館やホテルなどに泊まること。"@ja ;
+    kg:japaneseEquivalent "宿泊"@ja ;
+    kg:englishEquivalent "lodging; staying"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64994> a ontolex:Word ;
+    rdfs:label "숙박업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64994> ;
+    kg:japaneseForm "宿泊業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CCA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "しゅくはくぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64994> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64994-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64994> a ontolex:Form ;
+    ontolex:writtenRep "숙박업"@ko, "宿泊業"@ko-Hani ;
+    ontolex:phoneticRep "숙빠겁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64994-1> a ontolex:LexicalSense ;
+    skos:definition "旅館やホテルなどのようにお客を宿泊させ、料金を受け取る営業。"@ja ;
+    kg:japaneseEquivalent "宿泊業"@ja ;
+    kg:englishEquivalent "accommodations business; hotel business"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64992> a ontolex:Word ;
+    rdfs:label "숙박부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64992> ;
+    kg:japaneseForm "宿泊簿"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CCA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C3F#kanji> ;
+    kg:japaneseReading "しゅくはくぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64992> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64992-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64992> a ontolex:Form ;
+    ontolex:writtenRep "숙박부"@ko, "宿泊簿"@ko-Hani ;
+    ontolex:phoneticRep "숙빡뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64992-1> a ontolex:LexicalSense ;
+    skos:definition "旅館やホテルなどに泊まる人の姓名、電話番号などを書く帳簿。"@ja ;
+    kg:japaneseEquivalent "宿泊簿"@ja ;
+    kg:englishEquivalent "guest register; guest book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64993> a ontolex:Word ;
+    rdfs:label "숙박비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64993> ;
+    kg:japaneseForm "宿泊費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CCA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "しゅくはくひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64993> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E6%B3%8A%E8%B2%BB> ;
+    kg:jmdictEntry "2609280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64993-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64993> a ontolex:Form ;
+    ontolex:writtenRep "숙박비"@ko, "宿泊費"@ko-Hani ;
+    ontolex:phoneticRep "숙빡삐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64993-1> a ontolex:LexicalSense ;
+    skos:definition "旅館やホテルなどに泊まるのにかかる費用"@ja ;
+    kg:japaneseEquivalent "宿泊費"@ja ;
+    kg:englishEquivalent "room charge; lodging expense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64995> a ontolex:Word ;
+    rdfs:label "숙박업소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64995> ;
+    kg:japaneseForm "宿泊業所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CCA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64995> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64995-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64995> a ontolex:Form ;
+    ontolex:writtenRep "숙박업소"@ko, "宿泊業所"@ko-Hani ;
+    ontolex:phoneticRep "숙빠겁쏘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64995-1> a ontolex:LexicalSense ;
+    skos:definition "旅館やホテルなどのようにお客を宿泊させ、料金を受け取る営業を行うところ。"@ja ;
+    kg:japaneseEquivalent "宿泊業者"@ja ;
+    kg:englishEquivalent "accommodations; lodgings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64801> a ontolex:Word ;
+    rdfs:label "숙주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64801> ;
+    kg:japaneseForm "宿主"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "しゅくしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64801> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E4%B8%BB> ;
+    kg:jmdictEntry "1663270" ;
+    ontolex:denotes wd:Q221673 ;
+    kg:japaneseLexeme wd:L1827796 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64801-1>, <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64801-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64801> a ontolex:Form ;
+    ontolex:writtenRep "숙주"@ko, "宿主"@ko-Hani ;
+    ontolex:phoneticRep "숙쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64801-1> a ontolex:LexicalSense ;
+    skos:definition "寄生している生物に栄養を供給する生物。"@ja ;
+    kg:japaneseEquivalent "宿主"@ja, "寄主"@ja ;
+    kg:englishEquivalent "host"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64801-2> a ontolex:LexicalSense ;
+    skos:definition "他の生物や人の組織・臓器などの移植を受ける側。"@ja ;
+    kg:japaneseEquivalent "宿主"@ja, "レシピエント"@ja ;
+    kg:englishEquivalent "transplantee"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64997> a ontolex:Word ;
+    rdfs:label "숙변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64997> ;
+    kg:japaneseForm "宿便"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FBF#kanji> ;
+    kg:japaneseReading "しゅくべん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64997> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E4%BE%BF> ;
+    kg:jmdictEntry "1656770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64997> a ontolex:Form ;
+    ontolex:writtenRep "숙변"@ko, "宿便"@ko-Hani ;
+    ontolex:phoneticRep "숙뼌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64997-1> a ontolex:LexicalSense ;
+    skos:definition "適時に排出されないで腸内に長くたまっている便。"@ja ;
+    kg:japaneseEquivalent "宿便"@ja ;
+    kg:englishEquivalent "coprostasis; fecal impaction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64984> a ontolex:Word ;
+    rdfs:label "숙명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64984> ;
+    kg:japaneseForm "宿命"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji> ;
+    kg:japaneseReading "しゅくめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64984> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E5%91%BD> ;
+    kg:jmdictEntry "1337330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64984-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64984> a ontolex:Form ;
+    ontolex:writtenRep "숙명"@ko, "宿命"@ko-Hani ;
+    ontolex:phoneticRep "숭명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64984-1> a ontolex:LexicalSense ;
+    skos:definition "生まれた時から定まっていて避けられない運命。"@ja ;
+    kg:japaneseEquivalent "宿命"@ja ;
+    kg:englishEquivalent "fate; destiny"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w65113> a ontolex:Word ;
+    rdfs:label "숙적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f65113> ;
+    kg:japaneseForm "宿敵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6575#kanji> ;
+    kg:japaneseReading "しゅくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65113> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E6%95%B5> ;
+    kg:jmdictEntry "1337290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s65113-1>, <https://realcdh.github.io/kanjigo-lod/k/5BBF#s65113-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f65113> a ontolex:Form ;
+    ontolex:writtenRep "숙적"@ko, "宿敵"@ko-Hani ;
+    ontolex:phoneticRep "숙쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s65113-1> a ontolex:LexicalSense ;
+    skos:definition "かねてからの恨みを抱く相手。"@ja ;
+    kg:japaneseEquivalent "宿敵"@ja, "敵"@ja ;
+    kg:englishEquivalent "old foe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s65113-2> a ontolex:LexicalSense ;
+    skos:definition "かねてから才能や力などを競い合ってきた相手。"@ja ;
+    kg:japaneseEquivalent "宿敵"@ja, "ライバル"@ja ;
+    kg:englishEquivalent "old rival"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64910> a ontolex:Word ;
+    rdfs:label "숙망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64910> ;
+    kg:japaneseForm "宿望"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671B#kanji> ;
+    kg:japaneseReading "しゅくぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64910> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E6%9C%9B> ;
+    kg:jmdictEntry "1337320" ;
+    kg:japaneseLexeme wd:L1024089 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64910-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64910> a ontolex:Form ;
+    ontolex:writtenRep "숙망"@ko, "宿望"@ko-Hani ;
+    ontolex:phoneticRep "숭망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64910-1> a ontolex:LexicalSense ;
+    skos:definition "長い間、願いを抱くこと。また、その願い。"@ja ;
+    kg:japaneseEquivalent "宿望"@ja ;
+    kg:englishEquivalent "long-cherished desire"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64803> a ontolex:Word ;
+    rdfs:label "숙직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64803> ;
+    kg:japaneseForm "宿直"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F4#kanji> ;
+    kg:japaneseReading "しゅくちょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64803> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E7%9B%B4> ;
+    kg:jmdictEntry "1337280" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64803-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64803> a ontolex:Form ;
+    ontolex:writtenRep "숙직"@ko, "宿直"@ko-Hani ;
+    ontolex:phoneticRep "숙찍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64803-1> a ontolex:LexicalSense ;
+    skos:definition "役所、会社、学校などの職場で夜に交代で寝ながら、建物や施設を守ること。また、その人。"@ja ;
+    kg:japaneseEquivalent "宿直"@ja ;
+    kg:englishEquivalent "night duty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64875> a ontolex:Word ;
+    rdfs:label "숙취"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64875> ;
+    kg:japaneseForm "宿酔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9154#kanji> ;
+    kg:japaneseReading "ふつかよい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64875> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E9%85%94> ;
+    kg:jmdictEntry "1602760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64875-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64875> a ontolex:Form ;
+    ontolex:writtenRep "숙취"@ko, "宿醉"@ko-Hani ;
+    ontolex:phoneticRep "숙취"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64875-1> a ontolex:LexicalSense ;
+    skos:definition "酒を飲んだ次の日まで酔いが残ること。"@ja ;
+    kg:japaneseEquivalent "二日酔い"@ja ;
+    kg:englishEquivalent "hangover"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w65012> a ontolex:Word ;
+    rdfs:label "숙원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f65012> ;
+    kg:japaneseForm "宿願"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9858#kanji> ;
+    kg:japaneseReading "しゅくがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65012> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E9%A1%98> ;
+    kg:jmdictEntry "1656840" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s65012-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f65012> a ontolex:Form ;
+    ontolex:writtenRep "숙원"@ko, "宿願"@ko-Hani ;
+    ontolex:phoneticRep "수권"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s65012-1> a ontolex:LexicalSense ;
+    skos:definition "以前から抱いていた願い。"@ja ;
+    kg:japaneseEquivalent "宿願"@ja ;
+    kg:englishEquivalent "long-cherished wish"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w65003> a ontolex:Word ;
+    rdfs:label "숙식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f65003> ;
+    kg:japaneseForm "宿食"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65003> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s65003-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f65003> a ontolex:Form ;
+    ontolex:writtenRep "숙식"@ko, "宿食"@ko-Hani ;
+    ontolex:phoneticRep "숙씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s65003-1> a ontolex:LexicalSense ;
+    skos:definition "寝ることと食べること。"@ja ;
+    kg:japaneseEquivalent "寝食"@ja ;
+    kg:englishEquivalent "meals and lodging"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64986> a ontolex:Word ;
+    rdfs:label "숙명적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64986> ;
+    kg:japaneseForm "宿命的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しゅくめいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64986> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E5%91%BD%E7%9A%84> ;
+    kg:jmdictEntry "1734240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64986> a ontolex:Form ;
+    ontolex:writtenRep "숙명적"@ko, "宿命的"@ko-Hani ;
+    ontolex:phoneticRep "숭명적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64986-1> a ontolex:LexicalSense ;
+    skos:definition "生まれた時から定まっていて避けられない運命によること。"@ja ;
+    kg:japaneseEquivalent "宿命的"@ja ;
+    kg:englishEquivalent "fate; destiny"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64989> a ontolex:Word ;
+    rdfs:label "숙명적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64989> ;
+    kg:japaneseForm "宿命的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "しゅくめいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64989> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E5%91%BD%E7%9A%84> ;
+    kg:jmdictEntry "1734240" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64989> a ontolex:Form ;
+    ontolex:writtenRep "숙명적"@ko, "宿命的"@ko-Hani ;
+    ontolex:phoneticRep "숭명적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64989-1> a ontolex:LexicalSense ;
+    skos:definition "生まれた時から定まっていて避けられない運命によるさま。"@ja ;
+    kg:japaneseEquivalent "宿命的"@ja ;
+    kg:englishEquivalent "fateful; fatalistic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#w64828> a ontolex:Word ;
+    rdfs:label "숙직실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5BBF#f64828> ;
+    kg:japaneseForm "宿直室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/76F4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "しゅくちょくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64828> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AE%BF%E7%9B%B4%E5%AE%A4> ;
+    kg:jmdictEntry "1734270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5BBF#s64828-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#f64828> a ontolex:Form ;
+    ontolex:writtenRep "숙직실"@ko, "宿直室"@ko-Hani ;
+    ontolex:phoneticRep "숙찍씰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5BBF#s64828-1> a ontolex:LexicalSense ;
+    skos:definition "宿直者が寝る部屋。"@ja ;
+    kg:japaneseEquivalent "宿直室"@ja ;
+    kg:englishEquivalent "night-duty room"@en .

@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/980C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/980C#kanji> a kg:Kanji ;
+    rdfs:label "頌"@ja ;
+    skos:exactMatch wd:Q109766454 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/980C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/980C#r1> a kg:SoundPair ;
+    kg:onyomi "ショウ"@ja-Kana ;
+    kg:hangul "송"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/980C#w64482> a ontolex:Word ;
+    rdfs:label "송가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/980C#f64482> ;
+    kg:japaneseForm "頌歌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/980C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B4C#kanji> ;
+    kg:japaneseReading "しょうか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64482> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%8C%E6%AD%8C> ;
+    kg:jmdictEntry "1853740" ;
+    ontolex:denotes wd:Q178985 ;
+    kg:japaneseLexeme wd:L1833929 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/980C#s64482-1> .
+<https://realcdh.github.io/kanjigo-lod/k/980C#f64482> a ontolex:Form ;
+    ontolex:writtenRep "송가"@ko, "頌歌"@ko-Hani ;
+    ontolex:phoneticRep "송ː가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/980C#s64482-1> a ontolex:LexicalSense ;
+    skos:definition "功績と徳行をほめたたえる歌。"@ja ;
+    kg:japaneseEquivalent "賛歌"@ja, "賛美歌"@ja, "頌歌"@ja, "オード"@ja ;
+    kg:englishEquivalent "hymn"@en .
+<https://realcdh.github.io/kanjigo-lod/k/980C#w64667> a ontolex:Word ;
+    rdfs:label "송덕비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/980C#f64667> ;
+    kg:japaneseForm "頌徳碑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/980C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FB3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7891#kanji> ;
+    kg:japaneseReading "しょうとくひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64667> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%8C%E5%BE%B3%E7%A2%91> ;
+    kg:jmdictEntry "2841983" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/980C#s64667-1> .
+<https://realcdh.github.io/kanjigo-lod/k/980C#f64667> a ontolex:Form ;
+    ontolex:writtenRep "송덕비"@ko, "頌德碑"@ko-Hani ;
+    ontolex:phoneticRep "송ː덕삐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/980C#s64667-1> a ontolex:LexicalSense ;
+    skos:definition "功績と徳行をほめたたえるために立てた碑。"@ja ;
+    kg:japaneseEquivalent "記念碑"@ja, "頌徳碑"@ja, "表徳碑"@ja ;
+    kg:englishEquivalent "commemorative monument"@en .

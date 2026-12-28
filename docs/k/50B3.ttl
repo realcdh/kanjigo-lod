@@ -1,0 +1,41 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/50B3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/50B3#kanji> a kg:Kanji ;
+    rdfs:label "傳"@ja ;
+    skos:exactMatch wd:Q109737732 .
+<https://realcdh.github.io/kanjigo-lod/k/50B3#w25310> a ontolex:Word ;
+    rdfs:label "전세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/50B3#f25310> ;
+    kg:japaneseForm "傳貰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/50B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB0#kanji> ;
+    kg:japaneseReading "ちょんせ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25310> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/50B3#s25310-1>, <https://realcdh.github.io/kanjigo-lod/k/50B3#s25310-2> .
+<https://realcdh.github.io/kanjigo-lod/k/50B3#f25310> a ontolex:Form ;
+    ontolex:writtenRep "전세"@ko, "傳貰"@ko-Hani ;
+    ontolex:phoneticRep "전세"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/50B3#s25310-1> a ontolex:LexicalSense ;
+    skos:definition "不動産の持ち主に持ち主に決まった期間、一定の金額を預け、その不動産を借りて使うこと。また、その金。"@ja ;
+    kg:japaneseEquivalent "傳貰"@ja ;
+    kg:englishEquivalent "jeonse"@en .
+<https://realcdh.github.io/kanjigo-lod/k/50B3#s25310-2> a ontolex:LexicalSense ;
+    skos:definition "一定のお金を一度に出して、一定期間借りて使う部屋や家。"@ja ;
+    kg:japaneseEquivalent "傳貰"@ja ;
+    kg:englishEquivalent "jeonse"@en .

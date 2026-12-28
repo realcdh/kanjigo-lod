@@ -1,0 +1,120 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/758E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/758E#kanji> a kg:Kanji ;
+    rdfs:label "疎"@ja ;
+    kg:koreanForm "疏"@ko-Hani ;
+    skos:exactMatch wd:Q55765974 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/758E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/758E#r1> a kg:SoundPair ;
+    kg:onyomi "ソ"@ja-Kana ;
+    kg:hangul "소"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/758E#w63748> a ontolex:Word ;
+    rdfs:label "소외"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/758E#f63748> ;
+    kg:japaneseForm "疎外"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/758E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji> ;
+    kg:japaneseReading "そがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63748> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%96%8E%E5%A4%96> ;
+    kg:jmdictEntry "1396710" ;
+    ontolex:denotes wd:Q545825 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571364> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/758E#s63748-1> .
+<https://realcdh.github.io/kanjigo-lod/k/758E#f63748> a ontolex:Form ;
+    ontolex:writtenRep "소외"@ko, "疏外"@ko-Hani ;
+    ontolex:phoneticRep "소외"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/758E#s63748-1> a ontolex:LexicalSense ;
+    skos:definition "仲間から遠ざけられたり、除け者にされたりすること。"@ja ;
+    kg:japaneseEquivalent "疎外"@ja ;
+    kg:englishEquivalent "alienation; marginalization; exclusion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/758E#w63480> a ontolex:Word ;
+    rdfs:label "소명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/758E#f63480> ;
+    kg:japaneseForm "疎明"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/758E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji> ;
+    kg:japaneseReading "そめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63480> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%96%8E%E6%98%8E> ;
+    kg:jmdictEntry "1949830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/758E#s63480-1>, <https://realcdh.github.io/kanjigo-lod/k/758E#s63480-2> .
+<https://realcdh.github.io/kanjigo-lod/k/758E#f63480> a ontolex:Form ;
+    ontolex:writtenRep "소명"@ko, "疏明"@ko-Hani ;
+    ontolex:phoneticRep "소명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/758E#s63480-1> a ontolex:LexicalSense ;
+    skos:definition "事情・理由を突き止めて説明すること。"@ja ;
+    kg:japaneseEquivalent "疎明"@ja, "疏明"@ja, "釈明"@ja ;
+    kg:englishEquivalent "vindication; explanation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/758E#s63480-2> a ontolex:LexicalSense ;
+    skos:definition "裁判において、裁判官が当事者の言うことを事実だと推測する状態。また、その状態に達するために当事者が証拠を提出しようと努力すること。"@ja ;
+    kg:japaneseEquivalent "疎明"@ja, "疏明"@ja ;
+    kg:englishEquivalent "justification"@en .
+<https://realcdh.github.io/kanjigo-lod/k/758E#w64054> a ontolex:Word ;
+    rdfs:label "소통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/758E#f64054> ;
+    kg:japaneseForm "疎通"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/758E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji> ;
+    kg:japaneseReading "そつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64054> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%96%8E%E9%80%9A> ;
+    kg:jmdictEntry "1396750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/758E#s64054-1>, <https://realcdh.github.io/kanjigo-lod/k/758E#s64054-2> .
+<https://realcdh.github.io/kanjigo-lod/k/758E#f64054> a ontolex:Form ;
+    ontolex:writtenRep "소통"@ko, "疏通"@ko-Hani ;
+    ontolex:phoneticRep "소통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/758E#s64054-1> a ontolex:LexicalSense ;
+    skos:definition "滞らなくて通ること。"@ja ;
+    kg:japaneseEquivalent "疎通"@ja, "疏通"@ja ;
+    kg:englishEquivalent "passing easily"@en .
+<https://realcdh.github.io/kanjigo-lod/k/758E#s64054-2> a ontolex:LexicalSense ;
+    skos:definition "誤解がなく、意思や考えがよく通じ合うこと。"@ja ;
+    kg:japaneseEquivalent "疎通"@ja, "疏通"@ja, "共感"@ja ;
+    kg:englishEquivalent "communication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/758E#w63747> a ontolex:Word ;
+    rdfs:label "소외감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/758E#f63747> ;
+    kg:japaneseForm "疎外感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/758E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "そがいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63747> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%96%8E%E5%A4%96%E6%84%9F> ;
+    kg:jmdictEntry "1396720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/758E#s63747-1> .
+<https://realcdh.github.io/kanjigo-lod/k/758E#f63747> a ontolex:Form ;
+    ontolex:writtenRep "소외감"@ko, "疏外感"@ko-Hani ;
+    ontolex:phoneticRep "소외감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/758E#s63747-1> a ontolex:LexicalSense ;
+    skos:definition "仲間に加えられず、除け者にされてよそよそしくなったような感じ。"@ja ;
+    kg:japaneseEquivalent "疎外感"@ja ;
+    kg:englishEquivalent "sense of alienation; sense of estrangement"@en .

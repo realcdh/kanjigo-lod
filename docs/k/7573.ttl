@@ -1,0 +1,89 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7573.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7573#kanji> a kg:Kanji ;
+    rdfs:label "畳"@ja ;
+    kg:koreanForm "疊"@ko-Hani ;
+    skos:exactMatch wd:Q55765973 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7573#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7573#r1> a kg:SoundPair ;
+    kg:onyomi "ジョウ"@ja-Kana ;
+    kg:hangul "첩"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7573#w91808> a ontolex:Word ;
+    rdfs:label "첩첩"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7573#f91808> ;
+    kg:japaneseForm "畳畳"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7573#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91808> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7573#s91808-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7573#f91808> a ontolex:Form ;
+    ontolex:writtenRep "첩첩"@ko, "疊疊"@ko-Hani ;
+    ontolex:phoneticRep "첩첩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7573#s91808-1> a ontolex:LexicalSense ;
+    skos:definition "複数の物が重なること。"@ja ;
+    kg:japaneseEquivalent "幾重"@ja ;
+    kg:englishEquivalent "being layered"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7573#w91809> a ontolex:Word ;
+    rdfs:label "첩첩"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7573#f91809> ;
+    kg:japaneseForm "畳畳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7573#kanji> ;
+    kg:japaneseReading "じょうじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91809> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7573#s91809-1>, <https://realcdh.github.io/kanjigo-lod/k/7573#s91809-2>, <https://realcdh.github.io/kanjigo-lod/k/7573#s91809-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7573#f91809> a ontolex:Form ;
+    ontolex:writtenRep "첩첩"@ko, "疊疊"@ko-Hani ;
+    ontolex:phoneticRep "첩첩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7573#s91809-1> a ontolex:LexicalSense ;
+    skos:definition "幾重にも重なり合うさま。"@ja ;
+    kg:japaneseEquivalent "畳畳"@ja, "畳畳と"@ja, "幾重にも"@ja ;
+    kg:englishEquivalent "in layers; one over another"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7573#s91809-2> a ontolex:LexicalSense ;
+    skos:definition "悩み事や心配事が多く積もっているさま。"@ja ;
+    kg:japaneseEquivalent "畳畳と"@ja, "幾重にも"@ja ;
+    kg:englishEquivalent "a lot; a heap of"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7573#s91809-3> a ontolex:LexicalSense ;
+    skos:definition "暗闇がどんよりと覆っているさま。"@ja ;
+    kg:japaneseEquivalent "幾重にも"@ja, "深く"@ja, "昏々と"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7573#w77608> a ontolex:Word ;
+    rdfs:label "첩첩산중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7573#f77608> ;
+    kg:japaneseForm "畳畳山中"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7573#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77608> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7573#s77608-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7573#f77608> a ontolex:Form ;
+    ontolex:writtenRep "첩첩산중"@ko, "疊疊山中"@ko-Hani ;
+    ontolex:phoneticRep "첩첩싼중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7573#s77608-1> a ontolex:LexicalSense ;
+    skos:definition "幾つもの山に囲まれている山の奥深い所。"@ja ;
+    kg:japaneseEquivalent "山奥"@ja ;
+    kg:englishEquivalent "heart of the mountains"@en .

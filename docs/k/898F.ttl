@@ -1,0 +1,476 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/898F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/898F#kanji> a kg:Kanji ;
+    rdfs:label "規"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901258 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150320000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/898F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "규"@ko ;
+    kg:wordCount 39 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35269> a ontolex:Word ;
+    rdfs:label "규칙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35269> ;
+    kg:japaneseForm "規則"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5247#kanji> ;
+    kg:japaneseReading "きそく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35269> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%89%87> ;
+    kg:jmdictEntry "1223021" ;
+    kg:koreanLexeme wd:L734028 ;
+    kg:japaneseLexeme wd:L1347254 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35269-1>, <https://realcdh.github.io/kanjigo-lod/k/898F#s35269-2> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35269> a ontolex:Form ;
+    ontolex:writtenRep "규칙"@ko, "規則"@ko-Hani ;
+    ontolex:phoneticRep "규칙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35269-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人が守るように決めておいた法則。"@ja ;
+    kg:japaneseEquivalent "規則"@ja ;
+    kg:englishEquivalent "rule"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35269-2> a ontolex:LexicalSense ;
+    skos:definition "物事や現象に一定に表れる秩序や法則。"@ja ;
+    kg:japaneseEquivalent "規則"@ja ;
+    kg:englishEquivalent "rule"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w37055> a ontolex:Word ;
+    rdfs:label "규정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f37055> ;
+    kg:japaneseForm "規定"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B9A#kanji> ;
+    kg:japaneseReading "きてい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37055> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%AE%9A> ;
+    kg:jmdictEntry "1223060" ;
+    kg:japaneseLexeme wd:L1347818 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s37055-1>, <https://realcdh.github.io/kanjigo-lod/k/898F#s37055-2> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f37055> a ontolex:Form ;
+    ontolex:writtenRep "규정"@ko, "規定"@ko-Hani ;
+    ontolex:phoneticRep "규정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s37055-1> a ontolex:LexicalSense ;
+    skos:definition "規則として定めること。また、その決まり。"@ja ;
+    kg:japaneseEquivalent "規定"@ja, "決まり"@ja ;
+    kg:englishEquivalent "regulation; rule"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s37055-2> a ontolex:LexicalSense ;
+    skos:definition "内容・性格・意味などをはっきり定めること。また、その定めた内容。"@ja ;
+    kg:japaneseEquivalent "規定"@ja ;
+    kg:englishEquivalent "stipulation; definition; determination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w37054> a ontolex:Word ;
+    rdfs:label "규모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f37054> ;
+    kg:japaneseForm "規模"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A21#kanji> ;
+    kg:japaneseReading "きぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37054> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E6%A8%A1> ;
+    kg:jmdictEntry "1223090" ;
+    kg:koreanLexeme wd:L1478622 ;
+    kg:japaneseLexeme wd:L1352739 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s37054-1>, <https://realcdh.github.io/kanjigo-lod/k/898F#s37054-2> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f37054> a ontolex:Form ;
+    ontolex:writtenRep "규모"@ko, "規模"@ko-Hani ;
+    ontolex:phoneticRep "규모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s37054-1> a ontolex:LexicalSense ;
+    skos:definition "物事や現象の大きさ・範囲。"@ja ;
+    kg:japaneseEquivalent "規模"@ja ;
+    kg:englishEquivalent "size; scale; scope"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s37054-2> a ontolex:LexicalSense ;
+    skos:definition "費用を出すときの計画性や仕組み。"@ja ;
+    kg:japaneseEquivalent "規模"@ja ;
+    kg:englishEquivalent "scale; systematic plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35276> a ontolex:Word ;
+    rdfs:label "규칙적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35276> ;
+    kg:japaneseForm "規則的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5247#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きそくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35276> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%89%87%E7%9A%84> ;
+    kg:jmdictEntry "1223050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35276-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35276> a ontolex:Form ;
+    ontolex:writtenRep "규칙적"@ko, "規則的"@ko-Hani ;
+    ontolex:phoneticRep "규칙쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35276-1> a ontolex:LexicalSense ;
+    skos:definition "ある物事や現象に一定したパターンが現れるさま。"@ja ;
+    kg:japaneseEquivalent "規則的"@ja ;
+    kg:englishEquivalent "regularity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35274> a ontolex:Word ;
+    rdfs:label "규칙적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35274> ;
+    kg:japaneseForm "規則的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5247#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きそくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35274> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%89%87%E7%9A%84> ;
+    kg:jmdictEntry "1223050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35274-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35274> a ontolex:Form ;
+    ontolex:writtenRep "규칙적"@ko, "規則的"@ko-Hani ;
+    ontolex:phoneticRep "규칙쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35274-1> a ontolex:LexicalSense ;
+    skos:definition "ある物事や現象に一定したパターンが現れるさま。"@ja ;
+    kg:japaneseEquivalent "規則的"@ja ;
+    kg:englishEquivalent "regular"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35264> a ontolex:Word ;
+    rdfs:label "규제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35264> ;
+    kg:japaneseForm "規制"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji> ;
+    kg:japaneseReading "きせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35264> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%88%B6> ;
+    kg:jmdictEntry "1223010" ;
+    ontolex:denotes wd:Q428148 ;
+    kg:japaneseLexeme wd:L1832698 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35264-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35264> a ontolex:Form ;
+    ontolex:writtenRep "규제"@ko, "規制"@ko-Hani ;
+    ontolex:phoneticRep "규제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35264-1> a ontolex:LexicalSense ;
+    skos:definition "規則や法律に従って、個人や団体の活動を制限すること。"@ja ;
+    kg:japaneseEquivalent "規制"@ja ;
+    kg:englishEquivalent "regulation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35258> a ontolex:Word ;
+    rdfs:label "규율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35258> ;
+    kg:japaneseForm "規律"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F8B#kanji> ;
+    kg:japaneseReading "きりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35258> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%BE%8B> ;
+    kg:jmdictEntry "1223120" ;
+    kg:japaneseLexeme wd:L1371946 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35258-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35258> a ontolex:Form ;
+    ontolex:writtenRep "규율"@ko, "規律"@ko-Hani ;
+    ontolex:phoneticRep "규율"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35258-1> a ontolex:LexicalSense ;
+    skos:definition "社会・組織の秩序を維持するために、人々が従うように定めた規則。"@ja ;
+    kg:japaneseEquivalent "規律"@ja ;
+    kg:englishEquivalent "regulation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35193> a ontolex:Word ;
+    rdfs:label "규격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35193> ;
+    kg:japaneseForm "規格"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji> ;
+    kg:japaneseReading "きかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35193> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E6%A0%BC> ;
+    kg:jmdictEntry "1222970" ;
+    kg:japaneseLexeme wd:L1339512 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35193-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35193> a ontolex:Form ;
+    ontolex:writtenRep "규격"@ko, "規格"@ko-Hani ;
+    ontolex:phoneticRep "규격"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35193-1> a ontolex:LexicalSense ;
+    skos:definition "標準として従うように定めた数値・形式。"@ja ;
+    kg:japaneseEquivalent "規格"@ja ;
+    kg:englishEquivalent "standard"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35239> a ontolex:Word ;
+    rdfs:label "규범"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35239> ;
+    kg:japaneseForm "規範"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji> ;
+    kg:japaneseReading "きはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35239> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E7%AF%84> ;
+    kg:jmdictEntry "1591390" ;
+    kg:japaneseLexeme wd:L1262477 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35239-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35239> a ontolex:Form ;
+    ontolex:writtenRep "규범"@ko, "規範"@ko-Hani ;
+    ontolex:phoneticRep "규범"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35239-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会の構成員として従い、守るべき原理や行動様式。"@ja ;
+    kg:japaneseEquivalent "規範"@ja ;
+    kg:englishEquivalent "norms"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35255> a ontolex:Word ;
+    rdfs:label "규약"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35255> ;
+    kg:japaneseForm "規約"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D04#kanji> ;
+    kg:japaneseReading "きやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35255> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E7%B4%84> ;
+    kg:jmdictEntry "1223110" ;
+    kg:japaneseLexeme wd:L1353412 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35255-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35255> a ontolex:Form ;
+    ontolex:writtenRep "규약"@ko, "規約"@ko-Hani ;
+    ontolex:phoneticRep "규약"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35255-1> a ontolex:LexicalSense ;
+    skos:definition "ある組織体の構成や運営に関する規則。"@ja ;
+    kg:japaneseEquivalent "規約"@ja ;
+    kg:englishEquivalent "regulation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35266> a ontolex:Word ;
+    rdfs:label "규제책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35266> ;
+    kg:japaneseForm "規制策"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji> ;
+    kg:japaneseReading "きせいさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35266> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35266-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35266> a ontolex:Form ;
+    ontolex:writtenRep "규제책"@ko, "規制策"@ko-Hani ;
+    ontolex:phoneticRep "규제책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35266-1> a ontolex:LexicalSense ;
+    skos:definition "規則や法律に従って、個人や団体の活動を制限するための対策・方法。"@ja ;
+    kg:japaneseEquivalent "規制策"@ja ;
+    kg:englishEquivalent "restriction policy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35271> a ontolex:Word ;
+    rdfs:label "규칙성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35271> ;
+    kg:japaneseForm "規則性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5247#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "きそくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35271> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%89%87%E6%80%A7> ;
+    kg:jmdictEntry "2128240" ;
+    kg:japaneseLexeme wd:L1832701 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35271-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35271> a ontolex:Form ;
+    ontolex:writtenRep "규칙성"@ko, "規則性"@ko-Hani ;
+    ontolex:phoneticRep "규칙썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35271-1> a ontolex:LexicalSense ;
+    skos:definition "ある物事や現象に一定の秩序が現れる性質。"@ja ;
+    kg:japaneseEquivalent "規則性"@ja ;
+    kg:englishEquivalent "regularity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35213> a ontolex:Word ;
+    rdfs:label "규격화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35213> ;
+    kg:japaneseForm "規格化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "きかくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35213> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E6%A0%BC%E5%8C%96> ;
+    kg:jmdictEntry "1222980" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35213-1>, <https://realcdh.github.io/kanjigo-lod/k/898F#s35213-2> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35213> a ontolex:Form ;
+    ontolex:writtenRep "규격화"@ko, "規格化"@ko-Hani ;
+    ontolex:phoneticRep "규겨콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35213-1> a ontolex:LexicalSense ;
+    skos:definition "標準とするために数値や形式を定めて、それに合わせること。"@ja ;
+    kg:japaneseEquivalent "規格化"@ja ;
+    kg:englishEquivalent "standardization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35213-2> a ontolex:LexicalSense ;
+    skos:definition "人や、物、思想、制度などを一定の枠や方法に合わせること。"@ja ;
+    kg:japaneseEquivalent "規格化"@ja ;
+    kg:englishEquivalent "regimentation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35202> a ontolex:Word ;
+    rdfs:label "규격품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35202> ;
+    kg:japaneseForm "規格品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "きかくひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35202> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E6%A0%BC%E5%93%81> ;
+    kg:jmdictEntry "1795070" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35202-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35202> a ontolex:Form ;
+    ontolex:writtenRep "규격품"@ko, "規格品"@ko-Hani ;
+    ontolex:phoneticRep "규격품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35202-1> a ontolex:LexicalSense ;
+    skos:definition "標準として定められた大きさや形式に合わせて作った物品。"@ja ;
+    kg:japaneseEquivalent "規格品"@ja ;
+    kg:englishEquivalent "standardized products"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35252> a ontolex:Word ;
+    rdfs:label "규범화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35252> ;
+    kg:japaneseForm "規範化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "きはんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35252> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35252-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35252> a ontolex:Form ;
+    ontolex:writtenRep "규범화"@ko, "規範化"@ko-Hani ;
+    ontolex:phoneticRep "규범화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35252-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会の構成員として従い、守るべき原理や行動様式になるようにすること。"@ja ;
+    kg:japaneseEquivalent "規範化"@ja ;
+    kg:englishEquivalent "standardization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35245> a ontolex:Word ;
+    rdfs:label "규범성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35245> ;
+    kg:japaneseForm "規範性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "きはんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35245> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35245-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35245> a ontolex:Form ;
+    ontolex:writtenRep "규범성"@ko, "規範性"@ko-Hani ;
+    ontolex:phoneticRep "규범썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35245-1> a ontolex:LexicalSense ;
+    skos:definition "規範になる性質や特性。"@ja ;
+    kg:japaneseEquivalent "規範性"@ja ;
+    kg:englishEquivalent "being normative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35250> a ontolex:Word ;
+    rdfs:label "규범적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35250> ;
+    kg:japaneseForm "規範的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きはんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35250> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E7%AF%84%E7%9A%84> ;
+    kg:jmdictEntry "1795080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35250-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35250> a ontolex:Form ;
+    ontolex:writtenRep "규범적"@ko, "規範的"@ko-Hani ;
+    ontolex:phoneticRep "규범적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35250-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会の構成員として従い、守るべき原理や行動様式になること。"@ja ;
+    kg:japaneseEquivalent "規範的"@ja ;
+    kg:englishEquivalent "being normative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35248> a ontolex:Word ;
+    rdfs:label "규범적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35248> ;
+    kg:japaneseForm "規範的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "きはんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35248> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E7%AF%84%E7%9A%84> ;
+    kg:jmdictEntry "1795080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35248-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35248> a ontolex:Form ;
+    ontolex:writtenRep "규범적"@ko, "規範的"@ko-Hani ;
+    ontolex:phoneticRep "규범적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35248-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会の構成員として従い、守るべき原理や行動様式になるさま。"@ja ;
+    kg:japaneseEquivalent "規範的"@ja ;
+    kg:englishEquivalent "normative"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35279> a ontolex:MultiwordExpression ;
+    rdfs:label "규칙 활용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35279> ;
+    kg:japaneseForm "規則活用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5247#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "きそくかつよう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35279> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8F%E5%89%87%E6%B4%BB%E7%94%A8> ;
+    kg:jmdictEntry "2852429" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35279-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35279> a ontolex:Form ;
+    ontolex:writtenRep "규칙 활용"@ko, "規則活用"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35279-1> a ontolex:LexicalSense ;
+    skos:definition "文法用語で、動詞や形容詞が活用する時に語幹の形は変わらず一般的な語尾がついて変化すること。"@ja ;
+    kg:japaneseEquivalent "規則活用"@ja ;
+    kg:englishEquivalent "regular conjugation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/898F#w35198> a ontolex:MultiwordExpression ;
+    rdfs:label "규격 봉투"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/898F#f35198> ;
+    kg:japaneseForm "規格封套"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/898F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C01#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5957#kanji> ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35198> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/898F#s35198-1> .
+<https://realcdh.github.io/kanjigo-lod/k/898F#f35198> a ontolex:Form ;
+    ontolex:writtenRep "규격 봉투"@ko, "規格封套"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/898F#s35198-1> a ontolex:LexicalSense ;
+    skos:definition "特定の用途のために標準サイズと形式に基づいて作られた封筒。"@ja ;
+    kg:japaneseEquivalent "定形封筒"@ja, "規格サイズの封筒"@ja ;
+    kg:englishEquivalent "standard envelope"@en .

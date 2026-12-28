@@ -1,0 +1,197 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9678.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9678#kanji> a kg:Kanji ;
+    rdfs:label "陸"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54884580 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141900000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9678#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#r1> a kg:SoundPair ;
+    kg:onyomi "リク"@ja-Kana ;
+    kg:hangul "륙"@ko ;
+    kg:wordCount 17 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" ;
+    kg:initialForm "육"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/9678#w70865> a ontolex:Word ;
+    rdfs:label "육교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9678#f70865> ;
+    kg:japaneseForm "陸橋"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9678#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A4B#kanji> ;
+    kg:japaneseReading "りっきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70865> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%B8%E6%A9%8B> ;
+    kg:jmdictEntry "1612250" ;
+    kg:japaneseLexeme wd:L1833682 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9678#s70865-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#f70865> a ontolex:Form ;
+    ontolex:writtenRep "육교"@ko, "陸橋"@ko-Hani ;
+    ontolex:phoneticRep "육꾜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s70865-1> a ontolex:LexicalSense ;
+    skos:definition "道路や鉄路を横断するためにかけた橋。"@ja ;
+    kg:japaneseEquivalent "歩道橋"@ja ;
+    kg:englishEquivalent "overpass"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#w71052> a ontolex:Word ;
+    rdfs:label "육지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9678#f71052> ;
+    kg:japaneseForm "陸地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9678#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "りくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71052> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%B8%E5%9C%B0> ;
+    kg:jmdictEntry "1644320" ;
+    kg:japaneseLexeme wd:L1505854 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9678#s71052-1>, <https://realcdh.github.io/kanjigo-lod/k/9678#s71052-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#f71052> a ontolex:Form ;
+    ontolex:writtenRep "육지"@ko, "陸地"@ko-Hani ;
+    ontolex:phoneticRep "육찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s71052-1> a ontolex:LexicalSense ;
+    skos:definition "地球で水に覆われている部分ではなく、土や岩に覆われている部分。"@ja ;
+    kg:japaneseEquivalent "陸地"@ja ;
+    kg:englishEquivalent "land"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s71052-2> a ontolex:LexicalSense ;
+    skos:definition "島ではなく、大陸につながっている地。"@ja ;
+    kg:japaneseEquivalent "陸地"@ja ;
+    kg:englishEquivalent "continent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#w27104> a ontolex:Word ;
+    rdfs:label "육상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9678#f27104> ;
+    kg:japaneseForm "陸上"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9678#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji> ;
+    kg:japaneseReading "りくじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27104> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%B8%E4%B8%8A> ;
+    kg:jmdictEntry "1551050" ;
+    kg:japaneseLexeme wd:L1258231 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9678#s27104-1>, <https://realcdh.github.io/kanjigo-lod/k/9678#s27104-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#f27104> a ontolex:Form ;
+    ontolex:writtenRep "육상"@ko, "陸上"@ko-Hani ;
+    ontolex:phoneticRep "육쌍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s27104-1> a ontolex:LexicalSense ;
+    skos:definition "陸地の上。"@ja ;
+    kg:japaneseEquivalent "陸上"@ja ;
+    kg:englishEquivalent "overland"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s27104-2> a ontolex:LexicalSense ;
+    skos:definition "陸上で行われる競争・跳躍・投擲など運動競技の総称。"@ja ;
+    kg:japaneseEquivalent "陸上"@ja, "陸上競技"@ja ;
+    kg:englishEquivalent "track and field"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#w70341> a ontolex:Word ;
+    rdfs:label "육로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9678#f70341> ;
+    kg:japaneseForm "陸路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9678#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "りくろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70341> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%B8%E8%B7%AF> ;
+    kg:jmdictEntry "1551150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9678#s70341-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#f70341> a ontolex:Form ;
+    ontolex:writtenRep "육로"@ko, "陸路"@ko-Hani ;
+    ontolex:phoneticRep "융노"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s70341-1> a ontolex:LexicalSense ;
+    skos:definition "陸上の道。"@ja ;
+    kg:japaneseEquivalent "陸路"@ja ;
+    kg:englishEquivalent "land route; overland route"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#w27106> a ontolex:Word ;
+    rdfs:label "육군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9678#f27106> ;
+    kg:japaneseForm "陸軍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9678#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    kg:japaneseReading "りくぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27106> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%B8%E8%BB%8D> ;
+    kg:jmdictEntry "1551020" ;
+    ontolex:denotes wd:Q37726 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569469> ;
+    kg:japaneseLexeme wd:L1505857 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9678#s27106-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#f27106> a ontolex:Form ;
+    ontolex:writtenRep "육군"@ko, "陸軍"@ko-Hani ;
+    ontolex:phoneticRep "육꾼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s27106-1> a ontolex:LexicalSense ;
+    skos:definition "主に陸上で任務を遂行する軍隊。"@ja ;
+    kg:japaneseEquivalent "陸軍"@ja ;
+    kg:englishEquivalent "army"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#w70949> a ontolex:MultiwordExpression ;
+    rdfs:label "육상 경기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9678#f70949> ;
+    kg:japaneseForm "陸上競技"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9678#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AF6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6280#kanji> ;
+    kg:japaneseReading "りくじょうきょうぎ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70949> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80> ;
+    kg:jmdictEntry "1551060" ;
+    ontolex:denotes wd:Q542 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569475> ;
+    kg:japaneseLexeme wd:L1258230 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9678#s70949-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#f70949> a ontolex:Form ;
+    ontolex:writtenRep "육상 경기"@ko, "陸上競技"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s70949-1> a ontolex:LexicalSense ;
+    skos:definition "陸上で行われる競争・跳躍・投擲など運動競技の総称。"@ja ;
+    kg:japaneseEquivalent "陸上競技"@ja, "陸上"@ja ;
+    kg:englishEquivalent "track and field"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9678#w71068> a ontolex:Word ;
+    rdfs:label "육해공군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9678#f71068> ;
+    kg:japaneseForm "陸海空軍"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9678#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D77#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A7A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    kg:japaneseReading "りくかいくうぐん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71068> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%99%B8%E6%B5%B7%E7%A9%BA%E8%BB%8D> ;
+    kg:jmdictEntry "1948400" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9678#s71068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9678#f71068> a ontolex:Form ;
+    ontolex:writtenRep "육해공군"@ko, "陸海空軍"@ko-Hani ;
+    ontolex:phoneticRep "유캐공군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9678#s71068-1> a ontolex:LexicalSense ;
+    skos:definition "陸軍と海軍と空軍。"@ja ;
+    kg:japaneseEquivalent "陸海空軍"@ja ;
+    kg:englishEquivalent "army, navy, and air force"@en .

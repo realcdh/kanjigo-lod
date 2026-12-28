@@ -1,0 +1,49 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7C9B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7C9B#kanji> a kg:Kanji ;
+    rdfs:label "粛"@ja ;
+    kg:koreanForm "肅"@ko-Hani ;
+    skos:exactMatch wd:Q55814512 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7C9B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7C9B#r1> a kg:SoundPair ;
+    kg:onyomi "シュク"@ja-Kana ;
+    kg:hangul "숙"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/7C9B#w64822> a ontolex:Word ;
+    rdfs:label "숙청"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7C9B#f64822> ;
+    kg:japaneseForm "粛清"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7C9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji> ;
+    kg:japaneseReading "しゅくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64822> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B2%9B%E6%B8%85> ;
+    kg:jmdictEntry "1337740" ;
+    ontolex:denotes wd:Q1262732 ;
+    kg:japaneseLexeme wd:L1831654 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7C9B#s64822-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7C9B#f64822> a ontolex:Form ;
+    ontolex:writtenRep "숙청"@ko, "肅淸"@ko-Hani ;
+    ontolex:phoneticRep "숙청"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7C9B#s64822-1> a ontolex:LexicalSense ;
+    skos:definition "権力を持つ集団や人が権力を維持するために反対勢力を追い出すこと。"@ja ;
+    kg:japaneseEquivalent "粛清"@ja ;
+    kg:englishEquivalent "purge; purification"@en .

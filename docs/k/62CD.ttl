@@ -1,0 +1,142 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62CD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62CD#kanji> a kg:Kanji ;
+    rdfs:label "拍"@ja ;
+    skos:exactMatch wd:Q55414542 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/62CD#r1>, <https://realcdh.github.io/kanjigo-lod/k/62CD#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#r1> a kg:SoundPair ;
+    kg:onyomi "ハク"@ja-Kana ;
+    kg:hangul "박"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#r2> a kg:SoundPair ;
+    kg:onyomi "ヒョウ"@ja-Kana ;
+    kg:hangul "박"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#w57325> a ontolex:Word ;
+    rdfs:label "박수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62CD#f57325> ;
+    kg:japaneseForm "拍手"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    kg:japaneseReading "はくしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57325> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%8D%E6%89%8B> ;
+    kg:jmdictEntry "1474820" ;
+    kg:japaneseLexeme wd:L1407065 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62CD#s57325-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#f57325> a ontolex:Form ;
+    ontolex:writtenRep "박수"@ko, "拍手"@ko-Hani ;
+    ontolex:phoneticRep "박쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#s57325-1> a ontolex:LexicalSense ;
+    skos:definition "歓迎やお祝いなどの意を表したり、拍子をとるために手を打ち合わせること。"@ja ;
+    kg:japaneseEquivalent "拍手"@ja ;
+    kg:englishEquivalent "applause; clapping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#w57341> a ontolex:Word ;
+    rdfs:label "박자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62CD#f57341> ;
+    kg:japaneseForm "拍子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "ひょうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57341> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%8D%E5%AD%90> ;
+    kg:jmdictEntry "1583030" ;
+    ontolex:denotes wd:Q630649 ;
+    kg:japaneseLexeme wd:L1316505 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62CD#s57341-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#f57341> a ontolex:Form ;
+    ontolex:writtenRep "박자"@ko, "拍子"@ko-Hani ;
+    ontolex:phoneticRep "박짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#s57341-1> a ontolex:LexicalSense ;
+    skos:definition "音楽で、強拍と弱拍が規則的に繰り返されることによってできるリズム。また、その単位。"@ja ;
+    kg:japaneseEquivalent "拍子"@ja ;
+    kg:englishEquivalent "beat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#w57352> a ontolex:Word ;
+    rdfs:label "박차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62CD#f57352> ;
+    kg:japaneseForm "拍車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "はくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57352> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%8D%E8%BB%8A> ;
+    kg:jmdictEntry "1474800" ;
+    ontolex:denotes wd:Q740732 ;
+    kg:japaneseLexeme wd:L1412527 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62CD#s57352-1>, <https://realcdh.github.io/kanjigo-lod/k/62CD#s57352-2> .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#f57352> a ontolex:Form ;
+    ontolex:writtenRep "박차"@ko, "拍車"@ko-Hani ;
+    ontolex:phoneticRep "박차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#s57352-1> a ontolex:LexicalSense ;
+    skos:definition "馬に乗る時に履く、乗馬靴のかかとに取り付ける歯車状の金具。"@ja ;
+    kg:japaneseEquivalent "拍車"@ja ;
+    kg:englishEquivalent "spur"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#s57352-2> a ontolex:LexicalSense ;
+    skos:definition "ある事柄が速く進むように加える力。"@ja ;
+    kg:japaneseEquivalent "拍車"@ja ;
+    kg:englishEquivalent "spur; impetus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#w57326> a ontolex:Word ;
+    rdfs:label "박수갈채"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62CD#f57326> ;
+    kg:japaneseForm "拍手喝采"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/559D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91C7#kanji> ;
+    kg:japaneseReading "はくしゅかっさい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%8D%E6%89%8B%E5%96%9D%E9%87%87> ;
+    kg:jmdictEntry "1690670" ;
+    kg:japaneseLexeme wd:L1412529 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62CD#s57326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#f57326> a ontolex:Form ;
+    ontolex:writtenRep "박수갈채"@ko, "拍手喝采"@ko-Hani ;
+    ontolex:phoneticRep "박쑤갈채"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#s57326-1> a ontolex:LexicalSense ;
+    skos:definition "手を叩き、大声をあげて祝ってほめること。"@ja ;
+    kg:japaneseEquivalent "拍手喝采"@ja ;
+    kg:englishEquivalent "applause; plaudit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#w57342> a ontolex:Word ;
+    rdfs:label "박장대소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62CD#f57342> ;
+    kg:japaneseForm "拍掌大笑"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62CD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/638C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B11#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57342> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62CD#s57342-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#f57342> a ontolex:Form ;
+    ontolex:writtenRep "박장대소"@ko, "拍掌大笑"@ko-Hani ;
+    ontolex:phoneticRep "박짱대소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62CD#s57342-1> a ontolex:LexicalSense ;
+    skos:definition "手をたたき大声をあげて大笑いすること。"@ja ;
+    kg:englishEquivalent "hearty and roaring laughter; guffaw"@en .

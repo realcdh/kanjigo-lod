@@ -1,0 +1,94 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9EA6.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#kanji> a kg:Kanji ;
+    rdfs:label "麦"@ja ;
+    kg:koreanForm "麥"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553293 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121330000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9EA6#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#r1> a kg:SoundPair ;
+    kg:onyomi "バク"@ja-Kana ;
+    kg:hangul "맥"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#w30216> a ontolex:Word ;
+    rdfs:label "맥주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EA6#f30216> ;
+    kg:japaneseForm "麦酒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji> ;
+    kg:japaneseReading "びーる"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30216> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BA%A6%E9%85%92> ;
+    kg:jmdictEntry "1104550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EA6#s30216-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#f30216> a ontolex:Form ;
+    ontolex:writtenRep "맥주"@ko, "麥酒"@ko-Hani ;
+    ontolex:phoneticRep "맥쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#s30216-1> a ontolex:LexicalSense ;
+    skos:definition "主に発酵させた麦に、水や苦味、炭酸を加えて作った、泡の立つ酒。"@ja ;
+    kg:japaneseEquivalent "ビール"@ja ;
+    kg:englishEquivalent "beer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#w55237> a ontolex:Word ;
+    rdfs:label "맥주병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EA6#f55237> ;
+    kg:japaneseForm "麦酒瓶"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji>, <https://realcdh.github.io/kanjigo-lod/k/74F6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55237> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EA6#s55237-1>, <https://realcdh.github.io/kanjigo-lod/k/9EA6#s55237-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#f55237> a ontolex:Form ;
+    ontolex:writtenRep "맥주병"@ko, "麥酒甁"@ko-Hani ;
+    ontolex:phoneticRep "맥쭈뼝"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#s55237-1> a ontolex:LexicalSense ;
+    skos:definition "ビールが入った瓶。"@ja ;
+    kg:japaneseEquivalent "ビール瓶"@ja ;
+    kg:englishEquivalent "beer bottle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#s55237-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に) 泳げないか、泳ぎが苦手な人。"@ja ;
+    kg:japaneseEquivalent "金槌"@ja ;
+    kg:englishEquivalent "swimming like a brick; poor swimmer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#w55234> a ontolex:Word ;
+    rdfs:label "맥반석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9EA6#f55234> ;
+    kg:japaneseForm "麦飯石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "ばくはんせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55234> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%BA%A6%E9%A3%AF%E7%9F%B3> ;
+    kg:jmdictEntry "2853130" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9EA6#s55234-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#f55234> a ontolex:Form ;
+    ontolex:writtenRep "맥반석"@ko, "麥飯石"@ko-Hani ;
+    ontolex:phoneticRep "맥빤석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9EA6#s55234-1> a ontolex:LexicalSense ;
+    skos:definition "黄白色を帯び、握った麦飯模様の天然石。"@ja ;
+    kg:japaneseEquivalent "麦飯石"@ja ;
+    kg:englishEquivalent "elvan"@en .

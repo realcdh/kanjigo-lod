@@ -1,0 +1,221 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A3A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji> a kg:Kanji ;
+    rdfs:label "診"@ja ;
+    skos:exactMatch wd:Q55814632 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8A3A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#r1> a kg:SoundPair ;
+    kg:onyomi "シン"@ja-Kana ;
+    kg:hangul "진"@ko ;
+    kg:wordCount 19 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w29001> a ontolex:Word ;
+    rdfs:label "진찰"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f29001> ;
+    kg:japaneseForm "診察"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDF#kanji> ;
+    kg:japaneseReading "しんさつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=29001> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E5%AF%9F> ;
+    kg:jmdictEntry "1365460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s29001-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f29001> a ontolex:Form ;
+    ontolex:writtenRep "진찰"@ko, "診察"@ko-Hani ;
+    ontolex:phoneticRep "진ː찰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s29001-1> a ontolex:LexicalSense ;
+    skos:definition "医者が治療のために患者の病や状態を調べること。"@ja ;
+    kg:japaneseEquivalent "診察"@ja ;
+    kg:englishEquivalent "checkup; examination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w28970> a ontolex:Word ;
+    rdfs:label "진단"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f28970> ;
+    kg:japaneseForm "診断"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji> ;
+    kg:japaneseReading "しんだん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28970> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E6%96%AD> ;
+    kg:jmdictEntry "1365480" ;
+    ontolex:denotes wd:Q177719 ;
+    kg:japaneseLexeme wd:L1554820 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s28970-1>, <https://realcdh.github.io/kanjigo-lod/k/8A3A#s28970-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f28970> a ontolex:Form ;
+    ontolex:writtenRep "진단"@ko, "診斷"@ko-Hani ;
+    ontolex:phoneticRep "진ː단"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s28970-1> a ontolex:LexicalSense ;
+    skos:definition "医者が患者を検診して、健康状態を判断すること。"@ja ;
+    kg:japaneseEquivalent "診断"@ja ;
+    kg:englishEquivalent "diagnosis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s28970-2> a ontolex:LexicalSense ;
+    skos:definition "物事や現象について、その状態を判断すること。"@ja ;
+    kg:japaneseEquivalent "診断"@ja ;
+    kg:englishEquivalent "examination"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w28986> a ontolex:Word ;
+    rdfs:label "진료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f28986> ;
+    kg:japaneseForm "診療"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji> ;
+    kg:japaneseReading "しんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=28986> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E7%99%82> ;
+    kg:jmdictEntry "1365500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s28986-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f28986> a ontolex:Form ;
+    ontolex:writtenRep "진료"@ko, "診療"@ko-Hani ;
+    ontolex:phoneticRep "질ː료"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s28986-1> a ontolex:LexicalSense ;
+    skos:definition "医者が患者を診察して治療すること。"@ja ;
+    kg:japaneseEquivalent "診療"@ja ;
+    kg:englishEquivalent "medical treatment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w76141> a ontolex:Word ;
+    rdfs:label "진찰실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f76141> ;
+    kg:japaneseForm "診察室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BDF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "しんさつしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E5%AF%9F%E5%AE%A4> ;
+    kg:jmdictEntry "1705640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s76141-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f76141> a ontolex:Form ;
+    ontolex:writtenRep "진찰실"@ko, "診察室"@ko-Hani ;
+    ontolex:phoneticRep "진ː찰실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s76141-1> a ontolex:LexicalSense ;
+    skos:definition "医者が患者の病や状態を調べる部屋。"@ja ;
+    kg:japaneseEquivalent "診察室"@ja ;
+    kg:englishEquivalent "doctor's office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w76518> a ontolex:Word ;
+    rdfs:label "진단서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f76518> ;
+    kg:japaneseForm "診断書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "しんだんしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76518> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E6%96%AD%E6%9B%B8> ;
+    kg:jmdictEntry "1365490" ;
+    ontolex:denotes wd:Q1458153 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s76518-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f76518> a ontolex:Form ;
+    ontolex:writtenRep "진단서"@ko, "診斷書"@ko-Hani ;
+    ontolex:phoneticRep "진ː단서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s76518-1> a ontolex:LexicalSense ;
+    skos:definition "医者が患者を検診して健康状態を判断した結果を記入した証明書。"@ja ;
+    kg:japaneseEquivalent "診断書"@ja ;
+    kg:englishEquivalent "written diagnosis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w76253> a ontolex:Word ;
+    rdfs:label "진료실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f76253> ;
+    kg:japaneseForm "診療室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "しんりょうしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76253> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E7%99%82%E5%AE%A4> ;
+    kg:jmdictEntry "2872711" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s76253-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f76253> a ontolex:Form ;
+    ontolex:writtenRep "진료실"@ko, "診療室"@ko-Hani ;
+    ontolex:phoneticRep "질ː료실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s76253-1> a ontolex:LexicalSense ;
+    skos:definition "医者が患者を診察して治療する部屋。"@ja ;
+    kg:japaneseEquivalent "診療室"@ja ;
+    kg:englishEquivalent "doctor's office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w76252> a ontolex:Word ;
+    rdfs:label "진료소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f76252> ;
+    kg:japaneseForm "診療所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "しんりょうじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76252> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E7%99%82%E6%89%80> ;
+    kg:jmdictEntry "1610680" ;
+    ontolex:denotes wd:Q1774898 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571134> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s76252-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f76252> a ontolex:Form ;
+    ontolex:writtenRep "진료소"@ko, "診療所"@ko-Hani ;
+    ontolex:phoneticRep "질ː료소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s76252-1> a ontolex:LexicalSense ;
+    skos:definition "医者が患者を診察して治療する所。"@ja ;
+    kg:japaneseEquivalent "診療所"@ja ;
+    kg:englishEquivalent "clinic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w76251> a ontolex:Word ;
+    rdfs:label "진료비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f76251> ;
+    kg:japaneseForm "診療費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7642#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "しんりょうひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76251> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A8%BA%E7%99%82%E8%B2%BB> ;
+    kg:jmdictEntry "2435550" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s76251-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f76251> a ontolex:Form ;
+    ontolex:writtenRep "진료비"@ko, "診療費"@ko-Hani ;
+    ontolex:phoneticRep "질ː료비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s76251-1> a ontolex:LexicalSense ;
+    skos:definition "患者が医者に診察や治療を受けて払う料金。"@ja ;
+    kg:japaneseEquivalent "診療費"@ja ;
+    kg:englishEquivalent "medical examination and treatment fee; medical service fee"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#w76255> a ontolex:Word ;
+    rdfs:label "진맥"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8A3A#f76255> ;
+    kg:japaneseForm "診脈"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8A3A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8108#kanji> ;
+    kg:japaneseReading "しんみゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76255> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8A3A#s76255-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#f76255> a ontolex:Form ;
+    ontolex:writtenRep "진맥"@ko, "診脈"@ko-Hani ;
+    ontolex:phoneticRep "진ː맥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8A3A#s76255-1> a ontolex:LexicalSense ;
+    skos:definition "診察のために手首を触って脈を見ること。"@ja ;
+    kg:japaneseEquivalent "診脈"@ja ;
+    kg:englishEquivalent "feeling the pulse"@en .

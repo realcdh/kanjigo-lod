@@ -1,0 +1,138 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7ADC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#kanji> a kg:Kanji ;
+    rdfs:label "竜"@ja ;
+    kg:koreanForm "龍"@ko-Hani ;
+    skos:exactMatch wd:Q55765767 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7ADC#r1>, <https://realcdh.github.io/kanjigo-lod/k/7ADC#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#r1> a kg:SoundPair ;
+    kg:onyomi "リュウ"@ja-Kana ;
+    kg:hangul "룡"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" ;
+    kg:initialForm "용"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#r2> a kg:SoundPair ;
+    kg:onyomi "リョウ"@ja-Kana ;
+    kg:hangul "룡"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#w26627> a ontolex:Word ;
+    rdfs:label "용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ADC#f26627> ;
+    kg:japaneseForm "竜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ADC#kanji> ;
+    kg:japaneseReading "りゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26627> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%9C> ;
+    kg:jmdictEntry "1629170" ;
+    ontolex:denotes wd:Q7559 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569877> ;
+    kg:japaneseLexeme wd:L1318434 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ADC#s26627-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#f26627> a ontolex:Form ;
+    ontolex:writtenRep "용"@ko, "龍"@ko-Hani ;
+    ontolex:phoneticRep "용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#s26627-1> a ontolex:LexicalSense ;
+    skos:definition "体は巨大な蛇に似て、頭には角、4本の足には鋭い爪がある想像上の動物。"@ja ;
+    kg:japaneseEquivalent "竜"@ja ;
+    kg:englishEquivalent "dragon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#w69249> a ontolex:Word ;
+    rdfs:label "용수철"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ADC#f69249> ;
+    kg:japaneseForm "竜鬚鉄"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B1A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9244#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69249> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ADC#s69249-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#f69249> a ontolex:Form ;
+    ontolex:writtenRep "용수철"@ko, "龍鬚鐵"@ko-Hani ;
+    ontolex:phoneticRep "용수철"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#s69249-1> a ontolex:LexicalSense ;
+    skos:definition "ねじの形にぐるぐる巻いて、よく伸びたり縮まったりするように作ったもの。"@ja ;
+    kg:japaneseEquivalent "発条"@ja, "弾機"@ja, "スプリング"@ja ;
+    kg:englishEquivalent "spring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#w69227> a ontolex:Word ;
+    rdfs:label "용두사미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ADC#f69227> ;
+    kg:japaneseForm "竜頭蛇尾"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/86C7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji> ;
+    kg:japaneseReading "りゅうとうだび"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69227> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%9C%E9%A0%AD%E8%9B%87%E5%B0%BE> ;
+    kg:jmdictEntry "1553040" ;
+    kg:japaneseLexeme wd:L1037638 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ADC#s69227-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#f69227> a ontolex:Form ;
+    ontolex:writtenRep "용두사미"@ko, "龍頭蛇尾"@ko-Hani ;
+    ontolex:phoneticRep "용두사미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#s69227-1> a ontolex:LexicalSense ;
+    skos:definition "初めは勢いがよいが、終わりは振るわないという意味の語。"@ja ;
+    kg:japaneseEquivalent "竜頭蛇尾"@ja, "頭でっかち尻すぼり"@ja ;
+    kg:englishEquivalent "anticlimax"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#w69219> a ontolex:Word ;
+    rdfs:label "용궁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ADC#f69219> ;
+    kg:japaneseForm "竜宮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BAE#kanji> ;
+    kg:japaneseReading "りゅうぐう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69219> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%9C%E5%AE%AE> ;
+    kg:jmdictEntry "1552960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ADC#s69219-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#f69219> a ontolex:Form ;
+    ontolex:writtenRep "용궁"@ko, "龍宮"@ko-Hani ;
+    ontolex:phoneticRep "용궁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#s69219-1> a ontolex:LexicalSense ;
+    skos:definition "昔話や伝説で海中にあるといわれる竜王の宮殿。"@ja ;
+    kg:japaneseEquivalent "竜宮"@ja ;
+    kg:englishEquivalent "underwater palace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#w69256> a ontolex:Word ;
+    rdfs:label "용왕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7ADC#f69256> ;
+    kg:japaneseForm "竜王"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7ADC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/738B#kanji> ;
+    kg:japaneseReading "りゅうおう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69256> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%9C%E7%8E%8B> ;
+    kg:jmdictEntry "1823650" ;
+    ontolex:denotes wd:Q135337914 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7ADC#s69256-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#f69256> a ontolex:Form ;
+    ontolex:writtenRep "용왕"@ko, "龍王"@ko-Hani ;
+    ontolex:phoneticRep "용왕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7ADC#s69256-1> a ontolex:LexicalSense ;
+    skos:definition "海に住んで、水と水中生物をつかさどるとされる王。"@ja ;
+    kg:japaneseEquivalent "竜王"@ja, "竜神"@ja ;
+    kg:englishEquivalent "sea king"@en .

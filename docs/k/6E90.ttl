@@ -1,0 +1,93 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E90.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E90#kanji> a kg:Kanji ;
+    rdfs:label "源"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911448 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160420000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6E90#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#r1> a kg:SoundPair ;
+    kg:onyomi "ゲン"@ja-Kana ;
+    kg:hangul "원"@ko ;
+    kg:wordCount 30 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#w70303> a ontolex:Word ;
+    rdfs:label "원천"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E90#f70303> ;
+    kg:japaneseForm "源泉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E90#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CC9#kanji> ;
+    kg:japaneseReading "げんせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70303> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BA%90%E6%B3%89> ;
+    kg:jmdictEntry "1263380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E90#s70303-1>, <https://realcdh.github.io/kanjigo-lod/k/6E90#s70303-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#f70303> a ontolex:Form ;
+    ontolex:writtenRep "원천"@ko, "源泉"@ko-Hani ;
+    ontolex:phoneticRep "원천"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#s70303-1> a ontolex:LexicalSense ;
+    skos:definition "水が湧き出るもと。"@ja ;
+    kg:japaneseEquivalent "源泉"@ja, "源"@ja ;
+    kg:englishEquivalent "headspring; fountainhead; wellspring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#s70303-2> a ontolex:LexicalSense ;
+    skos:definition "物事が発生してくるもと。"@ja ;
+    kg:japaneseEquivalent "源泉"@ja ;
+    kg:englishEquivalent "source; origin; root"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#w70304> a ontolex:Word ;
+    rdfs:label "원천적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E90#f70304> ;
+    kg:japaneseForm "源泉的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E90#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "げんせんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70304> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E90#s70304-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#f70304> a ontolex:Form ;
+    ontolex:writtenRep "원천적"@ko, "源泉的"@ko-Hani ;
+    ontolex:phoneticRep "원천적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#s70304-1> a ontolex:LexicalSense ;
+    skos:definition "物事が発生してくるもとに関すること。"@ja ;
+    kg:japaneseEquivalent "源泉的"@ja ;
+    kg:englishEquivalent "being fundamental"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#w70305> a ontolex:Word ;
+    rdfs:label "원천적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E90#f70305> ;
+    kg:japaneseForm "源泉的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E90#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "げんせんてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70305> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E90#s70305-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#f70305> a ontolex:Form ;
+    ontolex:writtenRep "원천적"@ko, "源泉的"@ko-Hani ;
+    ontolex:phoneticRep "원천적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E90#s70305-1> a ontolex:LexicalSense ;
+    skos:definition "物事が発生してくるもとに関するさま。"@ja ;
+    kg:japaneseEquivalent "源泉的"@ja ;
+    kg:englishEquivalent "fundamental"@en .

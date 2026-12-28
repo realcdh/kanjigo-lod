@@ -1,0 +1,612 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E02.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5E02#kanji> a kg:Kanji ;
+    rdfs:label "市"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552915 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120640000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5E02#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "시"@ko ;
+    kg:wordCount 52 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w57258> a ontolex:Word ;
+    rdfs:label "시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f57258> ;
+    kg:japaneseForm "市"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji> ;
+    kg:japaneseReading "し"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57258> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82> ;
+    kg:jmdictEntry "1308090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s57258-1>, <https://realcdh.github.io/kanjigo-lod/k/5E02#s57258-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f57258> a ontolex:Form ;
+    ontolex:writtenRep "시"@ko, "市"@ko-Hani ;
+    ontolex:phoneticRep "시ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s57258-1> a ontolex:LexicalSense ;
+    skos:definition "都市を中心とする地方公共団体。"@ja ;
+    kg:japaneseEquivalent "市"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s57258-2> a ontolex:LexicalSense ;
+    skos:definition "市の行政事務を取り扱う国の機関。"@ja ;
+    kg:japaneseEquivalent "市"@ja, "市役所"@ja ;
+    kg:englishEquivalent "city hall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65118> a ontolex:Word ;
+    rdfs:label "시내"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65118> ;
+    kg:japaneseForm "市内"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji> ;
+    kg:japaneseReading "しない"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65118> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%86%85> ;
+    kg:jmdictEntry "1308640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65118-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65118> a ontolex:Form ;
+    ontolex:writtenRep "시내"@ko, "市內"@ko-Hani ;
+    ontolex:phoneticRep "시ː내"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65118-1> a ontolex:LexicalSense ;
+    skos:definition "都市の中。"@ja ;
+    kg:japaneseEquivalent "市内"@ja ;
+    kg:englishEquivalent "downtown"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w17193> a ontolex:Word ;
+    rdfs:label "시장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f17193> ;
+    kg:japaneseForm "市場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "しじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17193> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%A0%B4> ;
+    kg:jmdictEntry "1308305" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571347> ;
+    kg:japaneseLexeme wd:L741152 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s17193-1>, <https://realcdh.github.io/kanjigo-lod/k/5E02#s17193-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f17193> a ontolex:Form ;
+    ontolex:writtenRep "시장"@ko, "市場"@ko-Hani ;
+    ontolex:phoneticRep "시ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s17193-1> a ontolex:LexicalSense ;
+    skos:definition "色々な商品を売買する所。"@ja ;
+    kg:japaneseEquivalent "市場"@ja, "マーケット"@ja ;
+    kg:englishEquivalent "market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s17193-2> a ontolex:LexicalSense ;
+    skos:definition "商品・財貨・サービスなどの取引が行われる抽象的な領域。"@ja ;
+    kg:japaneseEquivalent "市場"@ja, "マーケット"@ja ;
+    kg:englishEquivalent "market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65312> a ontolex:Word ;
+    rdfs:label "시청"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65312> ;
+    kg:japaneseForm "市庁"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E81#kanji> ;
+    kg:japaneseReading "しちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65312> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%BA%81> ;
+    kg:jmdictEntry "1308580" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65312-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65312> a ontolex:Form ;
+    ontolex:writtenRep "시청"@ko, "市廳"@ko-Hani ;
+    ontolex:phoneticRep "시ː청"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65312-1> a ontolex:LexicalSense ;
+    skos:definition "市の行政事務を扱う国の機関。"@ja ;
+    kg:japaneseEquivalent "市役所"@ja ;
+    kg:englishEquivalent "city hall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w71099> a ontolex:Word ;
+    rdfs:label "시민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f71099> ;
+    kg:japaneseForm "市民"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "しみん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71099> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E6%B0%91> ;
+    kg:jmdictEntry "1308690" ;
+    ontolex:denotes wd:Q42138 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s71099-1>, <https://realcdh.github.io/kanjigo-lod/k/5E02#s71099-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f71099> a ontolex:Form ;
+    ontolex:writtenRep "시민"@ko, "市民"@ko-Hani ;
+    ontolex:phoneticRep "시ː민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s71099-1> a ontolex:LexicalSense ;
+    skos:definition "都市の住民。"@ja ;
+    kg:japaneseEquivalent "市民"@ja ;
+    kg:englishEquivalent "urbanite; city dweller"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s71099-2> a ontolex:LexicalSense ;
+    skos:definition "一国の国民として、その国の法律によって定められた権利や義務をもつ人々。"@ja ;
+    kg:japaneseEquivalent "市民"@ja, "シチズン"@ja ;
+    kg:englishEquivalent "citizen"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w13980> a ontolex:Word ;
+    rdfs:label "시중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f13980> ;
+    kg:japaneseForm "市中"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    kg:japaneseReading "しちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13980> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E4%B8%AD> ;
+    kg:jmdictEntry "1308570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s13980-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f13980> a ontolex:Form ;
+    ontolex:writtenRep "시중"@ko, "市中"@ko-Hani ;
+    ontolex:phoneticRep "시ː중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s13980-1> a ontolex:LexicalSense ;
+    skos:definition "人々が商品を取引しながら日常的に生活するところ。"@ja ;
+    kg:japaneseEquivalent "市中"@ja ;
+    kg:englishEquivalent "market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65297> a ontolex:Word ;
+    rdfs:label "시외"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65297> ;
+    kg:japaneseForm "市外"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji> ;
+    kg:japaneseReading "しがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65297> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%A4%96> ;
+    kg:jmdictEntry "1308170" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65297-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65297> a ontolex:Form ;
+    ontolex:writtenRep "시외"@ko, "市外"@ko-Hani ;
+    ontolex:phoneticRep "시ː외"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65297-1> a ontolex:LexicalSense ;
+    skos:definition "都市の外。"@ja ;
+    kg:japaneseEquivalent "市外"@ja ;
+    kg:englishEquivalent "suburbs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w13978> a ontolex:Word ;
+    rdfs:label "시장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f13978> ;
+    kg:japaneseForm "市長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "しちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=13978> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E9%95%B7> ;
+    kg:jmdictEntry "1308610" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571302> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s13978-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f13978> a ontolex:Form ;
+    ontolex:writtenRep "시장"@ko, "市長"@ko-Hani ;
+    ontolex:phoneticRep "시ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s13978-1> a ontolex:LexicalSense ;
+    skos:definition "市を治める最高責任者。"@ja ;
+    kg:japaneseEquivalent "市長"@ja ;
+    kg:englishEquivalent "mayor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65933> a ontolex:MultiwordExpression ;
+    rdfs:label "시내 전화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65933> ;
+    kg:japaneseForm "市内電話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "しないでんわ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65933> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%86%85%E9%9B%BB%E8%A9%B1> ;
+    kg:jmdictEntry "2832392" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65933-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65933> a ontolex:Form ;
+    ontolex:writtenRep "시내 전화"@ko, "市內電話"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65933-1> a ontolex:LexicalSense ;
+    skos:definition "一定の地域内でかけたり受けたりする電話。"@ja ;
+    kg:japaneseEquivalent "市内電話"@ja, "市内通話"@ja, "区域内通話"@ja ;
+    kg:englishEquivalent "local call"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66005> a ontolex:MultiwordExpression ;
+    rdfs:label "시외 전화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66005> ;
+    kg:japaneseForm "市外電話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "しがいでんわ"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66005> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%A4%96%E9%9B%BB%E8%A9%B1> ;
+    kg:jmdictEntry "1308180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66005-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66005> a ontolex:Form ;
+    ontolex:writtenRep "시외 전화"@ko, "市外電話"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66005-1> a ontolex:LexicalSense ;
+    skos:definition "電話加入区域外の地域にかける電話。"@ja ;
+    kg:japaneseEquivalent "市外通話"@ja, "市外電話"@ja, "加入区域外通話"@ja, "長距離通話"@ja ;
+    kg:englishEquivalent "long-distance call"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66327> a ontolex:MultiwordExpression ;
+    rdfs:label "시민 단체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66327> ;
+    kg:japaneseForm "市民団体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "しみんだんたい"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66327> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E6%B0%91%E5%9B%A3%E4%BD%93> ;
+    kg:jmdictEntry "1308730" ;
+    ontolex:denotes wd:Q11254560 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66327-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66327> a ontolex:Form ;
+    ontolex:writtenRep "시민 단체"@ko, "市民團體"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66327-1> a ontolex:LexicalSense ;
+    skos:definition "社会的な問題を解決するために市民たちが自ら作った団体。"@ja ;
+    kg:japaneseEquivalent "市民団体"@ja ;
+    kg:englishEquivalent "civic group"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w601723> a ontolex:MultiwordExpression ;
+    rdfs:label "시민 의식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f601723> ;
+    kg:japaneseForm "市民意識"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji> ;
+    kg:japaneseReading "しみんいしき"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601723> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s601723-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f601723> a ontolex:Form ;
+    ontolex:writtenRep "시민 의식"@ko, "市民意識"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s601723-1> a ontolex:LexicalSense ;
+    skos:definition "市民として備えるべき規範と道徳に対する考え方。"@ja ;
+    kg:japaneseEquivalent "市民意識"@ja ;
+    kg:englishEquivalent "civic consciousness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66047> a ontolex:Word ;
+    rdfs:label "시정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66047> ;
+    kg:japaneseForm "市井"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E95#kanji> ;
+    kg:japaneseReading "しせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66047> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E4%BA%95> ;
+    kg:jmdictEntry "1308100" ;
+    kg:japaneseLexeme wd:L1024036 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66047-1>, <https://realcdh.github.io/kanjigo-lod/k/5E02#s66047-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66047> a ontolex:Form ;
+    ontolex:writtenRep "시정"@ko, "市井"@ko-Hani ;
+    ontolex:phoneticRep "시ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66047-1> a ontolex:LexicalSense ;
+    skos:definition "人が住む家が集まっている所。"@ja ;
+    kg:japaneseEquivalent "市井"@ja, "街"@ja, "巷"@ja ;
+    kg:englishEquivalent "residential area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66047-2> a ontolex:LexicalSense ;
+    skos:definition "市場の商人たち。"@ja ;
+    kg:japaneseEquivalent "市井"@ja ;
+    kg:englishEquivalent "seller; vendor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65822> a ontolex:Word ;
+    rdfs:label "시가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65822> ;
+    kg:japaneseForm "市価"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FA1#kanji> ;
+    kg:japaneseReading "しか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65822> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E4%BE%A1> ;
+    kg:jmdictEntry "1308140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65822-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65822> a ontolex:Form ;
+    ontolex:writtenRep "시가"@ko, "市價"@ko-Hani ;
+    ontolex:phoneticRep "시ː까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65822-1> a ontolex:LexicalSense ;
+    skos:definition "商品が市場で売買される価格。"@ja ;
+    kg:japaneseEquivalent "市価"@ja, "市場価格"@ja ;
+    kg:englishEquivalent "market price; market value"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66004> a ontolex:Word ;
+    rdfs:label "시영"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66004> ;
+    kg:japaneseForm "市営"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/55B6#kanji> ;
+    kg:japaneseReading "しえい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66004> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%96%B6> ;
+    kg:jmdictEntry "1308120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66004-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66004> a ontolex:Form ;
+    ontolex:writtenRep "시영"@ko, "市營"@ko-Hani ;
+    ontolex:phoneticRep "시ː영 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66004-1> a ontolex:LexicalSense ;
+    skos:definition "市の事業で管理、運営すること。また、その事業。"@ja ;
+    kg:japaneseEquivalent "市営"@ja ;
+    kg:englishEquivalent "municipal management"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66049> a ontolex:Word ;
+    rdfs:label "시정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66049> ;
+    kg:japaneseForm "市政"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/653F#kanji> ;
+    kg:japaneseReading "しせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66049> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E6%94%BF> ;
+    kg:jmdictEntry "1308540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66049-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66049> a ontolex:Form ;
+    ontolex:writtenRep "시정"@ko, "市政"@ko-Hani ;
+    ontolex:phoneticRep "시ː정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66049-1> a ontolex:LexicalSense ;
+    skos:definition "地方自治体である市が規定や規則によって市の公的な仕事を処理すること。"@ja ;
+    kg:japaneseEquivalent "市政"@ja ;
+    kg:englishEquivalent "municipal administration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66118> a ontolex:Word ;
+    rdfs:label "시립"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66118> ;
+    kg:japaneseForm "市立"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7ACB#kanji> ;
+    kg:japaneseReading "しりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66118> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E7%AB%8B> ;
+    kg:jmdictEntry "1308820" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66118-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66118> a ontolex:Form ;
+    ontolex:writtenRep "시립"@ko, "市立"@ko-Hani ;
+    ontolex:phoneticRep "시ː립"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66118-1> a ontolex:LexicalSense ;
+    skos:definition "公共の利益を図る目的で、市の予算により設立・管理されること。"@ja ;
+    kg:japaneseEquivalent "市立"@ja ;
+    kg:englishEquivalent "being municipal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65857> a ontolex:Word ;
+    rdfs:label "시가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65857> ;
+    kg:japaneseForm "市街"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji> ;
+    kg:japaneseReading "しがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65857> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E8%A1%97> ;
+    kg:jmdictEntry "1308190" ;
+    kg:japaneseLexeme wd:L1523928 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65857-1>, <https://realcdh.github.io/kanjigo-lod/k/5E02#s65857-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65857> a ontolex:Form ;
+    ontolex:writtenRep "시가"@ko, "市街"@ko-Hani ;
+    ontolex:phoneticRep "시ː가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65857-1> a ontolex:LexicalSense ;
+    skos:definition "都市の大通り。"@ja ;
+    kg:japaneseEquivalent "市街"@ja, "巷"@ja, "岐"@ja, "衢"@ja ;
+    kg:englishEquivalent "street of city"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65857-2> a ontolex:LexicalSense ;
+    skos:definition "人家や商店が立ち並んでいる賑やかな通り。"@ja ;
+    kg:japaneseEquivalent "市街"@ja, "巷"@ja, "岐"@ja, "衢"@ja, "町"@ja ;
+    kg:englishEquivalent "downtown"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65740> a ontolex:Word ;
+    rdfs:label "시판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65740> ;
+    kg:japaneseForm "市販"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA9#kanji> ;
+    kg:japaneseReading "しはん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65740> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E8%B2%A9> ;
+    kg:jmdictEntry "1308660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65740-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65740> a ontolex:Form ;
+    ontolex:writtenRep "시판"@ko, "市販"@ko-Hani ;
+    ontolex:phoneticRep "시ː판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65740-1> a ontolex:LexicalSense ;
+    skos:definition "商品を市場で一般の人に販売すること。"@ja ;
+    kg:japaneseEquivalent "市販"@ja ;
+    kg:englishEquivalent "marketing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66043> a ontolex:Word ;
+    rdfs:label "시장성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66043> ;
+    kg:japaneseForm "市場性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "しじょうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66043> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E5%A0%B4%E6%80%A7> ;
+    kg:jmdictEntry "1308420" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66043-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66043> a ontolex:Form ;
+    ontolex:writtenRep "시장성"@ko, "市場性"@ko-Hani ;
+    ontolex:phoneticRep "시ː장썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66043-1> a ontolex:LexicalSense ;
+    skos:definition "物がよく売れる可能性や程度。"@ja ;
+    kg:japaneseEquivalent "市場性"@ja ;
+    kg:englishEquivalent "marketability"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66326> a ontolex:Word ;
+    rdfs:label "시민권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66326> ;
+    kg:japaneseForm "市民権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "しみんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E6%B0%91%E6%A8%A9> ;
+    kg:jmdictEntry "1308720" ;
+    kg:japaneseLexeme wd:L1828037 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66326> a ontolex:Form ;
+    ontolex:writtenRep "시민권"@ko, "市民權"@ko-Hani ;
+    ontolex:phoneticRep "시ː민꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66326-1> a ontolex:LexicalSense ;
+    skos:definition "国民や住民として持つ権利。"@ja ;
+    kg:japaneseEquivalent "市民権"@ja ;
+    kg:englishEquivalent "citizenship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65859> a ontolex:Word ;
+    rdfs:label "시가지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65859> ;
+    kg:japaneseForm "市街地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "しがいち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65859> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E8%A1%97%E5%9C%B0> ;
+    kg:jmdictEntry "1308210" ;
+    ontolex:denotes wd:Q11480697 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570893> ;
+    kg:japaneseLexeme wd:L1523929 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65859-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65859> a ontolex:Form ;
+    ontolex:writtenRep "시가지"@ko, "市街地"@ko-Hani ;
+    ontolex:phoneticRep "시ː가지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65859-1> a ontolex:LexicalSense ;
+    skos:definition "都市の大市街を成す地域。"@ja ;
+    kg:japaneseEquivalent "市街地"@ja ;
+    kg:englishEquivalent "section of a city"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65858> a ontolex:Word ;
+    rdfs:label "시가전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65858> ;
+    kg:japaneseForm "市街戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "しがいせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65858> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E8%A1%97%E6%88%A6> ;
+    kg:jmdictEntry "1308200" ;
+    ontolex:denotes wd:Q860251 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65858-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65858> a ontolex:Form ;
+    ontolex:writtenRep "시가전"@ko, "市街戰"@ko-Hani ;
+    ontolex:phoneticRep "시ː가전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65858-1> a ontolex:LexicalSense ;
+    skos:definition "都市の大市街で繰り広げる戦闘。"@ja ;
+    kg:japaneseEquivalent "市街戦"@ja ;
+    kg:englishEquivalent "street battle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w90520> a ontolex:MultiwordExpression ;
+    rdfs:label "시중 판매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f90520> ;
+    kg:japaneseForm "市中販売"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji> ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90520> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s90520-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f90520> a ontolex:Form ;
+    ontolex:writtenRep "시중 판매"@ko, "市中販賣"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s90520-1> a ontolex:LexicalSense ;
+    skos:definition "商品を市場で一般大衆に販売すること。"@ja ;
+    kg:japaneseEquivalent "市販"@ja ;
+    kg:englishEquivalent "sale on the market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w66328> a ontolex:Word ;
+    rdfs:label "시민운동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f66328> ;
+    kg:japaneseForm "市民運動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/904B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "しみんうんどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66328> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B8%82%E6%B0%91%E9%81%8B%E5%8B%95> ;
+    kg:jmdictEntry "1308700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s66328-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f66328> a ontolex:Form ;
+    ontolex:writtenRep "시민운동"@ko, "市民運動"@ko-Hani ;
+    ontolex:phoneticRep "시ː미눈동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s66328-1> a ontolex:LexicalSense ;
+    skos:definition "市民たちが自分の権利を守り保護するために繰り広げる政治的かつ社会的運動。"@ja ;
+    kg:japaneseEquivalent "市民運動"@ja ;
+    kg:englishEquivalent "civic movement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#w65860> a ontolex:Word ;
+    rdfs:label "시가행진"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5E02#f65860> ;
+    kg:japaneseForm "市街行進"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9032#kanji> ;
+    kg:japaneseReading "しがいこうしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65860> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5E02#s65860-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#f65860> a ontolex:Form ;
+    ontolex:writtenRep "시가행진"@ko, "市街行進"@ko-Hani ;
+    ontolex:phoneticRep "시ː가행진"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5E02#s65860-1> a ontolex:LexicalSense ;
+    skos:definition "都市の大市街を通りながら行進すること。"@ja ;
+    kg:japaneseEquivalent "市街行進"@ja ;
+    kg:englishEquivalent "march; parade"@en .

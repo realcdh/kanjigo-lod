@@ -1,0 +1,49 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/902E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/902E#kanji> a kg:Kanji ;
+    rdfs:label "逮"@ja ;
+    skos:exactMatch wd:Q55814901 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/902E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/902E#r1> a kg:SoundPair ;
+    kg:onyomi "タイ"@ja-Kana ;
+    kg:hangul "체"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/902E#w79173> a ontolex:Word ;
+    rdfs:label "체포"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/902E#f79173> ;
+    kg:japaneseForm "逮捕"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/902E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6355#kanji> ;
+    kg:japaneseReading "たいほ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79173> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%80%AE%E6%8D%95> ;
+    kg:jmdictEntry "1411470" ;
+    ontolex:denotes wd:Q1403016 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572517> ;
+    kg:japaneseLexeme wd:L1409978 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/902E#s79173-1> .
+<https://realcdh.github.io/kanjigo-lod/k/902E#f79173> a ontolex:Form ;
+    ontolex:writtenRep "체포"@ko, "逮捕"@ko-Hani ;
+    ontolex:phoneticRep "체포"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/902E#s79173-1> a ontolex:LexicalSense ;
+    skos:definition "犯罪を犯した人や犯罪容疑者を捕まえること。"@ja ;
+    kg:japaneseEquivalent "逮捕"@ja ;
+    kg:englishEquivalent "arrest"@en .

@@ -1,0 +1,49 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81E3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/81E3#kanji> a kg:Kanji ;
+    rdfs:label "臣"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881675 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141060000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/81E3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/81E3#r1> a kg:SoundPair ;
+    kg:onyomi "シン"@ja-Kana ;
+    kg:hangul "신"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/81E3#w65618> a ontolex:Word ;
+    rdfs:label "신하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/81E3#f65618> ;
+    kg:japaneseForm "臣下"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/81E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji> ;
+    kg:japaneseReading "しんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65618> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%87%A3%E4%B8%8B> ;
+    kg:jmdictEntry "1364990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/81E3#s65618-1> .
+<https://realcdh.github.io/kanjigo-lod/k/81E3#f65618> a ontolex:Form ;
+    ontolex:writtenRep "신하"@ko, "臣下"@ko-Hani ;
+    ontolex:phoneticRep "신하"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/81E3#s65618-1> a ontolex:LexicalSense ;
+    skos:definition "王様に仕え、国の仕事を司る官吏。"@ja ;
+    kg:japaneseEquivalent "臣下"@ja ;
+    kg:englishEquivalent "liege; vassal"@en .

@@ -1,0 +1,261 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9B54.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9B54#kanji> a kg:Kanji ;
+    rdfs:label "魔"@ja ;
+    skos:exactMatch wd:Q55814814 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9B54#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#r1> a kg:SoundPair ;
+    kg:onyomi "マ"@ja-Kana ;
+    kg:hangul "마"@ko ;
+    kg:wordCount 16 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w53974> a ontolex:Word ;
+    rdfs:label "마법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f53974> ;
+    kg:japaneseForm "魔法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "まほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53974> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E6%B3%95> ;
+    kg:jmdictEntry "1524230" ;
+    kg:japaneseLexeme wd:L1419311 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s53974-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f53974> a ontolex:Form ;
+    ontolex:writtenRep "마법"@ko, "魔法"@ko-Hani ;
+    ontolex:phoneticRep "마법"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s53974-1> a ontolex:LexicalSense ;
+    skos:definition "超自然的な能力を持って科学的に説明できない不思議なことをする術。"@ja ;
+    kg:japaneseEquivalent "魔法"@ja, "魔術"@ja, "妖術"@ja ;
+    kg:englishEquivalent "magic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w53992> a ontolex:Word ;
+    rdfs:label "마술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f53992> ;
+    kg:japaneseForm "魔術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "まじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53992> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E8%A1%93> ;
+    kg:jmdictEntry "1524130" ;
+    kg:japaneseLexeme wd:L1320268 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s53992-1>, <https://realcdh.github.io/kanjigo-lod/k/9B54#s53992-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f53992> a ontolex:Form ;
+    ontolex:writtenRep "마술"@ko, "魔術"@ko-Hani ;
+    ontolex:phoneticRep "마술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s53992-1> a ontolex:LexicalSense ;
+    skos:definition "すばやい手付きや仕掛けなどを利用し、人の目を巧妙に騙して人を楽しませる術。"@ja ;
+    kg:japaneseEquivalent "手品"@ja, "マジック"@ja ;
+    kg:englishEquivalent "magic; trick"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s53992-2> a ontolex:LexicalSense ;
+    skos:definition "超自然的な能力があって、科学的に説明できない不思議な事をする術。"@ja ;
+    kg:japaneseEquivalent "魔術"@ja, "魔法"@ja ;
+    kg:englishEquivalent "magic; spell"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w53975> a ontolex:Word ;
+    rdfs:label "마법사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f53975> ;
+    kg:japaneseForm "魔法師"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "まほうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53975> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E6%B3%95%E5%B8%AB> ;
+    kg:jmdictEntry "2872653" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s53975-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f53975> a ontolex:Form ;
+    ontolex:writtenRep "마법사"@ko, "魔法師"@ko-Hani ;
+    ontolex:phoneticRep "마법싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s53975-1> a ontolex:LexicalSense ;
+    skos:definition "超自然的な能力があって不思議なことができる術を持つ人。"@ja ;
+    kg:japaneseEquivalent "魔法使い"@ja, "魔法遣い"@ja ;
+    kg:englishEquivalent "wizard; sorcerer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w64695> a ontolex:Word ;
+    rdfs:label "마술사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f64695> ;
+    kg:japaneseForm "魔術師"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2B#kanji> ;
+    kg:japaneseReading "まじゅつし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64695> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E8%A1%93%E5%B8%AB> ;
+    kg:jmdictEntry "1524140" ;
+    kg:japaneseLexeme wd:L1834101 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s64695-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f64695> a ontolex:Form ;
+    ontolex:writtenRep "마술사"@ko, "魔術師"@ko-Hani ;
+    ontolex:phoneticRep "마술싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s64695-1> a ontolex:LexicalSense ;
+    skos:definition "魔術を専門的に行う人。"@ja ;
+    kg:japaneseEquivalent "魔術師"@ja, "手品師"@ja ;
+    kg:englishEquivalent "magician"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w50193> a ontolex:Word ;
+    rdfs:label "마"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f50193> ;
+    kg:japaneseForm "魔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji> ;
+    kg:japaneseReading "ま"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=50193> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94> ;
+    kg:jmdictEntry "1633990" ;
+    kg:japaneseLexeme wd:L1218976 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-1>, <https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-2>, <https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-3>, <https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-4> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f50193> a ontolex:Form ;
+    ontolex:writtenRep "마"@ko, "魔"@ko-Hani ;
+    ontolex:phoneticRep "마"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-1> a ontolex:LexicalSense ;
+    skos:definition "事がうまく行かないように妨害する、正体の分からない障害物。"@ja ;
+    kg:japaneseEquivalent "魔"@ja ;
+    kg:englishEquivalent "barrier; jinx"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-2> a ontolex:LexicalSense ;
+    skos:definition "不思議だったり良くない事がよく起こったりする場所や時。"@ja ;
+    kg:japaneseEquivalent "魔"@ja ;
+    kg:englishEquivalent "being evil; being ominous"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-3> a ontolex:LexicalSense ;
+    skos:definition "克服しがたい事や状況。"@ja ;
+    kg:japaneseEquivalent "魔"@ja ;
+    kg:englishEquivalent "difficulty; hardship"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s50193-4> a ontolex:LexicalSense ;
+    skos:definition "悪魔。または、悪魔のように悪事を働く人。"@ja ;
+    kg:japaneseEquivalent "化け物"@ja, "悪魔"@ja ;
+    kg:englishEquivalent "devil; evil spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w51548> a ontolex:Word ;
+    rdfs:label "마력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f51548> ;
+    kg:japaneseForm "魔力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "まりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51548> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E5%8A%9B> ;
+    kg:jmdictEntry "1524280" ;
+    kg:japaneseLexeme wd:L1419310 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s51548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f51548> a ontolex:Form ;
+    ontolex:writtenRep "마력"@ko, "魔力"@ko-Hani ;
+    ontolex:phoneticRep "마력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s51548-1> a ontolex:LexicalSense ;
+    skos:definition "人の心を引きつける不思議な力。"@ja ;
+    kg:japaneseEquivalent "魔力"@ja ;
+    kg:englishEquivalent "spell"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w51530> a ontolex:Word ;
+    rdfs:label "마녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f51530> ;
+    kg:japaneseForm "魔女"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    kg:japaneseReading "まじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51530> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E5%A5%B3> ;
+    kg:jmdictEntry "1524150" ;
+    ontolex:denotes wd:Q1616828 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567547> ;
+    kg:japaneseLexeme wd:L1834098 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s51530-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f51530> a ontolex:Form ;
+    ontolex:writtenRep "마녀"@ko, "魔女"@ko-Hani ;
+    ontolex:phoneticRep "마녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s51530-1> a ontolex:LexicalSense ;
+    skos:definition "人間に害を与える魔術を使う女性。"@ja ;
+    kg:japaneseEquivalent "魔女"@ja ;
+    kg:englishEquivalent "witch"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w53989> a ontolex:Word ;
+    rdfs:label "마수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f53989> ;
+    kg:japaneseForm "魔手"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/624B#kanji> ;
+    kg:japaneseReading "ましゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53989> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E6%89%8B> ;
+    kg:jmdictEntry "1524120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s53989-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f53989> a ontolex:Form ;
+    ontolex:writtenRep "마수"@ko, "魔手"@ko-Hani ;
+    ontolex:phoneticRep "마수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s53989-1> a ontolex:LexicalSense ;
+    skos:definition "人の心を惑わして邪道に導く悪知恵や手段。"@ja ;
+    kg:japaneseEquivalent "魔手"@ja ;
+    kg:englishEquivalent "evil hand; evil influence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w53998> a ontolex:Word ;
+    rdfs:label "마왕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f53998> ;
+    kg:japaneseForm "魔王"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/738B#kanji> ;
+    kg:japaneseReading "まおう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=53998> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%94%E7%8E%8B> ;
+    kg:jmdictEntry "1524060" ;
+    kg:japaneseLexeme wd:L1419312 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s53998-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f53998> a ontolex:Form ;
+    ontolex:writtenRep "마왕"@ko, "魔王"@ko-Hani ;
+    ontolex:phoneticRep "마왕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s53998-1> a ontolex:LexicalSense ;
+    skos:definition "悪魔の頭。"@ja ;
+    kg:japaneseEquivalent "魔王"@ja ;
+    kg:englishEquivalent "chief devil; Beelzebub"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#w51525> a ontolex:Word ;
+    rdfs:label "마귀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B54#f51525> ;
+    kg:japaneseForm "魔鬼"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B3C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=51525> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B54#s51525-1>, <https://realcdh.github.io/kanjigo-lod/k/9B54#s51525-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#f51525> a ontolex:Form ;
+    ontolex:writtenRep "마귀"@ko, "魔鬼"@ko-Hani ;
+    ontolex:phoneticRep "마귀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s51525-1> a ontolex:LexicalSense ;
+    skos:definition "悪い鬼。"@ja ;
+    kg:japaneseEquivalent "悪魔"@ja ;
+    kg:englishEquivalent "devil"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B54#s51525-2> a ontolex:LexicalSense ;
+    skos:definition "キリスト教で、神に対立する悪い存在。"@ja ;
+    kg:japaneseEquivalent "悪魔"@ja ;
+    kg:englishEquivalent "Satan"@en .

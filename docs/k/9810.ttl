@@ -1,0 +1,171 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9810.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9810#kanji> a kg:Kanji ;
+    rdfs:label "預"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54901686 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161800000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9810#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#r1> a kg:SoundPair ;
+    kg:onyomi "ヨ"@ja-Kana ;
+    kg:hangul "예"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/9810#w71102> a ontolex:Word ;
+    rdfs:label "예금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9810#f71102> ;
+    kg:japaneseForm "預金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "よきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71102> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%90%E9%87%91> ;
+    kg:jmdictEntry "1545020" ;
+    ontolex:denotes wd:Q5260774 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574292> ;
+    kg:japaneseLexeme wd:L1502980 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9810#s71102-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#f71102> a ontolex:Form ;
+    ontolex:writtenRep "예금"@ko, "預金"@ko-Hani ;
+    ontolex:phoneticRep "예ː금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9810#s71102-1> a ontolex:LexicalSense ;
+    skos:definition "銀行などの金融機関に金銭を預けること。また、その金銭。"@ja ;
+    kg:japaneseEquivalent "預金"@ja ;
+    kg:englishEquivalent "deposit; making a deposit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9810#w68571> a ontolex:Word ;
+    rdfs:label "예금주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9810#f68571> ;
+    kg:japaneseForm "預金主"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68571> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9810#s68571-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#f68571> a ontolex:Form ;
+    ontolex:writtenRep "예금주"@ko, "預金主"@ko-Hani ;
+    ontolex:phoneticRep "예ː금주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9810#s68571-1> a ontolex:LexicalSense ;
+    skos:definition "銀行に口座を開設し、金銭を貯蓄した人。"@ja ;
+    kg:japaneseEquivalent "口座名義人"@ja ;
+    kg:englishEquivalent "depositor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9810#w22031> a ontolex:Word ;
+    rdfs:label "예금액"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9810#f22031> ;
+    kg:japaneseForm "預金額"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/984D#kanji> ;
+    kg:japaneseReading "よきんがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22031> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9810#s22031-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#f22031> a ontolex:Form ;
+    ontolex:writtenRep "예금액"@ko, "預金額"@ko-Hani ;
+    ontolex:phoneticRep "예ː그맥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9810#s22031-1> a ontolex:LexicalSense ;
+    skos:definition "銀行などの金融機関に預けた金銭の額。"@ja ;
+    kg:japaneseEquivalent "預金額"@ja, "預金高"@ja ;
+    kg:englishEquivalent "deposited amount"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9810#w68589> a ontolex:MultiwordExpression ;
+    rdfs:label "예금 통장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9810#f68589> ;
+    kg:japaneseForm "預金通帳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E33#kanji> ;
+    kg:japaneseReading "よきんつうちょう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68589> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%90%E9%87%91%E9%80%9A%E5%B8%B3> ;
+    kg:jmdictEntry "1948240" ;
+    kg:japaneseLexeme wd:L1833931 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9810#s68589-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#f68589> a ontolex:Form ;
+    ontolex:writtenRep "예금 통장"@ko, "預金通帳"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/9810#s68589-1> a ontolex:LexicalSense ;
+    skos:definition "銀行が預金をした人に渡す、金銭の預け入れや払い戻しの金額を記入する帳面。"@ja ;
+    kg:japaneseEquivalent "預金通帳"@ja ;
+    kg:englishEquivalent "bank book; deposit passbook"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9810#w70102> a ontolex:Word ;
+    rdfs:label "예치"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9810#f70102> ;
+    kg:japaneseForm "預置"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70102> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9810#s70102-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#f70102> a ontolex:Form ;
+    ontolex:writtenRep "예치"@ko, "預置"@ko-Hani ;
+    ontolex:phoneticRep "예ː치"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9810#s70102-1> a ontolex:LexicalSense ;
+    skos:definition "金銭や物品を銀行や機関に預けておくこと。"@ja ;
+    kg:japaneseEquivalent "預け入れ"@ja, "預入"@ja ;
+    kg:englishEquivalent "depositing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9810#w70141> a ontolex:Word ;
+    rdfs:label "예탁"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9810#f70141> ;
+    kg:japaneseForm "預託"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A17#kanji> ;
+    kg:japaneseReading "よたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A0%90%E8%A8%97> ;
+    kg:jmdictEntry "1620080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9810#s70141-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#f70141> a ontolex:Form ;
+    ontolex:writtenRep "예탁"@ko, "預託"@ko-Hani ;
+    ontolex:phoneticRep "예ː탁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9810#s70141-1> a ontolex:LexicalSense ;
+    skos:definition "銀行などの金融機関に金銭や株式、物品などを預けること。"@ja ;
+    kg:japaneseEquivalent "預託"@ja ;
+    kg:englishEquivalent "depositing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9810#w70106> a ontolex:Word ;
+    rdfs:label "예치금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9810#f70106> ;
+    kg:japaneseForm "預置金"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F6E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70106> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9810#s70106-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9810#f70106> a ontolex:Form ;
+    ontolex:writtenRep "예치금"@ko, "預置金"@ko-Hani ;
+    ontolex:phoneticRep "예ː치금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9810#s70106-1> a ontolex:LexicalSense ;
+    skos:definition "銀行や機関に預けておいた金銭。"@ja ;
+    kg:japaneseEquivalent "預け入れ金"@ja, "預入金"@ja ;
+    kg:englishEquivalent "money on deposit"@en .

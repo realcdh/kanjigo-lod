@@ -1,0 +1,95 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63FA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63FA#kanji> a kg:Kanji ;
+    rdfs:label "揺"@ja ;
+    kg:koreanForm "搖"@ko-Hani ;
+    skos:exactMatch wd:Q55414687 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/63FA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#r1> a kg:SoundPair ;
+    kg:onyomi "ヨウ"@ja-Kana ;
+    kg:hangul "요"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#w69205> a ontolex:Word ;
+    rdfs:label "요동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63FA#f69205> ;
+    kg:japaneseForm "揺動"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    kg:japaneseReading "ようどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69205> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%BA%E5%8B%95> ;
+    kg:jmdictEntry "1855110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63FA#s69205-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#f69205> a ontolex:Form ;
+    ontolex:writtenRep "요동"@ko, "搖動"@ko-Hani ;
+    ontolex:phoneticRep "요동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#s69205-1> a ontolex:LexicalSense ;
+    skos:definition "揺れ動くこと。また、揺れ動かすこと。"@ja ;
+    kg:japaneseEquivalent "揺らぎ"@ja, "揺動"@ja, "動揺"@ja ;
+    kg:englishEquivalent "shaking; rocking; jolting"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#w69272> a ontolex:Word ;
+    rdfs:label "요람"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63FA#f69272> ;
+    kg:japaneseForm "揺籃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C43#kanji> ;
+    kg:japaneseReading "ようらん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69272> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%BA%E7%B1%83> ;
+    kg:jmdictEntry "1662250" ;
+    kg:japaneseLexeme wd:L1291063 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63FA#s69272-1>, <https://realcdh.github.io/kanjigo-lod/k/63FA#s69272-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#f69272> a ontolex:Form ;
+    ontolex:writtenRep "요람"@ko, "搖籃"@ko-Hani ;
+    ontolex:phoneticRep "요람"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#s69272-1> a ontolex:LexicalSense ;
+    skos:definition "幼児を入れてゆり動かして遊ばせたり寝かせたりする籠。"@ja ;
+    kg:japaneseEquivalent "揺籃"@ja, "揺り籠"@ja, "揺り篭"@ja ;
+    kg:englishEquivalent "cradle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#s69272-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)物事や文化が初めて生じた所。"@ja ;
+    kg:japaneseEquivalent "揺籃"@ja ;
+    kg:englishEquivalent "cradle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#w68894> a ontolex:Word ;
+    rdfs:label "요지부동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63FA#f68894> ;
+    kg:japaneseForm "揺之不動"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E4B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D5#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68894> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63FA#s68894-1>, <https://realcdh.github.io/kanjigo-lod/k/63FA#s68894-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#f68894> a ontolex:Form ;
+    ontolex:writtenRep "요지부동"@ko, "搖之不動"@ko-Hani ;
+    ontolex:phoneticRep "요지부동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#s68894-1> a ontolex:LexicalSense ;
+    skos:definition "揺すっても少しも動かないこと。"@ja ;
+    kg:japaneseEquivalent "不動"@ja ;
+    kg:englishEquivalent "being unmovable; being unshakeable"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63FA#s68894-2> a ontolex:LexicalSense ;
+    skos:definition "考えや信念が変わらないで確実なこと。"@ja ;
+    kg:japaneseEquivalent "不動"@ja ;
+    kg:englishEquivalent "being firm; being adamant; being determined"@en .

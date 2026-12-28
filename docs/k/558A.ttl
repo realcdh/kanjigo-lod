@@ -1,0 +1,46 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/558A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/558A#kanji> a kg:Kanji ;
+    rdfs:label "喊"@ja ;
+    skos:exactMatch wd:Q109739273 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/558A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/558A#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "함"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/558A#w84284> a ontolex:Word ;
+    rdfs:label "함성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/558A#f84284> ;
+    kg:japaneseForm "喊声"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/558A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F0#kanji> ;
+    kg:japaneseReading "かんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84284> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%96%8A%E5%A3%B0> ;
+    kg:jmdictEntry "2100230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/558A#s84284-1> .
+<https://realcdh.github.io/kanjigo-lod/k/558A#f84284> a ontolex:Form ;
+    ontolex:writtenRep "함성"@ko, "喊聲"@ko-Hani ;
+    ontolex:phoneticRep "함ː성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/558A#s84284-1> a ontolex:LexicalSense ;
+    skos:definition "多数の人が同時に叫ぶ声。"@ja ;
+    kg:japaneseEquivalent "喊声"@ja, "叫び声"@ja, "鬨の声"@ja ;
+    kg:englishEquivalent "cry; shout; roar; yell"@en .

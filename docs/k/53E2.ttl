@@ -1,0 +1,66 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53E2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53E2#kanji> a kg:Kanji ;
+    rdfs:label "叢"@ja ;
+    skos:exactMatch wd:Q109738718 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53E2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/53E2#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "총"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/53E2#w80494> a ontolex:Word ;
+    rdfs:label "총서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53E2#f80494> ;
+    kg:japaneseForm "叢書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53E2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "そうしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80494> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%A2%E6%9B%B8> ;
+    kg:jmdictEntry "1399040" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571468> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53E2#s80494-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53E2#f80494> a ontolex:Form ;
+    ontolex:writtenRep "총서"@ko, "叢書"@ko-Hani ;
+    ontolex:phoneticRep "총서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53E2#s80494-1> a ontolex:LexicalSense ;
+    skos:definition "同じタイトルや形式に従って引き続き出版された一連の書物。"@ja ;
+    kg:japaneseEquivalent "叢書"@ja, "双書"@ja, "シリーズ"@ja ;
+    kg:englishEquivalent "collection of books; series"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53E2#w80475> a ontolex:Word ;
+    rdfs:label "총론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53E2#f80475> ;
+    kg:japaneseForm "叢論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53E2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "そうろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80475> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53E2#s80475-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53E2#f80475> a ontolex:Form ;
+    ontolex:writtenRep "총론"@ko, "叢論"@ko-Hani ;
+    ontolex:phoneticRep "총논"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53E2#s80475-1> a ontolex:LexicalSense ;
+    skos:definition "関連のある色々な論文や論説などを集めた文章。"@ja ;
+    kg:japaneseEquivalent "叢論"@ja ;
+    kg:englishEquivalent "collection of essays"@en .

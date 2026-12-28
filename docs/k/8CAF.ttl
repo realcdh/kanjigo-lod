@@ -1,0 +1,243 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CAF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji> a kg:Kanji ;
+    rdfs:label "貯"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54881998 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151390000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8CAF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#r1> a kg:SoundPair ;
+    kg:onyomi "チョ"@ja-Kana ;
+    kg:hangul "저"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74072> a ontolex:Word ;
+    rdfs:label "저금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74072> ;
+    kg:japaneseForm "貯金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ちょきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74072> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AF%E9%87%91> ;
+    kg:jmdictEntry "1427170" ;
+    kg:japaneseLexeme wd:L1412103 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74072-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74072> a ontolex:Form ;
+    ontolex:writtenRep "저금"@ko, "貯金"@ko-Hani ;
+    ontolex:phoneticRep "저ː금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74072-1> a ontolex:LexicalSense ;
+    skos:definition "金をためたり、銀行などの金融機関に預けたりすること。また、その金。"@ja ;
+    kg:japaneseEquivalent "貯金"@ja ;
+    kg:englishEquivalent "saving; savings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w71229> a ontolex:Word ;
+    rdfs:label "저축"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f71229> ;
+    kg:japaneseForm "貯蓄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/84C4#kanji> ;
+    kg:japaneseReading "ちょちく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71229> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AF%E8%93%84> ;
+    kg:jmdictEntry "1597700" ;
+    ontolex:denotes wd:Q319622 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573749> ;
+    kg:japaneseLexeme wd:L1412104 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s71229-1>, <https://realcdh.github.io/kanjigo-lod/k/8CAF#s71229-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f71229> a ontolex:Form ;
+    ontolex:writtenRep "저축"@ko, "貯蓄"@ko-Hani ;
+    ontolex:phoneticRep "저ː축"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s71229-1> a ontolex:LexicalSense ;
+    skos:definition "金や財物などをたくわえること。"@ja ;
+    kg:japaneseEquivalent "貯蓄"@ja ;
+    kg:englishEquivalent "saving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s71229-2> a ontolex:LexicalSense ;
+    skos:definition "所得のうち、消費されないで残った部分。"@ja ;
+    kg:japaneseEquivalent "貯蓄"@ja ;
+    kg:englishEquivalent "savings"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74621> a ontolex:Word ;
+    rdfs:label "저장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74621> ;
+    kg:japaneseForm "貯蔵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8535#kanji> ;
+    kg:japaneseReading "ちょぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74621> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AF%E8%94%B5> ;
+    kg:jmdictEntry "1427220" ;
+    kg:japaneseLexeme wd:L1412105 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74621-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74621> a ontolex:Form ;
+    ontolex:writtenRep "저장"@ko, "貯藏"@ko-Hani ;
+    ontolex:phoneticRep "저ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74621-1> a ontolex:LexicalSense ;
+    skos:definition "物や財貨などをためておくこと。"@ja ;
+    kg:japaneseEquivalent "貯蔵"@ja, "保存"@ja ;
+    kg:englishEquivalent "storage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74074> a ontolex:Word ;
+    rdfs:label "저금통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74074> ;
+    kg:japaneseForm "貯金筒"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B52#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74074> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74074-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74074> a ontolex:Form ;
+    ontolex:writtenRep "저금통"@ko, "貯金筒"@ko-Hani ;
+    ontolex:phoneticRep "저ː금통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74074-1> a ontolex:LexicalSense ;
+    skos:definition "金をためておく箱。"@ja ;
+    kg:japaneseEquivalent "貯金箱"@ja ;
+    kg:englishEquivalent "money bank; coin bank; piggy bank"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74878> a ontolex:Word ;
+    rdfs:label "저수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74878> ;
+    kg:japaneseForm "貯水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "ちょすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74878> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AF%E6%B0%B4> ;
+    kg:jmdictEntry "1427200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74878-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74878> a ontolex:Form ;
+    ontolex:writtenRep "저수"@ko, "貯水"@ko-Hani ;
+    ontolex:phoneticRep "저ː수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74878-1> a ontolex:LexicalSense ;
+    skos:definition "水を人工的にためておくこと。また、その水。"@ja ;
+    kg:japaneseEquivalent "貯水"@ja ;
+    kg:englishEquivalent "water reserves"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74881> a ontolex:Word ;
+    rdfs:label "저수지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74881> ;
+    kg:japaneseForm "貯水池"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C60#kanji> ;
+    kg:japaneseReading "ちょすいち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74881> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AF%E6%B0%B4%E6%B1%A0> ;
+    kg:jmdictEntry "1427210" ;
+    ontolex:denotes wd:Q131681 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573740> ;
+    kg:japaneseLexeme wd:L1412106 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74881-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74881> a ontolex:Form ;
+    ontolex:writtenRep "저수지"@ko, "貯水池"@ko-Hani ;
+    ontolex:phoneticRep "저ː수지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74881-1> a ontolex:LexicalSense ;
+    skos:definition "農業や水力発電などに利用するために、河川や谷をせき止めて水をためておいた大きい池。"@ja ;
+    kg:japaneseEquivalent "貯水池"@ja ;
+    kg:englishEquivalent "reservoir"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74648> a ontolex:Word ;
+    rdfs:label "저축률"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74648> ;
+    kg:japaneseForm "貯蓄率"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/84C4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    kg:japaneseReading "ちょちくりつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74648> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74648-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74648> a ontolex:Form ;
+    ontolex:writtenRep "저축률"@ko, "貯蓄率"@ko-Hani ;
+    ontolex:phoneticRep "저ː충뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74648-1> a ontolex:LexicalSense ;
+    skos:definition "所得に対する貯蓄の割合。"@ja ;
+    kg:japaneseEquivalent "貯蓄率"@ja ;
+    kg:englishEquivalent "savings rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74622> a ontolex:Word ;
+    rdfs:label "저장고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74622> ;
+    kg:japaneseForm "貯蔵庫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8535#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EAB#kanji> ;
+    kg:japaneseReading "ちょぞうこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74622> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AF%E8%94%B5%E5%BA%AB> ;
+    kg:jmdictEntry "1942660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74622-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74622> a ontolex:Form ;
+    ontolex:writtenRep "저장고"@ko, "貯藏庫"@ko-Hani ;
+    ontolex:phoneticRep "저ː장고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74622-1> a ontolex:LexicalSense ;
+    skos:definition "物や財貨などをためておく倉庫。"@ja ;
+    kg:japaneseEquivalent "貯蔵庫"@ja ;
+    kg:englishEquivalent "storage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74649> a ontolex:MultiwordExpression ;
+    rdfs:label "저축 예금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74649> ;
+    kg:japaneseForm "貯蓄預金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/84C4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9810#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "ちょちくよきん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74649> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74649-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74649> a ontolex:Form ;
+    ontolex:writtenRep "저축 예금"@ko, "貯蓄預金"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74649-1> a ontolex:LexicalSense ;
+    skos:definition "貯蓄や利息を増やしていくための個人向けの預金。"@ja ;
+    kg:japaneseEquivalent "貯蓄預金"@ja ;
+    kg:englishEquivalent "savings deposit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#w74075> a ontolex:MultiwordExpression ;
+    rdfs:label "저금 통장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8CAF#f74075> ;
+    kg:japaneseForm "貯金通帳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8CAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E33#kanji> ;
+    kg:japaneseReading "ちょきんつうちょう"@ja-Hira ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74075> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B2%AF%E9%87%91%E9%80%9A%E5%B8%B3> ;
+    kg:jmdictEntry "1427180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8CAF#s74075-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#f74075> a ontolex:Form ;
+    ontolex:writtenRep "저금 통장"@ko, "貯金通帳"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8CAF#s74075-1> a ontolex:LexicalSense ;
+    skos:definition "銀行などで貯金した人に交付する、預け入れ・引き出しを記入する帳簿。"@ja ;
+    kg:japaneseEquivalent "貯金通帳"@ja ;
+    kg:englishEquivalent "passbook"@en .

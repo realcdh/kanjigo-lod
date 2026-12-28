@@ -1,0 +1,233 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D3E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji> a kg:Kanji ;
+    rdfs:label "派"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918654 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161480000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6D3E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#r1> a kg:SoundPair ;
+    kg:onyomi "ハ"@ja-Kana ;
+    kg:hangul "파"@ko ;
+    kg:wordCount 44 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w80561> a ontolex:Word ;
+    rdfs:label "파출소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f80561> ;
+    kg:japaneseForm "派出所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "はしゅつじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80561> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE%E5%87%BA%E6%89%80> ;
+    kg:jmdictEntry "1582940" ;
+    kg:japaneseLexeme wd:L1410785 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s80561-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f80561> a ontolex:Form ;
+    ontolex:writtenRep "파출소"@ko, "派出所"@ko-Hani ;
+    ontolex:phoneticRep "파출쏘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s80561-1> a ontolex:LexicalSense ;
+    skos:definition "警察署の管轄地域内である洞ごとに警察官を派遣して、業務を処理する所。"@ja ;
+    kg:japaneseEquivalent "派出所"@ja, "交番"@ja, "駐在所"@ja ;
+    kg:englishEquivalent "police substation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w82684> a ontolex:Word ;
+    rdfs:label "파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f82684> ;
+    kg:japaneseForm "派"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji> ;
+    kg:japaneseReading "は"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82684> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE> ;
+    kg:jmdictEntry "1471120" ;
+    kg:japaneseLexeme wd:L689090 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82684-1>, <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82684-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f82684> a ontolex:Form ;
+    ontolex:writtenRep "파"@ko, "派"@ko-Hani ;
+    ontolex:phoneticRep "파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82684-1> a ontolex:LexicalSense ;
+    skos:definition "理念・主義・思想・行動などの違いによって枝分かれした人々の集団。"@ja ;
+    kg:japaneseEquivalent "派"@ja ;
+    kg:englishEquivalent "faction; party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82684-2> a ontolex:LexicalSense ;
+    skos:definition "一つのもとから分かれ出た系統。"@ja ;
+    kg:japaneseEquivalent "派"@ja ;
+    kg:englishEquivalent "clan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w82352> a ontolex:Word ;
+    rdfs:label "파병"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f82352> ;
+    kg:japaneseForm "派兵"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5175#kanji> ;
+    kg:japaneseReading "はへい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82352> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE%E5%85%B5> ;
+    kg:jmdictEntry "1625500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82352-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f82352> a ontolex:Form ;
+    ontolex:writtenRep "파병"@ko, "派兵"@ko-Hani ;
+    ontolex:phoneticRep "파병"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82352-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊を派遣すること。"@ja ;
+    kg:japaneseEquivalent "派兵"@ja ;
+    kg:englishEquivalent "sending troops; dispatching troops"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w82371> a ontolex:Word ;
+    rdfs:label "파생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f82371> ;
+    kg:japaneseForm "派生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "はせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82371> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE%E7%94%9F> ;
+    kg:jmdictEntry "1471150" ;
+    kg:japaneseLexeme wd:L1410782 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82371-1>, <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82371-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f82371> a ontolex:Form ;
+    ontolex:writtenRep "파생"@ko, "派生"@ko-Hani ;
+    ontolex:phoneticRep "파생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82371-1> a ontolex:LexicalSense ;
+    skos:definition "元の物から分かれて生じること。"@ja ;
+    kg:japaneseEquivalent "派生"@ja ;
+    kg:englishEquivalent "derivation; spin-off"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82371-2> a ontolex:LexicalSense ;
+    skos:definition "言語において実質形態素に接辞がついて新しい単語を作ること、またその言葉。"@ja ;
+    kg:japaneseEquivalent "派生"@ja ;
+    kg:englishEquivalent "derivation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w82394> a ontolex:Word ;
+    rdfs:label "파송"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f82394> ;
+    kg:japaneseForm "派送"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9001#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82394> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82394-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f82394> a ontolex:Form ;
+    ontolex:writtenRep "파송"@ko, "派送"@ko-Hani ;
+    ontolex:phoneticRep "파송"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82394-1> a ontolex:LexicalSense ;
+    skos:definition "任務を与え、人を送ること。"@ja ;
+    kg:japaneseEquivalent "派遣"@ja ;
+    kg:englishEquivalent "sending; dispatching"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w82692> a ontolex:Word ;
+    rdfs:label "파견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f82692> ;
+    kg:japaneseForm "派遣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9063#kanji> ;
+    kg:japaneseReading "はけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82692> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE%E9%81%A3> ;
+    kg:jmdictEntry "1471130" ;
+    kg:japaneseLexeme wd:L1410784 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82692-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f82692> a ontolex:Form ;
+    ontolex:writtenRep "파견"@ko, "派遣"@ko-Hani ;
+    ontolex:phoneticRep "파견"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82692-1> a ontolex:LexicalSense ;
+    skos:definition "ある使命をもっておもむかせること。"@ja ;
+    kg:japaneseEquivalent "派遣"@ja ;
+    kg:englishEquivalent "sending; dispatching"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w82349> a ontolex:Word ;
+    rdfs:label "파벌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f82349> ;
+    kg:japaneseForm "派閥"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A5#kanji> ;
+    kg:japaneseReading "はばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82349> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE%E9%96%A5> ;
+    kg:jmdictEntry "1471180" ;
+    ontolex:denotes wd:Q1393724 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82349-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f82349> a ontolex:Form ;
+    ontolex:writtenRep "파벌"@ko, "派閥"@ko-Hani ;
+    ontolex:phoneticRep "파벌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82349-1> a ontolex:LexicalSense ;
+    skos:definition "利益や損害によって枝分かれた人の集団。"@ja ;
+    kg:japaneseEquivalent "派閥"@ja ;
+    kg:englishEquivalent "faction; clique"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w80557> a ontolex:Word ;
+    rdfs:label "파출부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f80557> ;
+    kg:japaneseForm "派出婦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji> ;
+    kg:japaneseReading "はしゅつふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80557> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE%E5%87%BA%E5%A9%A6> ;
+    kg:jmdictEntry "1740780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s80557-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f80557> a ontolex:Form ;
+    ontolex:writtenRep "파출부"@ko, "派出婦"@ko-Hani ;
+    ontolex:phoneticRep "파출부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s80557-1> a ontolex:LexicalSense ;
+    skos:definition "家庭に出向き、家事を手伝うために雇われる女性。"@ja ;
+    kg:japaneseEquivalent "家政婦"@ja, "派出婦"@ja ;
+    kg:englishEquivalent "housekeeper; housemaid"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#w82374> a ontolex:Word ;
+    rdfs:label "파생어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D3E#f82374> ;
+    kg:japaneseForm "派生語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D3E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "はせいご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82374> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B4%BE%E7%94%9F%E8%AA%9E> ;
+    kg:jmdictEntry "1471160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D3E#s82374-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#f82374> a ontolex:Form ;
+    ontolex:writtenRep "파생어"@ko, "派生語"@ko-Hani ;
+    ontolex:phoneticRep "파생어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D3E#s82374-1> a ontolex:LexicalSense ;
+    skos:definition "「実質形態素（自立語と似たようなもの）」に接辞などが付いて作られた語。"@ja ;
+    kg:japaneseEquivalent "派生語"@ja ;
+    kg:englishEquivalent "derivative"@en .

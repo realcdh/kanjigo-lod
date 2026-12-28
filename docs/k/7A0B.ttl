@@ -1,0 +1,57 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A0B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A0B#kanji> a kg:Kanji ;
+    rdfs:label "程"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901593 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151430000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7A0B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0B#r1> a kg:SoundPair ;
+    kg:onyomi "テイ"@ja-Kana ;
+    kg:hangul "정"@ko ;
+    kg:wordCount 16 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/7A0B#w70876> a ontolex:Word ;
+    rdfs:label "정도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A0B#f70876> ;
+    kg:japaneseForm "程度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "ていど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70876> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A8%8B%E5%BA%A6> ;
+    kg:jmdictEntry "1436540" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A0B#s70876-1>, <https://realcdh.github.io/kanjigo-lod/k/7A0B#s70876-2>, <https://realcdh.github.io/kanjigo-lod/k/7A0B#s70876-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7A0B#f70876> a ontolex:Form ;
+    ontolex:writtenRep "정도"@ko, "程度"@ko-Hani ;
+    ontolex:phoneticRep "정도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A0B#s70876-1> a ontolex:LexicalSense ;
+    skos:definition "物事の性質や価値を優劣や多少、高低などで表す分量や水準。"@ja ;
+    kg:japaneseEquivalent "程度"@ja, "度合"@ja, "度合い"@ja, "度"@ja ;
+    kg:englishEquivalent "degree"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0B#s70876-2> a ontolex:LexicalSense ;
+    skos:definition "許容される一定の水準。また、適当な限度。"@ja ;
+    kg:japaneseEquivalent "程度"@ja, "度"@ja ;
+    kg:englishEquivalent "line"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7A0B#s70876-3> a ontolex:LexicalSense ;
+    skos:definition "それだけの分量や水準。"@ja ;
+    kg:japaneseEquivalent "程度"@ja, "ほど"@ja, "くらい"@ja ;
+    kg:englishEquivalent "being approximate"@en .

@@ -1,0 +1,734 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/610F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/610F#kanji> a kg:Kanji ;
+    rdfs:label "意"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54872622 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130060000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/610F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#r1> a kg:SoundPair ;
+    kg:onyomi "イ"@ja-Kana ;
+    kg:hangul "의"@ko ;
+    kg:wordCount 113 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w62385> a ontolex:Word ;
+    rdfs:label "의미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f62385> ;
+    kg:japaneseForm "意味"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5473#kanji> ;
+    kg:japaneseReading "いみ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62385> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%91%B3> ;
+    kg:jmdictEntry "1156800" ;
+    ontolex:denotes wd:Q183046 ;
+    kg:japaneseLexeme wd:L1223752 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s62385-1>, <https://realcdh.github.io/kanjigo-lod/k/610F#s62385-2>, <https://realcdh.github.io/kanjigo-lod/k/610F#s62385-3> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f62385> a ontolex:Form ;
+    ontolex:writtenRep "의미"@ko, "意味"@ko-Hani ;
+    ontolex:phoneticRep "의ː미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s62385-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や文章、記号などが示す内容。"@ja ;
+    kg:japaneseEquivalent "意味"@ja ;
+    kg:englishEquivalent "meaning; sense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s62385-2> a ontolex:LexicalSense ;
+    skos:definition "ある事、行動、現象などに含み隠されている内容。"@ja ;
+    kg:japaneseEquivalent "意味"@ja ;
+    kg:englishEquivalent "implication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s62385-3> a ontolex:LexicalSense ;
+    skos:definition "ある事、行動、現象などが持っている価値や重要性。"@ja ;
+    kg:japaneseEquivalent "意味"@ja ;
+    kg:englishEquivalent "significance; meaning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w24068> a ontolex:Word ;
+    rdfs:label "의도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f24068> ;
+    kg:japaneseForm "意図"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> ;
+    kg:japaneseReading "いと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24068> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%9B%B3> ;
+    kg:jmdictEntry "1156690" ;
+    kg:japaneseLexeme wd:L1337489 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s24068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f24068> a ontolex:Form ;
+    ontolex:writtenRep "의도"@ko, "意圖"@ko-Hani ;
+    ontolex:phoneticRep "의ː도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24068-1> a ontolex:LexicalSense ;
+    skos:definition "何かをしようとする考えや計画。"@ja ;
+    kg:japaneseEquivalent "意図"@ja, "思惑"@ja ;
+    kg:englishEquivalent "intention; purpose; aim"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71920> a ontolex:Word ;
+    rdfs:label "의외"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71920> ;
+    kg:japaneseForm "意外"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji> ;
+    kg:japaneseReading "いがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71920> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%A4%96> ;
+    kg:jmdictEntry "1156410" ;
+    kg:japaneseLexeme wd:L1319308 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71920-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71920> a ontolex:Form ;
+    ontolex:writtenRep "의외"@ko, "意外"@ko-Hani ;
+    ontolex:phoneticRep "의ː외"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71920-1> a ontolex:LexicalSense ;
+    skos:definition "予想できなかったり考えられなかったりしたこと。"@ja ;
+    kg:japaneseEquivalent "意外"@ja, "案外"@ja ;
+    kg:englishEquivalent "being unexpected"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w24101> a ontolex:Word ;
+    rdfs:label "의지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f24101> ;
+    kg:japaneseForm "意志"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD7#kanji> ;
+    kg:japaneseReading "いし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24101> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%BF%97> ;
+    kg:jmdictEntry "1156560" ;
+    ontolex:denotes wd:Q364340 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564248> ;
+    kg:japaneseLexeme wd:L1231365 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s24101-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f24101> a ontolex:Form ;
+    ontolex:writtenRep "의지"@ko, "意志"@ko-Hani ;
+    ontolex:phoneticRep "의ː지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24101-1> a ontolex:LexicalSense ;
+    skos:definition "物事を成し遂げようとする志。"@ja ;
+    kg:japaneseEquivalent "意志"@ja ;
+    kg:englishEquivalent "will; volition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w24079> a ontolex:Word ;
+    rdfs:label "의사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f24079> ;
+    kg:japaneseForm "意思"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/601D#kanji> ;
+    kg:japaneseReading "いし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24079> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%80%9D> ;
+    kg:jmdictEntry "1156610" ;
+    kg:japaneseLexeme wd:L1231363 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s24079-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f24079> a ontolex:Form ;
+    ontolex:writtenRep "의사"@ko, "意思"@ko-Hani ;
+    ontolex:phoneticRep "의사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24079-1> a ontolex:LexicalSense ;
+    skos:definition "何かをしようという考え。"@ja ;
+    kg:japaneseEquivalent "意思"@ja ;
+    kg:englishEquivalent "mind; intention"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w24094> a ontolex:Word ;
+    rdfs:label "의욕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f24094> ;
+    kg:japaneseForm "意欲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji> ;
+    kg:japaneseReading "いよく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24094> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%AC%B2> ;
+    kg:jmdictEntry "1587690" ;
+    kg:japaneseLexeme wd:L1380706 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s24094-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f24094> a ontolex:Form ;
+    ontolex:writtenRep "의욕"@ko, "意欲"@ko-Hani ;
+    ontolex:phoneticRep "의ː욕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24094-1> a ontolex:LexicalSense ;
+    skos:definition "何かをしようとする積極的な気持ちや意志。"@ja ;
+    kg:japaneseEquivalent "意欲"@ja, "意気込み"@ja ;
+    kg:englishEquivalent "volition; zeal; enthusiasm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71118> a ontolex:Word ;
+    rdfs:label "의견"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71118> ;
+    kg:japaneseForm "意見"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/898B#kanji> ;
+    kg:japaneseReading "いけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71118> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%A6%8B> ;
+    kg:jmdictEntry "1156530" ;
+    ontolex:denotes wd:Q3962655 ;
+    kg:japaneseLexeme wd:L1041726 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71118-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71118> a ontolex:Form ;
+    ontolex:writtenRep "의견"@ko, "意見"@ko-Hani ;
+    ontolex:phoneticRep "의ː견"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71118-1> a ontolex:LexicalSense ;
+    skos:definition "ある対象や現象などに対して判断して持つ考え。"@ja ;
+    kg:japaneseEquivalent "意見"@ja ;
+    kg:englishEquivalent "opinion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w24080> a ontolex:Word ;
+    rdfs:label "의식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f24080> ;
+    kg:japaneseForm "意識"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji> ;
+    kg:japaneseReading "いしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24080> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%AD%98> ;
+    kg:jmdictEntry "1156640" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564260> ;
+    kg:japaneseLexeme wd:L1041737 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s24080-1>, <https://realcdh.github.io/kanjigo-lod/k/610F#s24080-2> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f24080> a ontolex:Form ;
+    ontolex:writtenRep "의식"@ko, "意識"@ko-Hani ;
+    ontolex:phoneticRep "의ː식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24080-1> a ontolex:LexicalSense ;
+    skos:definition "精神が正常である状態で、何かを自覚したり認識したりすることができる機能。"@ja ;
+    kg:japaneseEquivalent "意識"@ja ;
+    kg:englishEquivalent "consciousness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24080-2> a ontolex:LexicalSense ;
+    skos:definition "個人や集団がもっている、ある物事に対する感情や考え。"@ja ;
+    kg:japaneseEquivalent "意識"@ja ;
+    kg:englishEquivalent "awareness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71411> a ontolex:Word ;
+    rdfs:label "의중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71411> ;
+    kg:japaneseForm "意中"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    kg:japaneseReading "いちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71411> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E4%B8%AD> ;
+    kg:jmdictEntry "1156750" ;
+    kg:japaneseLexeme wd:L1321443 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71411-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71411> a ontolex:Form ;
+    ontolex:writtenRep "의중"@ko, "意中"@ko-Hani ;
+    ontolex:phoneticRep "의ː중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71411-1> a ontolex:LexicalSense ;
+    skos:definition "心の中。"@ja ;
+    kg:japaneseEquivalent "意中"@ja ;
+    kg:englishEquivalent "intention"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71433> a ontolex:Word ;
+    rdfs:label "의향"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71433> ;
+    kg:japaneseForm "意向"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5411#kanji> ;
+    kg:japaneseReading "いこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71433> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%90%91> ;
+    kg:jmdictEntry "1587200" ;
+    kg:japaneseLexeme wd:L1319781 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71433-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71433> a ontolex:Form ;
+    ontolex:writtenRep "의향"@ko, "意向"@ko-Hani ;
+    ontolex:phoneticRep "의ː향"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71433-1> a ontolex:LexicalSense ;
+    skos:definition "心の向かう方向や何かをしようとする考え。"@ja ;
+    kg:japaneseEquivalent "意向"@ja, "意嚮"@ja ;
+    kg:englishEquivalent "intention; mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71648> a ontolex:Word ;
+    rdfs:label "의기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71648> ;
+    kg:japaneseForm "意気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "いき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71648> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%B0%97> ;
+    kg:jmdictEntry "1156430" ;
+    kg:japaneseLexeme wd:L1319353 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71648-1>, <https://realcdh.github.io/kanjigo-lod/k/610F#s71648-2>, <https://realcdh.github.io/kanjigo-lod/k/610F#s71648-3> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71648> a ontolex:Form ;
+    ontolex:writtenRep "의기"@ko, "意氣"@ko-Hani ;
+    ontolex:phoneticRep "의ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71648-1> a ontolex:LexicalSense ;
+    skos:definition "何か事をしようという積極的な心持ち。"@ja ;
+    kg:japaneseEquivalent "意気"@ja, "心意気"@ja ;
+    kg:englishEquivalent "morale"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71648-2> a ontolex:LexicalSense ;
+    skos:definition "誇るべき健気な心がけ。"@ja ;
+    kg:japaneseEquivalent "意気"@ja, "心意気"@ja ;
+    kg:englishEquivalent "righteous mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71648-3> a ontolex:LexicalSense ;
+    skos:definition "生まれつきの性質。また、それが表れたさま。"@ja ;
+    kg:japaneseEquivalent "意気"@ja, "気立て"@ja, "気性"@ja, "心意気"@ja ;
+    kg:englishEquivalent "spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71856> a ontolex:Word ;
+    rdfs:label "의의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71856> ;
+    kg:japaneseForm "意義"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FA9#kanji> ;
+    kg:japaneseReading "いぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71856> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E7%BE%A9> ;
+    kg:jmdictEntry "1156520" ;
+    kg:japaneseLexeme wd:L1041699 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71856-1>, <https://realcdh.github.io/kanjigo-lod/k/610F#s71856-2>, <https://realcdh.github.io/kanjigo-lod/k/610F#s71856-3> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71856> a ontolex:Form ;
+    ontolex:writtenRep "의의"@ko, "意義"@ko-Hani ;
+    ontolex:phoneticRep "의ː의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71856-1> a ontolex:LexicalSense ;
+    skos:definition "言葉や文章によって表される深い意味。"@ja ;
+    kg:japaneseEquivalent "意義"@ja ;
+    kg:englishEquivalent "meaning; sense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71856-2> a ontolex:LexicalSense ;
+    skos:definition "ある事実や行為などがもつ重要性や価値。"@ja ;
+    kg:japaneseEquivalent "意義"@ja ;
+    kg:englishEquivalent "significance; meaning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71856-3> a ontolex:LexicalSense ;
+    skos:definition "一つの言葉が表す内容。"@ja ;
+    kg:japaneseEquivalent "意義"@ja ;
+    kg:englishEquivalent "meaning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71907> a ontolex:Word ;
+    rdfs:label "의역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71907> ;
+    kg:japaneseForm "意訳"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A33#kanji> ;
+    kg:japaneseReading "いやく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71907> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%A8%B3> ;
+    kg:jmdictEntry "1156840" ;
+    kg:japaneseLexeme wd:L1325764 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71907-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71907> a ontolex:Form ;
+    ontolex:writtenRep "의역"@ko, "意譯"@ko-Hani ;
+    ontolex:phoneticRep "의ː역"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71907-1> a ontolex:LexicalSense ;
+    skos:definition "外国語で書かれたものを単語や句・節にこだわらず、全体の意味をくみとって自然に翻訳すること。また、その翻訳。"@ja ;
+    kg:japaneseEquivalent "意訳"@ja ;
+    kg:englishEquivalent "liberal translation; free translation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71705> a ontolex:Word ;
+    rdfs:label "의미론"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71705> ;
+    kg:japaneseForm "意味論"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5473#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8AD6#kanji> ;
+    kg:japaneseReading "いみろん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71705> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%91%B3%E8%AB%96> ;
+    kg:jmdictEntry "1156830" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564060> ;
+    kg:japaneseLexeme wd:L1828711 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71705-1>, <https://realcdh.github.io/kanjigo-lod/k/610F#s71705-2> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71705> a ontolex:Form ;
+    ontolex:writtenRep "의미론"@ko, "意味論"@ko-Hani ;
+    ontolex:phoneticRep "의ː미론"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71705-1> a ontolex:LexicalSense ;
+    skos:definition "論理学で、記号とそれが指し示す対象との関係を研究する学問。"@ja ;
+    kg:japaneseEquivalent "意味論"@ja ;
+    kg:englishEquivalent "semantics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71705-2> a ontolex:LexicalSense ;
+    skos:definition "言語学で、言語の意味を研究する学問。"@ja ;
+    kg:japaneseEquivalent "意味論"@ja ;
+    kg:englishEquivalent "semantics"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w24072> a ontolex:Word ;
+    rdfs:label "의도적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f24072> ;
+    kg:japaneseForm "意図的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いとてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24072> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%9B%B3%E7%9A%84> ;
+    kg:jmdictEntry "1156700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s24072-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f24072> a ontolex:Form ;
+    ontolex:writtenRep "의도적"@ko, "意圖的"@ko-Hani ;
+    ontolex:phoneticRep "의ː도적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24072-1> a ontolex:LexicalSense ;
+    skos:definition "ある計画や考え、志などを遂げるために、わざとすること。"@ja ;
+    kg:japaneseEquivalent "意図的"@ja ;
+    kg:englishEquivalent "being intentional; being deliberate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w24070> a ontolex:Word ;
+    rdfs:label "의도적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f24070> ;
+    kg:japaneseForm "意図的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いとてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24070> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%9B%B3%E7%9A%84> ;
+    kg:jmdictEntry "1156700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s24070-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f24070> a ontolex:Form ;
+    ontolex:writtenRep "의도적"@ko, "意圖的"@ko-Hani ;
+    ontolex:phoneticRep "의ː도적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s24070-1> a ontolex:LexicalSense ;
+    skos:definition "ある計画や考え、志などを遂げるために、わざとするさま。"@ja ;
+    kg:japaneseEquivalent "意図的"@ja ;
+    kg:englishEquivalent "intentional; deliberate; intended"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71417> a ontolex:Word ;
+    rdfs:label "의지력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71417> ;
+    kg:japaneseForm "意志力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "いしりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71417> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E5%BF%97%E5%8A%9B> ;
+    kg:jmdictEntry "2518200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71417-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71417> a ontolex:Form ;
+    ontolex:writtenRep "의지력"@ko, "意志力"@ko-Hani ;
+    ontolex:phoneticRep "의ː지력"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71417-1> a ontolex:LexicalSense ;
+    skos:definition "何かを成し遂げようとする志を揺ぎなく維持していく力。"@ja ;
+    kg:japaneseEquivalent "意志力"@ja ;
+    kg:englishEquivalent "willpower"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71926> a ontolex:Word ;
+    rdfs:label "의욕적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71926> ;
+    kg:japaneseForm "意欲的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いよくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71926> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%AC%B2%E7%9A%84> ;
+    kg:jmdictEntry "2119470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71926-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71926> a ontolex:Form ;
+    ontolex:writtenRep "의욕적"@ko, "意欲的"@ko-Hani ;
+    ontolex:phoneticRep "의ː욕쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71926-1> a ontolex:LexicalSense ;
+    skos:definition "何かをしようとする積極的な気持ちや意志があること。"@ja ;
+    kg:japaneseEquivalent "意欲的"@ja ;
+    kg:englishEquivalent "being enthusiastic; being ambitious; being eager"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71924> a ontolex:Word ;
+    rdfs:label "의욕적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71924> ;
+    kg:japaneseForm "意欲的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B32#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いよくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71924> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%AC%B2%E7%9A%84> ;
+    kg:jmdictEntry "2119470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71924-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71924> a ontolex:Form ;
+    ontolex:writtenRep "의욕적"@ko, "意欲的"@ko-Hani ;
+    ontolex:phoneticRep "의ː욕쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71924-1> a ontolex:LexicalSense ;
+    skos:definition "何かをしようとする積極的な気持ちや意志があるさま。"@ja ;
+    kg:japaneseEquivalent "意欲的"@ja ;
+    kg:englishEquivalent "enthusiastic; ambitious; eager"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71632> a ontolex:Word ;
+    rdfs:label "의견서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71632> ;
+    kg:japaneseForm "意見書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/898B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "いけんしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71632> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%A6%8B%E6%9B%B8> ;
+    kg:jmdictEntry "1925800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71632-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71632> a ontolex:Form ;
+    ontolex:writtenRep "의견서"@ko, "意見書"@ko-Hani ;
+    ontolex:phoneticRep "의ː견서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71632-1> a ontolex:LexicalSense ;
+    skos:definition "ある意見を記した文書。"@ja ;
+    kg:japaneseEquivalent "意見書"@ja ;
+    kg:englishEquivalent "statement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71894> a ontolex:Word ;
+    rdfs:label "의식화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71894> ;
+    kg:japaneseForm "意識化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "いしきか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71894> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%AD%98%E5%8C%96> ;
+    kg:jmdictEntry "2826510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71894-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71894> a ontolex:Form ;
+    ontolex:writtenRep "의식화"@ko, "意識化"@ko-Hani ;
+    ontolex:phoneticRep "의ː시콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71894-1> a ontolex:LexicalSense ;
+    skos:definition "ある対象に対して認識させたり考えさせたりして、意識を持たせること。"@ja ;
+    kg:japaneseEquivalent "意識化"@ja ;
+    kg:englishEquivalent "consciousness raising"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71891> a ontolex:Word ;
+    rdfs:label "의식적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71891> ;
+    kg:japaneseForm "意識的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いしきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71891> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%AD%98%E7%9A%84> ;
+    kg:jmdictEntry "1759970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71891-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71891> a ontolex:Form ;
+    ontolex:writtenRep "의식적"@ko, "意識的"@ko-Hani ;
+    ontolex:phoneticRep "의ː식쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71891-1> a ontolex:LexicalSense ;
+    skos:definition "自分でわかっていて、わざとすること。"@ja ;
+    kg:japaneseEquivalent "意識的"@ja ;
+    kg:englishEquivalent "being conscious"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71890> a ontolex:Word ;
+    rdfs:label "의식적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71890> ;
+    kg:japaneseForm "意識的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "いしきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%AD%98%E7%9A%84> ;
+    kg:jmdictEntry "1759970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71890> a ontolex:Form ;
+    ontolex:writtenRep "의식적"@ko, "意識的"@ko-Hani ;
+    ontolex:phoneticRep "의ː식쩍 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71890-1> a ontolex:LexicalSense ;
+    skos:definition "自分でわかっていて、わざとするさま。"@ja ;
+    kg:japaneseEquivalent "意識的"@ja ;
+    kg:englishEquivalent "conscious"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71879> a ontolex:Word ;
+    rdfs:label "의사소통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71879> ;
+    kg:japaneseForm "意思疎通"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/601D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/758E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/901A#kanji> ;
+    kg:japaneseReading "いしそつう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71879> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%80%9D%E7%96%8E%E9%80%9A> ;
+    kg:jmdictEntry "2029860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71879-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71879> a ontolex:Form ;
+    ontolex:writtenRep "의사소통"@ko, "意思疏通"@ko-Hani ;
+    ontolex:phoneticRep "의ː사소통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71879-1> a ontolex:LexicalSense ;
+    skos:definition "考えや言葉などが通じ合うこと。"@ja ;
+    kg:japaneseEquivalent "コミュニケーション"@ja ;
+    kg:englishEquivalent "communication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71874> a ontolex:MultiwordExpression ;
+    rdfs:label "의사 표시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71874> ;
+    kg:japaneseForm "意思表示"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/601D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793A#kanji> ;
+    kg:japaneseReading "いしひょうじ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71874> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%80%9D%E8%A1%A8%E7%A4%BA> ;
+    kg:jmdictEntry "1156630" ;
+    kg:japaneseLexeme wd:L1231362 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71874-1>, <https://realcdh.github.io/kanjigo-lod/k/610F#s71874-2> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71874> a ontolex:Form ;
+    ontolex:writtenRep "의사 표시"@ko, "意思表示"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71874-1> a ontolex:LexicalSense ;
+    skos:definition "法律的な効果を発生させるために自分の意思を示す契約や遺言などの行為。"@ja ;
+    kg:japaneseEquivalent "意思表示"@ja ;
+    kg:englishEquivalent "declaration of intent"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71874-2> a ontolex:LexicalSense ;
+    skos:definition "何かをしようとする考えを表し示すこと。"@ja ;
+    kg:japaneseEquivalent "意思表示"@ja ;
+    kg:englishEquivalent "expression of one's intention"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71653> a ontolex:Word ;
+    rdfs:label "의기투합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71653> ;
+    kg:japaneseForm "意気投合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6295#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "いきとうごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71653> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%B0%97%E6%8A%95%E5%90%88> ;
+    kg:jmdictEntry "1156510" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71653-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71653> a ontolex:Form ;
+    ontolex:writtenRep "의기투합"@ko, "意氣投合"@ko-Hani ;
+    ontolex:phoneticRep "의ː기투합"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71653-1> a ontolex:LexicalSense ;
+    skos:definition "互いの気持ちや志がぴったり合って、力を合わせること。"@ja ;
+    kg:japaneseEquivalent "意気投合"@ja ;
+    kg:englishEquivalent "mutual understanding"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71651> a ontolex:Word ;
+    rdfs:label "의기양양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71651> ;
+    kg:japaneseForm "意気揚々"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63DA#kanji> ;
+    kg:japaneseReading "いきようよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71651> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%B0%97%E6%8F%9A%E6%8F%9A> ;
+    kg:jmdictEntry "1587120" ;
+    kg:japaneseLexeme wd:L1556156 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71651-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71651> a ontolex:Form ;
+    ontolex:writtenRep "의기양양"@ko, "意氣揚揚"@ko-Hani ;
+    ontolex:phoneticRep "의ː기양양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71651-1> a ontolex:LexicalSense ;
+    skos:definition "思い通りになって、満足して誇らしいと思う気持ちが顔に出ているさま。"@ja ;
+    kg:japaneseEquivalent "意気揚揚"@ja, "意気軒昂"@ja ;
+    kg:englishEquivalent "elation; triumphant air"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71649> a ontolex:Word ;
+    rdfs:label "의기소침"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71649> ;
+    kg:japaneseForm "意気銷沈"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/92B7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C88#kanji> ;
+    kg:japaneseReading "いきしょうちん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71649> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E6%B0%97%E9%8A%B7%E6%B2%88> ;
+    kg:jmdictEntry "1156460" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71649-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71649> a ontolex:Form ;
+    ontolex:writtenRep "의기소침"@ko, "意氣銷沈"@ko-Hani ;
+    ontolex:phoneticRep "의ː기소침"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71649-1> a ontolex:LexicalSense ;
+    skos:definition "自信がなくなり元気がなくなること。"@ja ;
+    kg:japaneseEquivalent "意気消沈"@ja, "意気阻喪"@ja ;
+    kg:englishEquivalent "depression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71888> a ontolex:MultiwordExpression ;
+    rdfs:label "의식 불명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71888> ;
+    kg:japaneseForm "意識不明"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji> ;
+    kg:japaneseReading "いしきふめい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71888> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%84%8F%E8%AD%98%E4%B8%8D%E6%98%8E> ;
+    kg:jmdictEntry "1156660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71888-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71888> a ontolex:Form ;
+    ontolex:writtenRep "의식 불명"@ko, "意識不明"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71888-1> a ontolex:LexicalSense ;
+    skos:definition "意識を失った状態。"@ja ;
+    kg:japaneseEquivalent "意識不明"@ja ;
+    kg:englishEquivalent "coma"@en .
+<https://realcdh.github.io/kanjigo-lod/k/610F#w71887> a ontolex:MultiwordExpression ;
+    rdfs:label "의식 구조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/610F#f71887> ;
+    kg:japaneseForm "意識構造"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/610F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B58#kanji>, <https://realcdh.github.io/kanjigo-lod/k/69CB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji> ;
+    kg:japaneseReading "いしきこうぞう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71887> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/610F#s71887-1> .
+<https://realcdh.github.io/kanjigo-lod/k/610F#f71887> a ontolex:Form ;
+    ontolex:writtenRep "의식 구조"@ko, "意識構造"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/610F#s71887-1> a ontolex:LexicalSense ;
+    skos:definition "ある人や団体がもっている価値観や考え。また、その仕組み。"@ja ;
+    kg:japaneseEquivalent "意識構造"@ja ;
+    kg:englishEquivalent "way of thinking"@en .

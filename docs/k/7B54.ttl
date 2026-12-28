@@ -1,0 +1,263 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7B54.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7B54#kanji> a kg:Kanji ;
+    rdfs:label "答"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553271 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121220000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7B54#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#r1> a kg:SoundPair ;
+    kg:onyomi "トウ"@ja-Kana ;
+    kg:hangul "답"@ko ;
+    kg:wordCount 21 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w14003> a ontolex:Word ;
+    rdfs:label "답"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f14003> ;
+    kg:japaneseForm "答"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji> ;
+    kg:japaneseReading "こたえ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14003> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%94> ;
+    kg:jmdictEntry "1449530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s14003-1>, <https://realcdh.github.io/kanjigo-lod/k/7B54#s14003-2>, <https://realcdh.github.io/kanjigo-lod/k/7B54#s14003-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f14003> a ontolex:Form ;
+    ontolex:writtenRep "답"@ko, "答"@ko-Hani ;
+    ontolex:phoneticRep "답"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s14003-1> a ontolex:LexicalSense ;
+    skos:definition "呼びかけに対して言葉で応じること。また、その言葉。"@ja ;
+    kg:japaneseEquivalent "答え"@ja, "返答"@ja, "返事"@ja ;
+    kg:englishEquivalent "answer; response"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s14003-2> a ontolex:LexicalSense ;
+    skos:definition "質問や問題が要求することを明らかにして言うこと。また、その言葉。"@ja ;
+    kg:japaneseEquivalent "答え"@ja, "解答"@ja ;
+    kg:englishEquivalent "answer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s14003-3> a ontolex:LexicalSense ;
+    skos:definition "問いや手紙などに対して応じること。また、その反応。"@ja ;
+    kg:japaneseEquivalent "答え"@ja, "返答"@ja, "返事"@ja ;
+    kg:englishEquivalent "reply; answer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w49452> a ontolex:Word ;
+    rdfs:label "답장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f49452> ;
+    kg:japaneseForm "答状"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/72B6#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49452> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s49452-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f49452> a ontolex:Form ;
+    ontolex:writtenRep "답장"@ko, "答狀"@ko-Hani ;
+    ontolex:phoneticRep "답짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s49452-1> a ontolex:LexicalSense ;
+    skos:definition "質問や手紙に対する答えとして送る手紙。"@ja ;
+    kg:japaneseEquivalent "返事"@ja, "返信"@ja, "返札"@ja, "返書"@ja ;
+    kg:englishEquivalent "reply; answer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w14004> a ontolex:Word ;
+    rdfs:label "답변"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f14004> ;
+    kg:japaneseForm "答弁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F01#kanji> ;
+    kg:japaneseReading "とうべん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14004> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%94%E5%BC%81> ;
+    kg:jmdictEntry "1449570" ;
+    kg:japaneseLexeme wd:L673672 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s14004-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f14004> a ontolex:Form ;
+    ontolex:writtenRep "답변"@ko, "答辯"@ko-Hani ;
+    ontolex:phoneticRep "답뼌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s14004-1> a ontolex:LexicalSense ;
+    skos:definition "質問に対して答えること。また、その答え。"@ja ;
+    kg:japaneseEquivalent "答弁"@ja, "答え"@ja ;
+    kg:englishEquivalent "answering; answer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w49450> a ontolex:Word ;
+    rdfs:label "답안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f49450> ;
+    kg:japaneseForm "答案"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:japaneseReading "とうあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49450> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%94%E6%A1%88> ;
+    kg:jmdictEntry "1449550" ;
+    kg:japaneseLexeme wd:L1416038 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s49450-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f49450> a ontolex:Form ;
+    ontolex:writtenRep "답안"@ko, "答案"@ko-Hani ;
+    ontolex:phoneticRep "다반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s49450-1> a ontolex:LexicalSense ;
+    skos:definition "問題の解答。また、その解答を書いたもの。"@ja ;
+    kg:japaneseEquivalent "答案"@ja ;
+    kg:englishEquivalent "answer; correct answer; solution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w49454> a ontolex:Word ;
+    rdfs:label "답지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f49454> ;
+    kg:japaneseForm "答紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49454> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s49454-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f49454> a ontolex:Form ;
+    ontolex:writtenRep "답지"@ko, "答紙"@ko-Hani ;
+    ontolex:phoneticRep "답찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s49454-1> a ontolex:LexicalSense ;
+    skos:definition "問題の答えを書いた紙。"@ja ;
+    kg:japaneseEquivalent "解答"@ja ;
+    kg:englishEquivalent "answer sheet"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w49451> a ontolex:Word ;
+    rdfs:label "답안지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f49451> ;
+    kg:japaneseForm "答案紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49451> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s49451-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f49451> a ontolex:Form ;
+    ontolex:writtenRep "답안지"@ko, "答案紙"@ko-Hani ;
+    ontolex:phoneticRep "다반지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s49451-1> a ontolex:LexicalSense ;
+    skos:definition "問題に対する解答を書く紙。また、その解答を書いた紙。"@ja ;
+    kg:japaneseEquivalent "答案用紙"@ja, "答案"@ja ;
+    kg:englishEquivalent "answer sheet; answer paper"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w18425> a ontolex:Word ;
+    rdfs:label "답신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f18425> ;
+    kg:japaneseForm "答信"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FE1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18425> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s18425-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f18425> a ontolex:Form ;
+    ontolex:writtenRep "답신"@ko, "答信"@ko-Hani ;
+    ontolex:phoneticRep "답씬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s18425-1> a ontolex:LexicalSense ;
+    skos:definition "回答として手紙や通信を送ること。また、その手紙や通信。"@ja ;
+    kg:japaneseEquivalent "返信"@ja, "返札"@ja, "返書"@ja, "回答"@ja ;
+    kg:englishEquivalent "reply; answer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w18420> a ontolex:Word ;
+    rdfs:label "답례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f18420> ;
+    kg:japaneseForm "答礼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji> ;
+    kg:japaneseReading "とうれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18420> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%94%E7%A4%BC> ;
+    kg:jmdictEntry "1661760" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s18420-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f18420> a ontolex:Form ;
+    ontolex:writtenRep "답례"@ko, "答禮"@ko-Hani ;
+    ontolex:phoneticRep "담녜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s18420-1> a ontolex:LexicalSense ;
+    skos:definition "相手の礼や土産に答える意味で行う礼や土産。"@ja ;
+    kg:japaneseEquivalent "返礼"@ja, "返し"@ja, "答礼"@ja ;
+    kg:englishEquivalent "return courtesy; return salute; return present"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w18423> a ontolex:Word ;
+    rdfs:label "답방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f18423> ;
+    kg:japaneseForm "答訪"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18423> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s18423-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f18423> a ontolex:Form ;
+    ontolex:writtenRep "답방"@ko, "答訪"@ko-Hani ;
+    ontolex:phoneticRep "답빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s18423-1> a ontolex:LexicalSense ;
+    skos:definition "人の訪問への返礼として訪問すること。また、その訪問。"@ja ;
+    kg:japaneseEquivalent "返礼訪問"@ja ;
+    kg:englishEquivalent "return visit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w49443> a ontolex:Word ;
+    rdfs:label "답사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f49443> ;
+    kg:japaneseForm "答辞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9E#kanji> ;
+    kg:japaneseReading "とうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49443> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AD%94%E8%BE%9E> ;
+    kg:jmdictEntry "1744860" ;
+    kg:japaneseLexeme wd:L1416039 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s49443-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f49443> a ontolex:Form ;
+    ontolex:writtenRep "답사"@ko, "答辭"@ko-Hani ;
+    ontolex:phoneticRep "답싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s49443-1> a ontolex:LexicalSense ;
+    skos:definition "会場で祝辞、歓迎の辞、歓送の辞などに対して答礼すること。また、その言葉。"@ja ;
+    kg:japaneseEquivalent "答辞"@ja ;
+    kg:englishEquivalent "reply"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#w18422> a ontolex:Word ;
+    rdfs:label "답례품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7B54#f18422> ;
+    kg:japaneseForm "答礼品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7B54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "とうれいひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18422> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7B54#s18422-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#f18422> a ontolex:Form ;
+    ontolex:writtenRep "답례품"@ko, "答禮品"@ko-Hani ;
+    ontolex:phoneticRep "담녜품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7B54#s18422-1> a ontolex:LexicalSense ;
+    skos:definition "相手の礼や行動などに対する感謝の意味で渡す品物。"@ja ;
+    kg:japaneseEquivalent "返礼"@ja, "返し"@ja, "答礼品"@ja, "引出物"@ja, "御礼返し"@ja, "引物"@ja ;
+    kg:englishEquivalent "present given in return; thank you gift"@en .

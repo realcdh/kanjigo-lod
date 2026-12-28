@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A88.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7A88#kanji> a kg:Kanji ;
+    rdfs:label "窈"@ja ;
+    skos:exactMatch wd:Q109756134 .
+<https://realcdh.github.io/kanjigo-lod/k/7A88#w68886> a ontolex:Word ;
+    rdfs:label "요조숙녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7A88#f68886> ;
+    kg:japaneseForm "窈窕淑女"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7A88#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A95#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6DD1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68886> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7A88#s68886-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7A88#f68886> a ontolex:Form ;
+    ontolex:writtenRep "요조숙녀"@ko, "窈窕淑女"@ko-Hani ;
+    ontolex:phoneticRep "요ː조숭녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7A88#s68886-1> a ontolex:LexicalSense ;
+    skos:definition "言葉と行動が正しく、上品で大人しい女性。"@ja ;
+    kg:japaneseEquivalent "大和撫子"@ja ;
+    kg:englishEquivalent "graceful lady; elegant lady"@en .

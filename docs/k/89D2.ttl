@@ -1,0 +1,250 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/89D2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/89D2#kanji> a kg:Kanji ;
+    rdfs:label "角"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552721 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120170000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/89D2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#r1> a kg:SoundPair ;
+    kg:onyomi "カク"@ja-Kana ;
+    kg:hangul "각"@ko ;
+    kg:wordCount 38 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w14650> a ontolex:Word ;
+    rdfs:label "각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f14650> ;
+    kg:japaneseForm "角"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji> ;
+    kg:japaneseReading "かく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14650> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%92> ;
+    kg:jmdictEntry "1206100" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s14650-1>, <https://realcdh.github.io/kanjigo-lod/k/89D2#s14650-2>, <https://realcdh.github.io/kanjigo-lod/k/89D2#s14650-3> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f14650> a ontolex:Form ;
+    ontolex:writtenRep "각"@ko, "角"@ko-Hani ;
+    ontolex:phoneticRep "각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14650-1> a ontolex:LexicalSense ;
+    skos:definition "面と面が出合って生じるかど。"@ja ;
+    kg:japaneseEquivalent "角"@ja ;
+    kg:englishEquivalent "edge; corner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14650-2> a ontolex:LexicalSense ;
+    skos:definition "一点から出る二つの直線や平面が開いたところ。また、その開きの度合い。"@ja ;
+    kg:japaneseEquivalent "角"@ja ;
+    kg:englishEquivalent "angle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14650-3> a ontolex:LexicalSense ;
+    skos:definition "ある事柄に対する大まかな予想を比喩的に言う語。"@ja ;
+    kg:japaneseEquivalent "角"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w14298> a ontolex:Word ;
+    rdfs:label "각도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f14298> ;
+    kg:japaneseForm "角度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "かくど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14298> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%92%E5%BA%A6> ;
+    kg:jmdictEntry "1206190" ;
+    kg:japaneseLexeme wd:L1144139 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s14298-1>, <https://realcdh.github.io/kanjigo-lod/k/89D2#s14298-2> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f14298> a ontolex:Form ;
+    ontolex:writtenRep "각도"@ko, "角度"@ko-Hani ;
+    ontolex:phoneticRep "각또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14298-1> a ontolex:LexicalSense ;
+    skos:definition "一点から始まった二つの直線が開いた度合い。"@ja ;
+    kg:japaneseEquivalent "角度"@ja ;
+    kg:englishEquivalent "angle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14298-2> a ontolex:LexicalSense ;
+    skos:definition "考える観点や方向。"@ja ;
+    kg:japaneseEquivalent "角度"@ja ;
+    kg:englishEquivalent "viewpoint; point of view; standpoint"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w14304> a ontolex:Word ;
+    rdfs:label "각목"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f14304> ;
+    kg:japaneseForm "角木"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6728#kanji> ;
+    kg:japaneseReading "すみき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14304> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%92%E6%9C%A8> ;
+    kg:jmdictEntry "1887180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s14304-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f14304> a ontolex:Form ;
+    ontolex:writtenRep "각목"@ko, "角木"@ko-Hani ;
+    ontolex:phoneticRep "강목"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14304-1> a ontolex:LexicalSense ;
+    skos:definition "切り口を四角くした木。"@ja ;
+    kg:japaneseEquivalent "角材"@ja ;
+    kg:englishEquivalent "lumber; squre wood"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w14302> a ontolex:Word ;
+    rdfs:label "각막"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f14302> ;
+    kg:japaneseForm "角膜"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/819C#kanji> ;
+    kg:japaneseReading "かくまく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14302> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%92%E8%86%9C> ;
+    kg:jmdictEntry "1206220" ;
+    ontolex:denotes wd:Q168291 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577038> ;
+    kg:japaneseLexeme wd:L1405965 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s14302-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f14302> a ontolex:Form ;
+    ontolex:writtenRep "각막"@ko, "角膜"@ko-Hani ;
+    ontolex:phoneticRep "강막"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14302-1> a ontolex:LexicalSense ;
+    skos:definition "眼球の前面を覆う透明な膜。"@ja ;
+    kg:japaneseEquivalent "角膜"@ja ;
+    kg:englishEquivalent "cornea"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w15121> a ontolex:Word ;
+    rdfs:label "각질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f15121> ;
+    kg:japaneseForm "角質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "かくしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15121> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%92%E8%B3%AA> ;
+    kg:jmdictEntry "1836880" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s15121-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f15121> a ontolex:Form ;
+    ontolex:writtenRep "각질"@ko, "角質"@ko-Hani ;
+    ontolex:phoneticRep "각찔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s15121-1> a ontolex:LexicalSense ;
+    skos:definition "動物の肌の表面やうろこ、毛、角、くちばし、爪などを成す硬い物質。"@ja ;
+    kg:japaneseEquivalent "角質"@ja, "ケラチン"@ja ;
+    kg:englishEquivalent "dead skin cells; keratin; horny substance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w15138> a ontolex:Word ;
+    rdfs:label "각축"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f15138> ;
+    kg:japaneseForm "角逐"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9010#kanji> ;
+    kg:japaneseReading "かくちく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15138> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%92%E9%80%90> ;
+    kg:jmdictEntry "1617530" ;
+    kg:japaneseLexeme wd:L1144129 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s15138-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f15138> a ontolex:Form ;
+    ontolex:writtenRep "각축"@ko, "角逐"@ko-Hani ;
+    ontolex:phoneticRep "각축"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s15138-1> a ontolex:LexicalSense ;
+    skos:definition "お互い勝とうと立ち向かって争うこと。"@ja ;
+    kg:japaneseEquivalent "角逐"@ja, "競い合い"@ja ;
+    kg:englishEquivalent "competition; rivalry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w14299> a ontolex:Word ;
+    rdfs:label "각도기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f14299> ;
+    kg:japaneseForm "角度器"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5668#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14299> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s14299-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f14299> a ontolex:Form ;
+    ontolex:writtenRep "각도기"@ko, "角度器"@ko-Hani ;
+    ontolex:phoneticRep "각또기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14299-1> a ontolex:LexicalSense ;
+    skos:definition "角度をはかる器具。"@ja ;
+    kg:japaneseEquivalent "角度計"@ja, "測角器"@ja ;
+    kg:englishEquivalent "protractor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w14303> a ontolex:Word ;
+    rdfs:label "각막염"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f14303> ;
+    kg:japaneseForm "角膜炎"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/819C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/708E#kanji> ;
+    kg:japaneseReading "かくまくえん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14303> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A7%92%E8%86%9C%E7%82%8E> ;
+    kg:jmdictEntry "1836850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s14303-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f14303> a ontolex:Form ;
+    ontolex:writtenRep "각막염"@ko, "角膜炎"@ko-Hani ;
+    ontolex:phoneticRep "강망념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s14303-1> a ontolex:LexicalSense ;
+    skos:definition "角膜に生じる炎症。"@ja ;
+    kg:japaneseEquivalent "角膜炎"@ja ;
+    kg:englishEquivalent "keratitis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w15144> a ontolex:Word ;
+    rdfs:label "각축장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f15144> ;
+    kg:japaneseForm "角逐場"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9010#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15144> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s15144-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f15144> a ontolex:Form ;
+    ontolex:writtenRep "각축장"@ko, "角逐場"@ko-Hani ;
+    ontolex:phoneticRep "각축짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s15144-1> a ontolex:LexicalSense ;
+    skos:definition "お互い勝とうと立ち向かって争う場所。"@ja ;
+    kg:japaneseEquivalent "角逐の場"@ja ;
+    kg:englishEquivalent "arena of competition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#w15150> a ontolex:Word ;
+    rdfs:label "각축전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/89D2#f15150> ;
+    kg:japaneseForm "角逐戦"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/89D2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9010#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15150> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/89D2#s15150-1> .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#f15150> a ontolex:Form ;
+    ontolex:writtenRep "각축전"@ko, "角逐戰"@ko-Hani ;
+    ontolex:phoneticRep "각축쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/89D2#s15150-1> a ontolex:LexicalSense ;
+    skos:definition "勝つため競り合ったり、せめぎ合うこと。"@ja ;
+    kg:japaneseEquivalent "競り合い"@ja, "鬩ぎ合い"@ja ;
+    kg:englishEquivalent "heated competition; neck-and-neck race"@en .

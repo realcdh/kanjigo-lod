@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BAF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BAF#kanji> a kg:Kanji ;
+    rdfs:label "殯"@ja ;
+    skos:exactMatch wd:Q109751453 .
+<https://realcdh.github.io/kanjigo-lod/k/6BAF#w60512> a ontolex:Word ;
+    rdfs:label "빈소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6BAF#f60512> ;
+    kg:japaneseForm "殯所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6BAF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60512> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6BAF#s60512-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6BAF#f60512> a ontolex:Form ;
+    ontolex:writtenRep "빈소"@ko, "殯所"@ko-Hani ;
+    ontolex:phoneticRep "빈소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6BAF#s60512-1> a ontolex:LexicalSense ;
+    skos:definition "葬場や喪家で本葬まで棺を安置しておく場所。"@ja ;
+    kg:japaneseEquivalent "喪屋"@ja, "もがりのみや"@ja, "あらきのみや"@ja ;
+    kg:englishEquivalent "funeral home; funeral parlor; mortuary"@en .

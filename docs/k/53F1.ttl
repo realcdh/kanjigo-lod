@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53F1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53F1#kanji> a kg:Kanji ;
+    rdfs:label "叱"@ja ;
+    skos:exactMatch wd:Q55852066 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53F1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F1#r1> a kg:SoundPair ;
+    kg:onyomi "シツ"@ja-Kana ;
+    kg:hangul "질"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/53F1#w78436> a ontolex:Word ;
+    rdfs:label "질타"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F1#f78436> ;
+    kg:japaneseForm "叱咤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54A4#kanji> ;
+    kg:japaneseReading "しった"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78436> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B1%E5%92%A4> ;
+    kg:jmdictEntry "1319600" ;
+    kg:japaneseLexeme wd:L1223852 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F1#s78436-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F1#f78436> a ontolex:Form ;
+    ontolex:writtenRep "질타"@ko, "叱咤"@ko-Hani ;
+    ontolex:phoneticRep "질타"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F1#s78436-1> a ontolex:LexicalSense ;
+    skos:definition "大声で過ちを叱りつけること。"@ja ;
+    kg:japaneseEquivalent "叱咤"@ja ;
+    kg:englishEquivalent "rebuke; reproof"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53F1#w78677> a ontolex:Word ;
+    rdfs:label "질책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53F1#f78677> ;
+    kg:japaneseForm "叱責"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53F1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CAC#kanji> ;
+    kg:japaneseReading "しっせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78677> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8F%B1%E8%B2%AC> ;
+    kg:jmdictEntry "1319590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53F1#s78677-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53F1#f78677> a ontolex:Form ;
+    ontolex:writtenRep "질책"@ko, "叱責"@ko-Hani ;
+    ontolex:phoneticRep "질책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53F1#s78677-1> a ontolex:LexicalSense ;
+    skos:definition "目上の人が目下の人の過ちなどを厳しく叱りとがめること。"@ja ;
+    kg:japaneseEquivalent "叱責"@ja ;
+    kg:englishEquivalent "reprimand; rebuke"@en .

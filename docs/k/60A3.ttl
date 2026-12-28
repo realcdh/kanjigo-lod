@@ -1,0 +1,110 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60A3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60A3#kanji> a kg:Kanji ;
+    rdfs:label "患"@ja ;
+    skos:exactMatch wd:Q55414295 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/60A3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "환"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#w31669> a ontolex:Word ;
+    rdfs:label "환자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60A3#f31669> ;
+    kg:japaneseForm "患者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "かんじゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31669> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%82%A3%E8%80%85> ;
+    kg:jmdictEntry "1212210" ;
+    ontolex:denotes wd:Q181600 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00565016> ;
+    kg:japaneseLexeme wd:L1828674 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60A3#s31669-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#f31669> a ontolex:Form ;
+    ontolex:writtenRep "환자"@ko, "患者"@ko-Hani ;
+    ontolex:phoneticRep "환ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#s31669-1> a ontolex:LexicalSense ;
+    skos:definition "病気の人や怪我人。"@ja ;
+    kg:japaneseEquivalent "患者"@ja ;
+    kg:englishEquivalent "patient; sick person"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#w87060> a ontolex:Word ;
+    rdfs:label "환자복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60A3#f87060> ;
+    kg:japaneseForm "患者服"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji>, <https://realcdh.github.io/kanjigo-lod/k/670D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87060> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60A3#s87060-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#f87060> a ontolex:Form ;
+    ontolex:writtenRep "환자복"@ko, "患者服"@ko-Hani ;
+    ontolex:phoneticRep "환ː자복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#s87060-1> a ontolex:LexicalSense ;
+    skos:definition "病院で、入院患者が着る服。"@ja ;
+    kg:japaneseEquivalent "患者衣"@ja, "病衣"@ja ;
+    kg:englishEquivalent "patient clothing; hospital gown"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#w89034> a ontolex:Word ;
+    rdfs:label "환부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60A3#f89034> ;
+    kg:japaneseForm "患部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "かんぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89034> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%82%A3%E9%83%A8> ;
+    kg:jmdictEntry "1212240" ;
+    kg:japaneseLexeme wd:L1828675 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60A3#s89034-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#f89034> a ontolex:Form ;
+    ontolex:writtenRep "환부"@ko, "患部"@ko-Hani ;
+    ontolex:phoneticRep "환ː부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#s89034-1> a ontolex:LexicalSense ;
+    skos:definition "病気や怪我のある部分。"@ja ;
+    kg:japaneseEquivalent "患部"@ja ;
+    kg:englishEquivalent "affected area; wounded part"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#w87324> a ontolex:Word ;
+    rdfs:label "환난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60A3#f87324> ;
+    kg:japaneseForm "患難"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60A3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    kg:japaneseReading "かんなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87324> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%82%A3%E9%9B%A3> ;
+    kg:jmdictEntry "1212230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60A3#s87324-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#f87324> a ontolex:Form ;
+    ontolex:writtenRep "환난"@ko, "患難"@ko-Hani ;
+    ontolex:phoneticRep "환ː난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60A3#s87324-1> a ontolex:LexicalSense ;
+    skos:definition "非常に心配で、苦痛な出来事。"@ja ;
+    kg:japaneseEquivalent "患難"@ja ;
+    kg:englishEquivalent "hardship; adversity; ordeal; suffering"@en .

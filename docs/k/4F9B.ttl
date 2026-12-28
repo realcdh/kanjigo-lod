@@ -1,0 +1,280 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F9B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji> a kg:Kanji ;
+    rdfs:label "供"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911419 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160270000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4F9B#r1>, <https://realcdh.github.io/kanjigo-lod/k/4F9B#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#r2> a kg:SoundPair ;
+    kg:onyomi "ク"@ja-Kana ;
+    kg:hangul "공"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w25384> a ontolex:Word ;
+    rdfs:label "공급"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f25384> ;
+    kg:japaneseForm "供給"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji> ;
+    kg:japaneseReading "きょうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25384> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E7%B5%A6> ;
+    kg:jmdictEntry "1233630" ;
+    kg:japaneseLexeme wd:L1364835 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s25384-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f25384> a ontolex:Form ;
+    ontolex:writtenRep "공급"@ko, "供給"@ko-Hani ;
+    ontolex:phoneticRep "공ː급"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s25384-1> a ontolex:LexicalSense ;
+    skos:definition "要求や必要に応じて物品や金銭などを与えること。"@ja ;
+    kg:japaneseEquivalent "供給"@ja ;
+    kg:englishEquivalent "supply"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w85040> a ontolex:Word ;
+    rdfs:label "공여"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f85040> ;
+    kg:japaneseForm "供与"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0E#kanji> ;
+    kg:japaneseReading "きょうよ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85040> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E4%B8%8E> ;
+    kg:jmdictEntry "1233890" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s85040-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f85040> a ontolex:Form ;
+    ontolex:writtenRep "공여"@ko, "供與"@ko-Hani ;
+    ontolex:phoneticRep "공ː여"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s85040-1> a ontolex:LexicalSense ;
+    skos:definition "ある物や利益などを相手に与えるようにすること。"@ja ;
+    kg:japaneseEquivalent "供与"@ja, "供給"@ja, "提供"@ja ;
+    kg:englishEquivalent "giving; provision"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w15275> a ontolex:Word ;
+    rdfs:label "공출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f15275> ;
+    kg:japaneseForm "供出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "きょうしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15275> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E5%87%BA> ;
+    kg:jmdictEntry "1233700" ;
+    kg:japaneseLexeme wd:L1520323 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s15275-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f15275> a ontolex:Form ;
+    ontolex:writtenRep "공출"@ko, "供出"@ko-Hani ;
+    ontolex:phoneticRep "공ː출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s15275-1> a ontolex:LexicalSense ;
+    skos:definition "国民が政府の要求に応じて、物資や食糧などを義務的に差し出すこと。"@ja ;
+    kg:japaneseEquivalent "供出"@ja ;
+    kg:englishEquivalent "mandatory requisition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w22781> a ontolex:Word ;
+    rdfs:label "공람"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f22781> ;
+    kg:japaneseForm "供覧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89A7#kanji> ;
+    kg:japaneseReading "きょうらん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22781> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E8%A6%A7> ;
+    kg:jmdictEntry "1233940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s22781-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f22781> a ontolex:Form ;
+    ontolex:writtenRep "공람"@ko, "供覽"@ko-Hani ;
+    ontolex:phoneticRep "공ː남"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s22781-1> a ontolex:LexicalSense ;
+    skos:definition "多くの人が順送りに見ること。"@ja ;
+    kg:japaneseEquivalent "供覧"@ja ;
+    kg:englishEquivalent "display"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w19444> a ontolex:Word ;
+    rdfs:label "공양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f19444> ;
+    kg:japaneseForm "供養"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/990A#kanji> ;
+    kg:japaneseReading "くよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19444> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E9%A4%8A> ;
+    kg:jmdictEntry "1233910" ;
+    ontolex:denotes wd:Q1029407 ;
+    kg:japaneseLexeme wd:L1379674 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s19444-1>, <https://realcdh.github.io/kanjigo-lod/k/4F9B#s19444-2>, <https://realcdh.github.io/kanjigo-lod/k/4F9B#s19444-3> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f19444> a ontolex:Form ;
+    ontolex:writtenRep "공양"@ko, "供養"@ko-Hani ;
+    ontolex:phoneticRep "공ː양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s19444-1> a ontolex:LexicalSense ;
+    skos:definition "目上の人にご馳走をして、もてなしをすること。"@ja ;
+    kg:japaneseEquivalent "供養"@ja ;
+    kg:englishEquivalent "taking care"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s19444-2> a ontolex:LexicalSense ;
+    skos:definition "仏教で、仏様に花やご馳走を供えて、法会を営むこと。"@ja ;
+    kg:japaneseEquivalent "供養"@ja ;
+    kg:englishEquivalent "Buddhist ceremony; religious service"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s19444-3> a ontolex:LexicalSense ;
+    skos:definition "仏教で、食べ物を食べること。"@ja ;
+    kg:japaneseEquivalent "供養"@ja ;
+    kg:englishEquivalent "eating food"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w22623> a ontolex:Word ;
+    rdfs:label "공급지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f22623> ;
+    kg:japaneseForm "供給地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "きょうきゅうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22623> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E7%B5%A6%E5%9C%B0> ;
+    kg:jmdictEntry "1233660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s22623-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f22623> a ontolex:Form ;
+    ontolex:writtenRep "공급지"@ko, "供給地"@ko-Hani ;
+    ontolex:phoneticRep "공ː급찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s22623-1> a ontolex:LexicalSense ;
+    skos:definition "物品やサービスを供給してくれる所。"@ja ;
+    kg:japaneseEquivalent "供給地"@ja ;
+    kg:englishEquivalent "supply center"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w22627> a ontolex:Word ;
+    rdfs:label "공급원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f22627> ;
+    kg:japaneseForm "供給源"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6E90#kanji> ;
+    kg:japaneseReading "きょうきゅうげん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22627> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E7%B5%A6%E6%BA%90> ;
+    kg:jmdictEntry "1233640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s22627-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f22627> a ontolex:Form ;
+    ontolex:writtenRep "공급원"@ko, "供給源"@ko-Hani ;
+    ontolex:phoneticRep "공ː그붠"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s22627-1> a ontolex:LexicalSense ;
+    skos:definition "必要なものを供給してくれる源。"@ja ;
+    kg:japaneseEquivalent "供給源"@ja ;
+    kg:englishEquivalent "source"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w601852> a ontolex:Word ;
+    rdfs:label "공급망"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f601852> ;
+    kg:japaneseForm "供給網"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DB2#kanji> ;
+    kg:japaneseReading "きょうきゅうもう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601852> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E7%B5%A6%E7%B6%B2> ;
+    kg:jmdictEntry "2629310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s601852-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f601852> a ontolex:Form ;
+    ontolex:writtenRep "공급망"@ko, "供給網"@ko-Hani ;
+    ontolex:phoneticRep "공ː금망"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s601852-1> a ontolex:LexicalSense ;
+    skos:definition "物やサービス、情報などが生産者から消費者に至るまでの一連の流れの体系。"@ja ;
+    kg:japaneseEquivalent "サプライチェーン"@ja, "供給網"@ja ;
+    kg:englishEquivalent "supply chain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w22633> a ontolex:Word ;
+    rdfs:label "공급자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f22633> ;
+    kg:japaneseForm "供給者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "きょうきゅうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22633> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BE%9B%E7%B5%A6%E8%80%85> ;
+    kg:jmdictEntry "1233650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s22633-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f22633> a ontolex:Form ;
+    ontolex:writtenRep "공급자"@ko, "供給者"@ko-Hani ;
+    ontolex:phoneticRep "공ː급짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s22633-1> a ontolex:LexicalSense ;
+    skos:definition "物品やサービス、用役を供給する人や団体。"@ja ;
+    kg:japaneseEquivalent "供給者"@ja ;
+    kg:englishEquivalent "supplier"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w22610> a ontolex:Word ;
+    rdfs:label "공급량"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f22610> ;
+    kg:japaneseForm "供給量"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CF#kanji> ;
+    kg:japaneseReading "きょうきゅうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=22610> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s22610-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f22610> a ontolex:Form ;
+    ontolex:writtenRep "공급량"@ko, "供給量"@ko-Hani ;
+    ontolex:phoneticRep "공ː금냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s22610-1> a ontolex:LexicalSense ;
+    skos:definition "供給の大きさを示す量。"@ja ;
+    kg:japaneseEquivalent "供給量"@ja ;
+    kg:englishEquivalent "supply"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#w19450> a ontolex:Word ;
+    rdfs:label "공양미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F9B#f19450> ;
+    kg:japaneseForm "供養米"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/990A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C73#kanji> ;
+    kg:japaneseReading "くようまい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=19450> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F9B#s19450-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#f19450> a ontolex:Form ;
+    ontolex:writtenRep "공양미"@ko, "供養米"@ko-Hani ;
+    ontolex:phoneticRep "공ː양미"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F9B#s19450-1> a ontolex:LexicalSense ;
+    skos:definition "仏様を供養するために寺に奉納する米。"@ja ;
+    kg:japaneseEquivalent "供養米"@ja, "供米"@ja ;
+    kg:englishEquivalent "rice offering to Buddha"@en .

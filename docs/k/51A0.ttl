@@ -1,0 +1,228 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51A0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/51A0#kanji> a kg:Kanji ;
+    rdfs:label "冠"@ja ;
+    skos:exactMatch wd:Q55408041 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/51A0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "관"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w34853> a ontolex:Word ;
+    rdfs:label "관사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f34853> ;
+    kg:japaneseForm "冠詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "かんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34853> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%86%A0%E8%A9%9E> ;
+    kg:jmdictEntry "1210270" ;
+    ontolex:denotes wd:Q103184 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577103> ;
+    kg:japaneseLexeme wd:L1826244 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s34853-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f34853> a ontolex:Form ;
+    ontolex:writtenRep "관사"@ko, "冠詞"@ko-Hani ;
+    ontolex:phoneticRep "관사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s34853-1> a ontolex:LexicalSense ;
+    skos:definition "文法で、英語、フランス語、ドイツ語などの名詞の前に置かれ、単数・複数・性・格などを示す品詞。"@ja ;
+    kg:japaneseEquivalent "冠詞"@ja ;
+    kg:englishEquivalent "article"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30727> a ontolex:Word ;
+    rdfs:label "관형형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30727> ;
+    kg:japaneseForm "冠形形"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30727> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30727-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30727> a ontolex:Form ;
+    ontolex:writtenRep "관형형"@ko, "冠形形"@ko-Hani ;
+    ontolex:phoneticRep "관형형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30727-1> a ontolex:LexicalSense ;
+    skos:definition "後ろに来る体言の内容を修飾する機能をする用言の活用形。"@ja ;
+    kg:japaneseEquivalent "連体形"@ja ;
+    kg:englishEquivalent "adnominal form"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30722> a ontolex:Word ;
+    rdfs:label "관형격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30722> ;
+    kg:japaneseForm "冠形格"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30722> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30722-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30722> a ontolex:Form ;
+    ontolex:writtenRep "관형격"@ko, "冠形格"@ko-Hani ;
+    ontolex:phoneticRep "관형껵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30722-1> a ontolex:LexicalSense ;
+    skos:definition "文の中で、前の体言が後ろの体言を修飾する役割をすることを示す格。"@ja ;
+    kg:japaneseEquivalent "連体格"@ja ;
+    kg:englishEquivalent "adnominal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30726> a ontolex:Word ;
+    rdfs:label "관형절"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30726> ;
+    kg:japaneseForm "冠形節"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30726> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30726-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30726> a ontolex:Form ;
+    ontolex:writtenRep "관형절"@ko, "冠形節"@ko-Hani ;
+    ontolex:phoneticRep "관형절"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30726-1> a ontolex:LexicalSense ;
+    skos:definition "語尾「-(으)ㄴ」「-는」「-(으)ㄹ」「-던」と結びついて後ろに来る体言の内容を修飾する機能をする節。"@ja ;
+    kg:japaneseEquivalent "連体修飾節"@ja ;
+    kg:englishEquivalent "adnominal clause"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30724> a ontolex:Word ;
+    rdfs:label "관형사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30724> ;
+    kg:japaneseForm "冠形詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "かんけいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30724> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30724-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30724> a ontolex:Form ;
+    ontolex:writtenRep "관형사"@ko, "冠形詞"@ko-Hani ;
+    ontolex:phoneticRep "관형사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30724-1> a ontolex:LexicalSense ;
+    skos:definition "体言の前について、その体言の内容を修飾する機能をする言葉。「世界的」「改革的」など「～的」を用いる語も韓国語の冠形詞には含まれるため、日本語の連体詞より意味範囲は広い。"@ja ;
+    kg:japaneseEquivalent "冠形詞"@ja, "連体詞"@ja ;
+    kg:englishEquivalent "determiner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30725> a ontolex:Word ;
+    rdfs:label "관형어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30725> ;
+    kg:japaneseForm "冠形語"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30725> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30725-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30725> a ontolex:Form ;
+    ontolex:writtenRep "관형어"@ko, "冠形語"@ko-Hani ;
+    ontolex:phoneticRep "관형어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30725-1> a ontolex:LexicalSense ;
+    skos:definition "体言の前でその内容を修飾する文の成分。"@ja ;
+    kg:japaneseEquivalent "連体修飾語"@ja ;
+    kg:englishEquivalent "adnominal phrase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30723> a ontolex:MultiwordExpression ;
+    rdfs:label "관형격 조사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30723> ;
+    kg:japaneseForm "冠形格助詞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52A9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30723> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30723-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30723> a ontolex:Form ;
+    ontolex:writtenRep "관형격 조사"@ko, "冠形格助詞"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30723-1> a ontolex:LexicalSense ;
+    skos:definition "文の中で前の体言につき、その体言が後の体言を修飾できるようにする助詞。"@ja ;
+    kg:japaneseEquivalent "連体格助詞"@ja ;
+    kg:englishEquivalent "adnominal case marker"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w64462> a ontolex:MultiwordExpression ;
+    rdfs:label "관형사형 어미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f64462> ;
+    kg:japaneseForm "冠形詞形語尾"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji> ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64462> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s64462-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f64462> a ontolex:Form ;
+    ontolex:writtenRep "관형사형 어미"@ko, "冠形詞形語尾"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s64462-1> a ontolex:LexicalSense ;
+    skos:definition "動詞や形容詞の語幹につき、体言の前でその体言の内容を修飾する語尾。"@ja ;
+    kg:japaneseEquivalent "連体形語尾"@ja ;
+    kg:englishEquivalent "adnominal suffix"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w21738> a ontolex:Word ;
+    rdfs:label "관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f21738> ;
+    kg:japaneseForm "冠"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji> ;
+    kg:japaneseReading "かん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21738> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%86%A0> ;
+    kg:jmdictEntry "1577620" ;
+    kg:japaneseLexeme wd:L1548933 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s21738-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f21738> a ontolex:Form ;
+    ontolex:writtenRep "관"@ko, "冠"@ko-Hani ;
+    ontolex:phoneticRep "관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s21738-1> a ontolex:LexicalSense ;
+    skos:definition "昔、王族や貴族、官僚らが頭にかぶっていた帽子のような装飾。"@ja ;
+    kg:japaneseEquivalent "冠"@ja ;
+    kg:englishEquivalent "coronet; crown"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30321> a ontolex:Word ;
+    rdfs:label "관례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30321> ;
+    kg:japaneseForm "冠礼"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/793C#kanji> ;
+    kg:japaneseReading "かんれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30321> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30321-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30321> a ontolex:Form ;
+    ontolex:writtenRep "관례"@ko, "冠禮"@ko-Hani ;
+    ontolex:phoneticRep "괄례"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30321-1> a ontolex:LexicalSense ;
+    skos:definition "昔、子どもが成人することを記念する式。"@ja ;
+    kg:japaneseEquivalent "冠礼"@ja ;
+    kg:englishEquivalent "coming-of-age ceremony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#w30728> a ontolex:Word ;
+    rdfs:label "관혼상제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/51A0#f30728> ;
+    kg:japaneseForm "冠婚喪祭"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/51A0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/55AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/796D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30728> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/51A0#s30728-1> .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#f30728> a ontolex:Form ;
+    ontolex:writtenRep "관혼상제"@ko, "冠婚喪祭"@ko-Hani ;
+    ontolex:phoneticRep "관혼상제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/51A0#s30728-1> a ontolex:LexicalSense ;
+    skos:definition "成人式・結婚式・葬式・祭祀の4つの伝統的な礼式。"@ja ;
+    kg:japaneseEquivalent "冠婚葬祭"@ja ;
+    kg:englishEquivalent "gwanhonsangje; four traditional rituals"@en .

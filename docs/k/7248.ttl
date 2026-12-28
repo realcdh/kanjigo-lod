@@ -1,0 +1,135 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7248.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7248#kanji> a kg:Kanji ;
+    rdfs:label "版"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901618 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151580000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7248#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7248#r1> a kg:SoundPair ;
+    kg:onyomi "ハン"@ja-Kana ;
+    kg:hangul "판"@ko ;
+    kg:wordCount 24 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7248#w80683> a ontolex:Word ;
+    rdfs:label "판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7248#f80683> ;
+    kg:japaneseForm "版"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7248#kanji> ;
+    kg:japaneseReading "はん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80683> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%89%88> ;
+    kg:jmdictEntry "1481480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7248#s80683-1>, <https://realcdh.github.io/kanjigo-lod/k/7248#s80683-2>, <https://realcdh.github.io/kanjigo-lod/k/7248#s80683-3>, <https://realcdh.github.io/kanjigo-lod/k/7248#s80683-4> .
+<https://realcdh.github.io/kanjigo-lod/k/7248#f80683> a ontolex:Form ;
+    ontolex:writtenRep "판"@ko, "版"@ko-Hani ;
+    ontolex:phoneticRep "판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s80683-1> a ontolex:LexicalSense ;
+    skos:definition "絵や文字などを彫って転写する時に用いられる木や金属で作られたもの。"@ja ;
+    kg:japaneseEquivalent "版"@ja ;
+    kg:englishEquivalent "block"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s80683-2> a ontolex:LexicalSense ;
+    skos:definition "活字を組み並べて作った印刷用の版。また、その版による印刷。"@ja ;
+    kg:japaneseEquivalent "版"@ja, "活版"@ja ;
+    kg:englishEquivalent "block; printing block"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s80683-3> a ontolex:LexicalSense ;
+    skos:definition "印刷した面の大きさや種類。"@ja ;
+    kg:japaneseEquivalent "判"@ja ;
+    kg:englishEquivalent "format"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s80683-4> a ontolex:LexicalSense ;
+    skos:definition "本を改訂したり増補したりして刊行した回数を数える単位。"@ja ;
+    kg:japaneseEquivalent "版"@ja ;
+    kg:englishEquivalent "edition"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7248#w80717> a ontolex:Word ;
+    rdfs:label "판도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7248#f80717> ;
+    kg:japaneseForm "版図"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7248#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> ;
+    kg:japaneseReading "はんと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80717> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%89%88%E5%9B%B3> ;
+    kg:jmdictEntry "1651940" ;
+    kg:japaneseLexeme wd:L1227052 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7248#s80717-1>, <https://realcdh.github.io/kanjigo-lod/k/7248#s80717-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7248#f80717> a ontolex:Form ;
+    ontolex:writtenRep "판도"@ko, "版圖"@ko-Hani ;
+    ontolex:phoneticRep "판도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s80717-1> a ontolex:LexicalSense ;
+    skos:definition "一国の領土。"@ja ;
+    kg:japaneseEquivalent "版図"@ja ;
+    kg:englishEquivalent "territory"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s80717-2> a ontolex:LexicalSense ;
+    skos:definition "勢力の及ぶ領域・範囲。"@ja ;
+    kg:japaneseEquivalent "勢力範囲"@ja, "勢力圏"@ja ;
+    kg:englishEquivalent "dynamics; domain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7248#w80705> a ontolex:Word ;
+    rdfs:label "판권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7248#f80705> ;
+    kg:japaneseForm "版権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7248#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "はんけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80705> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%89%88%E6%A8%A9> ;
+    kg:jmdictEntry "1481520" ;
+    kg:japaneseLexeme wd:L1374931 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7248#s80705-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7248#f80705> a ontolex:Form ;
+    ontolex:writtenRep "판권"@ko, "版權"@ko-Hani ;
+    ontolex:phoneticRep "판꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s80705-1> a ontolex:LexicalSense ;
+    skos:definition "著作権法により、著作権を持つ人と契約を結び、書物・映像物などの出版・制作に関する利益を独占する権利。"@ja ;
+    kg:japaneseEquivalent "版権"@ja ;
+    kg:englishEquivalent "copyright; publication right"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7248#w82868> a ontolex:Word ;
+    rdfs:label "판화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7248#f82868> ;
+    kg:japaneseForm "版画"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7248#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji> ;
+    kg:japaneseReading "はんが"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82868> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%89%88%E7%94%BB> ;
+    kg:jmdictEntry "1481510" ;
+    ontolex:denotes wd:Q11060274 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562916> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7248#s82868-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7248#f82868> a ontolex:Form ;
+    ontolex:writtenRep "판화"@ko, "版畫"@ko-Hani ;
+    ontolex:phoneticRep "판화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7248#s82868-1> a ontolex:LexicalSense ;
+    skos:definition "木・金属・石の版に絵を彫って、色を塗った後、紙や布などに転写したもの。"@ja ;
+    kg:japaneseEquivalent "版画"@ja ;
+    kg:englishEquivalent "print; woodprinting"@en .

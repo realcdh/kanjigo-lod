@@ -1,0 +1,48 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CE3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6CE3#kanji> a kg:Kanji ;
+    rdfs:label "泣"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54879260 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140410000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6CE3#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CE3#r1> a kg:SoundPair ;
+    kg:onyomi "キュウ"@ja-Kana ;
+    kg:hangul "읍"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/6CE3#w71823> a ontolex:Word ;
+    rdfs:label "읍소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6CE3#f71823> ;
+    kg:japaneseForm "泣訴"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6CE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A34#kanji> ;
+    kg:japaneseReading "きゅうそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71823> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B3%A3%E8%A8%B4> ;
+    kg:jmdictEntry "1618290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6CE3#s71823-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6CE3#f71823> a ontolex:Form ;
+    ontolex:writtenRep "읍소"@ko, "泣訴"@ko-Hani ;
+    ontolex:phoneticRep "읍쏘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6CE3#s71823-1> a ontolex:LexicalSense ;
+    skos:definition "泣きながら悔しくて苦しい事情などを切々と訴えること。"@ja ;
+    kg:japaneseEquivalent "泣訴"@ja ;
+    kg:englishEquivalent "imploration; supplication"@en .

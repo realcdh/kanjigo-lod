@@ -1,0 +1,486 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56F3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> a kg:Kanji ;
+    rdfs:label "図"@ja ;
+    kg:koreanForm "圖"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553169 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120870000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/56F3#r1>, <https://realcdh.github.io/kanjigo-lod/k/56F3#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#r1> a kg:SoundPair ;
+    kg:onyomi "ズ"@ja-Kana ;
+    kg:hangul "도"@ko ;
+    kg:wordCount 37 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#r2> a kg:SoundPair ;
+    kg:onyomi "ト"@ja-Kana ;
+    kg:hangul "도"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w40295> a ontolex:Word ;
+    rdfs:label "도서관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f40295> ;
+    kg:japaneseForm "図書館"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9928#kanji> ;
+    kg:japaneseReading "としょかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40295> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E6%9B%B8%E9%A4%A8> ;
+    kg:jmdictEntry "1370420" ;
+    ontolex:denotes wd:Q7075 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573385> ;
+    kg:koreanLexeme wd:L6801 ;
+    kg:japaneseLexeme wd:L6796 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s40295-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f40295> a ontolex:Form ;
+    ontolex:writtenRep "도서관"@ko, "圖書館"@ko-Hani ;
+    ontolex:phoneticRep "도서관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s40295-1> a ontolex:LexicalSense ;
+    skos:definition "本や資料などを多く集めておいて、人々が借りて読んだり勉強できるようにした施設。"@ja ;
+    kg:japaneseEquivalent "図書館"@ja ;
+    kg:englishEquivalent "library"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47582> a ontolex:Word ;
+    rdfs:label "도서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47582> ;
+    kg:japaneseForm "図書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "としょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47582> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E6%9B%B8> ;
+    kg:jmdictEntry "1370410" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00573378> ;
+    kg:japaneseLexeme wd:L941714 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47582-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47582> a ontolex:Form ;
+    ontolex:writtenRep "도서"@ko, "圖書"@ko-Hani ;
+    ontolex:phoneticRep "도서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47582-1> a ontolex:LexicalSense ;
+    skos:definition "一定のテーマや形式に合わせて、ある考えや感情、話などを文や絵で表現し印刷して集めておいたもの。"@ja ;
+    kg:japaneseEquivalent "図書"@ja ;
+    kg:englishEquivalent "book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47584> a ontolex:Word ;
+    rdfs:label "도서대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47584> ;
+    kg:japaneseForm "図書台"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47584> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47584-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47584> a ontolex:Form ;
+    ontolex:writtenRep "도서대"@ko, "圖書臺"@ko-Hani ;
+    ontolex:phoneticRep "도서대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47584-1> a ontolex:LexicalSense ;
+    skos:definition "展示のために本を立てたり載せておいたりするもの。"@ja ;
+    kg:japaneseEquivalent "図書展示台"@ja ;
+    kg:englishEquivalent "book display"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47585> a ontolex:Word ;
+    rdfs:label "도서명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47585> ;
+    kg:japaneseForm "図書名"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji> ;
+    kg:japaneseReading "としょめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47585> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47585-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47585> a ontolex:Form ;
+    ontolex:writtenRep "도서명"@ko, "圖書名"@ko-Hani ;
+    ontolex:phoneticRep "도서명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47585-1> a ontolex:LexicalSense ;
+    skos:definition "本の名。"@ja ;
+    kg:japaneseEquivalent "図書名"@ja, "書名"@ja ;
+    kg:englishEquivalent "title"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47586> a ontolex:Word ;
+    rdfs:label "도서실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47586> ;
+    kg:japaneseForm "図書室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "としょしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47586> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E6%9B%B8%E5%AE%A4> ;
+    kg:jmdictEntry "1370440" ;
+    kg:japaneseLexeme wd:L1555488 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47586-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47586> a ontolex:Form ;
+    ontolex:writtenRep "도서실"@ko, "圖書室"@ko-Hani ;
+    ontolex:phoneticRep "도서실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47586-1> a ontolex:LexicalSense ;
+    skos:definition "本を集めておいて必要な人々が読めるようにした部屋。"@ja ;
+    kg:japaneseEquivalent "図書室"@ja ;
+    kg:englishEquivalent "library"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47882> a ontolex:MultiwordExpression ;
+    rdfs:label "도서 상품권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47882> ;
+    kg:japaneseForm "図書商品券"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5238#kanji> ;
+    kg:japaneseReading "としょしょうひんけん"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47882> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47882-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47882> a ontolex:Form ;
+    ontolex:writtenRep "도서 상품권"@ko, "圖書商品券"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47882-1> a ontolex:LexicalSense ;
+    skos:definition "記入されている金額内で書籍との引き換えや、映画が展示会などの観覧ができる有価証券。"@ja ;
+    kg:japaneseEquivalent "図書券"@ja, "図書商品券"@ja ;
+    kg:englishEquivalent "book coupon; book token; bookstore gift certificate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47614> a ontolex:Word ;
+    rdfs:label "도식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47614> ;
+    kg:japaneseForm "図式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "ずしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47614> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E5%BC%8F> ;
+    kg:jmdictEntry "1370400" ;
+    kg:japaneseLexeme wd:L1827091 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47614-1>, <https://realcdh.github.io/kanjigo-lod/k/56F3#s47614-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47614> a ontolex:Form ;
+    ontolex:writtenRep "도식"@ko, "圖式"@ko-Hani ;
+    ontolex:phoneticRep "도식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47614-1> a ontolex:LexicalSense ;
+    skos:definition "あるものの構造や状態、関係などを分かりやすくするために書いた表や図。"@ja ;
+    kg:japaneseEquivalent "図式"@ja ;
+    kg:englishEquivalent "diagram; graph"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47614-2> a ontolex:LexicalSense ;
+    skos:definition "物事を解いたり、進行させるためにすでに作られた公式。"@ja ;
+    kg:japaneseEquivalent "図式"@ja ;
+    kg:englishEquivalent "system; mechanism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w48776> a ontolex:Word ;
+    rdfs:label "도형"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f48776> ;
+    kg:japaneseForm "図形"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F62#kanji> ;
+    kg:japaneseReading "ずけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48776> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E5%BD%A2> ;
+    kg:jmdictEntry "1370380" ;
+    ontolex:denotes wd:Q815741 ;
+    kg:japaneseLexeme wd:L1221107 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s48776-1>, <https://realcdh.github.io/kanjigo-lod/k/56F3#s48776-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f48776> a ontolex:Form ;
+    ontolex:writtenRep "도형"@ko, "圖形"@ko-Hani ;
+    ontolex:phoneticRep "도형"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s48776-1> a ontolex:LexicalSense ;
+    skos:definition "絵の模様や形。"@ja ;
+    kg:japaneseEquivalent "図形"@ja ;
+    kg:englishEquivalent "shape"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s48776-2> a ontolex:LexicalSense ;
+    skos:definition "三角形や四角形、円などのように点と線で成り立つ形。"@ja ;
+    kg:japaneseEquivalent "図形"@ja ;
+    kg:englishEquivalent "figure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w48070> a ontolex:Word ;
+    rdfs:label "도안"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f48070> ;
+    kg:japaneseForm "図案"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6848#kanji> ;
+    kg:japaneseReading "ずあん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48070> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E6%A1%88> ;
+    kg:jmdictEntry "1370340" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574952> ;
+    kg:japaneseLexeme wd:L1414997 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s48070-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f48070> a ontolex:Form ;
+    ontolex:writtenRep "도안"@ko, "圖案"@ko-Hani ;
+    ontolex:phoneticRep "도안"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s48070-1> a ontolex:LexicalSense ;
+    skos:definition "美術作品を制作する際に、形、色彩、配置などに関する計画を絵で表したもの。"@ja ;
+    kg:japaneseEquivalent "図案"@ja ;
+    kg:englishEquivalent "design"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w14753> a ontolex:Word ;
+    rdfs:label "도장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f14753> ;
+    kg:japaneseForm "図章"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7AE0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14753> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s14753-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f14753> a ontolex:Form ;
+    ontolex:writtenRep "도장"@ko, "圖章"@ko-Hani ;
+    ontolex:phoneticRep "도장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s14753-1> a ontolex:LexicalSense ;
+    skos:definition "木や水晶などの材料を削って名前を刻み、個人や団体が何かを確認したことを示すために使うもの。"@ja ;
+    kg:japaneseEquivalent "印"@ja, "判"@ja, "判子"@ja, "印形"@ja ;
+    kg:englishEquivalent "seal; stamp"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w46681> a ontolex:Word ;
+    rdfs:label "도표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f46681> ;
+    kg:japaneseForm "図表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "ずひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=46681> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E8%A1%A8> ;
+    kg:jmdictEntry "1370490" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00574957> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s46681-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f46681> a ontolex:Form ;
+    ontolex:writtenRep "도표"@ko, "圖表"@ko-Hani ;
+    ontolex:phoneticRep "도표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s46681-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や与えられた資料などを分析して、その関係を分かりやすく表した表。"@ja ;
+    kg:japaneseEquivalent "図表"@ja ;
+    kg:englishEquivalent "chart"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w48772> a ontolex:Word ;
+    rdfs:label "도해"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f48772> ;
+    kg:japaneseForm "図解"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89E3#kanji> ;
+    kg:japaneseReading "ずかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48772> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E8%A7%A3> ;
+    kg:jmdictEntry "1370360" ;
+    kg:japaneseLexeme wd:L1415299 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s48772-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f48772> a ontolex:Form ;
+    ontolex:writtenRep "도해"@ko, "圖解"@ko-Hani ;
+    ontolex:phoneticRep "도해"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s48772-1> a ontolex:LexicalSense ;
+    skos:definition "文の内容を絵で解き示した説明。また、そうした絵。"@ja ;
+    kg:japaneseEquivalent "図解"@ja ;
+    kg:englishEquivalent "diagram; illustration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47102> a ontolex:Word ;
+    rdfs:label "도모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47102> ;
+    kg:japaneseForm "図謀"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47102> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47102-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47102> a ontolex:Form ;
+    ontolex:writtenRep "도모"@ko, "圖謀"@ko-Hani ;
+    ontolex:phoneticRep "도모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47102-1> a ontolex:LexicalSense ;
+    skos:definition "あることを成すために対策や方策を立てること。"@ja ;
+    kg:japaneseEquivalent "企図"@ja, "企て"@ja, "目論見"@ja ;
+    kg:englishEquivalent "plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47890> a ontolex:Word ;
+    rdfs:label "도록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47890> ;
+    kg:japaneseForm "図録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "ずろく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47890> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E9%8C%B2> ;
+    kg:jmdictEntry "1703470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47890-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47890> a ontolex:Form ;
+    ontolex:writtenRep "도록"@ko, "圖錄"@ko-Hani ;
+    ontolex:phoneticRep "도록"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47890-1> a ontolex:LexicalSense ;
+    skos:definition "絵画や写真を集めて作った本。"@ja ;
+    kg:japaneseEquivalent "図録"@ja ;
+    kg:englishEquivalent "art brochure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47508> a ontolex:Word ;
+    rdfs:label "도감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47508> ;
+    kg:japaneseForm "図鑑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9451#kanji> ;
+    kg:japaneseReading "ずかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47508> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E9%91%91> ;
+    kg:jmdictEntry "1370370" ;
+    ontolex:denotes wd:Q830588 ;
+    kg:japaneseLexeme wd:L1559268 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47508-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47508> a ontolex:Form ;
+    ontolex:writtenRep "도감"@ko, "圖鑑"@ko-Hani ;
+    ontolex:phoneticRep "도감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47508-1> a ontolex:LexicalSense ;
+    skos:definition "絵や写真を集めて実物の代わりに見られるように編んだ本。"@ja ;
+    kg:japaneseEquivalent "図鑑"@ja ;
+    kg:englishEquivalent "pictorial book; illustrated book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47101> a ontolex:Word ;
+    rdfs:label "도면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47101> ;
+    kg:japaneseForm "図面"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9762#kanji> ;
+    kg:japaneseReading "ずめん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47101> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E9%9D%A2> ;
+    kg:jmdictEntry "1370520" ;
+    ontolex:denotes wd:Q611203 ;
+    kg:japaneseLexeme wd:L1414998 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47101-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47101> a ontolex:Form ;
+    ontolex:writtenRep "도면"@ko, "圖面"@ko-Hani ;
+    ontolex:phoneticRep "도면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47101-1> a ontolex:LexicalSense ;
+    skos:definition "土木、建築、機械などの構造や設計などを表した図。"@ja ;
+    kg:japaneseEquivalent "図面"@ja ;
+    kg:englishEquivalent "floor plan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w90693> a ontolex:Word ;
+    rdfs:label "도식화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f90693> ;
+    kg:japaneseForm "図式化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "ずしきか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90693> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s90693-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f90693> a ontolex:Form ;
+    ontolex:writtenRep "도식화"@ko, "圖式化"@ko-Hani ;
+    ontolex:phoneticRep "도시콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s90693-1> a ontolex:LexicalSense ;
+    skos:definition "何かの構造や状態、関係などを分かりやすく見せるために表や絵で表すこと。"@ja ;
+    kg:japaneseEquivalent "図式化"@ja ;
+    kg:englishEquivalent "graphing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47619> a ontolex:Word ;
+    rdfs:label "도식적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47619> ;
+    kg:japaneseForm "図式的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ずしきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47619> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E5%BC%8F%E7%9A%84> ;
+    kg:jmdictEntry "2530990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47619-1>, <https://realcdh.github.io/kanjigo-lod/k/56F3#s47619-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47619> a ontolex:Form ;
+    ontolex:writtenRep "도식적"@ko, "圖式的"@ko-Hani ;
+    ontolex:phoneticRep "도식쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47619-1> a ontolex:LexicalSense ;
+    skos:definition "何かの構造や状態、関係などを分かりやすくするために表や図で表したもの。"@ja ;
+    kg:japaneseEquivalent "図式的"@ja ;
+    kg:englishEquivalent "graphic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47619-2> a ontolex:LexicalSense ;
+    skos:definition "実際の経験や現象を考慮せず、一定の形式や枠に合わせたもの。"@ja ;
+    kg:japaneseEquivalent "図式的"@ja ;
+    kg:englishEquivalent "being formulaic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w47616> a ontolex:Word ;
+    rdfs:label "도식적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f47616> ;
+    kg:japaneseForm "図式的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ずしきてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=47616> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%B3%E5%BC%8F%E7%9A%84> ;
+    kg:jmdictEntry "2530990" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s47616-1>, <https://realcdh.github.io/kanjigo-lod/k/56F3#s47616-2> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f47616> a ontolex:Form ;
+    ontolex:writtenRep "도식적"@ko, "圖式的"@ko-Hani ;
+    ontolex:phoneticRep "도식쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47616-1> a ontolex:LexicalSense ;
+    skos:definition "何かの構造や状態、関係などを分かりやすくするために表や図で表しているさま。"@ja ;
+    kg:japaneseEquivalent "図式的"@ja ;
+    kg:englishEquivalent "graphic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s47616-2> a ontolex:LexicalSense ;
+    skos:definition "実際の経験や現象を考慮せず一定の形式や枠組みにはめ込んでいるさま。"@ja ;
+    kg:japaneseEquivalent "形式的"@ja, "理論上の"@ja ;
+    kg:englishEquivalent "formulaic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#w48768> a ontolex:Word ;
+    rdfs:label "도화지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/56F3#f48768> ;
+    kg:japaneseForm "図画紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/753B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=48768> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/56F3#s48768-1> .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#f48768> a ontolex:Form ;
+    ontolex:writtenRep "도화지"@ko, "圖畫紙"@ko-Hani ;
+    ontolex:phoneticRep "도화지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/56F3#s48768-1> a ontolex:LexicalSense ;
+    skos:definition "絵を描くのに用いる紙。"@ja ;
+    kg:japaneseEquivalent "画用紙"@ja ;
+    kg:englishEquivalent "drawing paper"@en .

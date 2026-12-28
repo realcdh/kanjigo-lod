@@ -1,0 +1,93 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60F0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/60F0#kanji> a kg:Kanji ;
+    rdfs:label "惰"@ja ;
+    skos:exactMatch wd:Q55414334 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/60F0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#r1> a kg:SoundPair ;
+    kg:onyomi "ダ"@ja-Kana ;
+    kg:hangul "타"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#w79663> a ontolex:Word ;
+    rdfs:label "타성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60F0#f79663> ;
+    kg:japaneseForm "惰性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "だせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79663> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%83%B0%E6%80%A7> ;
+    kg:jmdictEntry "1408570" ;
+    kg:japaneseLexeme wd:L1409018 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60F0#s79663-1>, <https://realcdh.github.io/kanjigo-lod/k/60F0#s79663-2> .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#f79663> a ontolex:Form ;
+    ontolex:writtenRep "타성"@ko, "惰性"@ko-Hani ;
+    ontolex:phoneticRep "타ː성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#s79663-1> a ontolex:LexicalSense ;
+    skos:definition "長い間変化なくやり続けてきているうちに、固定化した行動や習慣。"@ja ;
+    kg:japaneseEquivalent "惰性"@ja ;
+    kg:englishEquivalent "habit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#s79663-2> a ontolex:LexicalSense ;
+    skos:definition "外から力が働かない限り、物体がその状態を維持しようとしたり、あるいはその運動状態を保とうとする性質。"@ja ;
+    kg:japaneseEquivalent "惰性"@ja, "慣性"@ja ;
+    kg:englishEquivalent "inertia"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#w79668> a ontolex:Word ;
+    rdfs:label "타성적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60F0#f79668> ;
+    kg:japaneseForm "惰性的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だせいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79668> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%83%B0%E6%80%A7%E7%9A%84> ;
+    kg:jmdictEntry "2871732" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60F0#s79668-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#f79668> a ontolex:Form ;
+    ontolex:writtenRep "타성적"@ko, "惰性的"@ko-Hani ;
+    ontolex:phoneticRep "타ː성적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#s79668-1> a ontolex:LexicalSense ;
+    skos:definition "長い間変化なくやり続けてきて習慣のように固定化したこと。"@ja ;
+    kg:japaneseEquivalent "惰性的"@ja ;
+    kg:englishEquivalent "being habitual; being inert"@en .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#w79666> a ontolex:Word ;
+    rdfs:label "타성적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/60F0#f79666> ;
+    kg:japaneseForm "惰性的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/60F0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "だせいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79666> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%83%B0%E6%80%A7%E7%9A%84> ;
+    kg:jmdictEntry "2871732" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/60F0#s79666-1> .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#f79666> a ontolex:Form ;
+    ontolex:writtenRep "타성적"@ko, "惰性的"@ko-Hani ;
+    ontolex:phoneticRep "타ː성적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/60F0#s79666-1> a ontolex:LexicalSense ;
+    skos:definition "長い間変化なくやり続けてきて習慣のように固定化したさま。"@ja ;
+    kg:japaneseEquivalent "惰性的"@ja ;
+    kg:englishEquivalent "habitual; inert"@en .

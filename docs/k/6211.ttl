@@ -1,0 +1,73 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6211.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6211#kanji> a kg:Kanji ;
+    rdfs:label "我"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q3594972 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160100000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6211#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6211#r1> a kg:SoundPair ;
+    kg:onyomi "ガ"@ja-Kana ;
+    kg:hangul "아"@ko ;
+    kg:wordCount 7 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6211#w67361> a ontolex:Word ;
+    rdfs:label "아군"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6211#f67361> ;
+    kg:japaneseForm "我軍"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67361> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6211#s67361-1>, <https://realcdh.github.io/kanjigo-lod/k/6211#s67361-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6211#f67361> a ontolex:Form ;
+    ontolex:writtenRep "아군"@ko, "我軍"@ko-Hani ;
+    ontolex:phoneticRep "아ː군"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6211#s67361-1> a ontolex:LexicalSense ;
+    skos:definition "自分側の軍隊。"@ja ;
+    kg:japaneseEquivalent "味方"@ja, "御方"@ja, "身方"@ja ;
+    kg:englishEquivalent "our army; our troops"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6211#s67361-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）運動競技などで、自分が属しているチーム。"@ja ;
+    kg:japaneseEquivalent "味方"@ja, "御方"@ja, "身方"@ja ;
+    kg:englishEquivalent "alley; our side"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6211#w66900> a ontolex:Word ;
+    rdfs:label "아전인수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6211#f66900> ;
+    kg:japaneseForm "我田引水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6211#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7530#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F15#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "がでんいんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66900> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%88%91%E7%94%B0%E5%BC%95%E6%B0%B4> ;
+    kg:jmdictEntry "1196890" ;
+    kg:japaneseLexeme wd:L1408510 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6211#s66900-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6211#f66900> a ontolex:Form ;
+    ontolex:writtenRep "아전인수"@ko, "我田引水"@ko-Hani ;
+    ontolex:phoneticRep "아ː저닌수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6211#s66900-1> a ontolex:LexicalSense ;
+    skos:definition "自分の田に水を引くという意で、他人のことを考えず自分に都合がいいように考えたり行動したりすること。"@ja ;
+    kg:japaneseEquivalent "我田引水"@ja ;
+    kg:englishEquivalent "arguing from a self-centered angle"@en .

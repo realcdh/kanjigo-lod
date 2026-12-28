@@ -1,0 +1,109 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5DFB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#kanji> a kg:Kanji ;
+    rdfs:label "巻"@ja ;
+    kg:koreanForm "卷"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911403 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160180000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5DFB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "권"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#w62537> a ontolex:Word ;
+    rdfs:label "권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DFB#f62537> ;
+    kg:japaneseForm "巻"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DFB#kanji> ;
+    kg:japaneseReading "かん"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62537> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%BB> ;
+    kg:jmdictEntry "1955950" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-1>, <https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-2>, <https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-3>, <https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-4>, <https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-5> .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#f62537> a ontolex:Form ;
+    ontolex:writtenRep "권"@ko, "卷"@ko-Hani ;
+    ontolex:phoneticRep "권"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-1> a ontolex:LexicalSense ;
+    skos:definition "本やノートなどを数える単位。"@ja ;
+    kg:japaneseEquivalent "冊"@ja ;
+    kg:englishEquivalent "volume; book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-2> a ontolex:LexicalSense ;
+    skos:definition "数冊からなる全集などで、本の順番を表す語。"@ja ;
+    kg:japaneseEquivalent "巻"@ja ;
+    kg:englishEquivalent "volume; book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-3> a ontolex:LexicalSense ;
+    skos:definition "主に古書で、本を内容で区分する単位。"@ja ;
+    kg:japaneseEquivalent "巻"@ja ;
+    kg:englishEquivalent "volume; book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-4> a ontolex:LexicalSense ;
+    skos:definition "韓紙20枚を1束にして数える単位。"@ja ;
+    kg:japaneseEquivalent "束"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#s62537-5> a ontolex:LexicalSense ;
+    skos:definition "映画用フィルムの長さを表す単位。"@ja ;
+    kg:japaneseEquivalent "巻"@ja ;
+    kg:englishEquivalent "(no equivalent expression)"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#w37326> a ontolex:Word ;
+    rdfs:label "권수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DFB#f37326> ;
+    kg:japaneseForm "巻数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DFB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "かんすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37326> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%BB%E6%95%B0> ;
+    kg:jmdictEntry "2820040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DFB#s37326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#f37326> a ontolex:Form ;
+    ontolex:writtenRep "권수"@ko, "卷數"@ko-Hani ;
+    ontolex:phoneticRep "권쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#s37326-1> a ontolex:LexicalSense ;
+    skos:definition "書物の数。"@ja ;
+    kg:japaneseEquivalent "巻数"@ja ;
+    kg:englishEquivalent "number of volumes"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#w37313> a ontolex:Word ;
+    rdfs:label "권두"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5DFB#f37313> ;
+    kg:japaneseForm "巻頭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5DFB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/982D#kanji> ;
+    kg:japaneseReading "かんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37313> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%BB%E9%A0%AD> ;
+    kg:jmdictEntry "1211230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5DFB#s37313-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#f37313> a ontolex:Form ;
+    ontolex:writtenRep "권두"@ko, "卷頭"@ko-Hani ;
+    ontolex:phoneticRep "권두"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5DFB#s37313-1> a ontolex:LexicalSense ;
+    skos:definition "書物の最初の部分。"@ja ;
+    kg:japaneseEquivalent "巻頭"@ja ;
+    kg:englishEquivalent "preface"@en .

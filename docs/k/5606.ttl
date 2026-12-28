@@ -1,0 +1,47 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5606.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5606#kanji> a kg:Kanji ;
+    rdfs:label "嘆"@ja ;
+    kg:koreanForm "歎"@ko-Hani ;
+    skos:exactMatch wd:Q55408224 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5606#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5606#r1> a kg:SoundPair ;
+    kg:onyomi "タン"@ja-Kana ;
+    kg:hangul "탄"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5606#w81471> a ontolex:Word ;
+    rdfs:label "탄원서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5606#f81471> ;
+    kg:japaneseForm "嘆願書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5606#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9858#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "たんがんしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81471> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%98%86%E9%A1%98%E6%9B%B8> ;
+    kg:jmdictEntry "1942040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5606#s81471-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5606#f81471> a ontolex:Form ;
+    ontolex:writtenRep "탄원서"@ko, "歎願書"@ko-Hani ;
+    ontolex:phoneticRep "타ː눤서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5606#s81471-1> a ontolex:LexicalSense ;
+    skos:definition "自分の無実や哀れな事情を人に知らせ、助けを切に願う内容を書いた文章や文書。"@ja ;
+    kg:japaneseEquivalent "嘆願書"@ja ;
+    kg:englishEquivalent "written petition"@en .

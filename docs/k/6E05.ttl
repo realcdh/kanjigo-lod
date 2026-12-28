@@ -1,0 +1,496 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E05.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6E05#kanji> a kg:Kanji ;
+    rdfs:label "清"@ja ;
+    kg:koreanForm "淸"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881719 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141110000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6E05#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#r1> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "청"@ko ;
+    kg:wordCount 16 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w32789> a ontolex:Word ;
+    rdfs:label "청소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f32789> ;
+    kg:japaneseForm "清掃"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6383#kanji> ;
+    kg:japaneseReading "せいそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32789> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%8E%83> ;
+    kg:jmdictEntry "1378320" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s32789-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f32789> a ontolex:Form ;
+    ontolex:writtenRep "청소"@ko, "淸掃"@ko-Hani ;
+    ontolex:phoneticRep "청소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s32789-1> a ontolex:LexicalSense ;
+    skos:definition "汚いものやゴミ、ほこりなどをきれいに取り去ること。"@ja ;
+    kg:japaneseEquivalent "清掃"@ja, "掃除"@ja ;
+    kg:englishEquivalent "cleaning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77854> a ontolex:Word ;
+    rdfs:label "청결"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77854> ;
+    kg:japaneseForm "清潔"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F54#kanji> ;
+    kg:japaneseReading "せいけつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77854> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%BD%94> ;
+    kg:jmdictEntry "1378200" ;
+    ontolex:denotes wd:Q692096 ;
+    kg:japaneseLexeme wd:L1830263 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77854-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77854> a ontolex:Form ;
+    ontolex:writtenRep "청결"@ko, "淸潔"@ko-Hani ;
+    ontolex:phoneticRep "청결"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77854-1> a ontolex:LexicalSense ;
+    skos:definition "汚れがなくて衛生的であること。"@ja ;
+    kg:japaneseEquivalent "清潔"@ja ;
+    kg:englishEquivalent "cleanness; tidiness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79696> a ontolex:Word ;
+    rdfs:label "청소부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79696> ;
+    kg:japaneseForm "清掃夫"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    kg:japaneseReading "せいそうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79696> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%8E%83%E5%A4%AB> ;
+    kg:jmdictEntry "1378340" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79696-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79696> a ontolex:Form ;
+    ontolex:writtenRep "청소부"@ko, "淸掃夫"@ko-Hani ;
+    ontolex:phoneticRep "청소부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79696-1> a ontolex:LexicalSense ;
+    skos:definition "掃除を職業とする男性。"@ja ;
+    kg:japaneseEquivalent "掃除夫"@ja, "清掃員"@ja ;
+    kg:englishEquivalent "garbage man; sanitary worker; street cleaner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79697> a ontolex:Word ;
+    rdfs:label "청소부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79697> ;
+    kg:japaneseForm "清掃婦"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A66#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79697> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79697-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79697> a ontolex:Form ;
+    ontolex:writtenRep "청소부"@ko, "淸掃婦"@ko-Hani ;
+    ontolex:phoneticRep "청소부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79697-1> a ontolex:LexicalSense ;
+    skos:definition "掃除を職業とする女性。"@ja ;
+    kg:japaneseEquivalent "掃除婦"@ja, "清掃員"@ja ;
+    kg:englishEquivalent "female cleaner; cleaning woman"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w25345> a ontolex:Word ;
+    rdfs:label "청소기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f25345> ;
+    kg:japaneseForm "清掃機"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25345> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s25345-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f25345> a ontolex:Form ;
+    ontolex:writtenRep "청소기"@ko, "淸掃機"@ko-Hani ;
+    ontolex:phoneticRep "청소기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s25345-1> a ontolex:LexicalSense ;
+    skos:definition "電気を利用してほこりやごみなどを吸い込ませる、掃除に用いる機械。"@ja ;
+    kg:japaneseEquivalent "掃除機"@ja, "電気掃除機"@ja, "真空掃除機"@ja, "バキューム・クリーナー"@ja ;
+    kg:englishEquivalent "vacuum cleaner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79299> a ontolex:Word ;
+    rdfs:label "청소차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79299> ;
+    kg:japaneseForm "清掃車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "せいそうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79299> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%8E%83%E8%BB%8A> ;
+    kg:jmdictEntry "1378330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79299-1>, <https://realcdh.github.io/kanjigo-lod/k/6E05#s79299-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79299> a ontolex:Form ;
+    ontolex:writtenRep "청소차"@ko, "淸掃車"@ko-Hani ;
+    ontolex:phoneticRep "청소차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79299-1> a ontolex:LexicalSense ;
+    skos:definition "集められたごみを処分施設まで運搬する車両。"@ja ;
+    kg:japaneseEquivalent "清掃車"@ja, "ごみ収集車"@ja ;
+    kg:englishEquivalent "garbage truck"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79299-2> a ontolex:LexicalSense ;
+    skos:definition "道路上のごみや落ち葉などを自動的に吸い込んで掃除する車両。"@ja ;
+    kg:japaneseEquivalent "清掃車"@ja, "路面清掃車"@ja, "ストリートスイーパー"@ja ;
+    kg:englishEquivalent "leaf vacuum truck; road sweeper machine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77911> a ontolex:Word ;
+    rdfs:label "청렴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77911> ;
+    kg:japaneseForm "清廉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC9#kanji> ;
+    kg:japaneseReading "せいれん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77911> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E5%BB%89> ;
+    kg:jmdictEntry "1378420" ;
+    kg:japaneseLexeme wd:L1032109 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77911-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77911> a ontolex:Form ;
+    ontolex:writtenRep "청렴"@ko, "淸廉"@ko-Hani ;
+    ontolex:phoneticRep "청념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77911-1> a ontolex:LexicalSense ;
+    skos:definition "心が清らかで私欲がないこと。"@ja ;
+    kg:japaneseEquivalent "清廉"@ja, "廉潔"@ja ;
+    kg:englishEquivalent "integrity; righteousness; rectitude"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79329> a ontolex:Word ;
+    rdfs:label "청정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79329> ;
+    kg:japaneseForm "清浄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D44#kanji> ;
+    kg:japaneseReading "せいじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79329> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%B5%84> ;
+    kg:jmdictEntry "1378270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79329-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79329> a ontolex:Form ;
+    ontolex:writtenRep "청정"@ko, "淸淨"@ko-Hani ;
+    ontolex:phoneticRep "청정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79329-1> a ontolex:LexicalSense ;
+    skos:definition "清らかでけがれのないこと。"@ja ;
+    kg:japaneseEquivalent "清浄"@ja ;
+    kg:englishEquivalent "clearness and cleanness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79290> a ontolex:Word ;
+    rdfs:label "청산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79290> ;
+    kg:japaneseForm "清算"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji> ;
+    kg:japaneseReading "せいさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79290> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E7%AE%97> ;
+    kg:jmdictEntry "1378210" ;
+    ontolex:denotes wd:Q885621 ;
+    kg:japaneseLexeme wd:L1830107 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79290-1>, <https://realcdh.github.io/kanjigo-lod/k/6E05#s79290-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79290> a ontolex:Form ;
+    ontolex:writtenRep "청산"@ko, "淸算"@ko-Hani ;
+    ontolex:phoneticRep "청산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79290-1> a ontolex:LexicalSense ;
+    skos:definition "相互の金銭の貸し借りに関する義務と権利を計算して、きれいに解決すること。"@ja ;
+    kg:japaneseEquivalent "清算"@ja ;
+    kg:englishEquivalent "settlement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79290-2> a ontolex:LexicalSense ;
+    skos:definition "これまで良くなかった事柄をきれいに解決すること。"@ja ;
+    kg:japaneseEquivalent "清算"@ja ;
+    kg:englishEquivalent "settlement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79303> a ontolex:Word ;
+    rdfs:label "청순"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79303> ;
+    kg:japaneseForm "清純"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D14#kanji> ;
+    kg:japaneseReading "せいじゅん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79303> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E7%B4%94> ;
+    kg:jmdictEntry "1378230" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79303-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79303> a ontolex:Form ;
+    ontolex:writtenRep "청순"@ko, "淸純"@ko-Hani ;
+    ontolex:phoneticRep "청순"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79303-1> a ontolex:LexicalSense ;
+    skos:definition "清らかで純粋なこと。"@ja ;
+    kg:japaneseEquivalent "清純"@ja ;
+    kg:englishEquivalent "purity and clearness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77920> a ontolex:Word ;
+    rdfs:label "청빈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77920> ;
+    kg:japaneseForm "清貧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CA7#kanji> ;
+    kg:japaneseReading "せいひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77920> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E8%B2%A7> ;
+    kg:jmdictEntry "1378360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77920-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77920> a ontolex:Form ;
+    ontolex:writtenRep "청빈"@ko, "淸貧"@ko-Hani ;
+    ontolex:phoneticRep "청빈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77920-1> a ontolex:LexicalSense ;
+    skos:definition "心や行いが清くて正しく、財宝に私欲を捨てているため貧しいこと。"@ja ;
+    kg:japaneseEquivalent "清貧"@ja ;
+    kg:englishEquivalent "honest poverty"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79332> a ontolex:Word ;
+    rdfs:label "청주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79332> ;
+    kg:japaneseForm "清酒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9152#kanji> ;
+    kg:japaneseReading "せいしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79332> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E9%85%92> ;
+    kg:jmdictEntry "1378220" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570446> ;
+    kg:japaneseLexeme wd:L740036 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79332-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79332> a ontolex:Form ;
+    ontolex:writtenRep "청주"@ko, "淸酒"@ko-Hani ;
+    ontolex:phoneticRep "청주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79332-1> a ontolex:LexicalSense ;
+    skos:definition "醸造した濁酒から濁りを取って得た澄んだ酒。"@ja ;
+    kg:japaneseEquivalent "清酒"@ja ;
+    kg:englishEquivalent "cheongju"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79310> a ontolex:Word ;
+    rdfs:label "청심환"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79310> ;
+    kg:japaneseForm "清心丸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FC3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E38#kanji> ;
+    kg:japaneseReading "ちょんしむふぁん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79310> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79310-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79310> a ontolex:Form ;
+    ontolex:writtenRep "청심환"@ko, "淸心丸"@ko-Hani ;
+    ontolex:phoneticRep "청심환"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79310-1> a ontolex:LexicalSense ;
+    skos:definition "非常に驚いた時や中風による手足の硬直などに効く、種々の薬材から作られた丸薬。"@ja ;
+    kg:japaneseEquivalent "清心丸"@ja ;
+    kg:englishEquivalent "cheongsimhwan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w601182> a ontolex:Word ;
+    rdfs:label "청소함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f601182> ;
+    kg:japaneseForm "清掃函"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6383#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601182> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s601182-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f601182> a ontolex:Form ;
+    ontolex:writtenRep "청소함"@ko, "淸掃函"@ko-Hani ;
+    ontolex:phoneticRep "청소함"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s601182-1> a ontolex:LexicalSense ;
+    skos:definition "掃除道具を入れておく箱。"@ja ;
+    kg:japaneseEquivalent "掃除箱"@ja ;
+    kg:englishEquivalent "cleaning box"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77859> a ontolex:Word ;
+    rdfs:label "청교도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77859> ;
+    kg:japaneseForm "清教徒"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F92#kanji> ;
+    kg:japaneseReading "せいきょうと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77859> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%95%99%E5%BE%92> ;
+    kg:jmdictEntry "1645620" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570341> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77859-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77859> a ontolex:Form ;
+    ontolex:writtenRep "청교도"@ko, "淸敎徒"@ko-Hani ;
+    ontolex:phoneticRep "청교도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77859-1> a ontolex:LexicalSense ;
+    skos:definition "16世紀後半にイギリス国教会に反対して生じた、すべての快楽を罪だと主張したプロテスタント諸教派の一。"@ja ;
+    kg:japaneseEquivalent "清教徒"@ja, "ピューリタン"@ja ;
+    kg:englishEquivalent "Puritanism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w79313> a ontolex:Word ;
+    rdfs:label "청요리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f79313> ;
+    kg:japaneseForm "清料理"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7406#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=79313> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s79313-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f79313> a ontolex:Form ;
+    ontolex:writtenRep "청요리"@ko, "淸料理"@ko-Hani ;
+    ontolex:phoneticRep "청뇨리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s79313-1> a ontolex:LexicalSense ;
+    skos:definition "中国の王朝、清の料理という意味で、中国固有の料理。"@ja ;
+    kg:japaneseEquivalent "中華料理"@ja, "中華"@ja ;
+    kg:englishEquivalent "Chinese food; Chinese cuisine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77906> a ontolex:Word ;
+    rdfs:label "청량제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77906> ;
+    kg:japaneseForm "清涼剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6DBC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "せいりょうざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77906> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%B6%BC%E5%89%A4> ;
+    kg:jmdictEntry "1750660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77906-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77906> a ontolex:Form ;
+    ontolex:writtenRep "청량제"@ko, "淸涼劑"@ko-Hani ;
+    ontolex:phoneticRep "청냥제"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77906-1> a ontolex:LexicalSense ;
+    skos:definition "清涼感があって飲むと気分がさわやかになる薬。"@ja ;
+    kg:japaneseEquivalent "清涼剤"@ja ;
+    kg:englishEquivalent "tonic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77919> a ontolex:Word ;
+    rdfs:label "청백리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77919> ;
+    kg:japaneseForm "清白吏"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77919> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77919-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77919> a ontolex:Form ;
+    ontolex:writtenRep "청백리"@ko, "淸白吏"@ko-Hani ;
+    ontolex:phoneticRep "청뱅니"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77919-1> a ontolex:LexicalSense ;
+    skos:definition "財宝に私欲がなく、心や行いが清くて正しい官吏。"@ja ;
+    kg:japaneseEquivalent "清廉潔癖な官吏"@ja ;
+    kg:englishEquivalent "incorruptible government employee"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77864> a ontolex:Word ;
+    rdfs:label "청국장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77864> ;
+    kg:japaneseForm "清麹醤"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9EB9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91A4#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77864> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77864-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77864> a ontolex:Form ;
+    ontolex:writtenRep "청국장"@ko, "淸麴醬"@ko-Hani ;
+    ontolex:phoneticRep "청국짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77864-1> a ontolex:LexicalSense ;
+    skos:definition "ゆでた豆を発酵させて作ったテンジャンの一種類で、納豆に似ている。また、それで煮立てたチゲ料理。"@ja ;
+    kg:japaneseEquivalent "チョングクチャン"@ja ;
+    kg:englishEquivalent "cheonggukjang; rich soybean paste"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77912> a ontolex:Word ;
+    rdfs:label "청렴결백"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77912> ;
+    kg:japaneseForm "清廉潔白"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji> ;
+    kg:japaneseReading "せいれんけっぱく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77912> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E5%BB%89%E6%BD%94%E7%99%BD> ;
+    kg:jmdictEntry "1378430" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77912-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77912> a ontolex:Form ;
+    ontolex:writtenRep "청렴결백"@ko, "淸廉潔白"@ko-Hani ;
+    ontolex:phoneticRep "청념결백"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77912-1> a ontolex:LexicalSense ;
+    skos:definition "心に不純なところがなく清らかで私欲がないこと。"@ja ;
+    kg:japaneseEquivalent "清廉潔白"@ja ;
+    kg:englishEquivalent "integrity; incorruptibility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w77903> a ontolex:Word ;
+    rdfs:label "청량음료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f77903> ;
+    kg:japaneseForm "清涼飲料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6DBC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "せいりょういんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77903> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%B6%BC%E9%A3%B2%E6%96%99> ;
+    kg:jmdictEntry "1378400" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570367> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s77903-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f77903> a ontolex:Form ;
+    ontolex:writtenRep "청량음료"@ko, "淸涼飮料"@ko-Hani ;
+    ontolex:phoneticRep "청냥음뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s77903-1> a ontolex:LexicalSense ;
+    skos:definition "サイダーやコーラのように二酸化炭素などを含み、飲むと清涼感がある冷たい飲料。"@ja ;
+    kg:japaneseEquivalent "清涼飲料"@ja ;
+    kg:englishEquivalent "soft drink; soda"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#w69043> a ontolex:Word ;
+    rdfs:label "청명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6E05#f69043> ;
+    kg:japaneseForm "清明"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6E05#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji> ;
+    kg:japaneseReading "せいめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69043> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B8%85%E6%98%8E> ;
+    kg:jmdictEntry "1378370" ;
+    ontolex:denotes wd:Q1680269 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6E05#s69043-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#f69043> a ontolex:Form ;
+    ontolex:writtenRep "청명"@ko, "淸明"@ko-Hani ;
+    ontolex:phoneticRep "청명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6E05#s69043-1> a ontolex:LexicalSense ;
+    skos:definition "1年の中で、天気が最も明るいという日で、 二十四節気の一。4月5日ごろ。1年の農作が始まる重要な日とされた。"@ja ;
+    kg:japaneseEquivalent "清明"@ja ;
+    kg:englishEquivalent "cheongmyeong"@en .

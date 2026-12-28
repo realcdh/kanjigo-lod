@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/84EE.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/84EE#kanji> a kg:Kanji ;
+    rdfs:label "蓮"@ja ;
+    skos:exactMatch wd:Q109760714 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/84EE#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/84EE#r1> a kg:SoundPair ;
+    kg:onyomi "レン"@ja-Kana ;
+    kg:hangul "련"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" ;
+    kg:initialForm "연"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/84EE#w23541> a ontolex:Word ;
+    rdfs:label "연"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/84EE#f23541> ;
+    kg:japaneseForm "蓮"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/84EE#kanji> ;
+    kg:japaneseReading "はす"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23541> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%93%AE> ;
+    kg:jmdictEntry "1559200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/84EE#s23541-1> .
+<https://realcdh.github.io/kanjigo-lod/k/84EE#f23541> a ontolex:Form ;
+    ontolex:writtenRep "연"@ko, "蓮"@ko-Hani ;
+    ontolex:phoneticRep "연"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/84EE#s23541-1> a ontolex:LexicalSense ;
+    skos:definition "葉は円形で大きく、紅・白色の大きな花が水上に咲く、池に水生する草。"@ja ;
+    kg:japaneseEquivalent "蓮"@ja ;
+    kg:englishEquivalent "lotus"@en .
+<https://realcdh.github.io/kanjigo-lod/k/84EE#w67450> a ontolex:Word ;
+    rdfs:label "연근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/84EE#f67450> ;
+    kg:japaneseForm "蓮根"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/84EE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6839#kanji> ;
+    kg:japaneseReading "れんこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67450> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%93%AE%E6%A0%B9> ;
+    kg:jmdictEntry "1559220" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569399> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/84EE#s67450-1> .
+<https://realcdh.github.io/kanjigo-lod/k/84EE#f67450> a ontolex:Form ;
+    ontolex:writtenRep "연근"@ko, "蓮根"@ko-Hani ;
+    ontolex:phoneticRep "연근"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/84EE#s67450-1> a ontolex:LexicalSense ;
+    skos:definition "穴が多数空いていて主に炒めて食べる、蓮の地下茎。"@ja ;
+    kg:japaneseEquivalent "蓮根"@ja ;
+    kg:englishEquivalent "lotus root"@en .

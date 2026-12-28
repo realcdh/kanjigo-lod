@@ -1,0 +1,40 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5475.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5475#kanji> a kg:Kanji ;
+    rdfs:label "呵"@ja ;
+    skos:exactMatch wd:Q109738913 .
+<https://realcdh.github.io/kanjigo-lod/k/5475#w14215> a ontolex:Word ;
+    rdfs:label "가책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5475#f14215> ;
+    kg:japaneseForm "呵責"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5475#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CAC#kanji> ;
+    kg:japaneseReading "かしゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=14215> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%91%B5%E8%B2%AC> ;
+    kg:jmdictEntry "1565090" ;
+    kg:japaneseLexeme wd:L1021592 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5475#s14215-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5475#f14215> a ontolex:Form ;
+    ontolex:writtenRep "가책"@ko, "呵責"@ko-Hani ;
+    ontolex:phoneticRep "가ː책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5475#s14215-1> a ontolex:LexicalSense ;
+    skos:definition "自分や他人の過ちを厳しく責めること。"@ja ;
+    kg:japaneseEquivalent "呵責"@ja ;
+    kg:englishEquivalent "admonishment; rebuke"@en .

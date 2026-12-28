@@ -1,0 +1,172 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5217.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5217#kanji> a kg:Kanji ;
+    rdfs:label "列"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54875330 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131970000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5217#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5217#r1> a kg:SoundPair ;
+    kg:onyomi "レツ"@ja-Kana ;
+    kg:hangul "렬"@ko ;
+    kg:wordCount 33 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" ;
+    kg:initialForm "열"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/5217#w67586> a ontolex:Word ;
+    rdfs:label "열차"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5217#f67586> ;
+    kg:japaneseForm "列車"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8ECA#kanji> ;
+    kg:japaneseReading "れっしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67586> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%97%E8%BB%8A> ;
+    kg:jmdictEntry "1558370" ;
+    ontolex:denotes wd:Q870 ;
+    kg:japaneseLexeme wd:L711119 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5217#s67586-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5217#f67586> a ontolex:Form ;
+    ontolex:writtenRep "열차"@ko, "列車"@ko-Hani ;
+    ontolex:phoneticRep "열차"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s67586-1> a ontolex:LexicalSense ;
+    skos:definition "複数の車両を長く連結した汽車や電車。"@ja ;
+    kg:japaneseEquivalent "列車"@ja ;
+    kg:englishEquivalent "train"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5217#w20829> a ontolex:Word ;
+    rdfs:label "열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5217#f20829> ;
+    kg:japaneseForm "列"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5217#kanji> ;
+    kg:japaneseReading "れつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20829> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%97> ;
+    kg:jmdictEntry "1558330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5217#s20829-1>, <https://realcdh.github.io/kanjigo-lod/k/5217#s20829-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5217#f20829> a ontolex:Form ;
+    ontolex:writtenRep "열"@ko, "列"@ko-Hani ;
+    ontolex:phoneticRep "열"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s20829-1> a ontolex:LexicalSense ;
+    skos:definition "人や物が長く並んだもの。"@ja ;
+    kg:japaneseEquivalent "列"@ja, "行列"@ja ;
+    kg:englishEquivalent "line; row; file; queue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s20829-2> a ontolex:LexicalSense ;
+    skos:definition "人や物が長く並んだものを数える単位。"@ja ;
+    kg:japaneseEquivalent "列"@ja ;
+    kg:englishEquivalent "line; row; file"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5217#w21768> a ontolex:Word ;
+    rdfs:label "열외"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5217#f21768> ;
+    kg:japaneseForm "列外"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji> ;
+    kg:japaneseReading "れつがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=21768> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5217#s21768-1>, <https://realcdh.github.io/kanjigo-lod/k/5217#s21768-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5217#f21768> a ontolex:Form ;
+    ontolex:writtenRep "열외"@ko, "列外"@ko-Hani ;
+    ontolex:phoneticRep "여뢰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s21768-1> a ontolex:LexicalSense ;
+    skos:definition "並んだ列の外。"@ja ;
+    kg:japaneseEquivalent "列外"@ja ;
+    kg:englishEquivalent "sideline; being out of line"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s21768-2> a ontolex:LexicalSense ;
+    skos:definition "一定の基準に達していないこと。また、その人。"@ja ;
+    kg:japaneseEquivalent "列外"@ja ;
+    kg:englishEquivalent "being sidelined; being exempted"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5217#w20827> a ontolex:Word ;
+    rdfs:label "열도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5217#f20827> ;
+    kg:japaneseForm "列島"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5CF6#kanji> ;
+    kg:japaneseReading "れっとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=20827> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%97%E5%B3%B6> ;
+    kg:jmdictEntry "1558390" ;
+    ontolex:denotes wd:Q1515058 ;
+    kg:japaneseLexeme wd:L711186 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5217#s20827-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5217#f20827> a ontolex:Form ;
+    ontolex:writtenRep "열도"@ko, "列島"@ko-Hani ;
+    ontolex:phoneticRep "열또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s20827-1> a ontolex:LexicalSense ;
+    skos:definition "長く列を成すように連なっている島々。"@ja ;
+    kg:japaneseEquivalent "列島"@ja ;
+    kg:englishEquivalent "archipelago"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5217#w67808> a ontolex:Word ;
+    rdfs:label "열강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5217#f67808> ;
+    kg:japaneseForm "列強"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F37#kanji> ;
+    kg:japaneseReading "れっきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67808> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%97%E5%BC%B7> ;
+    kg:jmdictEntry "1644090" ;
+    kg:japaneseLexeme wd:L1531178 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5217#s67808-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5217#f67808> a ontolex:Form ;
+    ontolex:writtenRep "열강"@ko, "列強"@ko-Hani ;
+    ontolex:phoneticRep "열강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s67808-1> a ontolex:LexicalSense ;
+    skos:definition "国際的な影響力や勢力が強い諸国。"@ja ;
+    kg:japaneseEquivalent "列強"@ja, "大国"@ja, "強国"@ja ;
+    kg:englishEquivalent "world powers"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5217#w67810> a ontolex:Word ;
+    rdfs:label "열거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5217#f67810> ;
+    kg:japaneseForm "列挙"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5217#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6319#kanji> ;
+    kg:japaneseReading "れっきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67810> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%88%97%E6%8C%99> ;
+    kg:jmdictEntry "1558340" ;
+    kg:japaneseLexeme wd:L1531179 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5217#s67810-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5217#f67810> a ontolex:Form ;
+    ontolex:writtenRep "열거"@ko, "列擧"@ko-Hani ;
+    ontolex:phoneticRep "열거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5217#s67810-1> a ontolex:LexicalSense ;
+    skos:definition "複数の例や事実などを一つ一つ並べあげること。"@ja ;
+    kg:japaneseEquivalent "列挙"@ja ;
+    kg:englishEquivalent "listing; enumeration"@en .

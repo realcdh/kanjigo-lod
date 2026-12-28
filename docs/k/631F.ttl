@@ -1,0 +1,55 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/631F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/631F#kanji> a kg:Kanji ;
+    rdfs:label "挟"@ja ;
+    kg:koreanForm "挾"@ko-Hani ;
+    skos:exactMatch wd:Q55414601 .
+<https://realcdh.github.io/kanjigo-lod/k/631F#w90504> a ontolex:Word ;
+    rdfs:label "협공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/631F#f90504> ;
+    kg:japaneseForm "挟攻"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/631F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/653B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90504> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/631F#s90504-1> .
+<https://realcdh.github.io/kanjigo-lod/k/631F#f90504> a ontolex:Form ;
+    ontolex:writtenRep "협공"@ko, "挾攻"@ko-Hani ;
+    ontolex:phoneticRep "협꽁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/631F#s90504-1> a ontolex:LexicalSense ;
+    skos:definition "前と後ろや左右など、両方面から同時に攻撃すること。"@ja ;
+    kg:japaneseEquivalent "挟撃"@ja, "挟み撃ち"@ja ;
+    kg:englishEquivalent "pincer movement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/631F#w90628> a ontolex:Word ;
+    rdfs:label "협잡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/631F#f90628> ;
+    kg:japaneseForm "挟雑"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/631F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90628> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/631F#s90628-1> .
+<https://realcdh.github.io/kanjigo-lod/k/631F#f90628> a ontolex:Form ;
+    ontolex:writtenRep "협잡"@ko, "挾雜"@ko-Hani ;
+    ontolex:phoneticRep "협짭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/631F#s90628-1> a ontolex:LexicalSense ;
+    skos:definition "自分に有利になるように正しくない方法で人をだますこと。"@ja ;
+    kg:japaneseEquivalent "詐欺"@ja, "いかさま"@ja ;
+    kg:englishEquivalent "swindling; fraud; deception; cheating"@en .

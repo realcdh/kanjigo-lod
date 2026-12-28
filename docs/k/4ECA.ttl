@@ -1,0 +1,234 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4ECA.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji> a kg:Kanji ;
+    rdfs:label "今"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q3594930 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120580000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4ECA#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#r1> a kg:SoundPair ;
+    kg:onyomi "コン"@ja-Kana ;
+    kg:hangul "금"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w34764> a ontolex:Word ;
+    rdfs:label "금방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f34764> ;
+    kg:japaneseForm "今方"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    kg:japaneseReading "いまがた"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34764> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8A%E6%96%B9> ;
+    kg:jmdictEntry "1289500" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-1>, <https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-2>, <https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-3>, <https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-4> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f34764> a ontolex:Form ;
+    ontolex:writtenRep "금방"@ko, "今方"@ko-Hani ;
+    ontolex:phoneticRep "금방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-1> a ontolex:LexicalSense ;
+    skos:definition "すぐ直前に。"@ja ;
+    kg:japaneseEquivalent "今さっき"@ja ;
+    kg:englishEquivalent "moment ago"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-2> a ontolex:LexicalSense ;
+    skos:definition "今にでもすぐ。"@ja ;
+    kg:japaneseEquivalent "すぐにでも"@ja ;
+    kg:englishEquivalent "at any moment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-3> a ontolex:LexicalSense ;
+    skos:definition "時間があまり経っていないのにすぐ。"@ja ;
+    kg:japaneseEquivalent "直ちに"@ja, "すぐ"@ja ;
+    kg:englishEquivalent "immediately; soon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s34764-4> a ontolex:LexicalSense ;
+    skos:definition "かかる時間が短く。"@ja ;
+    kg:japaneseEquivalent "即"@ja, "すぐ"@ja ;
+    kg:englishEquivalent "quickly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w36525> a ontolex:Word ;
+    rdfs:label "금년"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f36525> ;
+    kg:japaneseForm "今年"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji> ;
+    kg:japaneseReading "こんねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36525> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8A%E5%B9%B4> ;
+    kg:jmdictEntry "1579130" ;
+    kg:japaneseLexeme wd:L1582382 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s36525-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f36525> a ontolex:Form ;
+    ontolex:writtenRep "금년"@ko, "今年"@ko-Hani ;
+    ontolex:phoneticRep "금년"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s36525-1> a ontolex:LexicalSense ;
+    skos:definition "この年。"@ja ;
+    kg:japaneseEquivalent "今年"@ja, "本年"@ja ;
+    kg:englishEquivalent "this year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w39930> a ontolex:Word ;
+    rdfs:label "금일"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f39930> ;
+    kg:japaneseForm "今日"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65E5#kanji> ;
+    kg:japaneseReading "こんにち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=39930> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8A%E6%97%A5> ;
+    kg:jmdictEntry "1579110" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s39930-1>, <https://realcdh.github.io/kanjigo-lod/k/4ECA#s39930-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f39930> a ontolex:Form ;
+    ontolex:writtenRep "금일"@ko, "今日"@ko-Hani ;
+    ontolex:phoneticRep "그밀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s39930-1> a ontolex:LexicalSense ;
+    skos:definition "今過ごしているこの日。"@ja ;
+    kg:japaneseEquivalent "今日"@ja ;
+    kg:englishEquivalent "today"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s39930-2> a ontolex:LexicalSense ;
+    skos:definition "つい先から今までの非常に短い間。"@ja ;
+    kg:japaneseEquivalent "今日"@ja ;
+    kg:englishEquivalent "now"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w41218> a ontolex:Word ;
+    rdfs:label "금주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f41218> ;
+    kg:japaneseForm "今週"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9031#kanji> ;
+    kg:japaneseReading "こんしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41218> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8A%E9%80%B1> ;
+    kg:jmdictEntry "1289220" ;
+    kg:japaneseLexeme wd:L641891 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s41218-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f41218> a ontolex:Form ;
+    ontolex:writtenRep "금주"@ko, "今週"@ko-Hani ;
+    ontolex:phoneticRep "금주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s41218-1> a ontolex:LexicalSense ;
+    skos:definition "今回の1週間。"@ja ;
+    kg:japaneseEquivalent "今週"@ja ;
+    kg:englishEquivalent "this week"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w36524> a ontolex:Word ;
+    rdfs:label "금년도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f36524> ;
+    kg:japaneseForm "今年度"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5EA6#kanji> ;
+    kg:japaneseReading "こんねんど"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36524> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8A%E5%B9%B4%E5%BA%A6> ;
+    kg:jmdictEntry "1657600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s36524-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f36524> a ontolex:Form ;
+    ontolex:writtenRep "금년도"@ko, "今年度"@ko-Hani ;
+    ontolex:phoneticRep "금년도"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s36524-1> a ontolex:LexicalSense ;
+    skos:definition "今年の年度。"@ja ;
+    kg:japaneseEquivalent "今年度"@ja ;
+    kg:englishEquivalent "this year"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w34760> a ontolex:Word ;
+    rdfs:label "금방금방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f34760> ;
+    kg:japaneseForm "今方今方"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65B9#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34760> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s34760-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f34760> a ontolex:Form ;
+    ontolex:writtenRep "금방금방"@ko, "今方今方"@ko-Hani ;
+    ontolex:phoneticRep "금방금방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s34760-1> a ontolex:LexicalSense ;
+    skos:definition "とても速く。"@ja ;
+    kg:japaneseEquivalent "せっせと"@ja, "すぐに"@ja ;
+    kg:englishEquivalent "promptly; speedily"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w34763> a ontolex:Word ;
+    rdfs:label "금번"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f34763> ;
+    kg:japaneseForm "今番"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=34763> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s34763-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f34763> a ontolex:Form ;
+    ontolex:writtenRep "금번"@ko, "今番"@ko-Hani ;
+    ontolex:phoneticRep "금번"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s34763-1> a ontolex:LexicalSense ;
+    skos:definition "以前にもあったことが最近再び起きたか、起こる順番。また、その時期。"@ja ;
+    kg:japaneseEquivalent "今般"@ja, "この度"@ja, "今度"@ja ;
+    kg:englishEquivalent "this time"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w35008> a ontolex:Word ;
+    rdfs:label "금세기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f35008> ;
+    kg:japaneseForm "今世紀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji> ;
+    kg:japaneseReading "こんせいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=35008> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BB%8A%E4%B8%96%E7%B4%80> ;
+    kg:jmdictEntry "1289330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s35008-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f35008> a ontolex:Form ;
+    ontolex:writtenRep "금세기"@ko, "今世紀"@ko-Hani ;
+    ontolex:phoneticRep "금세기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s35008-1> a ontolex:LexicalSense ;
+    skos:definition "私達が生きる今のこの世紀。"@ja ;
+    kg:japaneseEquivalent "今世紀"@ja ;
+    kg:englishEquivalent "this century"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#w36513> a ontolex:Word ;
+    rdfs:label "금명간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4ECA#f36513> ;
+    kg:japaneseForm "今明間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=36513> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4ECA#s36513-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#f36513> a ontolex:Form ;
+    ontolex:writtenRep "금명간"@ko, "今明間"@ko-Hani ;
+    ontolex:phoneticRep "금명간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4ECA#s36513-1> a ontolex:LexicalSense ;
+    skos:definition "今日か明日のように、近いうちに。"@ja ;
+    kg:japaneseEquivalent "今明日"@ja ;
+    kg:englishEquivalent "sooner or later"@en .

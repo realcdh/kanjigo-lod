@@ -1,0 +1,66 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E8E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#kanji> a kg:Kanji ;
+    rdfs:label "于"@ja ;
+    skos:exactMatch wd:Q109737035 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4E8E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#r1> a kg:SoundPair ;
+    kg:onyomi "ウ"@ja-Kana ;
+    kg:hangul "우"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#w69468> a ontolex:Word ;
+    rdfs:label "우선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E8E#f69468> ;
+    kg:japaneseForm "于先"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E8E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5148#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=69468> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E8E#s69468-1>, <https://realcdh.github.io/kanjigo-lod/k/4E8E#s69468-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#f69468> a ontolex:Form ;
+    ontolex:writtenRep "우선"@ko, "于先"@ko-Hani ;
+    ontolex:phoneticRep "우선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#s69468-1> a ontolex:LexicalSense ;
+    skos:definition "何かに先立って。"@ja ;
+    kg:japaneseEquivalent "先ず"@ja, "取りあえず"@ja, "先に"@ja, "何はさておき"@ja ;
+    kg:englishEquivalent "first of all; to begin with; before everything"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#s69468-2> a ontolex:LexicalSense ;
+    skos:definition "満足するほどではないがともかく。"@ja ;
+    kg:japaneseEquivalent "何はともあれ"@ja, "ひとまず"@ja, "先ず以て"@ja, "当面"@ja ;
+    kg:englishEquivalent "for now; lacking anything better"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#w67946> a ontolex:Word ;
+    rdfs:label "우산국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E8E#f67946> ;
+    kg:japaneseForm "于山国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E8E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "うざんこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67946> ;
+    ontolex:denotes wd:Q494625 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E8E#s67946-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#f67946> a ontolex:Form ;
+    ontolex:writtenRep "우산국"@ko, "于山國"@ko-Hani ;
+    ontolex:phoneticRep "우산국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E8E#s67946-1> a ontolex:LexicalSense ;
+    skos:definition "韓国の三国時代に現在の鬱陵島(ウルルンド；東側にある火山島)に存在していた国。512年に新羅(シンラ)に併合された。"@ja ;
+    kg:japaneseEquivalent "于山国"@ja ;
+    kg:englishEquivalent "Usanguk"@en .

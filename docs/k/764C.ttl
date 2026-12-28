@@ -1,0 +1,78 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/764C.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/764C#kanji> a kg:Kanji ;
+    rdfs:label "癌"@ja ;
+    skos:exactMatch wd:Q109754901 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/764C#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/764C#r1> a kg:SoundPair ;
+    kg:onyomi "ガン"@ja-Kana ;
+    kg:hangul "암"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/764C#w73116> a ontolex:Word ;
+    rdfs:label "암"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/764C#f73116> ;
+    kg:japaneseForm "癌"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/764C#kanji> ;
+    kg:japaneseReading "がん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73116> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%99%8C> ;
+    kg:jmdictEntry "1217110" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562220> ;
+    kg:japaneseLexeme wd:L1556490 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/764C#s73116-1>, <https://realcdh.github.io/kanjigo-lod/k/764C#s73116-2> .
+<https://realcdh.github.io/kanjigo-lod/k/764C#f73116> a ontolex:Form ;
+    ontolex:writtenRep "암"@ko, "癌"@ko-Hani ;
+    ontolex:phoneticRep "암ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/764C#s73116-1> a ontolex:LexicalSense ;
+    skos:definition "生物の組織の中から細胞が成長し、周囲の組織や臓器へと増殖しながら悪性の腫瘍を起こす病気。"@ja ;
+    kg:japaneseEquivalent "癌"@ja, "キャンサー"@ja ;
+    kg:englishEquivalent "cancer; tumor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/764C#s73116-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）大きな障害や直しにくい悪い事。"@ja ;
+    kg:japaneseEquivalent "癌"@ja, "キャンサー"@ja ;
+    kg:englishEquivalent "cancer; rotten apple"@en .
+<https://realcdh.github.io/kanjigo-lod/k/764C#w66671> a ontolex:Word ;
+    rdfs:label "암세포"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/764C#f66671> ;
+    kg:japaneseForm "癌細胞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/764C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D30#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80DE#kanji> ;
+    kg:japaneseReading "がんさいぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66671> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%99%8C%E7%B4%B0%E8%83%9E> ;
+    kg:jmdictEntry "1839170" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562238> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/764C#s66671-1>, <https://realcdh.github.io/kanjigo-lod/k/764C#s66671-2> .
+<https://realcdh.github.io/kanjigo-lod/k/764C#f66671> a ontolex:Form ;
+    ontolex:writtenRep "암세포"@ko, "癌細胞"@ko-Hani ;
+    ontolex:phoneticRep "암ː세포"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/764C#s66671-1> a ontolex:LexicalSense ;
+    skos:definition "癌腫を構成する細胞。"@ja ;
+    kg:japaneseEquivalent "癌細胞"@ja ;
+    kg:englishEquivalent "cancer cells"@en .
+<https://realcdh.github.io/kanjigo-lod/k/764C#s66671-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）皆に害を与える存在。"@ja ;
+    kg:japaneseEquivalent "癌"@ja, "癌細胞"@ja ;
+    kg:englishEquivalent "cancer cells; rotten apple"@en .

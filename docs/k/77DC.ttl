@@ -1,0 +1,66 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77DC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/77DC#kanji> a kg:Kanji ;
+    rdfs:label "矜"@ja ;
+    skos:exactMatch wd:Q109755332 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/77DC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DC#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "긍"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/77DC#w40150> a ontolex:Word ;
+    rdfs:label "긍휼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77DC#f40150> ;
+    kg:japaneseForm "矜恤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6064#kanji> ;
+    kg:japaneseReading "きょうじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40150> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77DC#s40150-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DC#f40150> a ontolex:Form ;
+    ontolex:writtenRep "긍휼"@ko, "矜恤"@ko-Hani ;
+    ontolex:phoneticRep "긍ː휼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77DC#s40150-1> a ontolex:LexicalSense ;
+    skos:definition "哀れみめぐむこと。"@ja ;
+    kg:japaneseEquivalent "矜恤"@ja ;
+    kg:englishEquivalent "pity; sympathy; compassion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/77DC#w40144> a ontolex:Word ;
+    rdfs:label "긍지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/77DC#f40144> ;
+    kg:japaneseForm "矜持"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/77DC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6301#kanji> ;
+    kg:japaneseReading "きょうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=40144> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9F%9C%E6%8C%81> ;
+    kg:jmdictEntry "1640670" ;
+    kg:japaneseLexeme wd:L1368074 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/77DC#s40144-1> .
+<https://realcdh.github.io/kanjigo-lod/k/77DC#f40144> a ontolex:Form ;
+    ontolex:writtenRep "긍지"@ko, "矜持"@ko-Hani ;
+    ontolex:phoneticRep "긍ː지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/77DC#s40144-1> a ontolex:LexicalSense ;
+    skos:definition "潔く誇らしく思うこと。"@ja ;
+    kg:japaneseEquivalent "矜持"@ja, "矜恃"@ja, "誇り"@ja, "プライド"@ja, "自負"@ja ;
+    kg:englishEquivalent "pride"@en .

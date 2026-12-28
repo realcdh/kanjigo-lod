@@ -1,0 +1,336 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DE8.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji> a kg:Kanji ;
+    rdfs:label "編"@ja ;
+    kg:koreanForm "篇"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901658 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151730000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7DE8#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#r1> a kg:SoundPair ;
+    kg:onyomi "ヘン"@ja-Kana ;
+    kg:hangul "편"@ko ;
+    kg:wordCount 30 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w81997> a ontolex:Word ;
+    rdfs:label "편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f81997> ;
+    kg:japaneseForm "編"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji> ;
+    kg:japaneseReading "へん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=81997> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8> ;
+    kg:jmdictEntry "1511870" ;
+    kg:japaneseLexeme wd:L1221565 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s81997-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f81997> a ontolex:Form ;
+    ontolex:writtenRep "편"@ko, "編"@ko-Hani ;
+    ontolex:phoneticRep "편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s81997-1> a ontolex:LexicalSense ;
+    skos:definition "ある人・団体が書物を作ったとの意を表す語。"@ja ;
+    kg:japaneseEquivalent "編"@ja ;
+    kg:englishEquivalent "being compiled; being edited"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w601805> a ontolex:Word ;
+    rdfs:label "편집자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f601805> ;
+    kg:japaneseForm "編集者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "へんしゅうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601805> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E9%9B%86%E8%80%85> ;
+    kg:jmdictEntry "1512010" ;
+    ontolex:denotes wd:Q876864 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01061293> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s601805-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f601805> a ontolex:Form ;
+    ontolex:writtenRep "편집자"@ko, "編輯者"@ko-Hani ;
+    ontolex:phoneticRep "편집짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s601805-1> a ontolex:LexicalSense ;
+    skos:definition "編集をする人。"@ja ;
+    kg:japaneseEquivalent "編集者"@ja ;
+    kg:englishEquivalent "editor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w71324> a ontolex:Word ;
+    rdfs:label "편"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f71324> ;
+    kg:japaneseForm "編"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji> ;
+    kg:japaneseReading "へん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71324> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%87> ;
+    kg:jmdictEntry "1511870" ;
+    kg:japaneseLexeme wd:L1221565 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s71324-1>, <https://realcdh.github.io/kanjigo-lod/k/7DE8#s71324-2>, <https://realcdh.github.io/kanjigo-lod/k/7DE8#s71324-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f71324> a ontolex:Form ;
+    ontolex:writtenRep "편"@ko, "篇"@ko-Hani ;
+    ontolex:phoneticRep "편"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s71324-1> a ontolex:LexicalSense ;
+    skos:definition "形式・内容・性質などが異なる文章を区別するときに使う言葉。"@ja ;
+    kg:japaneseEquivalent "編"@ja ;
+    kg:englishEquivalent "pyeon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s71324-2> a ontolex:LexicalSense ;
+    skos:definition "書物や文学作品、または映画や演劇などを数えるのに用いる単位。"@ja ;
+    kg:japaneseEquivalent "編"@ja ;
+    kg:englishEquivalent "pyeon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s71324-3> a ontolex:LexicalSense ;
+    skos:definition "書物の内容を一定単位で大きく分けたとき、そのうち一部分を意味する言葉。"@ja ;
+    kg:japaneseEquivalent "編"@ja ;
+    kg:englishEquivalent "pyeon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w82059> a ontolex:Word ;
+    rdfs:label "편입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f82059> ;
+    kg:japaneseForm "編入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "へんにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82059> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E5%85%A5> ;
+    kg:jmdictEntry "1512060" ;
+    kg:japaneseLexeme wd:L1498246 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82059-1>, <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82059-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f82059> a ontolex:Form ;
+    ontolex:writtenRep "편입"@ko, "編入"@ko-Hani ;
+    ontolex:phoneticRep "펴닙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82059-1> a ontolex:LexicalSense ;
+    skos:definition "すでにできている組織や団体などに途中から組み入れること。"@ja ;
+    kg:japaneseEquivalent "編入"@ja ;
+    kg:englishEquivalent "being incorporated into"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82059-2> a ontolex:LexicalSense ;
+    skos:definition "学校で、1年生からではなく他の学年に途中から入ったり、通っていた学校をやめて他の学校に入ること。"@ja ;
+    kg:japaneseEquivalent "編入"@ja ;
+    kg:englishEquivalent "transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w82031> a ontolex:Word ;
+    rdfs:label "편성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f82031> ;
+    kg:japaneseForm "編成"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji> ;
+    kg:japaneseReading "へんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82031> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E6%88%90> ;
+    kg:jmdictEntry "1512040" ;
+    kg:japaneseLexeme wd:L1498247 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82031-1>, <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82031-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f82031> a ontolex:Form ;
+    ontolex:writtenRep "편성"@ko, "編成"@ko-Hani ;
+    ontolex:phoneticRep "편성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82031-1> a ontolex:LexicalSense ;
+    skos:definition "放送番組の時刻表をつくること。"@ja ;
+    kg:japaneseEquivalent "編成"@ja ;
+    kg:englishEquivalent "scheduling; planning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82031-2> a ontolex:LexicalSense ;
+    skos:definition "個々のものを集めて予算・組織・集団などをつくること。"@ja ;
+    kg:japaneseEquivalent "編成"@ja ;
+    kg:englishEquivalent "organization; drawing; formation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w82001> a ontolex:Word ;
+    rdfs:label "편곡"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f82001> ;
+    kg:japaneseForm "編曲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F2#kanji> ;
+    kg:japaneseReading "へんきょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82001> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E6%9B%B2> ;
+    kg:jmdictEntry "1511970" ;
+    ontolex:denotes wd:Q379755 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563105> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82001-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f82001> a ontolex:Form ;
+    ontolex:writtenRep "편곡"@ko, "編曲"@ko-Hani ;
+    ontolex:phoneticRep "편곡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82001-1> a ontolex:LexicalSense ;
+    skos:definition "ある楽曲を、別の形式に変えたり、他の楽器を使って違う演奏効果をもたらしたりすること。また、そのように作った曲。"@ja ;
+    kg:japaneseEquivalent "編曲"@ja, "アレンジ"@ja ;
+    kg:englishEquivalent "arrangement; arranged music"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w87898> a ontolex:Word ;
+    rdfs:label "편찬"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f87898> ;
+    kg:japaneseForm "編纂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7E82#kanji> ;
+    kg:japaneseReading "へんさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87898> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E7%BA%82> ;
+    kg:jmdictEntry "1511980" ;
+    kg:japaneseLexeme wd:L1227437 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s87898-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f87898> a ontolex:Form ;
+    ontolex:writtenRep "편찬"@ko, "編纂"@ko-Hani ;
+    ontolex:phoneticRep "편찬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s87898-1> a ontolex:LexicalSense ;
+    skos:definition "いろいろな材料を集めて整理し、書物をつくること。"@ja ;
+    kg:japaneseEquivalent "編纂"@ja, "編修"@ja ;
+    kg:englishEquivalent "compilation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w82070> a ontolex:Word ;
+    rdfs:label "편저"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f82070> ;
+    kg:japaneseForm "編著"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8457#kanji> ;
+    kg:japaneseReading "へんちょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82070> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E8%91%97> ;
+    kg:jmdictEntry "1732480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82070-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f82070> a ontolex:Form ;
+    ontolex:writtenRep "편저"@ko, "編著"@ko-Hani ;
+    ontolex:phoneticRep "편저"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82070-1> a ontolex:LexicalSense ;
+    skos:definition "書籍を編集し、文章を著作すること。"@ja ;
+    kg:japaneseEquivalent "編著"@ja ;
+    kg:englishEquivalent "compile; redact"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w82081> a ontolex:Word ;
+    rdfs:label "편집"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f82081> ;
+    kg:japaneseForm "編集"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji> ;
+    kg:japaneseReading "へんしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82081> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E8%BC%AF> ;
+    kg:jmdictEntry "1603240" ;
+    kg:japaneseLexeme wd:L1221563 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82081-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f82081> a ontolex:Form ;
+    ontolex:writtenRep "편집"@ko, "編輯"@ko-Hani ;
+    ontolex:phoneticRep "편집"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82081-1> a ontolex:LexicalSense ;
+    skos:definition "一定の方向性や計画に従って資料を集め、新聞・雑誌・書物などを作ること。また、映画フィルム、録音テープ、文書などをまとめて一つの作品として仕上げること。"@ja ;
+    kg:japaneseEquivalent "編集"@ja ;
+    kg:englishEquivalent "editing; compilation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w82063> a ontolex:Word ;
+    rdfs:label "편입생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f82063> ;
+    kg:japaneseForm "編入生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "へんにゅうせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82063> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E5%85%A5%E7%94%9F> ;
+    kg:jmdictEntry "2870658" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s82063-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f82063> a ontolex:Form ;
+    ontolex:writtenRep "편입생"@ko, "編入生"@ko-Hani ;
+    ontolex:phoneticRep "펴닙쌩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s82063-1> a ontolex:LexicalSense ;
+    skos:definition "学校で、1年生からではなく他の学年に途中から入ったり、通っていた学校をやめて他の学校に入る学生。"@ja ;
+    kg:japaneseEquivalent "編入生"@ja ;
+    kg:englishEquivalent "transfer student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w87894> a ontolex:Word ;
+    rdfs:label "편집기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f87894> ;
+    kg:japaneseForm "編輯機"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87894> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s87894-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f87894> a ontolex:Form ;
+    ontolex:writtenRep "편집기"@ko, "編輯機"@ko-Hani ;
+    ontolex:phoneticRep "편집끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s87894-1> a ontolex:LexicalSense ;
+    skos:definition "コンピューターで、原始プログラムを修正して新しい原始プログラムを作る機能や、文章を編集する機能をもつプログラム。"@ja ;
+    kg:japaneseEquivalent "エディター"@ja ;
+    kg:englishEquivalent "editor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w87896> a ontolex:Word ;
+    rdfs:label "편집부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f87896> ;
+    kg:japaneseForm "編集部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "へんしゅうぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87896> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E9%9B%86%E9%83%A8> ;
+    kg:jmdictEntry "1512020" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s87896-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f87896> a ontolex:Form ;
+    ontolex:writtenRep "편집부"@ko, "編輯部"@ko-Hani ;
+    ontolex:phoneticRep "편집뿌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s87896-1> a ontolex:LexicalSense ;
+    skos:definition "編集に関する諸業務を担当する部署。"@ja ;
+    kg:japaneseEquivalent "編集部"@ja ;
+    kg:englishEquivalent "editorial department"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#w601806> a ontolex:Word ;
+    rdfs:label "편집장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7DE8#f601806> ;
+    kg:japaneseForm "編集長"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7DE8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96C6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9577#kanji> ;
+    kg:japaneseReading "へんしゅうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601806> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B7%A8%E9%9B%86%E9%95%B7> ;
+    kg:jmdictEntry "1732490" ;
+    ontolex:denotes wd:Q589298 ;
+    kg:japaneseLexeme wd:L1831909 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7DE8#s601806-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#f601806> a ontolex:Form ;
+    ontolex:writtenRep "편집장"@ko, "編輯長"@ko-Hani ;
+    ontolex:phoneticRep "편집짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7DE8#s601806-1> a ontolex:LexicalSense ;
+    skos:definition "編集業務全体を管理する責任者。"@ja ;
+    kg:japaneseEquivalent "編集長"@ja ;
+    kg:englishEquivalent "editor in chief"@en .

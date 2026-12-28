@@ -1,0 +1,113 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80B2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/80B2#kanji> a kg:Kanji ;
+    rdfs:label "育"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54872647 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130070000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/80B2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#r1> a kg:SoundPair ;
+    kg:onyomi "イク"@ja-Kana ;
+    kg:hangul "육"@ko ;
+    kg:wordCount 60 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#w71009> a ontolex:Word ;
+    rdfs:label "육아"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80B2#f71009> ;
+    kg:japaneseForm "育児"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji> ;
+    kg:japaneseReading "いくじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71009> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%B2%E5%85%90> ;
+    kg:jmdictEntry "1160630" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564028> ;
+    kg:japaneseLexeme wd:L1319724 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80B2#s71009-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#f71009> a ontolex:Form ;
+    ontolex:writtenRep "육아"@ko, "育兒"@ko-Hani ;
+    ontolex:phoneticRep "유가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#s71009-1> a ontolex:LexicalSense ;
+    skos:definition "乳幼児を養い育てること。"@ja ;
+    kg:japaneseEquivalent "子育て"@ja, "育児"@ja ;
+    kg:englishEquivalent "baby-rearing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#w70951> a ontolex:Word ;
+    rdfs:label "육성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80B2#f70951> ;
+    kg:japaneseForm "育成"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji> ;
+    kg:japaneseReading "いくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70951> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%B2%E6%88%90> ;
+    kg:jmdictEntry "1587150" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80B2#s70951-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#f70951> a ontolex:Form ;
+    ontolex:writtenRep "육성"@ko, "育成"@ko-Hani ;
+    ontolex:phoneticRep "육썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#s70951-1> a ontolex:LexicalSense ;
+    skos:definition "人材、産業、文化などを育てて成長するようにすること。"@ja ;
+    kg:japaneseEquivalent "育成"@ja ;
+    kg:englishEquivalent "promotion; fostering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#w71010> a ontolex:Word ;
+    rdfs:label "육아법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80B2#f71010> ;
+    kg:japaneseForm "育児法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "いくじほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=71010> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%82%B2%E5%85%90%E6%B3%95> ;
+    kg:jmdictEntry "1160690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80B2#s71010-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#f71010> a ontolex:Form ;
+    ontolex:writtenRep "육아법"@ko, "育兒法"@ko-Hani ;
+    ontolex:phoneticRep "유가뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#s71010-1> a ontolex:LexicalSense ;
+    skos:definition "乳幼児を養い育てる方法。"@ja ;
+    kg:japaneseEquivalent "育児法"@ja ;
+    kg:englishEquivalent "method of childrearing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#w601334> a ontolex:MultiwordExpression ;
+    rdfs:label "육아 용품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/80B2#f601334> ;
+    kg:japaneseForm "育児用品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5150#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "いくじようひん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601334> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/80B2#s601334-1> .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#f601334> a ontolex:Form ;
+    ontolex:writtenRep "육아 용품"@ko, "育兒用品"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/80B2#s601334-1> a ontolex:LexicalSense ;
+    skos:definition "子供を世話したり養育するのに使う様々な品物。"@ja ;
+    kg:japaneseEquivalent "育児用品"@ja ;
+    kg:englishEquivalent "parenting supplies"@en .

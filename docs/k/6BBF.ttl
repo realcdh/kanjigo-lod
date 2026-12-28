@@ -1,0 +1,92 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BBF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#kanji> a kg:Kanji ;
+    rdfs:label "殿"@ja ;
+    skos:exactMatch wd:Q11547159 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6BBF#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#r1> a kg:SoundPair ;
+    kg:onyomi "デン"@ja-Kana ;
+    kg:hangul "전"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#w74318> a ontolex:Word ;
+    rdfs:label "전당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6BBF#f74318> ;
+    kg:japaneseForm "殿堂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5802#kanji> ;
+    kg:japaneseReading "でんどう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74318> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AE%BF%E5%A0%82> ;
+    kg:jmdictEntry "1442630" ;
+    kg:japaneseLexeme wd:L1414050 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6BBF#s74318-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#f74318> a ontolex:Form ;
+    ontolex:writtenRep "전당"@ko, "殿堂"@ko-Hani ;
+    ontolex:phoneticRep "전ː당"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#s74318-1> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)学問、芸術、科学、技術、教育、文化などの分野で、最も影響力があったり中心になったりする研究機関。"@ja ;
+    kg:japaneseEquivalent "殿堂"@ja ;
+    kg:englishEquivalent "hall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#w74041> a ontolex:Word ;
+    rdfs:label "전각"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6BBF#f74041> ;
+    kg:japaneseForm "殿閣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A3#kanji> ;
+    kg:japaneseReading "でんかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74041> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AE%BF%E9%96%A3> ;
+    kg:jmdictEntry "1442530" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6BBF#s74041-1>, <https://realcdh.github.io/kanjigo-lod/k/6BBF#s74041-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#f74041> a ontolex:Form ;
+    ontolex:writtenRep "전각"@ko, "殿閣"@ko-Hani ;
+    ontolex:phoneticRep "전ː각"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#s74041-1> a ontolex:LexicalSense ;
+    skos:definition "国王の住む御殿。"@ja ;
+    kg:japaneseEquivalent "殿閣"@ja, "宮殿"@ja ;
+    kg:englishEquivalent "royal quarters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#s74041-2> a ontolex:LexicalSense ;
+    skos:definition "「殿」や「閣」の字がつく大きな家。"@ja ;
+    kg:englishEquivalent "quarters; house"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#w75105> a ontolex:Word ;
+    rdfs:label "전하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6BBF#f75105> ;
+    kg:japaneseForm "殿下"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6BBF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji> ;
+    kg:japaneseReading "でんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75105> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AE%BF%E4%B8%8B> ;
+    kg:jmdictEntry "1442520" ;
+    kg:japaneseLexeme wd:L1414049 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6BBF#s75105-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#f75105> a ontolex:Form ;
+    ontolex:writtenRep "전하"@ko, "殿下"@ko-Hani ;
+    ontolex:phoneticRep "전ː하"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6BBF#s75105-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代に、王を敬っていう語。"@ja ;
+    kg:japaneseEquivalent "殿下"@ja ;
+    kg:englishEquivalent "your majesty; his majesty"@en .

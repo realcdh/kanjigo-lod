@@ -1,0 +1,368 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/57F7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/57F7#kanji> a kg:Kanji ;
+    rdfs:label "執"@ja ;
+    skos:exactMatch wd:Q55408274 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/57F7#r1>, <https://realcdh.github.io/kanjigo-lod/k/57F7#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#r1> a kg:SoundPair ;
+    kg:onyomi "シツ"@ja-Kana ;
+    kg:hangul "집"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailT ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#r2> a kg:SoundPair ;
+    kg:onyomi "シュウ"@ja-Kana ;
+    kg:hangul "집"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅂ" .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78399> a ontolex:Word ;
+    rdfs:label "집사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78399> ;
+    kg:japaneseForm "執事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "しつじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78399> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E4%BA%8B> ;
+    kg:jmdictEntry "1319650" ;
+    kg:japaneseLexeme wd:L1827239 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78399-1>, <https://realcdh.github.io/kanjigo-lod/k/57F7#s78399-2> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78399> a ontolex:Form ;
+    ontolex:writtenRep "집사"@ko, "執事"@ko-Hani ;
+    ontolex:phoneticRep "집싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78399-1> a ontolex:LexicalSense ;
+    skos:definition "家の主人に仕えながらその家の家政や事務を執りしきる人。"@ja ;
+    kg:japaneseEquivalent "執事"@ja ;
+    kg:englishEquivalent "butler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78399-2> a ontolex:LexicalSense ;
+    skos:definition "教会で、各機関の事務を担当して奉仕する職務の一。また、その職務を受け持った人。"@ja ;
+    kg:japaneseEquivalent "執事"@ja ;
+    kg:englishEquivalent "deacon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w82307> a ontolex:Word ;
+    rdfs:label "집전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f82307> ;
+    kg:japaneseForm "執典"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5178#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82307> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s82307-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f82307> a ontolex:Form ;
+    ontolex:writtenRep "집전"@ko, "執典"@ko-Hani ;
+    ontolex:phoneticRep "집쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s82307-1> a ontolex:LexicalSense ;
+    skos:definition "礼を尽くして儀式や行事などを執り行うこと。"@ja ;
+    kg:japaneseEquivalent "挙行"@ja, "執り行い"@ja, "執行"@ja ;
+    kg:englishEquivalent "officiation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78391> a ontolex:Word ;
+    rdfs:label "집도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78391> ;
+    kg:japaneseForm "執刀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5200#kanji> ;
+    kg:japaneseReading "しっとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78391> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E5%88%80> ;
+    kg:jmdictEntry "1319680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78391-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78391> a ontolex:Form ;
+    ontolex:writtenRep "집도"@ko, "執刀"@ko-Hani ;
+    ontolex:phoneticRep "집또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78391-1> a ontolex:LexicalSense ;
+    skos:definition "手術や解剖などのためにメスを持つこと。"@ja ;
+    kg:japaneseEquivalent "執刀"@ja ;
+    kg:englishEquivalent "surgery; surgical operation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78394> a ontolex:Word ;
+    rdfs:label "집무"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78394> ;
+    kg:japaneseForm "執務"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji> ;
+    kg:japaneseReading "しつむ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78394> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E5%8B%99> ;
+    kg:jmdictEntry "1319730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78394-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78394> a ontolex:Form ;
+    ontolex:writtenRep "집무"@ko, "執務"@ko-Hani ;
+    ontolex:phoneticRep "짐무"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78394-1> a ontolex:LexicalSense ;
+    skos:definition "実際に事務を取り行うこと。"@ja ;
+    kg:japaneseEquivalent "執務"@ja ;
+    kg:englishEquivalent "work"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78385> a ontolex:Word ;
+    rdfs:label "집념"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78385> ;
+    kg:japaneseForm "執念"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5FF5#kanji> ;
+    kg:japaneseReading "しゅうねん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78385> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E5%BF%B5> ;
+    kg:jmdictEntry "1319690" ;
+    kg:japaneseLexeme wd:L1224126 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78385-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78385> a ontolex:Form ;
+    ontolex:writtenRep "집념"@ko, "執念"@ko-Hani ;
+    ontolex:phoneticRep "짐념"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78385-1> a ontolex:LexicalSense ;
+    skos:definition "ある一つのことにだけ取り組んで思いつめること。また、その思いつめる心や考え。"@ja ;
+    kg:japaneseEquivalent "執念"@ja ;
+    kg:englishEquivalent "tenacious devotion; persistent dedication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78379> a ontolex:Word ;
+    rdfs:label "집권"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78379> ;
+    kg:japaneseForm "執権"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji> ;
+    kg:japaneseReading "しっけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78379> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E6%A8%A9> ;
+    kg:jmdictEntry "1319620" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78379-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78379> a ontolex:Form ;
+    ontolex:writtenRep "집권"@ko, "執權"@ko-Hani ;
+    ontolex:phoneticRep "집꿘"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78379-1> a ontolex:LexicalSense ;
+    skos:definition "権力や政権を握ること。"@ja ;
+    kg:japaneseEquivalent "執権"@ja ;
+    kg:englishEquivalent "seizure of power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w82384> a ontolex:Word ;
+    rdfs:label "집착"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f82384> ;
+    kg:japaneseForm "執着"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7740#kanji> ;
+    kg:japaneseReading "しゅうちゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82384> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E7%9D%80> ;
+    kg:jmdictEntry "1594740" ;
+    ontolex:denotes wd:Q4175597 ;
+    kg:japaneseLexeme wd:L1224123 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s82384-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f82384> a ontolex:Form ;
+    ontolex:writtenRep "집착"@ko, "執着"@ko-Hani ;
+    ontolex:phoneticRep "집착"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s82384-1> a ontolex:LexicalSense ;
+    skos:definition "ある一つの事に心をとらわれ、そこから離れられなくてこだわること。"@ja ;
+    kg:japaneseEquivalent "執着"@ja, "拘り"@ja ;
+    kg:englishEquivalent "obsession"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w77677> a ontolex:Word ;
+    rdfs:label "집필"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f77677> ;
+    kg:japaneseForm "執筆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B46#kanji> ;
+    kg:japaneseReading "しっぴつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77677> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E7%AD%86> ;
+    kg:jmdictEntry "1319710" ;
+    kg:koreanLexeme wd:L1474855 ;
+    kg:japaneseLexeme wd:L1530833 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s77677-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f77677> a ontolex:Form ;
+    ontolex:writtenRep "집필"@ko, "執筆"@ko-Hani ;
+    ontolex:phoneticRep "집필"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s77677-1> a ontolex:LexicalSense ;
+    skos:definition "直接文章を書くこと。"@ja ;
+    kg:japaneseEquivalent "執筆"@ja ;
+    kg:englishEquivalent "writing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w77683> a ontolex:Word ;
+    rdfs:label "집행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f77683> ;
+    kg:japaneseForm "執行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "しっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77683> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E8%A1%8C> ;
+    kg:jmdictEntry "1319630" ;
+    kg:japaneseLexeme wd:L1310284 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s77683-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f77683> a ontolex:Form ;
+    ontolex:writtenRep "집행"@ko, "執行"@ko-Hani ;
+    ontolex:phoneticRep "지팽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s77683-1> a ontolex:LexicalSense ;
+    skos:definition "計画・命令・裁判などの内容を実際に行うこと。"@ja ;
+    kg:japaneseEquivalent "執行"@ja ;
+    kg:englishEquivalent "execution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78395> a ontolex:Word ;
+    rdfs:label "집무실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78395> ;
+    kg:japaneseForm "執務室"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52D9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    kg:japaneseReading "しつむしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78395> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E5%8B%99%E5%AE%A4> ;
+    kg:jmdictEntry "1937140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78395-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78395> a ontolex:Form ;
+    ontolex:writtenRep "집무실"@ko, "執務室"@ko-Hani ;
+    ontolex:phoneticRep "짐무실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78395-1> a ontolex:LexicalSense ;
+    skos:definition "主に高い地位の人々が事務を取り行う部屋。"@ja ;
+    kg:japaneseEquivalent "執務室"@ja ;
+    kg:englishEquivalent "office"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78380> a ontolex:Word ;
+    rdfs:label "집권당"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78380> ;
+    kg:japaneseForm "執権党"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji>, <https://realcdh.github.io/kanjigo-lod/k/515A#kanji> ;
+    kg:japaneseReading "しっけんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78380> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78380-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78380> a ontolex:Form ;
+    ontolex:writtenRep "집권당"@ko, "執權黨"@ko-Hani ;
+    ontolex:phoneticRep "집꿘당"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78380-1> a ontolex:LexicalSense ;
+    skos:definition "政権を握った政党。"@ja ;
+    kg:japaneseEquivalent "与党"@ja, "執権党"@ja ;
+    kg:englishEquivalent "ruling party; governing party"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78382> a ontolex:Word ;
+    rdfs:label "집권층"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78382> ;
+    kg:japaneseForm "執権層"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C64#kanji> ;
+    kg:japaneseReading "しっけんそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78382> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78382-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78382> a ontolex:Form ;
+    ontolex:writtenRep "집권층"@ko, "執權層"@ko-Hani ;
+    ontolex:phoneticRep "집꿘층"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78382-1> a ontolex:LexicalSense ;
+    skos:definition "権力や政権を握っている階層。"@ja ;
+    kg:japaneseEquivalent "執権層"@ja ;
+    kg:englishEquivalent "ruling class"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w78381> a ontolex:Word ;
+    rdfs:label "집권자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f78381> ;
+    kg:japaneseForm "執権者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A29#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "しっけんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=78381> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s78381-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f78381> a ontolex:Form ;
+    ontolex:writtenRep "집권자"@ko, "執權者"@ko-Hani ;
+    ontolex:phoneticRep "집꿘자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s78381-1> a ontolex:LexicalSense ;
+    skos:definition "権力や政権を握っている人。"@ja ;
+    kg:japaneseEquivalent "執権"@ja, "執権者"@ja ;
+    kg:englishEquivalent "ruler"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w77690> a ontolex:Word ;
+    rdfs:label "집행자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f77690> ;
+    kg:japaneseForm "執行者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "しっこうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77690> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E8%A1%8C%E8%80%85> ;
+    kg:jmdictEntry "2870754" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s77690-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f77690> a ontolex:Form ;
+    ontolex:writtenRep "집행자"@ko, "執行者"@ko-Hani ;
+    ontolex:phoneticRep "지팽자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s77690-1> a ontolex:LexicalSense ;
+    skos:definition "計画・命令・裁判などの内容を実際に行う人。"@ja ;
+    kg:japaneseEquivalent "執行者"@ja ;
+    kg:englishEquivalent "executor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w77688> a ontolex:Word ;
+    rdfs:label "집행부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f77688> ;
+    kg:japaneseForm "執行部"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/90E8#kanji> ;
+    kg:japaneseReading "しっこうぶ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77688> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E8%A1%8C%E9%83%A8> ;
+    kg:jmdictEntry "1937120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s77688-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f77688> a ontolex:Form ;
+    ontolex:writtenRep "집행부"@ko, "執行部"@ko-Hani ;
+    ontolex:phoneticRep "지팽부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s77688-1> a ontolex:LexicalSense ;
+    skos:definition "政党などの団体で、会議を通して決定した事の執行を実際に行う部署。"@ja ;
+    kg:japaneseEquivalent "執行部"@ja ;
+    kg:englishEquivalent "executive board"@en .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#w77689> a ontolex:MultiwordExpression ;
+    rdfs:label "집행 유예"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/57F7#f77689> ;
+    kg:japaneseForm "執行猶予"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/57F7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7336#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E88#kanji> ;
+    kg:japaneseReading "しっこうゆうよ"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77689> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9F%B7%E8%A1%8C%E7%8C%B6%E4%BA%88> ;
+    kg:jmdictEntry "1319640" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570970> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/57F7#s77689-1> .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#f77689> a ontolex:Form ;
+    ontolex:writtenRep "집행 유예"@ko, "執行猶豫"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/57F7#s77689-1> a ontolex:LexicalSense ;
+    skos:definition "裁判で有罪の判決を受けた人について、一定期間刑の執行を猶予すること。"@ja ;
+    kg:japaneseEquivalent "執行猶予"@ja ;
+    kg:englishEquivalent "probation"@en .

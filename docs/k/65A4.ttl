@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65A4.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65A4#kanji> a kg:Kanji ;
+    rdfs:label "斤"@ja ;
+    skos:exactMatch wd:Q55765746 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/65A4#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#r1> a kg:SoundPair ;
+    kg:onyomi "キン"@ja-Kana ;
+    kg:hangul "근"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#w32600> a ontolex:Word ;
+    rdfs:label "근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65A4#f32600> ;
+    kg:japaneseForm "斤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65A4#kanji> ;
+    kg:japaneseReading "きん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32600> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%A4> ;
+    kg:jmdictEntry "1241380" ;
+    kg:japaneseLexeme wd:L1557193 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65A4#s32600-1>, <https://realcdh.github.io/kanjigo-lod/k/65A4#s32600-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#f32600> a ontolex:Form ;
+    ontolex:writtenRep "근"@ko, "斤"@ko-Hani ;
+    ontolex:phoneticRep "근"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#s32600-1> a ontolex:LexicalSense ;
+    skos:definition "重量の単位。"@ja ;
+    kg:japaneseEquivalent "斤"@ja ;
+    kg:englishEquivalent "geun"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#s32600-2> a ontolex:LexicalSense ;
+    skos:definition "「多少のもの」を表す語。"@ja ;
+    kg:englishEquivalent "geun"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#w31787> a ontolex:Word ;
+    rdfs:label "근수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65A4#f31787> ;
+    kg:japaneseForm "斤数"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65A4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31787> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65A4#s31787-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#f31787> a ontolex:Form ;
+    ontolex:writtenRep "근수"@ko, "斤數"@ko-Hani ;
+    ontolex:phoneticRep "근쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65A4#s31787-1> a ontolex:LexicalSense ;
+    skos:definition "はかりで量って数値で示す重さ。"@ja ;
+    kg:japaneseEquivalent "斤量"@ja ;
+    kg:englishEquivalent "weight"@en .

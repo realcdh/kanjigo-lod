@@ -1,0 +1,98 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7E54.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7E54#kanji> a kg:Kanji ;
+    rdfs:label "織"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901456 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151090000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7E54#r1>, <https://realcdh.github.io/kanjigo-lod/k/7E54#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#r1> a kg:SoundPair ;
+    kg:onyomi "シキ"@ja-Kana ;
+    kg:hangul "직"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#r2> a kg:SoundPair ;
+    kg:onyomi "ショク"@ja-Kana ;
+    kg:hangul "직"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#w83692> a ontolex:Word ;
+    rdfs:label "직물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7E54#f83692> ;
+    kg:japaneseForm "織物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7E54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "おりもの"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=83692> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B9%94%E7%89%A9> ;
+    kg:jmdictEntry "1357450" ;
+    ontolex:denotes wd:Q28823 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00568929> ;
+    kg:japaneseLexeme wd:L1081381 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7E54#s83692-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#f83692> a ontolex:Form ;
+    ontolex:writtenRep "직물"@ko, "織物"@ko-Hani ;
+    ontolex:phoneticRep "징물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#s83692-1> a ontolex:LexicalSense ;
+    skos:definition "糸を機械を利用して組み合わせて作った布地。"@ja ;
+    kg:japaneseEquivalent "織物"@ja ;
+    kg:englishEquivalent "fabric; cloth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#w76807> a ontolex:Word ;
+    rdfs:label "직조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7E54#f76807> ;
+    kg:japaneseForm "織造"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7E54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76807> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7E54#s76807-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#f76807> a ontolex:Form ;
+    ontolex:writtenRep "직조"@ko, "織造"@ko-Hani ;
+    ontolex:phoneticRep "직쪼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#s76807-1> a ontolex:LexicalSense ;
+    skos:definition "機械や織機などで織物を織ること。"@ja ;
+    kg:japaneseEquivalent "製織"@ja, "機織"@ja ;
+    kg:englishEquivalent "weaving"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#w67973> a ontolex:Word ;
+    rdfs:label "직녀"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7E54#f67973> ;
+    kg:japaneseForm "織女"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7E54#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5973#kanji> ;
+    kg:japaneseReading "しょくじょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67973> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%B9%94%E5%A5%B3> ;
+    kg:jmdictEntry "1832610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7E54#s67973-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#f67973> a ontolex:Form ;
+    ontolex:writtenRep "직녀"@ko, "織女"@ko-Hani ;
+    ontolex:phoneticRep "징녀"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7E54#s67973-1> a ontolex:LexicalSense ;
+    skos:definition "牽牛と織女の伝説に登場する、機織りの女性。天の川を隔てて夫の牽牛と離れているが、1年に1度だけ陰暦7月7日にはカササギとカラスが作った橋を渡って落ち合うという。"@ja ;
+    kg:japaneseEquivalent "織女"@ja ;
+    kg:englishEquivalent "Jingnyeo"@en .

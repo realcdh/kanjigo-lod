@@ -1,0 +1,103 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8DDD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#kanji> a kg:Kanji ;
+    rdfs:label "距"@ja ;
+    skos:exactMatch wd:Q55814869 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8DDD#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#r1> a kg:SoundPair ;
+    kg:onyomi "キョ"@ja-Kana ;
+    kg:hangul "거"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#w26800> a ontolex:Word ;
+    rdfs:label "거리감"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8DDD#f26800> ;
+    kg:japaneseForm "距離感"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8DDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611F#kanji> ;
+    kg:japaneseReading "きょりかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26800> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B7%9D%E9%9B%A2%E6%84%9F> ;
+    kg:jmdictEntry "1933160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8DDD#s26800-1>, <https://realcdh.github.io/kanjigo-lod/k/8DDD#s26800-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#f26800> a ontolex:Form ;
+    ontolex:writtenRep "거리감"@ko, "距離感"@ko-Hani ;
+    ontolex:phoneticRep "거ː리감"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#s26800-1> a ontolex:LexicalSense ;
+    skos:definition "ある対象と一定距離に離れていると感じる感情や感覚。"@ja ;
+    kg:japaneseEquivalent "距離感"@ja ;
+    kg:englishEquivalent "feeling of distance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#s26800-2> a ontolex:LexicalSense ;
+    skos:definition "よそよそしく、あまり親しくないと感じる感情。"@ja ;
+    kg:japaneseEquivalent "距離感"@ja ;
+    kg:englishEquivalent "mental distance; awkwardness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#w26346> a ontolex:Word ;
+    rdfs:label "거금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8DDD#f26346> ;
+    kg:japaneseForm "距今"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8DDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4ECA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=26346> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8DDD#s26346-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#f26346> a ontolex:Form ;
+    ontolex:writtenRep "거금"@ko, "距今"@ko-Hani ;
+    ontolex:phoneticRep "거ː금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#s26346-1> a ontolex:LexicalSense ;
+    skos:definition "現在を基準に過去のある時期まで遡って。"@ja ;
+    kg:japaneseEquivalent "今から"@ja ;
+    kg:englishEquivalent "ago"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#w15826> a ontolex:Word ;
+    rdfs:label "거리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8DDD#f15826> ;
+    kg:japaneseForm "距離"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8DDD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E2#kanji> ;
+    kg:japaneseReading "きょり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=15826> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B7%9D%E9%9B%A2> ;
+    kg:jmdictEntry "1232920" ;
+    ontolex:denotes wd:Q126017 ;
+    kg:japaneseLexeme wd:L1371738 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-1>, <https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-2>, <https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-3>, <https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-4> .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#f15826> a ontolex:Form ;
+    ontolex:writtenRep "거리"@ko, "距離"@ko-Hani ;
+    ontolex:phoneticRep "거ː리"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-1> a ontolex:LexicalSense ;
+    skos:definition "2つの物事や場所などが互いに離れている長さ。"@ja ;
+    kg:japaneseEquivalent "距離"@ja, "間隔"@ja ;
+    kg:englishEquivalent "distance; length"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-2> a ontolex:LexicalSense ;
+    skos:definition "一定の時間をかけて移動するくらい、空間的に離れていること。"@ja ;
+    kg:japaneseEquivalent "距離"@ja, "隔たり"@ja ;
+    kg:englishEquivalent "space; distance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-3> a ontolex:LexicalSense ;
+    skos:definition "人と人との関係で感じられる気持ちの隔たり。"@ja ;
+    kg:japaneseEquivalent "距離"@ja ;
+    kg:englishEquivalent "distance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8DDD#s15826-4> a ontolex:LexicalSense ;
+    skos:definition "比較する2つの対象物の間の差。"@ja ;
+    kg:japaneseEquivalent "距離"@ja ;
+    kg:englishEquivalent "difference; gap"@en .

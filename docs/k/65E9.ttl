@@ -1,0 +1,348 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65E9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65E9#kanji> a kg:Kanji ;
+    rdfs:label "早"@ja ;
+    kg:grade 1 ;
+    skos:exactMatch wd:Q3594978 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210010110520000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/65E9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#r1> a kg:SoundPair ;
+    kg:onyomi "ソウ"@ja-Kana ;
+    kg:hangul "조"@ko ;
+    kg:wordCount 12 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w24584> a ontolex:Word ;
+    rdfs:label "조기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f24584> ;
+    kg:japaneseForm "早期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "そうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24584> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E6%9C%9F> ;
+    kg:jmdictEntry "1400190" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s24584-1>, <https://realcdh.github.io/kanjigo-lod/k/65E9#s24584-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f24584> a ontolex:Form ;
+    ontolex:writtenRep "조기"@ko, "早期"@ko-Hani ;
+    ontolex:phoneticRep "조ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s24584-1> a ontolex:LexicalSense ;
+    skos:definition "病気や事件が発生して間もない時期。"@ja ;
+    kg:japaneseEquivalent "早期"@ja ;
+    kg:englishEquivalent "early phase"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s24584-2> a ontolex:LexicalSense ;
+    skos:definition "正常より早く行うこと。"@ja ;
+    kg:japaneseEquivalent "早期"@ja ;
+    kg:englishEquivalent "being early"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75588> a ontolex:MultiwordExpression ;
+    rdfs:label "조기 교육"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75588> ;
+    kg:japaneseForm "早期教育"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80B2#kanji> ;
+    kg:japaneseReading "そうききょういく"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75588> ;
+    ontolex:denotes wd:Q11270920 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01150207> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75588-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75588> a ontolex:Form ;
+    ontolex:writtenRep "조기 교육"@ko, "早期敎育"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75588-1> a ontolex:LexicalSense ;
+    skos:definition "知能発達の速い未就学児を対象に、一定の教科課程に沿って実施する教育。"@ja ;
+    kg:japaneseEquivalent "早期教育"@ja ;
+    kg:englishEquivalent "early education"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w76035> a ontolex:Word ;
+    rdfs:label "조혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f76035> ;
+    kg:japaneseForm "早婚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5A5A#kanji> ;
+    kg:japaneseReading "そうこん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76035> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E5%A9%9A> ;
+    kg:jmdictEntry "1844700" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s76035-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f76035> a ontolex:Form ;
+    ontolex:writtenRep "조혼"@ko, "早婚"@ko-Hani ;
+    ontolex:phoneticRep "조ː혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s76035-1> a ontolex:LexicalSense ;
+    skos:definition "ごく若い年齢で結婚すること。また、そのような結婚。"@ja ;
+    kg:japaneseEquivalent "早婚"@ja ;
+    kg:englishEquivalent "early marriage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75519> a ontolex:Word ;
+    rdfs:label "조조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75519> ;
+    kg:japaneseForm "早朝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671D#kanji> ;
+    kg:japaneseReading "そうちょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75519> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E6%9C%9D> ;
+    kg:jmdictEntry "1400330" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75519-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75519> a ontolex:Form ;
+    ontolex:writtenRep "조조"@ko, "早朝"@ko-Hani ;
+    ontolex:phoneticRep "조ː조"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75519-1> a ontolex:LexicalSense ;
+    skos:definition "朝の早いうち。"@ja ;
+    kg:japaneseEquivalent "早朝"@ja, "早天"@ja ;
+    kg:englishEquivalent "early bird"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75425> a ontolex:Word ;
+    rdfs:label "조루"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75425> ;
+    kg:japaneseForm "早漏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F0F#kanji> ;
+    kg:japaneseReading "そうろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75425> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E6%BC%8F> ;
+    kg:jmdictEntry "1400360" ;
+    ontolex:denotes wd:Q319312 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75425-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75425> a ontolex:Form ;
+    ontolex:writtenRep "조루"@ko, "早漏"@ko-Hani ;
+    ontolex:phoneticRep "조ː루"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75425-1> a ontolex:LexicalSense ;
+    skos:definition "性交の際に男性の射精が早すぎること。"@ja ;
+    kg:japaneseEquivalent "早漏"@ja ;
+    kg:englishEquivalent "premature ejaculation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75336> a ontolex:Word ;
+    rdfs:label "조숙"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75336> ;
+    kg:japaneseForm "早熟"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/719F#kanji> ;
+    kg:japaneseReading "そうじゅく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75336> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E7%86%9F> ;
+    kg:jmdictEntry "1400260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75336-1>, <https://realcdh.github.io/kanjigo-lod/k/65E9#s75336-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75336> a ontolex:Form ;
+    ontolex:writtenRep "조숙"@ko, "早熟"@ko-Hani ;
+    ontolex:phoneticRep "조ː숙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75336-1> a ontolex:LexicalSense ;
+    skos:definition "果実が早く熟すること。"@ja ;
+    kg:japaneseEquivalent "早熟"@ja ;
+    kg:englishEquivalent "early maturity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75336-2> a ontolex:LexicalSense ;
+    skos:definition "年齢に比べて精神と肉体の発達が速いこと。"@ja ;
+    kg:japaneseEquivalent "早熟"@ja ;
+    kg:englishEquivalent "precociousness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75310> a ontolex:Word ;
+    rdfs:label "조산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75310> ;
+    kg:japaneseForm "早産"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji> ;
+    kg:japaneseReading "そうざん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75310> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E7%94%A3> ;
+    kg:jmdictEntry "1660890" ;
+    ontolex:denotes wd:Q625506 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00571491> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75310-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75310> a ontolex:Form ;
+    ontolex:writtenRep "조산"@ko, "早産"@ko-Hani ;
+    ontolex:phoneticRep "조ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75310-1> a ontolex:LexicalSense ;
+    skos:definition "通常の分娩時期よりも早く出産すること。"@ja ;
+    kg:japaneseEquivalent "早産"@ja ;
+    kg:englishEquivalent "premature delivery; premature birth"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75416> a ontolex:Word ;
+    rdfs:label "조로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75416> ;
+    kg:japaneseForm "早老"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8001#kanji> ;
+    kg:japaneseReading "そうろう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75416> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E8%80%81> ;
+    kg:jmdictEntry "1844610" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75416-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75416> a ontolex:Form ;
+    ontolex:writtenRep "조로"@ko, "早老"@ko-Hani ;
+    ontolex:phoneticRep "조ː로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75416-1> a ontolex:LexicalSense ;
+    skos:definition "年のわりに速く老いること。"@ja ;
+    kg:japaneseEquivalent "早老"@ja ;
+    kg:englishEquivalent "progeria"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75587> a ontolex:Word ;
+    rdfs:label "조기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75587> ;
+    kg:japaneseForm "早起"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8D77#kanji> ;
+    kg:japaneseReading "はやおき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75587> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E8%B5%B7> ;
+    kg:jmdictEntry "1400200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75587-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75587> a ontolex:Form ;
+    ontolex:writtenRep "조기"@ko, "早起"@ko-Hani ;
+    ontolex:phoneticRep "조ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75587-1> a ontolex:LexicalSense ;
+    skos:definition "朝早く起きること。"@ja ;
+    kg:japaneseEquivalent "早起き"@ja ;
+    kg:englishEquivalent "early morning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75998> a ontolex:Word ;
+    rdfs:label "조퇴"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75998> ;
+    kg:japaneseForm "早退"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9000#kanji> ;
+    kg:japaneseReading "そうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75998> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A9%E9%80%80> ;
+    kg:jmdictEntry "1400310" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75998-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75998> a ontolex:Form ;
+    ontolex:writtenRep "조퇴"@ko, "早退"@ko-Hani ;
+    ontolex:phoneticRep "조ː퇴"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75998-1> a ontolex:LexicalSense ;
+    skos:definition "学校や勤務先を定刻より早く退出すること。"@ja ;
+    kg:japaneseEquivalent "早退"@ja ;
+    kg:englishEquivalent "leaving work early; leaving school early"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75513> a ontolex:Word ;
+    rdfs:label "조만간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75513> ;
+    kg:japaneseForm "早晩間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6669#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75513> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75513-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75513> a ontolex:Form ;
+    ontolex:writtenRep "조만간"@ko, "早晩間"@ko-Hani ;
+    ontolex:phoneticRep "조ː만간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75513-1> a ontolex:LexicalSense ;
+    skos:definition "近いうちに。"@ja ;
+    kg:japaneseEquivalent "其の内"@ja, "近近"@ja, "早晩"@ja ;
+    kg:englishEquivalent "soon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75426> a ontolex:Word ;
+    rdfs:label "조루증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75426> ;
+    kg:japaneseForm "早漏症"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    kg:japaneseReading "そうろうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75426> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75426-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75426> a ontolex:Form ;
+    ontolex:writtenRep "조루증"@ko, "早漏症"@ko-Hani ;
+    ontolex:phoneticRep "조ː루쯩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75426-1> a ontolex:LexicalSense ;
+    skos:definition "性交の際に男性の射精が早すぎる症状。"@ja ;
+    kg:japaneseEquivalent "早漏症"@ja, "早漏"@ja ;
+    kg:englishEquivalent "premature ejaculation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75342> a ontolex:Word ;
+    rdfs:label "조실부모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75342> ;
+    kg:japaneseForm "早失父母"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5931#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75342> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75342-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75342> a ontolex:Form ;
+    ontolex:writtenRep "조실부모"@ko, "早失父母"@ko-Hani ;
+    ontolex:phoneticRep "조ː실부모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75342-1> a ontolex:LexicalSense ;
+    skos:definition "幼い時に父母が亡くなること。"@ja ;
+    kg:englishEquivalent "becoming an orphan early in life"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w601122> a ontolex:Word ;
+    rdfs:label "조조할인"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f601122> ;
+    kg:japaneseForm "早朝割引"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5272#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F15#kanji> ;
+    kg:japaneseReading "そうちょうわりびき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601122> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s601122-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f601122> a ontolex:Form ;
+    ontolex:writtenRep "조조할인"@ko, "早朝割引"@ko-Hani ;
+    ontolex:phoneticRep "조ː조하린"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s601122-1> a ontolex:LexicalSense ;
+    skos:definition "午前早い時間に映画を見る人たちに映画館が映画観覧料を安くしてあげること。または、そのように安くした料金。"@ja ;
+    kg:japaneseEquivalent "早朝割引"@ja ;
+    kg:englishEquivalent "early morning discount"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#w75589> a ontolex:MultiwordExpression ;
+    rdfs:label "조기 졸업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65E9#f75589> ;
+    kg:japaneseForm "早期卒業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65E9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5352#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "そうきそつぎょう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75589> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65E9#s75589-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#f75589> a ontolex:Form ;
+    ontolex:writtenRep "조기 졸업"@ko, "早期卒業"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/65E9#s75589-1> a ontolex:LexicalSense ;
+    skos:definition "卒業に必要な条件を早めに満たし、決まった時より早く卒業すること。"@ja ;
+    kg:japaneseEquivalent "早期卒業"@ja ;
+    kg:englishEquivalent "early graduation"@en .

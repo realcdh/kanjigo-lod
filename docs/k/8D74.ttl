@@ -1,0 +1,68 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8D74.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8D74#kanji> a kg:Kanji ;
+    rdfs:label "赴"@ja ;
+    skos:exactMatch wd:Q55814671 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8D74#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8D74#r1> a kg:SoundPair ;
+    kg:onyomi "フ"@ja-Kana ;
+    kg:hangul "부"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8D74#w59717> a ontolex:Word ;
+    rdfs:label "부임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8D74#f59717> ;
+    kg:japaneseForm "赴任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8D74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "ふにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59717> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B5%B4%E4%BB%BB> ;
+    kg:jmdictEntry "1498200" ;
+    kg:japaneseLexeme wd:L1448879 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8D74#s59717-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8D74#f59717> a ontolex:Form ;
+    ontolex:writtenRep "부임"@ko, "赴任"@ko-Hani ;
+    ontolex:phoneticRep "부ː임"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8D74#s59717-1> a ontolex:LexicalSense ;
+    skos:definition "ある地位や任務を与えられて任地へ赴くこと。"@ja ;
+    kg:japaneseEquivalent "赴任"@ja ;
+    kg:englishEquivalent "proceeding to a new post"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8D74#w59720> a ontolex:Word ;
+    rdfs:label "부임지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8D74#f59720> ;
+    kg:japaneseForm "赴任地"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8D74#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "ふにんち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59720> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%B5%B4%E4%BB%BB%E5%9C%B0> ;
+    kg:jmdictEntry "1498210" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8D74#s59720-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8D74#f59720> a ontolex:Form ;
+    ontolex:writtenRep "부임지"@ko, "赴任地"@ko-Hani ;
+    ontolex:phoneticRep "부ː임지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8D74#s59720-1> a ontolex:LexicalSense ;
+    skos:definition "ある地位や任務を与えられて勤務するところ。"@ja ;
+    kg:japaneseEquivalent "任地"@ja ;
+    kg:englishEquivalent "one's new post; one's place of appointment"@en .

@@ -1,0 +1,71 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62EC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/62EC#kanji> a kg:Kanji ;
+    rdfs:label "括"@ja ;
+    skos:exactMatch wd:Q55414584 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/62EC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/62EC#r1> a kg:SoundPair ;
+    kg:onyomi "カツ"@ja-Kana ;
+    kg:hangul "괄"@ko ;
+    kg:wordCount 14 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/62EC#w31149> a ontolex:Word ;
+    rdfs:label "괄호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62EC#f31149> ;
+    kg:japaneseForm "括弧"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62EC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F27#kanji> ;
+    kg:japaneseReading "かっこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31149> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%AC%E5%BC%A7> ;
+    kg:jmdictEntry "1208240" ;
+    ontolex:denotes wd:Q174565 ;
+    kg:japaneseLexeme wd:L1408327 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62EC#s31149-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62EC#f31149> a ontolex:Form ;
+    ontolex:writtenRep "괄호"@ko, "括弧"@ko-Hani ;
+    ontolex:phoneticRep "괄호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62EC#s31149-1> a ontolex:LexicalSense ;
+    skos:definition "他の部分と区別するために、単語、文などの前後に入れて区切る符号。"@ja ;
+    kg:japaneseEquivalent "括弧"@ja ;
+    kg:englishEquivalent "parenthesis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/62EC#w31146> a ontolex:Word ;
+    rdfs:label "괄약근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/62EC#f31146> ;
+    kg:japaneseForm "括約筋"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/62EC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D04#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B4B#kanji> ;
+    kg:japaneseReading "かつやくきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31146> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8B%AC%E7%B4%84%E7%AD%8B> ;
+    kg:jmdictEntry "1208250" ;
+    ontolex:denotes wd:Q746416 ;
+    kg:japaneseLexeme wd:L1828913 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/62EC#s31146-1> .
+<https://realcdh.github.io/kanjigo-lod/k/62EC#f31146> a ontolex:Form ;
+    ontolex:writtenRep "괄약근"@ko, "括約筋"@ko-Hani ;
+    ontolex:phoneticRep "과략끈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/62EC#s31146-1> a ontolex:LexicalSense ;
+    skos:definition "肛門・尿道などの器官を取り囲み、開閉機能をする環状の筋肉。"@ja ;
+    kg:japaneseEquivalent "括約筋"@ja ;
+    kg:englishEquivalent "sphincter"@en .

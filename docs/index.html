@@ -1,0 +1,88 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日韓漢字語LOD</title>
+<meta name="description" content="韓国語の漢字語を、日本の漢字・読み・日本語訳と1語ごとに対応づけたLinked Open Data。">
+<link rel="stylesheet" href="style.css"><link rel="alternate" type="text/turtle" href="void.ttl">
+<header class="bar"><a href="./">日韓漢字語LOD</a><nav><a href="sparql.html">SPARQL</a><a href="vocab.html">語彙</a><a href="#data">データ</a></nav></header>
+<main>
+<h1><ruby>図書館<rt lang="ko">도서관</rt></ruby>は、韓国語でも図書館</h1>
+<p>韓国語の漢字語<b data-s="words"></b>語を、日本の字体・読み・日本語訳と1語ごとに対応づけました。漢字<b data-s="kanji"></b>字のページから、その字を使う韓国語をたどれます。</p>
+<label for="q">漢字、ハングル、ひらがなで引く</label>
+<input id="q" type="search" placeholder="例 約束、學校、도서관、としょかん" autocomplete="off">
+<div class="btns" id="gr" role="group" aria-label="学年"><span>読める学年</span></div>
+<div class="btns" id="lv" role="group" aria-label="レベル"><span>韓国語のレベル</span></div>
+<p id="rn" role="status"></p>
+<div class="tw" id="r"></div><div class="btns"><button class="sub" id="more" hidden>続きを表示</button></div>
+
+<h2>漢字が同じでも、同じ語とはかぎらない</h2>
+<div class="three">
+<div class="same"><b data-s="match.SameWord"></b><h3>同じ語</h3><p>日本語訳に、同じ漢字の語が入っている。「品切」と「品切れ」のように、送り仮名や書きかえだけがちがう語も含む。</p><dl><dt lang="ko">약속<dd>約束<dt lang="ko">온도<dd>温度<dt lang="ko">무리<dd>無理</dl></div>
+<div class="shifted"><b data-s="match.ShiftedMeaning"></b><h3>訳語がちがう語</h3><p>日本語にも同じ漢字の語があるが、訳には別の語だけが挙がる。</p><dl><dt lang="ko">공부<dd>工夫と書いて「勉強」<dt lang="ko">애인<dd>愛人と書いて「恋人」<dt lang="ko">내일<dd>来日と書いて「明日」</dl></div>
+<div class="koreanOnly"><b data-s="match.NotInJMdict"></b><h3>JMdictにない漢字語</h3><p>日本語訳にも、日本語の辞書JMdictの見出しにもない組み合わせ。<span data-s="reordered"></span>語は「約婚」と「婚約」のように漢字の順がちがいます(訳語がちがう語も含む)。</p><dl><dt lang="ko">감기<dd>感気と書いて「風邪」<dt lang="ko">친구<dd>親旧と書いて「友達」<dt lang="ko">편지봉투<dd>便紙封套と書いて「封筒」</dl></div>
+</div>
+<p><small>ほかに、辞典に訳語がなく分類していない語が<span data-s="match.NoEquivalent"></span>語あります。</small></p>
+
+<h2>音読みの終わり方から、パッチムが読める</h2>
+<p>「ガク」は<span lang="ko">학</span>、「テツ」は<span lang="ko">철</span>。漢字ごとの音の対を数えると、音読みがク・キで終わる字はほとんどが<span lang="ko">ㄱ</span>で終わります。</p>
+<div id="tail"></div>
+<p><small>数は漢字・音読み・韓国の漢字音の組。日本語の読みを1字ずつの音読みに分けられた語から数えています。내일(来日)の내は래に、횟수(回数)の횟は회にもどし、弘報を広報と書くような書きかえの字は除きました。</small></p>
+
+<h2>つないでいるデータ</h2>
+<div class="tw"><table id="links"><tr><th>相手<th>つなぐ先<th>何をつないだか<th>リンク数</table></div>
+
+<p><small>RDFの資源へのリンクは<span data-s="linksRdf"></span>、辞典のウェブページへのリンクは<span data-s="linksPage"></span>です。</small></p>
+
+<h2 id="data">データ</h2>
+<div class="tw"><table>
+<tr><td><a href="data/kanjigo.ttl.gz">kanjigo.ttl.gz</a><td>全体のRDF(Turtle)。<span data-s="triples"></span>トリプル
+<tr><td><a href="data/kanjigo.csv">kanjigo.csv</a><td>表計算ソフト用。1行1語
+<tr><td><a href="void.ttl">void.ttl</a><td>データセットの説明(VoID・DCAT)
+<tr><td><a href="vocab.html">語彙</a> ・ <a href="shapes.ttl">shapes.ttl</a><td>クラスとプロパティの定義、SHACLの検査規則
+<tr><td><a href="k/56F3.html">k/56F3</a> ・ <a href="k/56F3.ttl">k/56F3.ttl</a><td>漢字1字ごとのページとTurtle。URIの末尾は文字コード
+</table></div>
+
+<h2 id="license">出典とライセンス</h2>
+<p>このデータは<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>で公開しています。次のデータを加工しました。</p>
+<ul>
+<li>国立国語院(韓国)「<a href="https://krdict.korean.go.kr/jpn/">韓国語基礎辞典</a>」 CC BY-SA 2.0 KR。見出し語、漢字表記、日本語訳、語釈</li>
+<li><a href="https://www.edrdg.org/">EDRDG</a>の「<a href="https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project">JMdict</a>」と「<a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project">KANJIDIC2</a>」 CC BY-SA 4.0(<a href="https://www.edrdg.org/edrdg/licence.html">EDRDGのライセンス</a>)。日本語の見出し、読み、音読み</li>
+<li>「<a href="https://jp-cos.github.io/">学習指導要領LOD</a>」 CC BY 4.0。学年別漢字配当表</li>
+<li>国立国会図書館「<a href="https://id.ndl.go.jp/auth/ndla">Web NDL Authorities</a>」から取得したデータ(国立国会図書館の<a href="https://id.ndl.go.jp/information/use/">利用条件</a>。申請なしで使え、取得元の明示が条件)。件名標目のURIと読み</li>
+<li>「<a href="https://www.wikidata.org/">Wikidata</a>」 CC0。項目と語彙素のURI</li>
+<li>「<a href="https://github.com/BYVoid/OpenCC">OpenCC</a>」 Apache License 2.0。新旧字体の対応</li>
+</ul>
+<p>元の辞典の誤記や、ふつうとちがう読みは<a href="https://github.com/realcdh/kanjigo-lod/blob/main/data/corrections.csv">訂正表</a>で直しました。元の値、直した値、理由を1行ずつ書いています。</p>
+</main>
+<script type="application/ld+json">{"@context":"https://schema.org/","@type":"Dataset","name":"日韓漢字語LOD","description":"韓国語の漢字語を、日本の漢字・読み・日本語訳と対応させたLinked Open Data。","url":"https://realcdh.github.io/kanjigo-lod/","license":"https://creativecommons.org/licenses/by-sa/4.0/","creator":{"@type":"Person","name":"realcdh","url":"https://github.com/realcdh"},"datePublished":"2026-12-28","inLanguage":["ja","ko"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/turtle","contentUrl":"https://realcdh.github.io/kanjigo-lod/data/kanjigo.ttl.gz"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://realcdh.github.io/kanjigo-lod/data/kanjigo.csv"}]}</script>
+<script type="module">
+const $=s=>document.querySelector(s),el=(t,x,a={})=>Object.assign(document.createElement(t),{textContent:x,...a});
+const get=f=>fetch(f).then(r=>r.json());
+const K=[["same","同じ語"],["shifted","訳語がちがう語"],["koreanOnly","JMdictにない漢字語"],["noEquivalent","訳語なし"]];
+const s=await get("data/stats.json");
+document.querySelectorAll("[data-s]").forEach(e=>e.textContent=e.dataset.s.split(".").reduce((o,k)=>o[k],s).toLocaleString());
+const T={"www.wikidata.org":["Wikidata","漢字、語彙素、記事名が一致した項目"],"id.ndl.go.jp":["国立国会図書館件名標目","名前と読みが同じ件名"],"w3id.org":["学習指導要領LOD","学年別漢字配当表の1字ごとの項目"],"krdict.korean.go.kr":["韓国語基礎辞典","出典の見出し"],"www.edrdg.org":["JMdict","同じ語、または同じ漢字の見出し"]};
+const W=["krdict.korean.go.kr","www.edrdg.org"];
+for(const[h,n]of Object.entries(s.links).sort((a,b)=>W.includes(a[0])-W.includes(b[0])||b[1]-a[1])){const r=$("#links").insertRow();r.append(el("td",T[h][0]),el("td",W.includes(h)?"ウェブページ":"RDFの資源"),el("td",T[h][1]),el("td",n.toLocaleString()))}
+const C={"ㄱ":"#1559b0","ㄹ":"#1b7340","ㄴ":"#7a3e9d","ㅁ":"#a8346b","ㅇ":"#8a5a00","ㅂ":"#b3380c","なし":"#7b8794"};
+for(const[t,m]of Object.entries(s.tails)){const n=Object.values(m).reduce((a,b)=>a+b),r=el("div","",{className:"row"}),b=el("div","",{className:"stack"});r.append(el("span",(t=="そのほか"?t:t+"で終わる")));
+for(const[k,v]of Object.entries(m)){const f=k||"なし",p=100*v/n,x=el("span",p>7?`${f} ${v}`:"",{title:`${f} ${v}`});x.style.cssText=`width:${p}%;background:${C[f]||"#444"}`;b.append(x)}
+const sm=Object.entries(m).filter(([,v])=>100*v/n<=7).map(([k,v])=>`${k||"なし"} ${v}`);r.append(b);if(sm.length)r.append(el("small","細い部分 "+sm.join("、")));$("#tail").append(r)}
+let idx,G=0,V=-1,N=40;
+const norm=s=>s.trim().normalize("NFKC").replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt()-96)),F=[0,1,7,9],LV=["初級","中級","上級"];
+async function find(){
+const v=norm($("#q").value),on=G||V>=0;$("#r").replaceChildren();$("#rn").textContent="";$("#more").hidden=true;
+[...$("#gr").querySelectorAll("button")].forEach((b,i)=>b.setAttribute("aria-pressed",i+1==G));[...$("#lv").querySelectorAll("button")].forEach((b,i)=>b.setAttribute("aria-pressed",i==V));
+if(!v&&!on)return;
+const I=await(idx??=get("data/index.json"));
+// 学年・レベルでしぼるときは、2字以上の「同じ語」だけを出す(SPARQLの例と同じ条件)
+let h=I.filter(w=>(!v||F.some(i=>w[i].includes(v)))&&(!on||w[2]==0&&[...w[0]].length>1&&(!G||w[5]&&w[5]<=G)&&(V<0||w[4]==V)));
+if(on)h=[...new Map(h.map(w=>[w[0]+w[1],w])).values()];
+if(v)h.sort((a,b)=>F.some(i=>b[i]==v)-F.some(i=>a[i]==v));
+if(!h.length)return $("#rn").textContent=on?"条件に合う語がありません。":"見つかりません。漢字、ハングル、ひらがなのどれかで入力してください。";
+$("#rn").textContent=[G&&`小学${G}年までの漢字で書ける語`,V>=0&&LV[V],`${h.length.toLocaleString()}語`,on&&"(2字以上の「同じ語」)"].filter(Boolean).join(" ");
+const t=el("table","");for(const w of h.slice(0,N)){const r=t.insertRow(),a=el("a",w[1],{href:`k/${w[0].codePointAt(0).toString(16).toUpperCase().padStart(4,"0")}.html#w${w[6]}`,lang:"ko"}),c=r.insertCell();c.lang="ko";c.append(a);r.append(el("td",w[0]),el("td",w[3]||"—"));r.insertCell().append(el("i",K[w[2]][1],{className:K[w[2]][0]}))}
+$("#r").replaceChildren(t);$("#more").hidden=h.length<=N}
+const re=()=>{N=40;find()};
+for(let i=1;i<7;i++)$("#gr").append(el("button",`小${i}まで`,{className:"sub",onclick(){G=G==i?0:i;re()}}));
+LV.forEach((t,i)=>$("#lv").append(el("button",t,{className:"sub",onclick(){V=V==i?-1:i;re()}})));
+$("#q").oninput=re;$("#more").onclick=()=>{N+=200;find()};re();
+</script></html>

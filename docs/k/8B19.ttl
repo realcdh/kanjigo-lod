@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B19.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B19#kanji> a kg:Kanji ;
+    rdfs:label "謙"@ja ;
+    skos:exactMatch wd:Q55814651 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8B19#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B19#r1> a kg:SoundPair ;
+    kg:onyomi "ケン"@ja-Kana ;
+    kg:hangul "겸"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/8B19#w30446> a ontolex:Word ;
+    rdfs:label "겸허"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B19#f30446> ;
+    kg:japaneseForm "謙虚"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B19#kanji>, <https://realcdh.github.io/kanjigo-lod/k/865A#kanji> ;
+    kg:japaneseReading "けんきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30446> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%99%E8%99%9A> ;
+    kg:jmdictEntry "1260190" ;
+    kg:japaneseLexeme wd:L1832901 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B19#s30446-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B19#f30446> a ontolex:Form ;
+    ontolex:writtenRep "겸허"@ko, "謙虛"@ko-Hani ;
+    ontolex:phoneticRep "겸허"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B19#s30446-1> a ontolex:LexicalSense ;
+    skos:definition "威張らずに自ら自分をへりくだること。"@ja ;
+    kg:japaneseEquivalent "謙虚"@ja ;
+    kg:englishEquivalent "modesty; humbleness; humility"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B19#w30428> a ontolex:Word ;
+    rdfs:label "겸양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B19#f30428> ;
+    kg:japaneseForm "謙譲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B19#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B72#kanji> ;
+    kg:japaneseReading "けんじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30428> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%99%E8%AD%B2> ;
+    kg:jmdictEntry "1260210" ;
+    kg:japaneseLexeme wd:L1832902 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B19#s30428-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B19#f30428> a ontolex:Form ;
+    ontolex:writtenRep "겸양"@ko, "謙讓"@ko-Hani ;
+    ontolex:phoneticRep "겨먕"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B19#s30428-1> a ontolex:LexicalSense ;
+    skos:definition "自分をへりくだりながら人に譲ること。"@ja ;
+    kg:japaneseEquivalent "謙譲"@ja ;
+    kg:englishEquivalent "humbleness; modesty; humility; diffidence"@en .

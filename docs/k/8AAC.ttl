@@ -1,0 +1,331 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AAC.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji> a kg:Kanji ;
+    rdfs:label "説"@ja ;
+    kg:koreanForm "說"@ko-Hani ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q54881776 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040141170000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8AAC#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#r1> a kg:SoundPair ;
+    kg:onyomi "セツ"@ja-Kana ;
+    kg:hangul "설"@ko ;
+    kg:wordCount 58 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w65116> a ontolex:Word ;
+    rdfs:label "설명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f65116> ;
+    kg:japaneseForm "説明"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji> ;
+    kg:japaneseReading "せつめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65116> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E6%98%8E> ;
+    kg:jmdictEntry "1386460" ;
+    ontolex:denotes wd:Q7958 ;
+    kg:japaneseLexeme wd:L1529247 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s65116-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f65116> a ontolex:Form ;
+    ontolex:writtenRep "설명"@ko, "說明"@ko-Hani ;
+    ontolex:phoneticRep "설명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s65116-1> a ontolex:LexicalSense ;
+    skos:definition "ある事柄について、他人が分かりやすい言葉で述べること。また、その言葉。"@ja ;
+    kg:japaneseEquivalent "説明"@ja ;
+    kg:englishEquivalent "explanation; account"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w63211> a ontolex:Word ;
+    rdfs:label "설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f63211> ;
+    kg:japaneseForm "説"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji> ;
+    kg:japaneseReading "せつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63211> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC> ;
+    kg:jmdictEntry "1386370" ;
+    kg:japaneseLexeme wd:L1221460 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s63211-1>, <https://realcdh.github.io/kanjigo-lod/k/8AAC#s63211-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f63211> a ontolex:Form ;
+    ontolex:writtenRep "설"@ko, "說"@ko-Hani ;
+    ontolex:phoneticRep "설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s63211-1> a ontolex:LexicalSense ;
+    skos:definition "見解や学説。"@ja ;
+    kg:japaneseEquivalent "説"@ja ;
+    kg:englishEquivalent "theory; view; opinion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s63211-2> a ontolex:LexicalSense ;
+    skos:definition "世間で言いふらされている話。"@ja ;
+    kg:japaneseEquivalent "説"@ja, "風説"@ja, "噂"@ja ;
+    kg:englishEquivalent "rumor; speculation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w62605> a ontolex:Word ;
+    rdfs:label "설득"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f62605> ;
+    kg:japaneseForm "説得"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F97#kanji> ;
+    kg:japaneseReading "せっとく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62605> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E5%BE%97> ;
+    kg:jmdictEntry "1386440" ;
+    ontolex:denotes wd:Q1231428 ;
+    kg:japaneseLexeme wd:L1555067 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s62605-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f62605> a ontolex:Form ;
+    ontolex:writtenRep "설득"@ko, "說得"@ko-Hani ;
+    ontolex:phoneticRep "설뜩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s62605-1> a ontolex:LexicalSense ;
+    skos:definition "相手をその言葉に従わせたり、よく理解するようにうまく説明して納得させること。"@ja ;
+    kg:japaneseEquivalent "説得"@ja ;
+    kg:englishEquivalent "persuasion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w63246> a ontolex:Word ;
+    rdfs:label "설명서"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f63246> ;
+    kg:japaneseForm "説明書"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66F8#kanji> ;
+    kg:japaneseReading "せつめいしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63246> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E6%98%8E%E6%9B%B8> ;
+    kg:jmdictEntry "1386470" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s63246-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f63246> a ontolex:Form ;
+    ontolex:writtenRep "설명서"@ko, "說明書"@ko-Hani ;
+    ontolex:phoneticRep "설명서"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s63246-1> a ontolex:LexicalSense ;
+    skos:definition "物事の内容・理由・使用法などを説明した文。"@ja ;
+    kg:japaneseEquivalent "説明書"@ja ;
+    kg:englishEquivalent "directions; instructions; manual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w62556> a ontolex:Word ;
+    rdfs:label "설교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f62556> ;
+    kg:japaneseForm "説教"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji> ;
+    kg:japaneseReading "せっきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62556> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E6%95%99> ;
+    kg:jmdictEntry "1386430" ;
+    ontolex:denotes wd:Q60797 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570633> ;
+    kg:japaneseLexeme wd:L1832866 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s62556-1>, <https://realcdh.github.io/kanjigo-lod/k/8AAC#s62556-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f62556> a ontolex:Form ;
+    ontolex:writtenRep "설교"@ko, "說敎"@ko-Hani ;
+    ontolex:phoneticRep "설교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s62556-1> a ontolex:LexicalSense ;
+    skos:definition "主にキリスト教において、牧師がキリスト教の教理を説明すること。また、その説明。"@ja ;
+    kg:japaneseEquivalent "説教"@ja ;
+    kg:englishEquivalent "lecture; sermon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s62556-2> a ontolex:LexicalSense ;
+    skos:definition "教え導くために言い聞かせること。また、その教え。"@ja ;
+    kg:japaneseEquivalent "説教"@ja ;
+    kg:englishEquivalent "teaching; coaching"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w63248> a ontolex:Word ;
+    rdfs:label "설법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f63248> ;
+    kg:japaneseForm "説法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "せっぽう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63248> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E6%B3%95> ;
+    kg:jmdictEntry "1646260" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s63248-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f63248> a ontolex:Form ;
+    ontolex:writtenRep "설법"@ko, "說法"@ko-Hani ;
+    ontolex:phoneticRep "설뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s63248-1> a ontolex:LexicalSense ;
+    skos:definition "仏教の教義を教えること。"@ja ;
+    kg:japaneseEquivalent "説法"@ja ;
+    kg:englishEquivalent "Buddhist sermon; Buddhist preaching"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w63301> a ontolex:Word ;
+    rdfs:label "설파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f63301> ;
+    kg:japaneseForm "説破"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7834#kanji> ;
+    kg:japaneseReading "せっぱ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63301> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E7%A0%B4> ;
+    kg:jmdictEntry "2777050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s63301-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f63301> a ontolex:Form ;
+    ontolex:writtenRep "설파"@ko, "說破"@ko-Hani ;
+    ontolex:phoneticRep "설파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s63301-1> a ontolex:LexicalSense ;
+    skos:definition "聞き手が理解し易く、ある内容や主張をはっきりと述べること。"@ja ;
+    kg:japaneseEquivalent "説破"@ja ;
+    kg:englishEquivalent "elucidation; explanation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w63306> a ontolex:Word ;
+    rdfs:label "설화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f63306> ;
+    kg:japaneseForm "説話"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A71#kanji> ;
+    kg:japaneseReading "せつわ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63306> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E8%A9%B1> ;
+    kg:jmdictEntry "1386490" ;
+    ontolex:denotes wd:Q1062383 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01001460> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s63306-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f63306> a ontolex:Form ;
+    ontolex:writtenRep "설화"@ko, "說話"@ko-Hani ;
+    ontolex:phoneticRep "설화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s63306-1> a ontolex:LexicalSense ;
+    skos:definition "神話・伝説・民話など、同じ民族の間に昔から語り伝えられてきた話。"@ja ;
+    kg:japaneseEquivalent "説話"@ja ;
+    kg:englishEquivalent "folklore"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w62607> a ontolex:Word ;
+    rdfs:label "설득력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f62607> ;
+    kg:japaneseForm "説得力"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/529B#kanji> ;
+    kg:japaneseReading "せっとくりょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62607> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E5%BE%97%E5%8A%9B> ;
+    kg:jmdictEntry "1386450" ;
+    kg:japaneseLexeme wd:L1555071 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s62607-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f62607> a ontolex:Form ;
+    ontolex:writtenRep "설득력"@ko, "說得力"@ko-Hani ;
+    ontolex:phoneticRep "설뜽녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s62607-1> a ontolex:LexicalSense ;
+    skos:definition "うまく説明し言い聞かせることで相手をその言葉に従わせたり理解させたりする力。"@ja ;
+    kg:japaneseEquivalent "説得力"@ja ;
+    kg:englishEquivalent "persuasive power"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w62558> a ontolex:Word ;
+    rdfs:label "설교자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f62558> ;
+    kg:japaneseForm "説教者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6559#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "せっきょうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62558> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E6%95%99%E8%80%85> ;
+    kg:jmdictEntry "2655090" ;
+    ontolex:denotes wd:Q432386 ;
+    kg:japaneseLexeme wd:L1832868 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s62558-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f62558> a ontolex:Form ;
+    ontolex:writtenRep "설교자"@ko, "說敎者"@ko-Hani ;
+    ontolex:phoneticRep "설교자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s62558-1> a ontolex:LexicalSense ;
+    skos:definition "主にキリスト教において、キリスト教の教理を説明する人。"@ja ;
+    kg:japaneseEquivalent "説教者"@ja ;
+    kg:englishEquivalent "preacher"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w62867> a ontolex:Word ;
+    rdfs:label "설명문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f62867> ;
+    kg:japaneseForm "説明文"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6587#kanji> ;
+    kg:japaneseReading "せつめいぶん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62867> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E6%98%8E%E6%96%87> ;
+    kg:jmdictEntry "1802690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s62867-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f62867> a ontolex:Form ;
+    ontolex:writtenRep "설명문"@ko, "說明文"@ko-Hani ;
+    ontolex:phoneticRep "설명문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s62867-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や知識、情報などを読み手に伝えて理解させる目的で書いた、客観的かつ論理的な文章。"@ja ;
+    kg:japaneseEquivalent "説明文"@ja ;
+    kg:englishEquivalent "explanatory writing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w63266> a ontolex:Word ;
+    rdfs:label "설왕설래"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f63266> ;
+    kg:japaneseForm "説往説来"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F80#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6765#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63266> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s63266-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f63266> a ontolex:Form ;
+    ontolex:writtenRep "설왕설래"@ko, "說往說來"@ko-Hani ;
+    ontolex:phoneticRep "설왕설래"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s63266-1> a ontolex:LexicalSense ;
+    skos:definition "言葉を交わしながら是非を問いただすこと。"@ja ;
+    kg:japaneseEquivalent "言い争い"@ja, "口喧嘩"@ja, "口論"@ja ;
+    kg:englishEquivalent "argument"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#w600443> a ontolex:Word ;
+    rdfs:label "설명회"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AAC#f600443> ;
+    kg:japaneseForm "説明会"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AAC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/660E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1A#kanji> ;
+    kg:japaneseReading "せつめいかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600443> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AA%AC%E6%98%8E%E4%BC%9A> ;
+    kg:jmdictEntry "2652800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AAC#s600443-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#f600443> a ontolex:Form ;
+    ontolex:writtenRep "설명회"@ko, "說明會"@ko-Hani ;
+    ontolex:phoneticRep "설명회"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AAC#s600443-1> a ontolex:LexicalSense ;
+    skos:definition "ある事実や物事について、集まった人々に分かりやすく明かして話す集い。"@ja ;
+    kg:japaneseEquivalent "説明会"@ja ;
+    kg:englishEquivalent "presentation"@en .

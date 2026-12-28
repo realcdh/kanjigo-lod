@@ -1,0 +1,94 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8102.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8102#kanji> a kg:Kanji ;
+    rdfs:label "脂"@ja ;
+    skos:exactMatch wd:Q55814844 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8102#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8102#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "지"@ko ;
+    kg:wordCount 11 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8102#w27802> a ontolex:Word ;
+    rdfs:label "지방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8102#f27802> ;
+    kg:japaneseForm "脂肪"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8102#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80AA#kanji> ;
+    kg:japaneseReading "しぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27802> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%82%E8%82%AA> ;
+    kg:jmdictEntry "1311820" ;
+    ontolex:denotes wd:Q127980 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570877> ;
+    kg:japaneseLexeme wd:L1520194 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8102#s27802-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8102#f27802> a ontolex:Form ;
+    ontolex:writtenRep "지방"@ko, "脂肪"@ko-Hani ;
+    ontolex:phoneticRep "지방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8102#s27802-1> a ontolex:LexicalSense ;
+    skos:definition "生物体に含まれていてエネルギーを供給し、皮下・筋肉・肝臓などに貯蔵され、肥満の原因になる物質。"@ja ;
+    kg:japaneseEquivalent "脂肪"@ja ;
+    kg:englishEquivalent "fat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8102#w76241> a ontolex:Word ;
+    rdfs:label "지방질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8102#f76241> ;
+    kg:japaneseForm "脂肪質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8102#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "しぼうしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76241> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%82%E8%82%AA%E8%B3%AA> ;
+    kg:jmdictEntry "1705480" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8102#s76241-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8102#f76241> a ontolex:Form ;
+    ontolex:writtenRep "지방질"@ko, "脂肪質"@ko-Hani ;
+    ontolex:phoneticRep "지방질"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8102#s76241-1> a ontolex:LexicalSense ;
+    skos:definition "脂肪を成分とする物質。"@ja ;
+    kg:japaneseEquivalent "脂肪質"@ja ;
+    kg:englishEquivalent "fatty substance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8102#w76238> a ontolex:Word ;
+    rdfs:label "지방산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8102#f76238> ;
+    kg:japaneseForm "脂肪酸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8102#kanji>, <https://realcdh.github.io/kanjigo-lod/k/80AA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9178#kanji> ;
+    kg:japaneseReading "しぼうさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76238> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%84%82%E8%82%AA%E9%85%B8> ;
+    kg:jmdictEntry "1311830" ;
+    ontolex:denotes wd:Q61476 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570881> ;
+    kg:japaneseLexeme wd:L1832132 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8102#s76238-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8102#f76238> a ontolex:Form ;
+    ontolex:writtenRep "지방산"@ko, "脂肪酸"@ko-Hani ;
+    ontolex:phoneticRep "지방산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8102#s76238-1> a ontolex:LexicalSense ;
+    skos:definition "動物性・植物性の脂質をつくっている成分。"@ja ;
+    kg:japaneseEquivalent "脂肪酸"@ja ;
+    kg:englishEquivalent "fatty acid"@en .

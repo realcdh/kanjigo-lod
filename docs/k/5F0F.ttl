@@ -1,0 +1,135 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F0F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> a kg:Kanji ;
+    rdfs:label "式"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874276 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130710000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5F0F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#r1> a kg:SoundPair ;
+    kg:onyomi "シキ"@ja-Kana ;
+    kg:hangul "식"@ko ;
+    kg:wordCount 100 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#w90752> a ontolex:Word ;
+    rdfs:label "식전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F0F#f90752> ;
+    kg:japaneseForm "式前"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    kg:japaneseReading "しきまえ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90752> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F0F#s90752-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#f90752> a ontolex:Form ;
+    ontolex:writtenRep "식전"@ko, "式前"@ko-Hani ;
+    ontolex:phoneticRep "식쩐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#s90752-1> a ontolex:LexicalSense ;
+    skos:definition "式を進行する前。"@ja ;
+    kg:japaneseEquivalent "式前"@ja ;
+    kg:englishEquivalent "prior to a ceremony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#w90751> a ontolex:Word ;
+    rdfs:label "식장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F0F#f90751> ;
+    kg:japaneseForm "式場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "しきじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90751> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%8F%E5%A0%B4> ;
+    kg:jmdictEntry "1319090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F0F#s90751-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#f90751> a ontolex:Form ;
+    ontolex:writtenRep "식장"@ko, "式場"@ko-Hani ;
+    ontolex:phoneticRep "식짱"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#s90751-1> a ontolex:LexicalSense ;
+    skos:definition "式を進行する場所。"@ja ;
+    kg:japaneseEquivalent "式場"@ja ;
+    kg:englishEquivalent "ceremonial hall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#w66275> a ontolex:Word ;
+    rdfs:label "식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F0F#f66275> ;
+    kg:japaneseForm "式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "しき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66275> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%8F> ;
+    kg:jmdictEntry "1319060" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F0F#s66275-1>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#s66275-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#f66275> a ontolex:Form ;
+    ontolex:writtenRep "식"@ko, "式"@ko-Hani ;
+    ontolex:phoneticRep "식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#s66275-1> a ontolex:LexicalSense ;
+    skos:definition "一定の方式に従って行う行事。"@ja ;
+    kg:japaneseEquivalent "式"@ja, "儀式"@ja, "式典"@ja ;
+    kg:englishEquivalent "ceremony; ritual"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#s66275-2> a ontolex:LexicalSense ;
+    skos:definition "数学で、数字・文字・記号などを使ってある方法を説明すること。"@ja ;
+    kg:japaneseEquivalent "式"@ja, "数式"@ja ;
+    kg:englishEquivalent "expression"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#w66276> a ontolex:Word ;
+    rdfs:label "식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F0F#f66276> ;
+    kg:japaneseForm "式"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "しき"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66276> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%BC%8F> ;
+    kg:jmdictEntry "1319060" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F0F#s66276-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#f66276> a ontolex:Form ;
+    ontolex:writtenRep "식"@ko, "式"@ko-Hani ;
+    ontolex:phoneticRep "식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#s66276-1> a ontolex:LexicalSense ;
+    skos:definition "一定の方式や形式。"@ja ;
+    kg:japaneseEquivalent "式"@ja, "風"@ja ;
+    kg:englishEquivalent "sik"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#w90737> a ontolex:Word ;
+    rdfs:label "식순"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5F0F#f90737> ;
+    kg:japaneseForm "式順"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9806#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90737> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5F0F#s90737-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#f90737> a ontolex:Form ;
+    ontolex:writtenRep "식순"@ko, "式順"@ko-Hani ;
+    ontolex:phoneticRep "식쑨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5F0F#s90737-1> a ontolex:LexicalSense ;
+    skos:definition "式の進行の順序。"@ja ;
+    kg:japaneseEquivalent "式次第"@ja ;
+    kg:englishEquivalent "program"@en .

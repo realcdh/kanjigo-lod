@@ -1,0 +1,918 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E16.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4E16#kanji> a kg:Kanji ;
+    rdfs:label "世"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q12174387 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131040000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4E16#r1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#r1> a kg:SoundPair ;
+    kg:onyomi "セ"@ja-Kana ;
+    kg:hangul "세"@ko ;
+    kg:wordCount 51 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#r2> a kg:SoundPair ;
+    kg:onyomi "セイ"@ja-Kana ;
+    kg:hangul "세"@ko ;
+    kg:wordCount 27 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w62441> a ontolex:Word ;
+    rdfs:label "세상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f62441> ;
+    kg:japaneseForm "世上"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji> ;
+    kg:japaneseReading "せじょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62441> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E4%B8%8A> ;
+    kg:jmdictEntry "1374090" ;
+    kg:koreanLexeme wd:L244 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-2>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-3>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-4>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-5>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-6>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-7>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-8> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f62441> a ontolex:Form ;
+    ontolex:writtenRep "세상"@ko, "世上"@ko-Hani ;
+    ontolex:phoneticRep "세ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-1> a ontolex:LexicalSense ;
+    skos:definition "地球の上の全体。"@ja ;
+    kg:japaneseEquivalent "世"@ja, "地上"@ja ;
+    kg:englishEquivalent "world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-2> a ontolex:LexicalSense ;
+    skos:definition "人が生きている全ての社会。"@ja ;
+    kg:japaneseEquivalent "世の中"@ja, "社会"@ja, "世間"@ja ;
+    kg:englishEquivalent "world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-3> a ontolex:LexicalSense ;
+    skos:definition "自分が思うままに振る舞うことができる時間・空間。"@ja ;
+    kg:japaneseEquivalent "独擅場"@ja, "独り舞台"@ja ;
+    kg:englishEquivalent "world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-4> a ontolex:LexicalSense ;
+    skos:definition "寺・修道院・監獄などと対比される外の世界。"@ja ;
+    kg:japaneseEquivalent "社会"@ja, "世間"@ja ;
+    kg:englishEquivalent "world outside; secular world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-5> a ontolex:LexicalSense ;
+    skos:definition "世間の人情。"@ja ;
+    kg:japaneseEquivalent "世情"@ja, "世間"@ja ;
+    kg:englishEquivalent "world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-6> a ontolex:LexicalSense ;
+    skos:definition "人が生まれて死ぬまでの間。"@ja ;
+    kg:japaneseEquivalent "一生"@ja, "生涯"@ja ;
+    kg:englishEquivalent "life"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-7> a ontolex:LexicalSense ;
+    skos:definition "申し分がない。"@ja ;
+    kg:japaneseEquivalent "この上なく"@ja, "とても"@ja, "大変"@ja ;
+    kg:englishEquivalent "being really"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62441-8> a ontolex:LexicalSense ;
+    skos:definition "少しも。まったく。"@ja ;
+    kg:englishEquivalent "being never"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w62444> a ontolex:Word ;
+    rdfs:label "세계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f62444> ;
+    kg:japaneseForm "世界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "せかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62444> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C> ;
+    kg:jmdictEntry "1373860" ;
+    ontolex:denotes wd:Q16502 ;
+    kg:koreanLexeme wd:L173 ;
+    kg:japaneseLexeme wd:L5109 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s62444-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62444-2>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62444-3> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f62444> a ontolex:Form ;
+    ontolex:writtenRep "세계"@ko, "世界"@ko-Hani ;
+    ontolex:phoneticRep "세ː계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62444-1> a ontolex:LexicalSense ;
+    skos:definition "地球上のすべての地域・国家。"@ja ;
+    kg:japaneseEquivalent "世界"@ja ;
+    kg:englishEquivalent "world; universe"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62444-2> a ontolex:LexicalSense ;
+    skos:definition "特定の地域内にあるすべての国家。"@ja ;
+    kg:japaneseEquivalent "世界"@ja ;
+    kg:englishEquivalent "world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62444-3> a ontolex:LexicalSense ;
+    skos:definition "ある分野や特定社会、またはその領域。"@ja ;
+    kg:japaneseEquivalent "世界"@ja ;
+    kg:englishEquivalent "world; circle; community"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64057> a ontolex:MultiwordExpression ;
+    rdfs:label "세계 지도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64057> ;
+    kg:japaneseForm "世界地図"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56F3#kanji> ;
+    kg:japaneseReading "せかいちず"@ja-Hira ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64057> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E5%9C%B0%E5%9B%B3> ;
+    kg:jmdictEntry "2039210" ;
+    ontolex:denotes wd:Q653848 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570554> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64057-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64057> a ontolex:Form ;
+    ontolex:writtenRep "세계 지도"@ko, "世界地圖"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64057-1> a ontolex:LexicalSense ;
+    skos:definition "世界を描いた地図。"@ja ;
+    kg:japaneseEquivalent "世界地図"@ja ;
+    kg:englishEquivalent "world map"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w49221> a ontolex:Word ;
+    rdfs:label "세대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f49221> ;
+    kg:japaneseForm "世代"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji> ;
+    kg:japaneseReading "せだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49221> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E4%BB%A3> ;
+    kg:jmdictEntry "1374190" ;
+    ontolex:denotes wd:Q213381 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570248> ;
+    kg:japaneseLexeme wd:L1567580 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s49221-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s49221-2>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s49221-3> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f49221> a ontolex:Form ;
+    ontolex:writtenRep "세대"@ko, "世代"@ko-Hani ;
+    ontolex:phoneticRep "세ː대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s49221-1> a ontolex:LexicalSense ;
+    skos:definition "親が属する時代とその子女が属する時代との差である約30年の期間。"@ja ;
+    kg:japaneseEquivalent "世代"@ja, "代"@ja ;
+    kg:englishEquivalent "generation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s49221-2> a ontolex:LexicalSense ;
+    skos:definition "同時代を生きながら共通した考え方を持つ年齢層。また、そのような人々。"@ja ;
+    kg:japaneseEquivalent "世代"@ja, "ジェネレーション"@ja ;
+    kg:englishEquivalent "generation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s49221-3> a ontolex:LexicalSense ;
+    skos:definition "ある一家の親から子、孫へと引き継がれるそれぞれの代。"@ja ;
+    kg:japaneseEquivalent "世代"@ja ;
+    kg:englishEquivalent "generation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64137> a ontolex:Word ;
+    rdfs:label "세대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64137> ;
+    kg:japaneseForm "世帯"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2F#kanji> ;
+    kg:japaneseReading "せたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64137> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E5%B8%AF> ;
+    kg:jmdictEntry "1374170" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01066358> ;
+    kg:japaneseLexeme wd:L1529878 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64137-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s64137-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64137> a ontolex:Form ;
+    ontolex:writtenRep "세대"@ko, "世帶"@ko-Hani ;
+    ontolex:phoneticRep "세ː대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64137-1> a ontolex:LexicalSense ;
+    skos:definition "住居を同じくする者の集まり。"@ja ;
+    kg:japaneseEquivalent "所帯"@ja, "世帯"@ja ;
+    kg:englishEquivalent "household"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64137-2> a ontolex:LexicalSense ;
+    skos:definition "住居を同じくする者の集まりを数える単位。"@ja ;
+    kg:japaneseEquivalent "世帯"@ja ;
+    kg:englishEquivalent "household"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w62053> a ontolex:Word ;
+    rdfs:label "세기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f62053> ;
+    kg:japaneseForm "世紀"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji> ;
+    kg:japaneseReading "せいき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62053> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%B4%80> ;
+    kg:jmdictEntry "1373990" ;
+    ontolex:denotes wd:Q578 ;
+    kg:japaneseLexeme wd:L711294 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-2>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-3>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-4> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f62053> a ontolex:Form ;
+    ontolex:writtenRep "세기"@ko, "世紀"@ko-Hani ;
+    ontolex:phoneticRep "세ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-1> a ontolex:LexicalSense ;
+    skos:definition "100年を単位とする期間。"@ja ;
+    kg:japaneseEquivalent "世紀"@ja ;
+    kg:englishEquivalent "century"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-2> a ontolex:LexicalSense ;
+    skos:definition "ある特性を有する時代。"@ja ;
+    kg:japaneseEquivalent "世紀"@ja ;
+    kg:englishEquivalent "century"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-3> a ontolex:LexicalSense ;
+    skos:definition "100年に一度しかないほどまれだったり、100年間を代表するほど優秀だったりすること。"@ja ;
+    kg:japaneseEquivalent "世紀"@ja ;
+    kg:englishEquivalent "century"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s62053-4> a ontolex:LexicalSense ;
+    skos:definition "100年間を数える単位。"@ja ;
+    kg:japaneseEquivalent "世紀"@ja ;
+    kg:englishEquivalent "century"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64071> a ontolex:Word ;
+    rdfs:label "세계화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64071> ;
+    kg:japaneseForm "世界化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "せかいか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64071> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64071-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64071> a ontolex:Form ;
+    ontolex:writtenRep "세계화"@ko, "世界化"@ko-Hani ;
+    ontolex:phoneticRep "세ː계화"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64071-1> a ontolex:LexicalSense ;
+    skos:definition "世界の国々を理解し、世界に向かって進むこと。また、そのようにさせること。"@ja ;
+    kg:japaneseEquivalent "世界化"@ja, "グローバル化"@ja, "グローバリゼーション・グローバライゼーション"@ja ;
+    kg:englishEquivalent "globalization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64043> a ontolex:Word ;
+    rdfs:label "세계적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64043> ;
+    kg:japaneseForm "世界的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せかいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64043> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E7%9A%84> ;
+    kg:jmdictEntry "1373940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64043-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64043> a ontolex:Form ;
+    ontolex:writtenRep "세계적"@ko, "世界的"@ko-Hani ;
+    ontolex:phoneticRep "세ː계적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64043-1> a ontolex:LexicalSense ;
+    skos:definition "その規模や影響などが世界中に通用したり、世界で最も優れていること。"@ja ;
+    kg:japaneseEquivalent "世界的"@ja ;
+    kg:englishEquivalent "being worldwide; being global"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64037> a ontolex:Word ;
+    rdfs:label "세계적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64037> ;
+    kg:japaneseForm "世界的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せかいてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64037> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E7%9A%84> ;
+    kg:jmdictEntry "1373940" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64037-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64037> a ontolex:Form ;
+    ontolex:writtenRep "세계적"@ko, "世界的"@ko-Hani ;
+    ontolex:phoneticRep "세ː계적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64037-1> a ontolex:LexicalSense ;
+    skos:definition "その規模や影響などが世界中に通用したり、世界で最も優れていたりするさま。"@ja ;
+    kg:japaneseEquivalent "世界的"@ja ;
+    kg:englishEquivalent "worldwide; global"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64032> a ontolex:MultiwordExpression ;
+    rdfs:label "세계 시장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64032> ;
+    kg:japaneseForm "世界市場"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    kg:japaneseReading "せかいしじょう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64032> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E5%B8%82%E5%A0%B4> ;
+    kg:jmdictEntry "1996070" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64032-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64032> a ontolex:Form ;
+    ontolex:writtenRep "세계 시장"@ko, "世界市場"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64032-1> a ontolex:LexicalSense ;
+    skos:definition "貿易を通して世界各地において商品の交換が行われる市場。"@ja ;
+    kg:japaneseEquivalent "世界市場"@ja ;
+    kg:englishEquivalent "world market; global market"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64004> a ontolex:Word ;
+    rdfs:label "세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64004> ;
+    kg:japaneseForm "世"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji> ;
+    kg:japaneseReading "せい"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64004> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96> ;
+    kg:jmdictEntry "2205770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64004-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64004> a ontolex:Form ;
+    ontolex:writtenRep "세"@ko, "世"@ko-Hani ;
+    ontolex:phoneticRep "세ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64004-1> a ontolex:LexicalSense ;
+    skos:definition "ある家門の系統の順序、またはある王朝の王の順位を表す単位。"@ja ;
+    kg:japaneseEquivalent "世"@ja ;
+    kg:englishEquivalent "se"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63539> a ontolex:Word ;
+    rdfs:label "세속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63539> ;
+    kg:japaneseForm "世俗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji> ;
+    kg:japaneseReading "せぞく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63539> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E4%BF%97> ;
+    kg:jmdictEntry "1374120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63539-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s63539-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63539> a ontolex:Form ;
+    ontolex:writtenRep "세속"@ko, "世俗"@ko-Hani ;
+    ontolex:phoneticRep "세ː속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63539-1> a ontolex:LexicalSense ;
+    skos:definition "普通の人が日常生活している世界。"@ja ;
+    kg:japaneseEquivalent "世俗"@ja, "世間"@ja, "世の中"@ja ;
+    kg:englishEquivalent "mundane world; secular world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63539-2> a ontolex:LexicalSense ;
+    skos:definition "世の中の一般的な流行・習慣。"@ja ;
+    kg:japaneseEquivalent "世俗"@ja, "世間の習わし"@ja ;
+    kg:englishEquivalent "popular customs"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w74820> a ontolex:Word ;
+    rdfs:label "세태"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f74820> ;
+    kg:japaneseForm "世態"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/614B#kanji> ;
+    kg:japaneseReading "せたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74820> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E6%85%8B> ;
+    kg:jmdictEntry "1753930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s74820-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f74820> a ontolex:Form ;
+    ontolex:writtenRep "세태"@ko, "世態"@ko-Hani ;
+    ontolex:phoneticRep "세ː태"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s74820-1> a ontolex:LexicalSense ;
+    skos:definition "世の中のありさまや世間の状態。"@ja ;
+    kg:japaneseEquivalent "世態"@ja, "世情"@ja ;
+    kg:englishEquivalent "social conditions"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w74821> a ontolex:Word ;
+    rdfs:label "세파"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f74821> ;
+    kg:japaneseForm "世波"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CE2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74821> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s74821-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f74821> a ontolex:Form ;
+    ontolex:writtenRep "세파"@ko, "世波"@ko-Hani ;
+    ontolex:phoneticRep "세ː파"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s74821-1> a ontolex:LexicalSense ;
+    skos:definition "世間暮らしの厳しさ。"@ja ;
+    kg:japaneseEquivalent "世の荒波"@ja ;
+    kg:englishEquivalent "hardships of life"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w74819> a ontolex:Word ;
+    rdfs:label "세칭"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f74819> ;
+    kg:japaneseForm "世称"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79F0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74819> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s74819-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f74819> a ontolex:Form ;
+    ontolex:writtenRep "세칭"@ko, "世稱"@ko-Hani ;
+    ontolex:phoneticRep "세ː칭"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s74819-1> a ontolex:LexicalSense ;
+    skos:definition "世間一般に言われること。"@ja ;
+    kg:japaneseEquivalent "所謂"@ja ;
+    kg:englishEquivalent "being so-called"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63553> a ontolex:Word ;
+    rdfs:label "세습"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63553> ;
+    kg:japaneseForm "世襲"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8972#kanji> ;
+    kg:japaneseReading "せしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63553> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E8%A5%B2> ;
+    kg:jmdictEntry "1374080" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63553-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63553> a ontolex:Form ;
+    ontolex:writtenRep "세습"@ko, "世襲"@ko-Hani ;
+    ontolex:phoneticRep "세ː습"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63553-1> a ontolex:LexicalSense ;
+    skos:definition "財産や身分、職業などを子孫が代々承継すること。"@ja ;
+    kg:japaneseEquivalent "世襲"@ja ;
+    kg:englishEquivalent "being hereditary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64010> a ontolex:Word ;
+    rdfs:label "세간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64010> ;
+    kg:japaneseForm "世間"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    kg:japaneseReading "せけん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64010> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E9%96%93> ;
+    kg:jmdictEntry "1373970" ;
+    kg:japaneseLexeme wd:L1523310 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64010-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64010> a ontolex:Form ;
+    ontolex:writtenRep "세간"@ko, "世間"@ko-Hani ;
+    ontolex:phoneticRep "세ː간"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64010-1> a ontolex:LexicalSense ;
+    skos:definition "人々が生きていく世界。"@ja ;
+    kg:japaneseEquivalent "世間"@ja, "世の中"@ja ;
+    kg:englishEquivalent "world; society"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w70198> a ontolex:Word ;
+    rdfs:label "세상사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f70198> ;
+    kg:japaneseForm "世上事"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70198> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s70198-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f70198> a ontolex:Form ;
+    ontolex:writtenRep "세상사"@ko, "世上事"@ko-Hani ;
+    ontolex:phoneticRep "세ː상사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s70198-1> a ontolex:LexicalSense ;
+    skos:definition "世の中で起こる出来事。"@ja ;
+    kg:japaneseEquivalent "世事"@ja, "俗事"@ja ;
+    kg:englishEquivalent "mundane matters"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63543> a ontolex:Word ;
+    rdfs:label "세속화"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63543> ;
+    kg:japaneseForm "世俗化"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5316#kanji> ;
+    kg:japaneseReading "せぞくか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63543> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E4%BF%97%E5%8C%96> ;
+    kg:jmdictEntry "1374130" ;
+    ontolex:denotes wd:Q85502 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570859> ;
+    kg:japaneseLexeme wd:L1825273 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63543-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63543> a ontolex:Form ;
+    ontolex:writtenRep "세속화"@ko, "世俗化"@ko-Hani ;
+    ontolex:phoneticRep "세ː소콰"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63543-1> a ontolex:LexicalSense ;
+    skos:definition "高い理想や宗教的な信念なしに、世間の一般的な風俗に慣れていくこと。また、そうさせること。"@ja ;
+    kg:japaneseEquivalent "世俗化"@ja ;
+    kg:englishEquivalent "secularization"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63542> a ontolex:Word ;
+    rdfs:label "세속적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63542> ;
+    kg:japaneseForm "世俗的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せぞくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63542> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E4%BF%97%E7%9A%84> ;
+    kg:jmdictEntry "1374160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63542-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63542> a ontolex:Form ;
+    ontolex:writtenRep "세속적"@ko, "世俗的"@ko-Hani ;
+    ontolex:phoneticRep "세ː속쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63542-1> a ontolex:LexicalSense ;
+    skos:definition "高い理想や宗教的な信念なしに、世間の一般的な風俗に従うこと。"@ja ;
+    kg:japaneseEquivalent "世俗的"@ja, "俗っぽい"@ja ;
+    kg:englishEquivalent "being secular; being earthly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63541> a ontolex:Word ;
+    rdfs:label "세속적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63541> ;
+    kg:japaneseForm "世俗的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4FD7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せぞくてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63541> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E4%BF%97%E7%9A%84> ;
+    kg:jmdictEntry "1374160" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63541-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63541> a ontolex:Form ;
+    ontolex:writtenRep "세속적"@ko, "世俗的"@ko-Hani ;
+    ontolex:phoneticRep "세ː속쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63541-1> a ontolex:LexicalSense ;
+    skos:definition "高い理想や宗教的な信念なしに、世間の一般的な風俗に従うさま。"@ja ;
+    kg:japaneseEquivalent "世俗的"@ja, "俗っぽい"@ja ;
+    kg:englishEquivalent "secular; mundane"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64144> a ontolex:Word ;
+    rdfs:label "세대주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64144> ;
+    kg:japaneseForm "世帯主"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "せたいぬし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64144> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E5%B8%AF%E4%B8%BB> ;
+    kg:jmdictEntry "1374180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64144-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64144> a ontolex:Form ;
+    ontolex:writtenRep "세대주"@ko, "世帶主"@ko-Hani ;
+    ontolex:phoneticRep "세ː대주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64144-1> a ontolex:LexicalSense ;
+    skos:definition "世帯を代表する人。"@ja ;
+    kg:japaneseEquivalent "世帯主"@ja ;
+    kg:englishEquivalent "householder"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64142> a ontolex:Word ;
+    rdfs:label "세대원"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64142> ;
+    kg:japaneseForm "世帯員"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E2F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54E1#kanji> ;
+    kg:japaneseReading "せたいいん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64142> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E5%B8%AF%E5%93%A1> ;
+    kg:jmdictEntry "2106640" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64142-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64142> a ontolex:Form ;
+    ontolex:writtenRep "세대원"@ko, "世帶員"@ko-Hani ;
+    ontolex:phoneticRep "세ː대원"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64142-1> a ontolex:LexicalSense ;
+    skos:definition "同一の世帯に所属し、一緒に居住している家族。"@ja ;
+    kg:japaneseEquivalent "世帯員"@ja ;
+    kg:englishEquivalent "family members"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64029> a ontolex:Word ;
+    rdfs:label "세계상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64029> ;
+    kg:japaneseForm "世界像"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50CF#kanji> ;
+    kg:japaneseReading "せかいぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64029> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E5%83%8F> ;
+    kg:jmdictEntry "2519670" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64029-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64029> a ontolex:Form ;
+    ontolex:writtenRep "세계상"@ko, "世界像"@ko-Hani ;
+    ontolex:phoneticRep "세ː계상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64029-1> a ontolex:LexicalSense ;
+    skos:definition "一定の観点からとらえた、世界の全体姿。"@ja ;
+    kg:japaneseEquivalent "世界像"@ja ;
+    kg:englishEquivalent "outlook of the world"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64016> a ontolex:Word ;
+    rdfs:label "세계사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64016> ;
+    kg:japaneseForm "世界史"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji> ;
+    kg:japaneseReading "せかいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64016> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E5%8F%B2> ;
+    kg:jmdictEntry "1373910" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570544> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64016-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s64016-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64016> a ontolex:Form ;
+    ontolex:writtenRep "세계사"@ko, "世界史"@ko-Hani ;
+    ontolex:phoneticRep "세ː계사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64016-1> a ontolex:LexicalSense ;
+    skos:definition "世界の歴史。"@ja ;
+    kg:japaneseEquivalent "世界史"@ja ;
+    kg:englishEquivalent "world history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64016-2> a ontolex:LexicalSense ;
+    skos:definition "世界の歴史を学ぶ高校の科目。"@ja ;
+    kg:japaneseEquivalent "世界史"@ja ;
+    kg:englishEquivalent "world history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w49074> a ontolex:Word ;
+    rdfs:label "세계관"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f49074> ;
+    kg:japaneseForm "世界観"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/89B3#kanji> ;
+    kg:japaneseReading "せかいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49074> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E8%A6%B3> ;
+    kg:jmdictEntry "1645810" ;
+    ontolex:denotes wd:Q49447 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00570519> ;
+    kg:japaneseLexeme wd:L1825276 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s49074-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f49074> a ontolex:Form ;
+    ontolex:writtenRep "세계관"@ko, "世界觀"@ko-Hani ;
+    ontolex:phoneticRep "세ː계관"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s49074-1> a ontolex:LexicalSense ;
+    skos:definition "世界と、その世界を成している人間・人生の意義と価値についての考え方。"@ja ;
+    kg:japaneseEquivalent "世界観"@ja ;
+    kg:englishEquivalent "world view"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64103> a ontolex:Word ;
+    rdfs:label "세기말"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64103> ;
+    kg:japaneseForm "世紀末"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672B#kanji> ;
+    kg:japaneseReading "せいきまつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64103> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%B4%80%E6%9C%AB> ;
+    kg:jmdictEntry "1374000" ;
+    ontolex:denotes wd:Q265581 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64103-1>, <https://realcdh.github.io/kanjigo-lod/k/4E16#s64103-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64103> a ontolex:Form ;
+    ontolex:writtenRep "세기말"@ko, "世紀末"@ko-Hani ;
+    ontolex:phoneticRep "세ː기말"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64103-1> a ontolex:LexicalSense ;
+    skos:definition "一世紀の末期。"@ja ;
+    kg:japaneseEquivalent "世紀末"@ja ;
+    kg:englishEquivalent "end of a century; turn of a century"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64103-2> a ontolex:LexicalSense ;
+    skos:definition "社会の没落により道徳や秩序が乱れ、退廃的な雰囲気になる時期。"@ja ;
+    kg:japaneseEquivalent "世紀末"@ja ;
+    kg:englishEquivalent "being fin de siècle; decadence"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63557> a ontolex:Word ;
+    rdfs:label "세습적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63557> ;
+    kg:japaneseForm "世襲的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8972#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せしゅうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63557> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E8%A5%B2%E7%9A%84> ;
+    kg:jmdictEntry "2868767" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63557-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63557> a ontolex:Form ;
+    ontolex:writtenRep "세습적"@ko, "世襲的"@ko-Hani ;
+    ontolex:phoneticRep "세ː습쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63557-1> a ontolex:LexicalSense ;
+    skos:definition "財産や身分、職業などを子孫が代々承継すること。"@ja ;
+    kg:japaneseEquivalent "世襲的"@ja ;
+    kg:englishEquivalent "being hereditary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63556> a ontolex:Word ;
+    rdfs:label "세습적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63556> ;
+    kg:japaneseForm "世襲的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8972#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せしゅうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63556> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E8%A5%B2%E7%9A%84> ;
+    kg:jmdictEntry "2868767" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63556-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63556> a ontolex:Form ;
+    ontolex:writtenRep "세습적"@ko, "世襲的"@ko-Hani ;
+    ontolex:phoneticRep "세ː습쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63556-1> a ontolex:LexicalSense ;
+    skos:definition "財産や身分、職業などを子孫が代々継承するさま。"@ja ;
+    kg:japaneseEquivalent "世襲的"@ja ;
+    kg:englishEquivalent "hereditary"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w70197> a ontolex:Word ;
+    rdfs:label "세상만사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f70197> ;
+    kg:japaneseForm "世上万事"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E07#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70197> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s70197-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f70197> a ontolex:Form ;
+    ontolex:writtenRep "세상만사"@ko, "世上萬事"@ko-Hani ;
+    ontolex:phoneticRep "세ː상만사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s70197-1> a ontolex:LexicalSense ;
+    skos:definition "世の中で起こるあらゆる出来事。"@ja ;
+    kg:japaneseEquivalent "万事"@ja ;
+    kg:englishEquivalent "everything"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64141> a ontolex:Word ;
+    rdfs:label "세대교체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64141> ;
+    kg:japaneseForm "世代交替"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EA4#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66FF#kanji> ;
+    kg:japaneseReading "せだいこうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64141> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E4%BB%A3%E4%BA%A4%E6%9B%BF> ;
+    kg:jmdictEntry "1939750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64141-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64141> a ontolex:Form ;
+    ontolex:writtenRep "세대교체"@ko, "世代交替"@ko-Hani ;
+    ontolex:phoneticRep "세ː대교체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64141-1> a ontolex:LexicalSense ;
+    skos:definition "一時代を率いる集団が、年を取った世代から若い世代に替わること。"@ja ;
+    kg:japaneseEquivalent "世代交代"@ja ;
+    kg:englishEquivalent "generational transition; change in generations"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64018> a ontolex:Word ;
+    rdfs:label "세계사적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64018> ;
+    kg:japaneseForm "世界史的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せかいしてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64018> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E5%8F%B2%E7%9A%84> ;
+    kg:jmdictEntry "2872655" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64018-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64018> a ontolex:Form ;
+    ontolex:writtenRep "세계사적"@ko, "世界史的"@ko-Hani ;
+    ontolex:phoneticRep "세ː계사적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64018-1> a ontolex:LexicalSense ;
+    skos:definition "世界の歴史に関すること。"@ja ;
+    kg:japaneseEquivalent "世界史的"@ja ;
+    kg:englishEquivalent "world history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64025> a ontolex:Word ;
+    rdfs:label "세계사적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64025> ;
+    kg:japaneseForm "世界史的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "せかいしてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64025> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E5%8F%B2%E7%9A%84> ;
+    kg:jmdictEntry "2872655" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64025-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64025> a ontolex:Form ;
+    ontolex:writtenRep "세계사적"@ko, "世界史的"@ko-Hani ;
+    ontolex:phoneticRep "세ː계사적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64025-1> a ontolex:LexicalSense ;
+    skos:definition "世界の歴史に関するさま。"@ja ;
+    kg:japaneseEquivalent "世界史的"@ja ;
+    kg:englishEquivalent "world-history"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w64013> a ontolex:MultiwordExpression ;
+    rdfs:label "세계 대전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f64013> ;
+    kg:japaneseForm "世界大戦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6226#kanji> ;
+    kg:japaneseReading "せかいたいせん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=64013> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%A6> ;
+    kg:jmdictEntry "1373930" ;
+    ontolex:denotes wd:Q103495 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s64013-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f64013> a ontolex:Form ;
+    ontolex:writtenRep "세계 대전"@ko, "世界大戰"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s64013-1> a ontolex:LexicalSense ;
+    skos:definition "世界規模の大きい戦争。"@ja ;
+    kg:japaneseEquivalent "世界大戦"@ja ;
+    kg:englishEquivalent "world war"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63572> a ontolex:Word ;
+    rdfs:label "세자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63572> ;
+    kg:japaneseForm "世子"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "せいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63572> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%96%E5%AD%90> ;
+    kg:jmdictEntry "1374030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63572-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63572> a ontolex:Form ;
+    ontolex:writtenRep "세자"@ko, "世子"@ko-Hani ;
+    ontolex:phoneticRep "세ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63572-1> a ontolex:LexicalSense ;
+    skos:definition "先代についで次の王になる王子。"@ja ;
+    kg:japaneseEquivalent "王太子"@ja, "王世子"@ja ;
+    kg:englishEquivalent "crown prince"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63546> a ontolex:Word ;
+    rdfs:label "세손"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63546> ;
+    kg:japaneseForm "世孫"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63546> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63546-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63546> a ontolex:Form ;
+    ontolex:writtenRep "세손"@ko, "世孫"@ko-Hani ;
+    ontolex:phoneticRep "세ː손"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63546-1> a ontolex:LexicalSense ;
+    skos:definition "王世子の長男。"@ja ;
+    kg:japaneseEquivalent "世子の長男"@ja ;
+    kg:englishEquivalent "oldest son of the crown prince"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w63573> a ontolex:Word ;
+    rdfs:label "세자빈"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f63573> ;
+    kg:japaneseForm "世子嬪"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B2A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=63573> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s63573-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f63573> a ontolex:Form ;
+    ontolex:writtenRep "세자빈"@ko, "世子嬪"@ko-Hani ;
+    ontolex:phoneticRep "세ː자빈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s63573-1> a ontolex:LexicalSense ;
+    skos:definition "世子の妻。"@ja ;
+    kg:japaneseEquivalent "王世子嬪"@ja ;
+    kg:englishEquivalent "crown princess"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#w67942> a ontolex:MultiwordExpression ;
+    rdfs:label "세종  대왕"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4E16#f67942> ;
+    kg:japaneseForm "世宗大王"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4E16#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5927#kanji>, <https://realcdh.github.io/kanjigo-lod/k/738B#kanji> ;
+    kg:japaneseReading "せじょんだいおう"@ja-Hira ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67942> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4E16#s67942-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#f67942> a ontolex:Form ;
+    ontolex:writtenRep "세종  대왕"@ko, "世宗大王"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4E16#s67942-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)の第4代王(1397～1450)。集賢殿(チッピョンジョン)を設置して学問を発展させ、訓民正音という文字を作った。朝鮮(チョソン)王朝の基盤を確固たるものにした王である。"@ja ;
+    kg:japaneseEquivalent "世宗大王"@ja ;
+    kg:englishEquivalent "Sejong daewang"@en .

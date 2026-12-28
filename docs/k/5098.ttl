@@ -1,0 +1,46 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5098.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5098#kanji> a kg:Kanji ;
+    rdfs:label "傘"@ja ;
+    skos:exactMatch wd:Q55406204 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5098#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5098#r1> a kg:SoundPair ;
+    kg:onyomi "サン"@ja-Kana ;
+    kg:hangul "산"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/5098#w61860> a ontolex:Word ;
+    rdfs:label "산하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5098#f61860> ;
+    kg:japaneseForm "傘下"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5098#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji> ;
+    kg:japaneseReading "さんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61860> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%82%98%E4%B8%8B> ;
+    kg:jmdictEntry "1301960" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5098#s61860-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5098#f61860> a ontolex:Form ;
+    ontolex:writtenRep "산하"@ko, "傘下"@ko-Hani ;
+    ontolex:phoneticRep "산하"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5098#s61860-1> a ontolex:LexicalSense ;
+    skos:definition "ある組織や勢力に属し、その影響が及ぶ範囲。"@ja ;
+    kg:japaneseEquivalent "傘下"@ja ;
+    kg:englishEquivalent "being under; being under control; being affiliated"@en .

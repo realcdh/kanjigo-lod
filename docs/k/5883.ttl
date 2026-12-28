@@ -1,0 +1,154 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5883.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5883#kanji> a kg:Kanji ;
+    rdfs:label "境"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901268 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150420000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5883#r1>, <https://realcdh.github.io/kanjigo-lod/k/5883#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/5883#r1> a kg:SoundPair ;
+    kg:onyomi "キョウ"@ja-Kana ;
+    kg:hangul "경"@ko ;
+    kg:wordCount 21 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5883#r2> a kg:SoundPair ;
+    kg:onyomi "ケイ"@ja-Kana ;
+    kg:hangul "경"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/5883#w17147> a ontolex:Word ;
+    rdfs:label "경계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5883#f17147> ;
+    kg:japaneseForm "境界"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji> ;
+    kg:japaneseReading "きょうかい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=17147> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%83%E7%95%8C> ;
+    kg:jmdictEntry "1235960" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567202> ;
+    kg:japaneseLexeme wd:L1364760 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5883#s17147-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5883#f17147> a ontolex:Form ;
+    ontolex:writtenRep "경계"@ko, "境界"@ko-Hani ;
+    ontolex:phoneticRep "경계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5883#s17147-1> a ontolex:LexicalSense ;
+    skos:definition "異なる地域や物事が区分される境。"@ja ;
+    kg:japaneseEquivalent "境界"@ja ;
+    kg:englishEquivalent "boundary; border"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5883#w61524> a ontolex:Word ;
+    rdfs:label "경우"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5883#f61524> ;
+    kg:japaneseForm "境遇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9047#kanji> ;
+    kg:japaneseReading "きょうぐう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=61524> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%83%E9%81%87> ;
+    kg:jmdictEntry "1236000" ;
+    kg:japaneseLexeme wd:L1367821 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5883#s61524-1>, <https://realcdh.github.io/kanjigo-lod/k/5883#s61524-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5883#f61524> a ontolex:Form ;
+    ontolex:writtenRep "경우"@ko, "境遇"@ko-Hani ;
+    ontolex:phoneticRep "경우"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5883#s61524-1> a ontolex:LexicalSense ;
+    skos:definition "行なってしかるべき正しい道理。"@ja ;
+    kg:japaneseEquivalent "境遇"@ja ;
+    kg:englishEquivalent "reason; principle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5883#s61524-2> a ontolex:LexicalSense ;
+    skos:definition "置かれている条件や状況。"@ja ;
+    kg:japaneseEquivalent "境遇"@ja, "境涯"@ja, "身の上"@ja ;
+    kg:englishEquivalent "case; circumstance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5883#w32359> a ontolex:Word ;
+    rdfs:label "경내"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5883#f32359> ;
+    kg:japaneseForm "境内"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5185#kanji> ;
+    kg:japaneseReading "けいだい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=32359> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%83%E5%86%85> ;
+    kg:jmdictEntry "1236020" ;
+    kg:japaneseLexeme wd:L1403887 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5883#s32359-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5883#f32359> a ontolex:Form ;
+    ontolex:writtenRep "경내"@ko, "境內"@ko-Hani ;
+    ontolex:phoneticRep "경내"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5883#s32359-1> a ontolex:LexicalSense ;
+    skos:definition "一定の地域や範囲の中。"@ja ;
+    kg:japaneseEquivalent "境界内"@ja ;
+    kg:englishEquivalent "precincts"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5883#w25929> a ontolex:Word ;
+    rdfs:label "경지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5883#f25929> ;
+    kg:japaneseForm "境地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "きょうち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25929> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%83%E5%9C%B0> ;
+    kg:jmdictEntry "1236010" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5883#s25929-1>, <https://realcdh.github.io/kanjigo-lod/k/5883#s25929-2> .
+<https://realcdh.github.io/kanjigo-lod/k/5883#f25929> a ontolex:Form ;
+    ontolex:writtenRep "경지"@ko, "境地"@ko-Hani ;
+    ontolex:phoneticRep "경지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5883#s25929-1> a ontolex:LexicalSense ;
+    skos:definition "学問や芸術などで一定の特性と体系をもった独自的な範疇(はんちゅう)や部分。"@ja ;
+    kg:japaneseEquivalent "境地"@ja ;
+    kg:englishEquivalent "scope; area; field"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5883#s25929-2> a ontolex:LexicalSense ;
+    skos:definition "身体・心・技術などが一定水準以上の段階に到達している状態。"@ja ;
+    kg:japaneseEquivalent "境地"@ja ;
+    kg:englishEquivalent "level; stage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5883#w90882> a ontolex:Word ;
+    rdfs:label "경계선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5883#f90882> ;
+    kg:japaneseForm "境界線"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5883#kanji>, <https://realcdh.github.io/kanjigo-lod/k/754C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7DDA#kanji> ;
+    kg:japaneseReading "きょうかいせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90882> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A2%83%E7%95%8C%E7%B7%9A> ;
+    kg:jmdictEntry "1235970" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5883#s90882-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5883#f90882> a ontolex:Form ;
+    ontolex:writtenRep "경계선"@ko, "境界線"@ko-Hani ;
+    ontolex:phoneticRep "경계선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5883#s90882-1> a ontolex:LexicalSense ;
+    skos:definition "境界を区分する線。"@ja ;
+    kg:japaneseEquivalent "境界線"@ja, "ボーダーライン"@ja ;
+    kg:englishEquivalent "boundary; border"@en .

@@ -1,0 +1,96 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6ED1.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#kanji> a kg:Kanji ;
+    rdfs:label "滑"@ja ;
+    skos:exactMatch wd:Q55765906 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6ED1#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#r1> a kg:SoundPair ;
+    kg:onyomi "カツ"@ja-Kana ;
+    kg:hangul "활"@ko ;
+    kg:wordCount 5 ;
+    kg:tail kg:TailT ;
+    kg:final "ㄹ" .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#w87380> a ontolex:Word ;
+    rdfs:label "활주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6ED1#f87380> ;
+    kg:japaneseForm "滑走"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6ED1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8D70#kanji> ;
+    kg:japaneseReading "かっそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87380> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BB%91%E8%B5%B0> ;
+    kg:jmdictEntry "1208730" ;
+    kg:japaneseLexeme wd:L1408355 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6ED1#s87380-1>, <https://realcdh.github.io/kanjigo-lod/k/6ED1#s87380-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#f87380> a ontolex:Form ;
+    ontolex:writtenRep "활주"@ko, "滑走"@ko-Hani ;
+    ontolex:phoneticRep "활쭈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#s87380-1> a ontolex:LexicalSense ;
+    skos:definition "地上や水上を滑りながら走ること。"@ja ;
+    kg:japaneseEquivalent "滑走"@ja ;
+    kg:englishEquivalent "run; glide; slide"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#s87380-2> a ontolex:LexicalSense ;
+    skos:definition "飛行機が離着陸のために速く走ること。"@ja ;
+    kg:japaneseEquivalent "滑走"@ja ;
+    kg:englishEquivalent "run; taxing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#w87079> a ontolex:Word ;
+    rdfs:label "활강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6ED1#f87079> ;
+    kg:japaneseForm "滑降"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6ED1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/964D#kanji> ;
+    kg:japaneseReading "かっこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87079> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BB%91%E9%99%8D> ;
+    kg:jmdictEntry "1208680" ;
+    kg:japaneseLexeme wd:L1830321 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6ED1#s87079-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#f87079> a ontolex:Form ;
+    ontolex:writtenRep "활강"@ko, "滑降"@ko-Hani ;
+    ontolex:phoneticRep "활강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#s87079-1> a ontolex:LexicalSense ;
+    skos:definition "スキーや自動車などに乗って傾斜路を滑り下りること。"@ja ;
+    kg:japaneseEquivalent "滑降"@ja ;
+    kg:englishEquivalent "downhill; sliding down"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#w87382> a ontolex:Word ;
+    rdfs:label "활주로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6ED1#f87382> ;
+    kg:japaneseForm "滑走路"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6ED1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8D70#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DEF#kanji> ;
+    kg:japaneseReading "かっそうろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87382> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BB%91%E8%B5%B0%E8%B7%AF> ;
+    kg:jmdictEntry "1208740" ;
+    ontolex:denotes wd:Q184590 ;
+    kg:japaneseLexeme wd:L1830320 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6ED1#s87382-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#f87382> a ontolex:Form ;
+    ontolex:writtenRep "활주로"@ko, "滑走路"@ko-Hani ;
+    ontolex:phoneticRep "활쭈로"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6ED1#s87382-1> a ontolex:LexicalSense ;
+    skos:definition "飛行場で飛行機が離着陸するときに走る道路。"@ja ;
+    kg:japaneseEquivalent "滑走路"@ja ;
+    kg:englishEquivalent "runway"@en .

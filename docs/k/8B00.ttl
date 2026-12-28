@@ -1,0 +1,189 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B00.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8B00#kanji> a kg:Kanji ;
+    rdfs:label "謀"@ja ;
+    skos:exactMatch wd:Q55814648 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8B00#r1>, <https://realcdh.github.io/kanjigo-lod/k/8B00#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#r1> a kg:SoundPair ;
+    kg:onyomi "ボウ"@ja-Kana ;
+    kg:hangul "모"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#r2> a kg:SoundPair ;
+    kg:onyomi "ム"@ja-Kana ;
+    kg:hangul "모"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55799> a ontolex:Word ;
+    rdfs:label "모사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55799> ;
+    kg:japaneseForm "謀事"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8B#kanji> ;
+    kg:japaneseReading "たばかりごと"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55799> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55799-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55799> a ontolex:Form ;
+    ontolex:writtenRep "모사"@ko, "謀事"@ko-Hani ;
+    ontolex:phoneticRep "모사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55799-1> a ontolex:LexicalSense ;
+    skos:definition "あることを密かにはかること。また、そのこと。"@ja ;
+    kg:japaneseEquivalent "謀事"@ja ;
+    kg:englishEquivalent "scheme; intrigue"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55987> a ontolex:Word ;
+    rdfs:label "모면"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55987> ;
+    kg:japaneseForm "謀免"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/514D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55987> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55987-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55987> a ontolex:Form ;
+    ontolex:writtenRep "모면"@ko, "謀免"@ko-Hani ;
+    ontolex:phoneticRep "모면"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55987-1> a ontolex:LexicalSense ;
+    skos:definition "知恵をしぼって、運良く厳しい状況や責任などから免れること。"@ja ;
+    kg:englishEquivalent "evasion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55983> a ontolex:Word ;
+    rdfs:label "모반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55983> ;
+    kg:japaneseForm "謀反"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53CD#kanji> ;
+    kg:japaneseReading "むほん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55983> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%80%E5%8F%8D> ;
+    kg:jmdictEntry "1520090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55983-1>, <https://realcdh.github.io/kanjigo-lod/k/8B00#s55983-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55983> a ontolex:Form ;
+    ontolex:writtenRep "모반"@ko, "謀反"@ko-Hani ;
+    ontolex:phoneticRep "모반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55983-1> a ontolex:LexicalSense ;
+    skos:definition "反逆をはかること。"@ja ;
+    kg:japaneseEquivalent "謀反"@ja ;
+    kg:englishEquivalent "conspiracy; betrayal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55983-2> a ontolex:LexicalSense ;
+    skos:definition "国家や王を崩そうとすること。"@ja ;
+    kg:japaneseEquivalent "謀反"@ja ;
+    kg:englishEquivalent "treason; rebellion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55787> a ontolex:Word ;
+    rdfs:label "모략"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55787> ;
+    kg:japaneseForm "謀略"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7565#kanji> ;
+    kg:japaneseReading "ぼうりゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55787> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%80%E7%95%A5> ;
+    kg:jmdictEntry "1520110" ;
+    kg:japaneseLexeme wd:L1531910 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55787-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55787> a ontolex:Form ;
+    ontolex:writtenRep "모략"@ko, "謀略"@ko-Hani ;
+    ontolex:phoneticRep "모략"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55787-1> a ontolex:LexicalSense ;
+    skos:definition "人に害を与える目的で欺いたり、はかりごとをめぐらすこと。"@ja ;
+    kg:japaneseEquivalent "謀略"@ja ;
+    kg:englishEquivalent "plot"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55503> a ontolex:Word ;
+    rdfs:label "모의"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55503> ;
+    kg:japaneseForm "謀議"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B70#kanji> ;
+    kg:japaneseReading "ぼうぎ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55503> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AC%80%E8%AD%B0> ;
+    kg:jmdictEntry "1520070" ;
+    kg:japaneseLexeme wd:L1532045 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55503-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55503> a ontolex:Form ;
+    ontolex:writtenRep "모의"@ko, "謀議"@ko-Hani ;
+    ontolex:phoneticRep "모의"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55503-1> a ontolex:LexicalSense ;
+    skos:definition "ある事を行うために、計画を立てて相談すること。"@ja ;
+    kg:japaneseEquivalent "謀議"@ja ;
+    kg:englishEquivalent "plot; scheme"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55823> a ontolex:Word ;
+    rdfs:label "모함"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55823> ;
+    kg:japaneseForm "謀陥"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9665#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55823> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55823-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55823> a ontolex:Form ;
+    ontolex:writtenRep "모함"@ko, "謀陷"@ko-Hani ;
+    ontolex:phoneticRep "모함"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55823-1> a ontolex:LexicalSense ;
+    skos:definition "悪知恵を働かせ、何の罪もない人を大変な目に遭わせること。"@ja ;
+    kg:japaneseEquivalent "暴虐"@ja ;
+    kg:englishEquivalent "slander; defamation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55988> a ontolex:Word ;
+    rdfs:label "모리배"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55988> ;
+    kg:japaneseForm "謀利輩"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5229#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F29#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55988> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55988-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55988> a ontolex:Form ;
+    ontolex:writtenRep "모리배"@ko, "謀利輩"@ko-Hani ;
+    ontolex:phoneticRep "모리배"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55988-1> a ontolex:LexicalSense ;
+    skos:definition "数々の悪い方法で自分の利益だけをはかる人。また、そのような輩。"@ja ;
+    kg:englishEquivalent "profiteer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#w55788> a ontolex:Word ;
+    rdfs:label "모략중상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8B00#f55788> ;
+    kg:japaneseForm "謀略中傷"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8B00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7565#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50B7#kanji> ;
+    kg:japaneseReading "ぼうりゃくちゅうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55788> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8B00#s55788-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#f55788> a ontolex:Form ;
+    ontolex:writtenRep "모략중상"@ko, "謀略中傷"@ko-Hani ;
+    ontolex:phoneticRep "모략쭝상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8B00#s55788-1> a ontolex:LexicalSense ;
+    skos:definition "欺いたり、はかりごとをめぐらし、他の人の名誉を傷つけること。また、そのようなこと。"@ja ;
+    kg:japaneseEquivalent "謀略中傷"@ja ;
+    kg:englishEquivalent "slander"@en .

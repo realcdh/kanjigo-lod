@@ -1,0 +1,75 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BC0.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#kanji> a kg:Kanji ;
+    rdfs:label "毀"@ja ;
+    kg:koreanForm "毁"@ko-Hani ;
+    skos:exactMatch wd:Q55852015 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6BC0#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#r1> a kg:SoundPair ;
+    kg:onyomi "キ"@ja-Kana ;
+    kg:hangul "훼"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#w87753> a ontolex:Word ;
+    rdfs:label "훼손"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6BC0#f87753> ;
+    kg:japaneseForm "毀損"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/640D#kanji> ;
+    kg:japaneseReading "きそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87753> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AF%80%E6%90%8D> ;
+    kg:jmdictEntry "1565770" ;
+    kg:japaneseLexeme wd:L1022073 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6BC0#s87753-1>, <https://realcdh.github.io/kanjigo-lod/k/6BC0#s87753-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#f87753> a ontolex:Form ;
+    ontolex:writtenRep "훼손"@ko, "毁損"@ko-Hani ;
+    ontolex:phoneticRep "훼ː손"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#s87753-1> a ontolex:LexicalSense ;
+    skos:definition "価値や名前、体面などに傷をつけること。"@ja ;
+    kg:japaneseEquivalent "毀損"@ja ;
+    kg:englishEquivalent "damage; harm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#s87753-2> a ontolex:LexicalSense ;
+    skos:definition "壊したり割ったりして傷つけること。"@ja ;
+    kg:japaneseEquivalent "毀損"@ja ;
+    kg:englishEquivalent "damage; degradation; disfiguration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#w87751> a ontolex:Word ;
+    rdfs:label "훼방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6BC0#f87751> ;
+    kg:japaneseForm "毀謗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B17#kanji> ;
+    kg:japaneseReading "きぼう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87751> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6BC0#s87751-1>, <https://realcdh.github.io/kanjigo-lod/k/6BC0#s87751-2> .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#f87751> a ontolex:Form ;
+    ontolex:writtenRep "훼방"@ko, "毁謗"@ko-Hani ;
+    ontolex:phoneticRep "훼ː방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#s87751-1> a ontolex:LexicalSense ;
+    skos:definition "そしり非難すること。"@ja ;
+    kg:japaneseEquivalent "毀謗"@ja ;
+    kg:englishEquivalent "slander; libel"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6BC0#s87751-2> a ontolex:LexicalSense ;
+    skos:definition "他人の仕事を妨害すること。"@ja ;
+    kg:japaneseEquivalent "毀謗"@ja ;
+    kg:englishEquivalent "interruption; disturbance; obstruction"@en .

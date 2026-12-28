@@ -1,0 +1,377 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9580.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9580#kanji> a kg:Kanji ;
+    rdfs:label "門"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553336 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121510000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9580#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#r1> a kg:SoundPair ;
+    kg:onyomi "モン"@ja-Kana ;
+    kg:hangul "문"@ko ;
+    kg:wordCount 45 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w43832> a ontolex:Word ;
+    rdfs:label "문"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f43832> ;
+    kg:japaneseForm "門"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji> ;
+    kg:japaneseReading "もん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=43832> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80> ;
+    kg:jmdictEntry "1584800" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567821> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s43832-1>, <https://realcdh.github.io/kanjigo-lod/k/9580#s43832-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f43832> a ontolex:Form ;
+    ontolex:writtenRep "문"@ko, "門"@ko-Hani ;
+    ontolex:phoneticRep "문"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s43832-1> a ontolex:LexicalSense ;
+    skos:definition "人が出入りしたり、物を収めたりするために、開閉できるようにした建具。"@ja ;
+    kg:japaneseEquivalent "戸"@ja, "門"@ja, "扉"@ja, "ドア"@ja ;
+    kg:englishEquivalent "door"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s43832-2> a ontolex:LexicalSense ;
+    skos:definition "目標を達成するため、通過しなければならない過程。"@ja ;
+    kg:japaneseEquivalent "門"@ja, "扉"@ja, "過程"@ja ;
+    kg:englishEquivalent "door"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56951> a ontolex:Word ;
+    rdfs:label "문하"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56951> ;
+    kg:japaneseForm "門下"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji> ;
+    kg:japaneseReading "もんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56951> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E4%B8%8B> ;
+    kg:jmdictEntry "1724650" ;
+    kg:japaneseLexeme wd:L1500065 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56951-1>, <https://realcdh.github.io/kanjigo-lod/k/9580#s56951-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56951> a ontolex:Form ;
+    ontolex:writtenRep "문하"@ko, "門下"@ko-Hani ;
+    ontolex:phoneticRep "문하"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56951-1> a ontolex:LexicalSense ;
+    skos:definition "教えを受ける師の下。"@ja ;
+    kg:japaneseEquivalent "門下"@ja ;
+    kg:englishEquivalent "studying under a teacher"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56951-2> a ontolex:LexicalSense ;
+    skos:definition "師匠の下で教えを受ける弟子。"@ja ;
+    kg:japaneseEquivalent "門下"@ja, "門人"@ja, "門弟"@ja ;
+    kg:englishEquivalent "pupil; disciple"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56931> a ontolex:Word ;
+    rdfs:label "문중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56931> ;
+    kg:japaneseForm "門中"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E2D#kanji> ;
+    kg:japaneseReading "もんちゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56931> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E4%B8%AD> ;
+    kg:jmdictEntry "2645820" ;
+    ontolex:denotes wd:Q10333146 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/034438962> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56931-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56931> a ontolex:Form ;
+    ontolex:writtenRep "문중"@ko, "門中"@ko-Hani ;
+    ontolex:phoneticRep "문중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56931-1> a ontolex:LexicalSense ;
+    skos:definition "姓と本貫が同じ人々で構成されている家柄。"@ja ;
+    kg:japaneseEquivalent "門中"@ja ;
+    kg:englishEquivalent "family; clan"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56916> a ontolex:Word ;
+    rdfs:label "문전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56916> ;
+    kg:japaneseForm "門前"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji> ;
+    kg:japaneseReading "もんぜん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56916> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E5%89%8D> ;
+    kg:jmdictEntry "1724720" ;
+    kg:japaneseLexeme wd:L1291031 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56916-1>, <https://realcdh.github.io/kanjigo-lod/k/9580#s56916-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56916> a ontolex:Form ;
+    ontolex:writtenRep "문전"@ko, "門前"@ko-Hani ;
+    ontolex:phoneticRep "문전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56916-1> a ontolex:LexicalSense ;
+    skos:definition "門の前。"@ja ;
+    kg:japaneseEquivalent "門前"@ja ;
+    kg:englishEquivalent "being at a gate; being at a door"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56916-2> a ontolex:LexicalSense ;
+    skos:definition "サッカー競技で、ゴールポストの前。"@ja ;
+    kg:japaneseEquivalent "ゴール前"@ja, "門前"@ja ;
+    kg:englishEquivalent "front of a goal"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56976> a ontolex:Word ;
+    rdfs:label "문호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56976> ;
+    kg:japaneseForm "門戸"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6238#kanji> ;
+    kg:japaneseReading "もんこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56976> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E6%88%B8> ;
+    kg:jmdictEntry "1536180" ;
+    kg:japaneseLexeme wd:L1319798 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56976-1>, <https://realcdh.github.io/kanjigo-lod/k/9580#s56976-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56976> a ontolex:Form ;
+    ontolex:writtenRep "문호"@ko, "門戶"@ko-Hani ;
+    ontolex:phoneticRep "문호"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56976-1> a ontolex:LexicalSense ;
+    skos:definition "家に出入りする口。"@ja ;
+    kg:japaneseEquivalent "門戸"@ja ;
+    kg:englishEquivalent "door"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56976-2> a ontolex:LexicalSense ;
+    skos:definition "(比喩的に)外部と交流するための通路や手段。"@ja ;
+    kg:japaneseEquivalent "門戸"@ja ;
+    kg:englishEquivalent "door; gate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56946> a ontolex:Word ;
+    rdfs:label "문패"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56946> ;
+    kg:japaneseForm "門牌"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/724C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56946> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56946-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56946> a ontolex:Form ;
+    ontolex:writtenRep "문패"@ko, "門牌"@ko-Hani ;
+    ontolex:phoneticRep "문패"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56946-1> a ontolex:LexicalSense ;
+    skos:definition "居住者や建物の名前、住所などを書いて、大門の上や隣にかけておく小さな札。"@ja ;
+    kg:japaneseEquivalent "門札"@ja, "表札"@ja ;
+    kg:englishEquivalent "doorplate; nameplate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w55071> a ontolex:Word ;
+    rdfs:label "문간"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f55071> ;
+    kg:japaneseForm "門間"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55071> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s55071-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f55071> a ontolex:Form ;
+    ontolex:writtenRep "문간"@ko, "門間"@ko-Hani ;
+    ontolex:phoneticRep "문깐"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s55071-1> a ontolex:LexicalSense ;
+    skos:definition "大門などの出入り口があるところ。"@ja ;
+    kg:japaneseEquivalent "門口"@ja ;
+    kg:englishEquivalent "entrance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w57066> a ontolex:Word ;
+    rdfs:label "문벌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f57066> ;
+    kg:japaneseForm "門閥"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/95A5#kanji> ;
+    kg:japaneseReading "もんばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=57066> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E9%96%A5> ;
+    kg:jmdictEntry "1536250" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00567824> ;
+    kg:japaneseLexeme wd:L1230885 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s57066-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f57066> a ontolex:Form ;
+    ontolex:writtenRep "문벌"@ko, "門閥"@ko-Hani ;
+    ontolex:phoneticRep "문벌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s57066-1> a ontolex:LexicalSense ;
+    skos:definition "代々と受け継がれてきた家の格付け。"@ja ;
+    kg:japaneseEquivalent "門閥"@ja, "家柄"@ja ;
+    kg:englishEquivalent "lineage; pedigree"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56952> a ontolex:Word ;
+    rdfs:label "문하생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56952> ;
+    kg:japaneseForm "門下生"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    kg:japaneseReading "もんかせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56952> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E4%B8%8B%E7%94%9F> ;
+    kg:jmdictEntry "1536140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56952-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56952> a ontolex:Form ;
+    ontolex:writtenRep "문하생"@ko, "門下生"@ko-Hani ;
+    ontolex:phoneticRep "문하생"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56952-1> a ontolex:LexicalSense ;
+    skos:definition "師匠のもとで教えを受けている人。"@ja ;
+    kg:japaneseEquivalent "門下生"@ja, "門人"@ja, "門弟"@ja ;
+    kg:englishEquivalent "pupil; disciple"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w55756> a ontolex:Word ;
+    rdfs:label "문단속"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f55756> ;
+    kg:japaneseForm "門団束"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56E3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/675F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55756> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s55756-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f55756> a ontolex:Form ;
+    ontolex:writtenRep "문단속"@ko, "門團束"@ko-Hani ;
+    ontolex:phoneticRep "문단속"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s55756-1> a ontolex:LexicalSense ;
+    skos:definition "事故が起こらないように、家の戸・窓を閉め、カギをかけること。"@ja ;
+    kg:japaneseEquivalent "戸締り"@ja ;
+    kg:englishEquivalent "locking up"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56934> a ontolex:Word ;
+    rdfs:label "문지방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56934> ;
+    kg:japaneseForm "門地枋"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/678B#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56934> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56934-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56934> a ontolex:Form ;
+    ontolex:writtenRep "문지방"@ko, "門地枋"@ko-Hani ;
+    ontolex:phoneticRep "문찌방"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56934-1> a ontolex:LexicalSense ;
+    skos:definition "部屋の出入り口や門の外と内を仕切る戸枠の下の部分。"@ja ;
+    kg:japaneseEquivalent "敷居"@ja ;
+    kg:englishEquivalent "threshold"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56903> a ontolex:Word ;
+    rdfs:label "문외한"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56903> ;
+    kg:japaneseForm "門外漢"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5916#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6F22#kanji> ;
+    kg:japaneseReading "もんがいかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56903> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E5%A4%96%E6%BC%A2> ;
+    kg:jmdictEntry "1536150" ;
+    kg:japaneseLexeme wd:L1500079 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56903-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56903> a ontolex:Form ;
+    ontolex:writtenRep "문외한"@ko, "門外漢"@ko-Hani ;
+    ontolex:phoneticRep "무뇌한"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56903-1> a ontolex:LexicalSense ;
+    skos:definition "ある物事について専門的な知識がない人。"@ja ;
+    kg:japaneseEquivalent "門外漢"@ja ;
+    kg:englishEquivalent "outsider; amateur"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w55094> a ontolex:Word ;
+    rdfs:label "문간방"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f55094> ;
+    kg:japaneseForm "門間房"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9593#kanji>, <https://realcdh.github.io/kanjigo-lod/k/623F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=55094> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s55094-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f55094> a ontolex:Form ;
+    ontolex:writtenRep "문간방"@ko, "門間房"@ko-Hani ;
+    ontolex:phoneticRep "문깐빵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s55094-1> a ontolex:LexicalSense ;
+    skos:definition "韓国の伝統家屋において、玄関のわきに設けられた小さい部屋。"@ja ;
+    kg:japaneseEquivalent "書生部屋"@ja, "玄関脇の部屋"@ja ;
+    kg:englishEquivalent "munganbang"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56947> a ontolex:Word ;
+    rdfs:label "문풍지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56947> ;
+    kg:japaneseForm "門風紙"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7D19#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56947> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56947-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56947> a ontolex:Form ;
+    ontolex:writtenRep "문풍지"@ko, "門風紙"@ko-Hani ;
+    ontolex:phoneticRep "문풍지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56947-1> a ontolex:LexicalSense ;
+    skos:definition "ドアや窓などの隙間から吹いてくる風を防ぐため、その縁を囲んで貼り付ける紙。"@ja ;
+    kg:japaneseEquivalent "ムンプンジ"@ja ;
+    kg:englishEquivalent "munpungji"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56917> a ontolex:Word ;
+    rdfs:label "문전걸식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56917> ;
+    kg:japaneseForm "門前乞食"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E5E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DF#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56917> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56917-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56917> a ontolex:Form ;
+    ontolex:writtenRep "문전걸식"@ko, "門前乞食"@ko-Hani ;
+    ontolex:phoneticRep "문전걸씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56917-1> a ontolex:LexicalSense ;
+    skos:definition "あちこちを転々としながら、食べ物を恵んでもらって食べること。"@ja ;
+    kg:englishEquivalent "begging"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9580#w56918> a ontolex:Word ;
+    rdfs:label "문전성시"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9580#f56918> ;
+    kg:japaneseForm "門前成市"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9580#kanji>, <https://realcdh.github.io/kanjigo-lod/k/524D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E02#kanji> ;
+    kg:japaneseReading "もんぜんせいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=56918> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%96%80%E5%89%8D%E6%88%90%E5%B8%82> ;
+    kg:jmdictEntry "2054300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9580#s56918-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9580#f56918> a ontolex:Form ;
+    ontolex:writtenRep "문전성시"@ko, "門前成市"@ko-Hani ;
+    ontolex:phoneticRep "문전성시"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9580#s56918-1> a ontolex:LexicalSense ;
+    skos:definition "訪れてくる人が多くて、そこの門前がまるで市場のようにごった返すこと。"@ja ;
+    kg:japaneseEquivalent "門前市を成す"@ja ;
+    kg:englishEquivalent "having many visitors"@en .

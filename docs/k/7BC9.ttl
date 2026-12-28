@@ -1,0 +1,69 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BC9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji> a kg:Kanji ;
+    rdfs:label "築"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901590 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151380000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7BC9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#r1> a kg:SoundPair ;
+    kg:onyomi "チク"@ja-Kana ;
+    kg:hangul "축"@ko ;
+    kg:wordCount 17 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#w82190> a ontolex:Word ;
+    rdfs:label "축대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC9#f82190> ;
+    kg:japaneseForm "築台"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82190> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC9#s82190-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#f82190> a ontolex:Form ;
+    ontolex:writtenRep "축대"@ko, "築臺"@ko-Hani ;
+    ontolex:phoneticRep "축때"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#s82190-1> a ontolex:LexicalSense ;
+    skos:definition "土や石などを高く平たく築いた土台。"@ja ;
+    kg:japaneseEquivalent "土台"@ja ;
+    kg:englishEquivalent "embankment; elevation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#w82303> a ontolex:Word ;
+    rdfs:label "축조"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7BC9#f82303> ;
+    kg:japaneseForm "築造"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7BC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9020#kanji> ;
+    kg:japaneseReading "ちくぞう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82303> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AF%89%E9%80%A0> ;
+    kg:jmdictEntry "1622720" ;
+    kg:japaneseLexeme wd:L1411452 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7BC9#s82303-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#f82303> a ontolex:Form ;
+    ontolex:writtenRep "축조"@ko, "築造"@ko-Hani ;
+    ontolex:phoneticRep "축쪼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7BC9#s82303-1> a ontolex:LexicalSense ;
+    skos:definition "石や土などを築いて住宅や城などをつくること。"@ja ;
+    kg:japaneseEquivalent "築造"@ja ;
+    kg:englishEquivalent "building; construction"@en .

@@ -1,0 +1,36 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9F08.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9F08#kanji> a kg:Kanji ;
+    rdfs:label "鼈"@ja ;
+    skos:exactMatch wd:Q109770907 .
+<https://realcdh.github.io/kanjigo-lod/k/9F08#w67970> a ontolex:Word ;
+    rdfs:label "별주부전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9F08#f67970> ;
+    kg:japaneseForm "鼈主簿伝"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9F08#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C3F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F1D#kanji> ;
+    kg:japaneseReading "ぴょるじゅぶじょん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67970> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9F08#s67970-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9F08#f67970> a ontolex:Form ;
+    ontolex:writtenRep "별주부전"@ko, "鼈主簿傳"@ko-Hani ;
+    ontolex:phoneticRep "별쭈부전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9F08#s67970-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)時代の小説。作者と書かれた時期は知られていない。うさぎの生き肝を食べれば竜王の病気が治ると聞き、竜王を救うために臣下のすっぽんが陸地からうさぎを龍宮まで連れてくるが、うさぎは悪知恵を働かして逃げるというストーリーである。"@ja ;
+    kg:japaneseEquivalent "鼈主簿伝"@ja ;
+    kg:englishEquivalent "Byeoljubujeon"@en .

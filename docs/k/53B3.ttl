@@ -1,0 +1,336 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53B3.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/53B3#kanji> a kg:Kanji ;
+    rdfs:label "厳"@ja ;
+    kg:koreanForm "嚴"@ko-Hani ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54911449 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060160430000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/53B3#r1>, <https://realcdh.github.io/kanjigo-lod/k/53B3#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#r1> a kg:SoundPair ;
+    kg:onyomi "ゲン"@ja-Kana ;
+    kg:hangul "엄"@ko ;
+    kg:wordCount 21 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#r2> a kg:SoundPair ;
+    kg:onyomi "ゴン"@ja-Kana ;
+    kg:hangul "엄"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w67004> a ontolex:Word ;
+    rdfs:label "엄격"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f67004> ;
+    kg:japaneseForm "厳格"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji> ;
+    kg:japaneseReading "げんかく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67004> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E6%A0%BC> ;
+    kg:jmdictEntry "1262570" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s67004-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f67004> a ontolex:Form ;
+    ontolex:writtenRep "엄격"@ko, "嚴格"@ko-Hani ;
+    ontolex:phoneticRep "엄껵"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s67004-1> a ontolex:LexicalSense ;
+    skos:definition "言い方、態度、規則などが極めて厳しくて徹底していること。"@ja ;
+    kg:japaneseEquivalent "厳格"@ja ;
+    kg:englishEquivalent "rigidness; sternness; austerity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27623> a ontolex:Word ;
+    rdfs:label "엄격성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27623> ;
+    kg:japaneseForm "厳格性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/683C#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "げんかくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27623> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27623-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27623> a ontolex:Form ;
+    ontolex:writtenRep "엄격성"@ko, "嚴格性"@ko-Hani ;
+    ontolex:phoneticRep "엄껵썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27623-1> a ontolex:LexicalSense ;
+    skos:definition "極めて厳しくて徹底している性質。"@ja ;
+    kg:japaneseEquivalent "厳格性"@ja ;
+    kg:englishEquivalent "rigidness; sternness; austerity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27625> a ontolex:Word ;
+    rdfs:label "엄동"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27625> ;
+    kg:japaneseForm "厳冬"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51AC#kanji> ;
+    kg:japaneseReading "げんとう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27625> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E5%86%AC> ;
+    kg:jmdictEntry "1262770" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27625-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27625> a ontolex:Form ;
+    ontolex:writtenRep "엄동"@ko, "嚴冬"@ko-Hani ;
+    ontolex:phoneticRep "엄동"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27625-1> a ontolex:LexicalSense ;
+    skos:definition "寒さが非常に厳しい冬。"@ja ;
+    kg:japaneseEquivalent "厳冬"@ja ;
+    kg:englishEquivalent "harsh winter; severe winter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27626> a ontolex:Word ;
+    rdfs:label "엄명"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27626> ;
+    kg:japaneseForm "厳命"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/547D#kanji> ;
+    kg:japaneseReading "げんめい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27626> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E5%91%BD> ;
+    kg:jmdictEntry "1262850" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27626-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27626> a ontolex:Form ;
+    ontolex:writtenRep "엄명"@ko, "嚴命"@ko-Hani ;
+    ontolex:phoneticRep "엄명"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27626-1> a ontolex:LexicalSense ;
+    skos:definition "厳しく命じること。また、その命令。"@ja ;
+    kg:japaneseEquivalent "厳命"@ja ;
+    kg:englishEquivalent "strict order; stringent command"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w67331> a ontolex:Word ;
+    rdfs:label "엄수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f67331> ;
+    kg:japaneseForm "厳守"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B88#kanji> ;
+    kg:japaneseReading "げんしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67331> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E5%AE%88> ;
+    kg:jmdictEntry "1262650" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s67331-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f67331> a ontolex:Form ;
+    ontolex:writtenRep "엄수"@ko, "嚴守"@ko-Hani ;
+    ontolex:phoneticRep "엄수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s67331-1> a ontolex:LexicalSense ;
+    skos:definition "時間や約束、命令などを、必ず守ること。"@ja ;
+    kg:japaneseEquivalent "厳守"@ja ;
+    kg:englishEquivalent "strict adherence; rigid observance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27634> a ontolex:Word ;
+    rdfs:label "엄정"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27634> ;
+    kg:japaneseForm "厳正"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6B63#kanji> ;
+    kg:japaneseReading "げんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27634> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E6%AD%A3> ;
+    kg:jmdictEntry "1262690" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27634-1>, <https://realcdh.github.io/kanjigo-lod/k/53B3#s27634-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27634> a ontolex:Form ;
+    ontolex:writtenRep "엄정"@ko, "嚴正"@ko-Hani ;
+    ontolex:phoneticRep "엄정"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27634-1> a ontolex:LexicalSense ;
+    skos:definition "厳しくて正しいこと。"@ja ;
+    kg:japaneseEquivalent "厳正"@ja ;
+    kg:englishEquivalent "strictness; rigidness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27634-2> a ontolex:LexicalSense ;
+    skos:definition "鋭くて公正であること。"@ja ;
+    kg:japaneseEquivalent "厳正"@ja ;
+    kg:englishEquivalent "fairness; impartiality"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w67006> a ontolex:Word ;
+    rdfs:label "엄금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f67006> ;
+    kg:japaneseForm "厳禁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7981#kanji> ;
+    kg:japaneseReading "げんきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67006> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E7%A6%81> ;
+    kg:jmdictEntry "1262590" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s67006-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f67006> a ontolex:Form ;
+    ontolex:writtenRep "엄금"@ko, "嚴禁"@ko-Hani ;
+    ontolex:phoneticRep "엄금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s67006-1> a ontolex:LexicalSense ;
+    skos:definition "その行為を厳しく禁じること。"@ja ;
+    kg:japaneseEquivalent "厳禁"@ja ;
+    kg:englishEquivalent "strict ban; forbidding strictly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27630> a ontolex:Word ;
+    rdfs:label "엄벌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27630> ;
+    kg:japaneseForm "厳罰"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7F70#kanji> ;
+    kg:japaneseReading "げんばつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27630> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E7%BD%B0> ;
+    kg:jmdictEntry "1262780" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27630-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27630> a ontolex:Form ;
+    ontolex:writtenRep "엄벌"@ko, "嚴罰"@ko-Hani ;
+    ontolex:phoneticRep "엄벌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27630-1> a ontolex:LexicalSense ;
+    skos:definition "厳しく罰すること。また、その罰。"@ja ;
+    kg:japaneseEquivalent "厳罰"@ja ;
+    kg:englishEquivalent "severe punishment; heavy punishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27632> a ontolex:Word ;
+    rdfs:label "엄선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27632> ;
+    kg:japaneseForm "厳選"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9078#kanji> ;
+    kg:japaneseReading "げんせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27632> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E9%81%B8> ;
+    kg:jmdictEntry "1262720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27632-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27632> a ontolex:Form ;
+    ontolex:writtenRep "엄선"@ko, "嚴選"@ko-Hani ;
+    ontolex:phoneticRep "엄선"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27632-1> a ontolex:LexicalSense ;
+    skos:definition "厳しい基準に基づいて公正に選び出すこと。"@ja ;
+    kg:japaneseEquivalent "厳選"@ja ;
+    kg:englishEquivalent "careful selection"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w67340> a ontolex:Word ;
+    rdfs:label "엄중"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f67340> ;
+    kg:japaneseForm "厳重"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91CD#kanji> ;
+    kg:japaneseReading "げんじゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67340> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8E%B3%E9%87%8D> ;
+    kg:jmdictEntry "1262660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s67340-1>, <https://realcdh.github.io/kanjigo-lod/k/53B3#s67340-2> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f67340> a ontolex:Form ;
+    ontolex:writtenRep "엄중"@ko, "嚴重"@ko-Hani ;
+    ontolex:phoneticRep "엄중"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s67340-1> a ontolex:LexicalSense ;
+    skos:definition "非常に厳しいこと。"@ja ;
+    kg:japaneseEquivalent "厳重"@ja ;
+    kg:englishEquivalent "strictness; severity"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s67340-2> a ontolex:LexicalSense ;
+    skos:definition "厳格で丁寧なこと。"@ja ;
+    kg:japaneseEquivalent "厳重"@ja ;
+    kg:englishEquivalent "strictness; sternness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27628> a ontolex:Word ;
+    rdfs:label "엄밀성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27628> ;
+    kg:japaneseForm "厳密性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BC6#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "げんみつせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27628> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27628-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27628> a ontolex:Form ;
+    ontolex:writtenRep "엄밀성"@ko, "嚴密性"@ko-Hani ;
+    ontolex:phoneticRep "엄밀썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27628-1> a ontolex:LexicalSense ;
+    skos:definition "すきや手落ちが全くないほど、厳格で細密な性質。"@ja ;
+    kg:japaneseEquivalent "厳密性"@ja ;
+    kg:englishEquivalent "strictness; preciseness; closeness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27633> a ontolex:Word ;
+    rdfs:label "엄숙성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27633> ;
+    kg:japaneseForm "厳粛性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "げんしゅくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27633> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27633-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27633> a ontolex:Form ;
+    ontolex:writtenRep "엄숙성"@ko, "嚴肅性"@ko-Hani ;
+    ontolex:phoneticRep "엄숙썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27633-1> a ontolex:LexicalSense ;
+    skos:definition "厳かで重々しく、静かな性質。"@ja ;
+    kg:japaneseEquivalent "厳粛性"@ja ;
+    kg:englishEquivalent "solemnity; graveness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w67019> a ontolex:Word ;
+    rdfs:label "엄동설한"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f67019> ;
+    kg:japaneseForm "厳冬雪寒"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51AC#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96EA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BD2#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=67019> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s67019-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f67019> a ontolex:Form ;
+    ontolex:writtenRep "엄동설한"@ko, "嚴冬雪寒"@ko-Hani ;
+    ontolex:phoneticRep "엄동설한"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s67019-1> a ontolex:LexicalSense ;
+    skos:definition "冬の最中の、最も厳しい寒さ。"@ja ;
+    kg:japaneseEquivalent "厳冬の酷寒"@ja ;
+    kg:englishEquivalent "cold spell of winter; frigid winter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#w27631> a ontolex:Word ;
+    rdfs:label "엄부자모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/53B3#f27631> ;
+    kg:japaneseForm "厳父慈母"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/53B3#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6148#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    kg:japaneseReading "げんぷじぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=27631> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/53B3#s27631-1> .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#f27631> a ontolex:Form ;
+    ontolex:writtenRep "엄부자모"@ko, "嚴父慈母"@ko-Hani ;
+    ontolex:phoneticRep "엄부자모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/53B3#s27631-1> a ontolex:LexicalSense ;
+    skos:definition "厳しい父親と愛情深い母という意で、父は子供たちを厳しくしつけ、母は子供たちを深い愛情で養育すべきだという言葉。"@ja ;
+    kg:japaneseEquivalent "厳父慈母"@ja ;
+    kg:englishEquivalent "strict father and loving mother"@en .

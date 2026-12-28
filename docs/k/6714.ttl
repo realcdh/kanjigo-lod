@@ -1,0 +1,59 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6714.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6714#kanji> a kg:Kanji ;
+    rdfs:label "朔"@ja ;
+    skos:exactMatch wd:Q109749600 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6714#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6714#r1> a kg:SoundPair ;
+    kg:onyomi "サク"@ja-Kana ;
+    kg:hangul "삭"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/6714#w62176> a ontolex:Word ;
+    rdfs:label "삭풍"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6714#f62176> ;
+    kg:japaneseForm "朔風"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6714#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji> ;
+    kg:japaneseReading "さくふう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62176> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%94%E9%A2%A8> ;
+    kg:jmdictEntry "1928050" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6714#s62176-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6714#f62176> a ontolex:Form ;
+    ontolex:writtenRep "삭풍"@ko, "朔風"@ko-Hani ;
+    ontolex:phoneticRep "삭풍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6714#s62176-1> a ontolex:LexicalSense ;
+    skos:definition "冬に北から吹いてくる冷たい風。"@ja ;
+    kg:japaneseEquivalent "朔風"@ja, "北風"@ja ;
+    kg:englishEquivalent "north wind in winter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6714#w92259> a ontolex:Word ;
+    rdfs:label "삭월세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6714#f92259> ;
+    kg:japaneseForm "朔月貰"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6714#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6708#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CB0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=92259> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6714#s92259-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6714#f92259> a ontolex:Form ;
+    ontolex:writtenRep "삭월세"@ko, "朔月貰"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/6714#s92259-1> a ontolex:LexicalSense .

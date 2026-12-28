@@ -1,0 +1,77 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5375.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5375#kanji> a kg:Kanji ;
+    rdfs:label "卵"@ja ;
+    kg:grade 6 ;
+    skos:exactMatch wd:Q54918732 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210060161850000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5375#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5375#r1> a kg:SoundPair ;
+    kg:onyomi "ラン"@ja-Kana ;
+    kg:hangul "란"@ko ;
+    kg:wordCount 8 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" ;
+    kg:initialForm "난"@ko .
+<https://realcdh.github.io/kanjigo-lod/k/5375#w18469> a ontolex:Word ;
+    rdfs:label "난자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5375#f18469> ;
+    kg:japaneseForm "卵子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5375#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "らんし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18469> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%B5%E5%AD%90> ;
+    kg:jmdictEntry "1549220" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569288> ;
+    kg:japaneseLexeme wd:L1504549 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5375#s18469-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5375#f18469> a ontolex:Form ;
+    ontolex:writtenRep "난자"@ko, "卵子"@ko-Hani ;
+    ontolex:phoneticRep "난ː자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5375#s18469-1> a ontolex:LexicalSense ;
+    skos:definition "受精により動植物の種が繁殖するための雌の生殖細胞。"@ja ;
+    kg:japaneseEquivalent "卵"@ja, "卵子"@ja, "卵細胞"@ja ;
+    kg:englishEquivalent "egg; ovum"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5375#w18459> a ontolex:Word ;
+    rdfs:label "난소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5375#f18459> ;
+    kg:japaneseForm "卵巣"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5375#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE3#kanji> ;
+    kg:japaneseReading "らんそう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18459> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8D%B5%E5%B7%A3> ;
+    kg:jmdictEntry "1549260" ;
+    ontolex:denotes wd:Q9631 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00569290> ;
+    kg:japaneseLexeme wd:L1504548 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5375#s18459-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5375#f18459> a ontolex:Form ;
+    ontolex:writtenRep "난소"@ko, "卵巢"@ko-Hani ;
+    ontolex:phoneticRep "난ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5375#s18459-1> a ontolex:LexicalSense ;
+    skos:definition "動物の雌の生殖器官で、卵を作って女性ホルモンを分泌する生殖器官。"@ja ;
+    kg:japaneseEquivalent "卵巣"@ja ;
+    kg:englishEquivalent "ovary; ovarium"@en .

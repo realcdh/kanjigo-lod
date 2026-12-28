@@ -1,0 +1,64 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/649E.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/649E#kanji> a kg:Kanji ;
+    rdfs:label "撞"@ja ;
+    skos:exactMatch wd:Q109748702 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/649E#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/649E#r1> a kg:SoundPair ;
+    kg:onyomi "ドウ"@ja-Kana ;
+    kg:hangul "당"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/649E#w18431> a ontolex:Word ;
+    rdfs:label "당구장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/649E#f18431> ;
+    kg:japaneseForm "撞球場"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/649E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7403#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5834#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=18431> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/649E#s18431-1> .
+<https://realcdh.github.io/kanjigo-lod/k/649E#f18431> a ontolex:Form ;
+    ontolex:writtenRep "당구장"@ko, "撞球場"@ko-Hani ;
+    ontolex:phoneticRep "당구장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/649E#s18431-1> a ontolex:LexicalSense ;
+    skos:definition "玉突きができるように施設を備えた場所。"@ja ;
+    kg:japaneseEquivalent "玉突場"@ja, "玉突屋"@ja ;
+    kg:englishEquivalent "billiard hall; pool room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/649E#w49458> a ontolex:Word ;
+    rdfs:label "당구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/649E#f49458> ;
+    kg:japaneseForm "撞球"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/649E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7403#kanji> ;
+    kg:japaneseReading "どうきゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=49458> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%92%9E%E7%90%83> ;
+    kg:jmdictEntry "1686720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/649E#s49458-1> .
+<https://realcdh.github.io/kanjigo-lod/k/649E#f49458> a ontolex:Form ;
+    ontolex:writtenRep "당구"@ko, "撞球"@ko-Hani ;
+    ontolex:phoneticRep "당구"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/649E#s49458-1> a ontolex:LexicalSense ;
+    skos:definition "四角のテーブルに球を置き、静止している球を棒を使って撞き、当てることで勝敗が決まる室内競技。"@ja ;
+    kg:japaneseEquivalent "玉突き"@ja, "ビリヤード"@ja, "撞球"@ja ;
+    kg:englishEquivalent "billiards; pool"@en .

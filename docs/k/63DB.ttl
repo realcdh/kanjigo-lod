@@ -1,0 +1,283 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63DB.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/63DB#kanji> a kg:Kanji ;
+    rdfs:label "換"@ja ;
+    skos:exactMatch wd:Q55414672 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/63DB#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "환"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87065> a ontolex:Word ;
+    rdfs:label "환전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87065> ;
+    kg:japaneseForm "換銭"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/92AD#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87065> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87065-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87065> a ontolex:Form ;
+    ontolex:writtenRep "환전"@ko, "換錢"@ko-Hani ;
+    ontolex:phoneticRep "환ː전"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87065-1> a ontolex:LexicalSense ;
+    skos:definition "ある国の貨幣を他国の貨幣と交換すること。"@ja ;
+    kg:japaneseEquivalent "両替"@ja ;
+    kg:englishEquivalent "foreign exchange; money exchange"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w89134> a ontolex:Word ;
+    rdfs:label "환승"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f89134> ;
+    kg:japaneseForm "換乗"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E57#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89134> ;
+    kg:koreanLexeme wd:L1475695 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s89134-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f89134> a ontolex:Form ;
+    ontolex:writtenRep "환승"@ko, "換乘"@ko-Hani ;
+    ontolex:phoneticRep "환ː승"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s89134-1> a ontolex:LexicalSense ;
+    skos:definition "他の路線や交通手段に乗り継ぐこと。"@ja ;
+    kg:japaneseEquivalent "乗り換え"@ja ;
+    kg:englishEquivalent "transfer; change"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87309> a ontolex:Word ;
+    rdfs:label "환기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87309> ;
+    kg:japaneseForm "換気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "かんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87309> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%9B%E6%B0%97> ;
+    kg:jmdictEntry "1212780" ;
+    ontolex:denotes wd:Q584049 ;
+    kg:japaneseLexeme wd:L1829024 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87309-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87309> a ontolex:Form ;
+    ontolex:writtenRep "환기"@ko, "換氣"@ko-Hani ;
+    ontolex:phoneticRep "환ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87309-1> a ontolex:LexicalSense ;
+    skos:definition "汚れていて、澄んでいない空気を新鮮な空気に入れ替えること。"@ja ;
+    kg:japaneseEquivalent "換気"@ja ;
+    kg:englishEquivalent "ventilation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w89164> a ontolex:Word ;
+    rdfs:label "환율"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f89164> ;
+    kg:japaneseForm "換率"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7387#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89164> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s89164-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f89164> a ontolex:Form ;
+    ontolex:writtenRep "환율"@ko, "換率"@ko-Hani ;
+    ontolex:phoneticRep "화ː뉼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s89164-1> a ontolex:LexicalSense ;
+    skos:definition "経済で、自国の通貨を他国の通貨に替える時の割合。"@ja ;
+    kg:japaneseEquivalent "為替レート"@ja ;
+    kg:englishEquivalent "exchange rate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w89135> a ontolex:Word ;
+    rdfs:label "환승역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f89135> ;
+    kg:japaneseForm "換乗駅"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E57#kanji>, <https://realcdh.github.io/kanjigo-lod/k/99C5#kanji> ;
+    kg:reorderedForm "乗換駅"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89135> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s89135-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f89135> a ontolex:Form ;
+    ontolex:writtenRep "환승역"@ko, "換乘驛"@ko-Hani ;
+    ontolex:phoneticRep "환ː승녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s89135-1> a ontolex:LexicalSense ;
+    skos:definition "他の路線に乗り換えることができる駅。"@ja ;
+    kg:japaneseEquivalent "乗換駅"@ja ;
+    kg:englishEquivalent "transfer station; interchange station"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87066> a ontolex:Word ;
+    rdfs:label "환전소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87066> ;
+    kg:japaneseForm "換銭所"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/92AD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87066> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87066-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87066> a ontolex:Form ;
+    ontolex:writtenRep "환전소"@ko, "換錢所"@ko-Hani ;
+    ontolex:phoneticRep "환ː전소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87066-1> a ontolex:LexicalSense ;
+    skos:definition "金を外国の通貨や金額の小さい紙幣、または小銭に交換してくれる場所。"@ja ;
+    kg:japaneseEquivalent "両替所"@ja ;
+    kg:englishEquivalent "currency exchange counter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w89114> a ontolex:Word ;
+    rdfs:label "환산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f89114> ;
+    kg:japaneseForm "換算"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji> ;
+    kg:japaneseReading "かんさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89114> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%9B%E7%AE%97> ;
+    kg:jmdictEntry "1212820" ;
+    kg:japaneseLexeme wd:L1523084 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s89114-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f89114> a ontolex:Form ;
+    ontolex:writtenRep "환산"@ko, "換算"@ko-Hani ;
+    ontolex:phoneticRep "환ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s89114-1> a ontolex:LexicalSense ;
+    skos:definition "ある単位で表わした数を他の単位に換えて計算すること。"@ja ;
+    kg:japaneseEquivalent "換算"@ja ;
+    kg:englishEquivalent "conversion; change"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87061> a ontolex:Word ;
+    rdfs:label "환장"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87061> ;
+    kg:japaneseForm "換腸"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8178#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87061> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87061-1>, <https://realcdh.github.io/kanjigo-lod/k/63DB#s87061-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87061> a ontolex:Form ;
+    ontolex:writtenRep "환장"@ko, "換腸"@ko-Hani ;
+    ontolex:phoneticRep "환ː장"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87061-1> a ontolex:LexicalSense ;
+    skos:definition "心や行動がおかしい状態になったこと。"@ja ;
+    kg:englishEquivalent "going crazy; going mad; being out of one's mind"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87061-2> a ontolex:LexicalSense ;
+    skos:definition "あるものに過度に執着したり、夢中になって気が狂った状態を俗にいう語。"@ja ;
+    kg:japaneseEquivalent "のめり込み"@ja ;
+    kg:englishEquivalent "obssession; mania; preoccupation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87305> a ontolex:Word ;
+    rdfs:label "환금"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87305> ;
+    kg:japaneseForm "換金"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/91D1#kanji> ;
+    kg:japaneseReading "かんきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87305> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%9B%E9%87%91> ;
+    kg:jmdictEntry "1212800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87305-1>, <https://realcdh.github.io/kanjigo-lod/k/63DB#s87305-2> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87305> a ontolex:Form ;
+    ontolex:writtenRep "환금"@ko, "換金"@ko-Hani ;
+    ontolex:phoneticRep "환ː금"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87305-1> a ontolex:LexicalSense ;
+    skos:definition "物を売って金に換えること。"@ja ;
+    kg:japaneseEquivalent "換金"@ja ;
+    kg:englishEquivalent "conversion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87305-2> a ontolex:LexicalSense ;
+    skos:definition "ある国の通貨を他の国の通貨に替えること。"@ja ;
+    kg:japaneseEquivalent "両替"@ja ;
+    kg:englishEquivalent "exchange; change"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87317> a ontolex:Word ;
+    rdfs:label "환기통"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87317> ;
+    kg:japaneseForm "換気筒"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B52#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87317> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87317-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87317> a ontolex:Form ;
+    ontolex:writtenRep "환기통"@ko, "換氣筒"@ko-Hani ;
+    ontolex:phoneticRep "환ː기통"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87317-1> a ontolex:LexicalSense ;
+    skos:definition "汚れていて澄んでいない空気を新鮮な空気に入れ替えるため、室内と室外の空気が通じるように設けた穴。"@ja ;
+    kg:japaneseEquivalent "換気扇"@ja, "通風筒"@ja ;
+    kg:englishEquivalent "ventilator; ventilator pipe; ventilation stack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w89116> a ontolex:Word ;
+    rdfs:label "환산표"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f89116> ;
+    kg:japaneseForm "換算表"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B97#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8868#kanji> ;
+    kg:japaneseReading "かんさんひょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89116> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8F%9B%E7%AE%97%E8%A1%A8> ;
+    kg:jmdictEntry "1212830" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s89116-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f89116> a ontolex:Form ;
+    ontolex:writtenRep "환산표"@ko, "換算表"@ko-Hani ;
+    ontolex:phoneticRep "환ː산표"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s89116-1> a ontolex:LexicalSense ;
+    skos:definition "単位の異なる数量を対照して並べ、換算しやすくした表。"@ja ;
+    kg:japaneseEquivalent "換算表"@ja ;
+    kg:englishEquivalent "conversion table"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87068> a ontolex:Word ;
+    rdfs:label "환절기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87068> ;
+    kg:japaneseForm "換節期"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7BC0#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87068> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87068> a ontolex:Form ;
+    ontolex:writtenRep "환절기"@ko, "換節期"@ko-Hani ;
+    ontolex:phoneticRep "환ː절기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87068-1> a ontolex:LexicalSense ;
+    skos:definition "季節が変わる時期。"@ja ;
+    kg:japaneseEquivalent "季節の変わり目"@ja ;
+    kg:englishEquivalent "change of seasons"@en .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#w87070> a ontolex:Word ;
+    rdfs:label "환풍기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/63DB#f87070> ;
+    kg:japaneseForm "換風機"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98A8#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87070> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/63DB#s87070-1> .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#f87070> a ontolex:Form ;
+    ontolex:writtenRep "환풍기"@ko, "換風機"@ko-Hani ;
+    ontolex:phoneticRep "환ː풍기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/63DB#s87070-1> a ontolex:LexicalSense ;
+    skos:definition "部屋の中の汚れていて澄んでいない空気を送り出し、外の新鮮な空気を取り入れる機械。"@ja ;
+    kg:japaneseEquivalent "換気扇"@ja, "ファン"@ja ;
+    kg:englishEquivalent "ventilator; exhaust fan"@en .

@@ -1,0 +1,465 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/592A.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/592A#kanji> a kg:Kanji ;
+    rdfs:label "太"@ja ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54553213 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020121010000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/592A#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#r1> a kg:SoundPair ;
+    kg:onyomi "タイ"@ja-Kana ;
+    kg:hangul "태"@ko ;
+    kg:wordCount 15 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w72179> a ontolex:Word ;
+    rdfs:label "태양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f72179> ;
+    kg:japaneseForm "太陽"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji> ;
+    kg:japaneseReading "たいよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72179> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E9%99%BD> ;
+    kg:jmdictEntry "1408370" ;
+    ontolex:denotes wd:Q525 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00616878> ;
+    kg:japaneseLexeme wd:L464944 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s72179-1>, <https://realcdh.github.io/kanjigo-lod/k/592A#s72179-2> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f72179> a ontolex:Form ;
+    ontolex:writtenRep "태양"@ko, "太陽"@ko-Hani ;
+    ontolex:phoneticRep "태양"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s72179-1> a ontolex:LexicalSense ;
+    skos:definition "太陽系の中心にあり、温度が極めて高くて自ら光を発する恒星。"@ja ;
+    kg:japaneseEquivalent "太陽"@ja ;
+    kg:englishEquivalent "sun"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s72179-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）とても大切であるか希望を与える存在。"@ja ;
+    kg:japaneseEquivalent "太陽"@ja ;
+    kg:englishEquivalent "hope"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80673> a ontolex:Word ;
+    rdfs:label "태초"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80673> ;
+    kg:japaneseForm "太初"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/521D#kanji> ;
+    kg:japaneseReading "たいしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80673> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%88%9D> ;
+    kg:jmdictEntry "1787380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80673-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80673> a ontolex:Form ;
+    ontolex:writtenRep "태초"@ko, "太初"@ko-Hani ;
+    ontolex:phoneticRep "태초"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80673-1> a ontolex:LexicalSense ;
+    skos:definition "天地の開けた初めごろ。"@ja ;
+    kg:japaneseEquivalent "太初"@ja, "太始"@ja ;
+    kg:englishEquivalent "beginning of the world; genesis"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80030> a ontolex:Word ;
+    rdfs:label "태반"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80030> ;
+    kg:japaneseForm "太半"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/534A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80030> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80030-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80030> a ontolex:Form ;
+    ontolex:writtenRep "태반"@ko, "太半"@ko-Hani ;
+    ontolex:phoneticRep "태반"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80030-1> a ontolex:LexicalSense ;
+    skos:definition "全体の半数以上。"@ja ;
+    kg:japaneseEquivalent "大半"@ja, "過半"@ja, "大部分"@ja ;
+    kg:englishEquivalent "greater part; majority"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w82777> a ontolex:Word ;
+    rdfs:label "태고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f82777> ;
+    kg:japaneseForm "太古"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E4#kanji> ;
+    kg:japaneseReading "たいこ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82777> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%8F%A4> ;
+    kg:jmdictEntry "1408260" ;
+    kg:japaneseLexeme wd:L1329781 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s82777-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f82777> a ontolex:Form ;
+    ontolex:writtenRep "태고"@ko, "太古"@ko-Hani ;
+    ontolex:phoneticRep "태고"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s82777-1> a ontolex:LexicalSense ;
+    skos:definition "とても遠い昔。"@ja ;
+    kg:japaneseEquivalent "太古"@ja, "大昔"@ja ;
+    kg:englishEquivalent "ancient time"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80667> a ontolex:Word ;
+    rdfs:label "태자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80667> ;
+    kg:japaneseForm "太子"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B50#kanji> ;
+    kg:japaneseReading "たいし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80667> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%AD%90> ;
+    kg:jmdictEntry "1661100" ;
+    kg:japaneseLexeme wd:L1408908 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80667-1>, <https://realcdh.github.io/kanjigo-lod/k/592A#s80667-2> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80667> a ontolex:Form ;
+    ontolex:writtenRep "태자"@ko, "太子"@ko-Hani ;
+    ontolex:phoneticRep "태자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80667-1> a ontolex:LexicalSense ;
+    skos:definition "王位を継ぐものと定められている王子。"@ja ;
+    kg:japaneseEquivalent "太子"@ja, "東宮"@ja ;
+    kg:englishEquivalent "crown prince"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80667-2> a ontolex:LexicalSense ;
+    skos:definition "皇位を継ぐものと定められている皇子。"@ja ;
+    kg:japaneseEquivalent "太子"@ja, "東宮"@ja ;
+    kg:englishEquivalent "prince"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80078> a ontolex:Word ;
+    rdfs:label "태부족"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80078> ;
+    kg:japaneseForm "太不足"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8DB3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80078> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80078-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80078> a ontolex:Form ;
+    ontolex:writtenRep "태부족"@ko, "太不足"@ko-Hani ;
+    ontolex:phoneticRep "태부족"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80078-1> a ontolex:LexicalSense ;
+    skos:definition "とても足りないこと。"@ja ;
+    kg:japaneseEquivalent "超不足"@ja ;
+    kg:englishEquivalent "great lack"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80816> a ontolex:Word ;
+    rdfs:label "태평소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80816> ;
+    kg:japaneseForm "太平簫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E73#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7C2B#kanji> ;
+    kg:japaneseReading "てぴょんそ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80816> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80816-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80816> a ontolex:Form ;
+    ontolex:writtenRep "태평소"@ko, "太平簫"@ko-Hani ;
+    ontolex:phoneticRep "태평소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80816-1> a ontolex:LexicalSense ;
+    skos:definition "ラッパ状になっている韓国固有の木管楽器。"@ja ;
+    kg:japaneseEquivalent "太平簫"@ja ;
+    kg:englishEquivalent "taepyeongso"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80650> a ontolex:Word ;
+    rdfs:label "태음력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80650> ;
+    kg:japaneseForm "太陰暦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9670#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66A6#kanji> ;
+    kg:japaneseReading "たいいんれき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80650> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E9%99%B0%E6%9A%A6> ;
+    kg:jmdictEntry "1787400" ;
+    ontolex:denotes wd:Q185688 ;
+    kg:japaneseLexeme wd:L1408929 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80650-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80650> a ontolex:Form ;
+    ontolex:writtenRep "태음력"@ko, "太陰曆"@ko-Hani ;
+    ontolex:phoneticRep "태음녁 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80650-1> a ontolex:LexicalSense ;
+    skos:definition "月が地球の周囲を一周するのにかかる時間を基準にして日数を数える暦。"@ja ;
+    kg:japaneseEquivalent "太陰暦"@ja ;
+    kg:englishEquivalent "lunar calendar"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w601486> a ontolex:Word ;
+    rdfs:label "태양광"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f601486> ;
+    kg:japaneseForm "太陽光"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5149#kanji> ;
+    kg:japaneseReading "たいようこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601486> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E9%99%BD%E5%85%89> ;
+    kg:jmdictEntry "1890800" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s601486-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f601486> a ontolex:Form ;
+    ontolex:writtenRep "태양광"@ko, "太陽光"@ko-Hani ;
+    ontolex:phoneticRep "태양광"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s601486-1> a ontolex:LexicalSense ;
+    skos:definition "太陽の光。"@ja ;
+    kg:japaneseEquivalent "太陽光"@ja ;
+    kg:englishEquivalent "sun rays"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80571> a ontolex:Word ;
+    rdfs:label "태양력"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80571> ;
+    kg:japaneseForm "太陽暦"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/66A6#kanji> ;
+    kg:japaneseReading "たいようれき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80571> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E9%99%BD%E6%9A%A6> ;
+    kg:jmdictEntry "1408400" ;
+    ontolex:denotes wd:Q210953 ;
+    kg:japaneseLexeme wd:L1408930 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80571-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80571> a ontolex:Form ;
+    ontolex:writtenRep "태양력"@ko, "太陽曆"@ko-Hani ;
+    ontolex:phoneticRep "태양녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80571-1> a ontolex:LexicalSense ;
+    skos:definition "地球の太陽の周囲を一周するのにかかる時間を一年と決め、それを基準にして日数を数える暦。"@ja ;
+    kg:japaneseEquivalent "太陽暦"@ja ;
+    kg:englishEquivalent "solar calendar"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80576> a ontolex:Word ;
+    rdfs:label "태양열"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80576> ;
+    kg:japaneseForm "太陽熱"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji> ;
+    kg:japaneseReading "たいようねつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80576> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E9%99%BD%E7%86%B1> ;
+    kg:jmdictEntry "1787490" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572592> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80576-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80576> a ontolex:Form ;
+    ontolex:writtenRep "태양열"@ko, "太陽熱"@ko-Hani ;
+    ontolex:phoneticRep "태양녈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80576-1> a ontolex:LexicalSense ;
+    skos:definition "太陽光から発生して地球に到達する熱。"@ja ;
+    kg:japaneseEquivalent "太陽熱"@ja, "太陽光"@ja ;
+    kg:englishEquivalent "solar heat"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80569> a ontolex:Word ;
+    rdfs:label "태양계"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80569> ;
+    kg:japaneseForm "太陽系"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7CFB#kanji> ;
+    kg:japaneseReading "たいようけい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80569> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E9%99%BD%E7%B3%BB> ;
+    kg:jmdictEntry "1661170" ;
+    ontolex:denotes wd:Q544 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572587> ;
+    kg:japaneseLexeme wd:L1408932 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80569-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80569> a ontolex:Form ;
+    ontolex:writtenRep "태양계"@ko, "太陽系"@ko-Hani ;
+    ontolex:phoneticRep "태양계"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80569-1> a ontolex:LexicalSense ;
+    skos:definition "太陽を中心に回っている地球をはじめとした天体の集合。"@ja ;
+    kg:japaneseEquivalent "太陽系"@ja ;
+    kg:englishEquivalent "solar system"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80813> a ontolex:Word ;
+    rdfs:label "태평성대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80813> ;
+    kg:japaneseForm "太平聖代"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E73#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8056#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EE3#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80813> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80813-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80813> a ontolex:Form ;
+    ontolex:writtenRep "태평성대"@ko, "太平聖代"@ko-Hani ;
+    ontolex:phoneticRep "태평성대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80813-1> a ontolex:LexicalSense ;
+    skos:definition "立派な君主の賢い統治のおかげで何の心配や苦難もない世の中や時代。"@ja ;
+    kg:japaneseEquivalent "太平の御世"@ja, "太平の御代"@ja, "聖代"@ja, "聖世"@ja ;
+    kg:englishEquivalent "reign of peace"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80579> a ontolex:MultiwordExpression ;
+    rdfs:label "태양열 주택"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80579> ;
+    kg:japaneseForm "太陽熱住宅"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B85#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80579> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80579-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80579> a ontolex:Form ;
+    ontolex:writtenRep "태양열 주택"@ko, "太陽熱住宅"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80579-1> a ontolex:LexicalSense ;
+    skos:definition "太陽熱を利用して室内暖房をしたり温水が使えるようにした住宅。"@ja ;
+    kg:japaneseEquivalent "太陽光住宅"@ja, "太陽光発電住宅"@ja ;
+    kg:englishEquivalent "solar house"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80578> a ontolex:MultiwordExpression ;
+    rdfs:label "태양열 발전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80578> ;
+    kg:japaneseForm "太陽熱発電"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/967D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71B1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96FB#kanji> ;
+    kg:japaneseReading "たいようねつはつでん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80578> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E9%99%BD%E7%86%B1%E7%99%BA%E9%9B%BB> ;
+    kg:jmdictEntry "1787500" ;
+    ontolex:denotes wd:Q303288 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/001205186> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80578-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80578> a ontolex:Form ;
+    ontolex:writtenRep "태양열 발전"@ko, "太陽熱發電"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80578-1> a ontolex:LexicalSense ;
+    skos:definition "太陽光を電気に変える発電方式。"@ja ;
+    kg:japaneseEquivalent "太陽熱発電"@ja, "太陽光発電"@ja ;
+    kg:englishEquivalent "solar power generation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w68375> a ontolex:Word ;
+    rdfs:label "태평양"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f68375> ;
+    kg:japaneseForm "太平洋"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5E73#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D0B#kanji> ;
+    kg:japaneseReading "たいへいよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68375> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%B9%B3%E6%B4%8B> ;
+    kg:jmdictEntry "1408360" ;
+    ontolex:denotes wd:Q98 ;
+    kg:koreanLexeme wd:L1012848 ;
+    kg:japaneseLexeme wd:L1083494 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s68375-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f68375> a ontolex:Form ;
+    ontolex:writtenRep "태평양"@ko, "太平洋"@ko-Hani ;
+    ontolex:phoneticRep "태평냥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s68375-1> a ontolex:LexicalSense ;
+    skos:definition "アジア大陸とオーストラリア大陸、南北アメリカ大陸に囲まれている海。世界最大の大洋で、地球表面の約3分の1、世界の海洋の半分ほどを占めている。"@ja ;
+    kg:japaneseEquivalent "太平洋"@ja ;
+    kg:englishEquivalent "Pacific Ocean"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w80008> a ontolex:Word ;
+    rdfs:label "태극선"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f80008> ;
+    kg:japaneseForm "太極扇"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6975#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6247#kanji> ;
+    kg:japaneseReading "たいきょくせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=80008> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s80008-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f80008> a ontolex:Form ;
+    ontolex:writtenRep "태극선"@ko, "太極扇"@ko-Hani ;
+    ontolex:phoneticRep "태극썬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s80008-1> a ontolex:LexicalSense ;
+    skos:definition "太極の図柄が描かれている扇。"@ja ;
+    kg:japaneseEquivalent "太極扇"@ja ;
+    kg:englishEquivalent "taegeukseon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w82781> a ontolex:Word ;
+    rdfs:label "태극기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f82781> ;
+    kg:japaneseForm "太極旗"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6975#kanji>, <https://realcdh.github.io/kanjigo-lod/k/65D7#kanji> ;
+    kg:japaneseReading "たいきょくき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82781> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E6%A5%B5%E6%97%97> ;
+    kg:jmdictEntry "2827656" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s82781-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f82781> a ontolex:Form ;
+    ontolex:writtenRep "태극기"@ko, "太極旗"@ko-Hani ;
+    ontolex:phoneticRep "태극끼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s82781-1> a ontolex:LexicalSense ;
+    skos:definition "大韓民国の国旗。"@ja ;
+    kg:japaneseEquivalent "太極旗"@ja ;
+    kg:englishEquivalent "taegeukgi"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w601482> a ontolex:Word ;
+    rdfs:label "태백산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f601482> ;
+    kg:japaneseForm "太白山"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji> ;
+    kg:japaneseReading "てべくさん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601482> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s601482-1>, <https://realcdh.github.io/kanjigo-lod/k/592A#s601482-2> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f601482> a ontolex:Form ;
+    ontolex:writtenRep "태백산"@ko, "太白山"@ko-Hani ;
+    ontolex:phoneticRep "태백싼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s601482-1> a ontolex:LexicalSense ;
+    skos:definition "慶尚北道と江原道の間にある山。太白山脈を成す代表的な山の一つである。"@ja ;
+    kg:japaneseEquivalent "太白山"@ja ;
+    kg:englishEquivalent "Taebaeksan Mountain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s601482-2> a ontolex:LexicalSense ;
+    skos:definition "「白頭山」の元の名前。"@ja ;
+    kg:japaneseEquivalent "太白山"@ja ;
+    kg:englishEquivalent "Taebaeksan Mountain"@en .
+<https://realcdh.github.io/kanjigo-lod/k/592A#w68705> a ontolex:Word ;
+    rdfs:label "태백산맥"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/592A#f68705> ;
+    kg:japaneseForm "太白山脈"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/592A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8108#kanji> ;
+    kg:japaneseReading "てべくさんみゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68705> ;
+    ontolex:denotes wd:Q562098 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/592A#s68705-1> .
+<https://realcdh.github.io/kanjigo-lod/k/592A#f68705> a ontolex:Form ;
+    ontolex:writtenRep "태백산맥"@ko, "太白山脈"@ko-Hani ;
+    ontolex:phoneticRep "태백싼맥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/592A#s68705-1> a ontolex:LexicalSense ;
+    skos:definition "江原道（カンウォンド）から始まり、慶尚南道（キョンサンナムド）・釜山（プサン）まで南北に広がっている山脈。韓国最長の山脈で、金剛山（クムガンサン）、雪岳山（ソラクサン）など有名な山が聳え立っている。"@ja ;
+    kg:japaneseEquivalent "太白山脈"@ja ;
+    kg:englishEquivalent "Taebaeksanmaek Mountains"@en .

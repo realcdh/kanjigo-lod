@@ -1,0 +1,67 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/552F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/552F#kanji> a kg:Kanji ;
+    rdfs:label "唯"@ja ;
+    skos:exactMatch wd:Q55408185 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/552F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/552F#r1> a kg:SoundPair ;
+    kg:onyomi "ユイ"@ja-Kana ;
+    kg:hangul "유"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/552F#w70088> a ontolex:Word ;
+    rdfs:label "유일신"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/552F#f70088> ;
+    kg:japaneseForm "唯一神"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/552F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/795E#kanji> ;
+    kg:japaneseReading "ゆいいつしん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70088> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%94%AF%E4%B8%80%E7%A5%9E> ;
+    kg:jmdictEntry "2862442" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/552F#s70088-1> .
+<https://realcdh.github.io/kanjigo-lod/k/552F#f70088> a ontolex:Form ;
+    ontolex:writtenRep "유일신"@ko, "唯一神"@ko-Hani ;
+    ontolex:phoneticRep "유일씬"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/552F#s70088-1> a ontolex:LexicalSense ;
+    skos:definition "唯一の神。"@ja ;
+    kg:japaneseEquivalent "唯一神"@ja ;
+    kg:englishEquivalent "the one and only God"@en .
+<https://realcdh.github.io/kanjigo-lod/k/552F#w70085> a ontolex:Word ;
+    rdfs:label "유일무이"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/552F#f70085> ;
+    kg:japaneseForm "唯一無二"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/552F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E00#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7121#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E8C#kanji> ;
+    kg:japaneseReading "ゆいいつむに"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=70085> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%94%AF%E4%B8%80%E7%84%A1%E4%BA%8C> ;
+    kg:jmdictEntry "1538930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/552F#s70085-1> .
+<https://realcdh.github.io/kanjigo-lod/k/552F#f70085> a ontolex:Form ;
+    ontolex:writtenRep "유일무이"@ko, "唯一無二"@ko-Hani ;
+    ontolex:phoneticRep "유일무이"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/552F#s70085-1> a ontolex:LexicalSense ;
+    skos:definition "ただ一つであって、二つとないこと。"@ja ;
+    kg:japaneseEquivalent "唯一無二"@ja ;
+    kg:englishEquivalent "being the one and only"@en .

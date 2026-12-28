@@ -1,0 +1,74 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5CA9.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#kanji> a kg:Kanji ;
+    rdfs:label "岩"@ja ;
+    kg:koreanForm "巖"@ko-Hani ;
+    kg:grade 2 ;
+    skos:exactMatch wd:Q54552730 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210020120220000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/5CA9#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#r1> a kg:SoundPair ;
+    kg:onyomi "ガン"@ja-Kana ;
+    kg:hangul "암"@ko ;
+    kg:wordCount 10 ;
+    kg:tail kg:TailN ;
+    kg:final "ㅁ" .
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#w66667> a ontolex:Word ;
+    rdfs:label "암벽"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5CA9#f66667> ;
+    kg:japaneseForm "岩壁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5CA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58C1#kanji> ;
+    kg:japaneseReading "がんぺき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66667> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B7%8C%E5%A3%81> ;
+    kg:jmdictEntry "1839140" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5CA9#s66667-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#f66667> a ontolex:Form ;
+    ontolex:writtenRep "암벽"@ko, "巖壁"@ko-Hani ;
+    ontolex:phoneticRep "암벽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#s66667-1> a ontolex:LexicalSense ;
+    skos:definition "壁のように大きくて険しく切り立った岩。"@ja ;
+    kg:japaneseEquivalent "岩壁"@ja, "巌壁"@ja ;
+    kg:englishEquivalent "rock wall"@en .
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#w66670> a ontolex:Word ;
+    rdfs:label "암석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/5CA9#f66670> ;
+    kg:japaneseForm "岩石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/5CA9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "がんせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 2 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66670> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B2%A9%E7%9F%B3> ;
+    kg:jmdictEntry "1217360" ;
+    ontolex:denotes wd:Q8063 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00562239> ;
+    kg:japaneseLexeme wd:L1523520 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/5CA9#s66670-1> .
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#f66670> a ontolex:Form ;
+    ontolex:writtenRep "암석"@ko, "巖石"@ko-Hani ;
+    ontolex:phoneticRep "암석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/5CA9#s66670-1> a ontolex:LexicalSense ;
+    skos:definition "地殻やマントル上部の硬い部分を構成する大きい岩。"@ja ;
+    kg:japaneseEquivalent "岩石"@ja ;
+    kg:englishEquivalent "rock"@en .

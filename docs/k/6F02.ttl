@@ -1,0 +1,102 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F02.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6F02#kanji> a kg:Kanji ;
+    rdfs:label "漂"@ja ;
+    skos:exactMatch wd:Q55765911 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6F02#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#r1> a kg:SoundPair ;
+    kg:onyomi "ヒョウ"@ja-Kana ;
+    kg:hangul "표"@ko ;
+    kg:wordCount 3 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#w88021> a ontolex:Word ;
+    rdfs:label "표류"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F02#f88021> ;
+    kg:japaneseForm "漂流"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D41#kanji> ;
+    kg:japaneseReading "ひょうりゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88021> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%82%E6%B5%81> ;
+    kg:jmdictEntry "1489300" ;
+    kg:japaneseLexeme wd:L1227427 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F02#s88021-1>, <https://realcdh.github.io/kanjigo-lod/k/6F02#s88021-2>, <https://realcdh.github.io/kanjigo-lod/k/6F02#s88021-3> .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#f88021> a ontolex:Form ;
+    ontolex:writtenRep "표류"@ko, "漂流"@ko-Hani ;
+    ontolex:phoneticRep "표류"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#s88021-1> a ontolex:LexicalSense ;
+    skos:definition "海上を漂い流れること。"@ja ;
+    kg:japaneseEquivalent "漂流"@ja ;
+    kg:englishEquivalent "floating"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#s88021-2> a ontolex:LexicalSense ;
+    skos:definition "あてもなくさまよい歩くこと。"@ja ;
+    kg:japaneseEquivalent "漂流"@ja, "放浪"@ja, "流浪"@ja ;
+    kg:englishEquivalent "loitering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#s88021-3> a ontolex:LexicalSense ;
+    skos:definition "目的や方向を失ってさまようこと。"@ja ;
+    kg:japaneseEquivalent "漂流"@ja ;
+    kg:englishEquivalent "wandering"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#w88415> a ontolex:Word ;
+    rdfs:label "표백"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F02#f88415> ;
+    kg:japaneseForm "漂白"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji> ;
+    kg:japaneseReading "ひょうはく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88415> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%82%E7%99%BD> ;
+    kg:jmdictEntry "1489280" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563852> ;
+    kg:japaneseLexeme wd:L1418624 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F02#s88415-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#f88415> a ontolex:Form ;
+    ontolex:writtenRep "표백"@ko, "漂白"@ko-Hani ;
+    ontolex:phoneticRep "표백"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#s88415-1> a ontolex:LexicalSense ;
+    skos:definition "薬剤などを用いて紙や布を白くすること。"@ja ;
+    kg:japaneseEquivalent "漂白"@ja, "ハイター"@ja ;
+    kg:englishEquivalent "bleaching"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#w88626> a ontolex:Word ;
+    rdfs:label "표백제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6F02#f88626> ;
+    kg:japaneseForm "漂白剤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6F02#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5264#kanji> ;
+    kg:japaneseReading "ひょうはくざい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=88626> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%BC%82%E7%99%BD%E5%89%A4> ;
+    kg:jmdictEntry "1489290" ;
+    ontolex:denotes wd:Q11587 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00563853> ;
+    kg:japaneseLexeme wd:L1830330 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6F02#s88626-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#f88626> a ontolex:Form ;
+    ontolex:writtenRep "표백제"@ko, "漂白劑"@ko-Hani ;
+    ontolex:phoneticRep "표백쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6F02#s88626-1> a ontolex:LexicalSense ;
+    skos:definition "布などの色を取り除き、白くするための薬剤。"@ja ;
+    kg:japaneseEquivalent "漂白剤"@ja ;
+    kg:englishEquivalent "bleach; bleaching powder; bleaching agent"@en .

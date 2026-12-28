@@ -1,0 +1,105 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9B42.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9B42#kanji> a kg:Kanji ;
+    rdfs:label "魂"@ja ;
+    skos:exactMatch wd:Q55814812 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9B42#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#r1> a kg:SoundPair ;
+    kg:onyomi "コン"@ja-Kana ;
+    kg:hangul "혼"@ko ;
+    kg:wordCount 6 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#w87964> a ontolex:Word ;
+    rdfs:label "혼"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B42#f87964> ;
+    kg:japaneseForm "魂"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B42#kanji> ;
+    kg:japaneseReading "たましい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87964> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%82> ;
+    kg:jmdictEntry "1579170" ;
+    kg:japaneseLexeme wd:L1219763 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B42#s87964-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#f87964> a ontolex:Form ;
+    ontolex:writtenRep "혼"@ko, "魂"@ko-Hani ;
+    ontolex:phoneticRep "혼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#s87964-1> a ontolex:LexicalSense ;
+    skos:definition "人の体の中に宿って、体と精神をつかさどると考えられるもの。"@ja ;
+    kg:japaneseEquivalent "魂"@ja, "霊魂"@ja ;
+    kg:englishEquivalent "spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#w89011> a ontolex:Word ;
+    rdfs:label "혼령"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B42#f89011> ;
+    kg:japaneseForm "魂霊"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/970A#kanji> ;
+    kg:reorderedForm "霊魂"@ja ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89011> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B42#s89011-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#f89011> a ontolex:Form ;
+    ontolex:writtenRep "혼령"@ko, "魂靈"@ko-Hani ;
+    ontolex:phoneticRep "홀ː령"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#s89011-1> a ontolex:LexicalSense ;
+    skos:definition "死者の肉体から出た魂。"@ja ;
+    kg:japaneseEquivalent "霊"@ja, "御霊"@ja, "霊魂"@ja ;
+    kg:englishEquivalent "soul; spirit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#w89022> a ontolex:Word ;
+    rdfs:label "혼백"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B42#f89022> ;
+    kg:japaneseForm "魂魄"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B44#kanji> ;
+    kg:japaneseReading "こんぱく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89022> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%AD%82%E9%AD%84> ;
+    kg:jmdictEntry "1290660" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B42#s89022-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#f89022> a ontolex:Form ;
+    ontolex:writtenRep "혼백"@ko, "魂魄"@ko-Hani ;
+    ontolex:phoneticRep "혼백"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#s89022-1> a ontolex:LexicalSense ;
+    skos:definition "人の体内で肉体と精神を支配し、肉体は死んでも永遠に残るといわれる、目に見えない存在。"@ja ;
+    kg:japaneseEquivalent "魂魄"@ja ;
+    kg:englishEquivalent "soul"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#w89023> a ontolex:Word ;
+    rdfs:label "혼비백산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9B42#f89023> ;
+    kg:japaneseForm "魂飛魄散"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9B42#kanji>, <https://realcdh.github.io/kanjigo-lod/k/98DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9B44#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6563#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=89023> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9B42#s89023-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#f89023> a ontolex:Form ;
+    ontolex:writtenRep "혼비백산"@ko, "魂飛魄散"@ko-Hani ;
+    ontolex:phoneticRep "혼비백싼"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9B42#s89023-1> a ontolex:LexicalSense ;
+    skos:definition "魂魄があちこちに散らばるという意味で、我を忘れるくらい非常に驚くこと。"@ja ;
+    kg:japaneseEquivalent "びっくり仰天"@ja ;
+    kg:englishEquivalent "being scared to death; being frightened out of one's wits"@en .

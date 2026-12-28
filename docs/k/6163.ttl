@@ -1,0 +1,299 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6163.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6163#kanji> a kg:Kanji ;
+    rdfs:label "慣"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901251 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150270000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/6163#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#r1> a kg:SoundPair ;
+    kg:onyomi "カン"@ja-Kana ;
+    kg:hangul "관"@ko ;
+    kg:wordCount 18 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w41005> a ontolex:Word ;
+    rdfs:label "관용구"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f41005> ;
+    kg:japaneseForm "慣用句"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53E5#kanji> ;
+    kg:japaneseReading "かんようく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41005> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%94%A8%E5%8F%A5> ;
+    kg:jmdictEntry "1212730" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s41005-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f41005> a ontolex:Form ;
+    ontolex:writtenRep "관용구"@ko, "慣用句"@ko-Hani ;
+    ontolex:phoneticRep "과뇽꾸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s41005-1> a ontolex:LexicalSense ;
+    skos:definition "長い間、慣習的に使われて特別な意味を持つようになった、２語以上の単語から成る短い言葉。"@ja ;
+    kg:japaneseEquivalent "慣用句"@ja ;
+    kg:englishEquivalent "idiom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w30322> a ontolex:Word ;
+    rdfs:label "관례"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f30322> ;
+    kg:japaneseForm "慣例"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F8B#kanji> ;
+    kg:japaneseReading "かんれい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30322> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E4%BE%8B> ;
+    kg:jmdictEntry "1212750" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s30322-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f30322> a ontolex:Form ;
+    ontolex:writtenRep "관례"@ko, "慣例"@ko-Hani ;
+    ontolex:phoneticRep "괄례"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s30322-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会で昔から伝えられてきて、慣習のようになったこと。"@ja ;
+    kg:japaneseEquivalent "慣例"@ja ;
+    kg:englishEquivalent "custom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w37009> a ontolex:Word ;
+    rdfs:label "관성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f37009> ;
+    kg:japaneseForm "慣性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "かんせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37009> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E6%80%A7> ;
+    kg:jmdictEntry "1212710" ;
+    ontolex:denotes wd:Q122508 ;
+    kg:japaneseLexeme wd:L1828786 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s37009-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f37009> a ontolex:Form ;
+    ontolex:writtenRep "관성"@ko, "慣性"@ko-Hani ;
+    ontolex:phoneticRep "관성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s37009-1> a ontolex:LexicalSense ;
+    skos:definition "物体が外力を受けない限り、その運動状態を保つか、動き続けようとする性質。"@ja ;
+    kg:japaneseEquivalent "慣性"@ja ;
+    kg:englishEquivalent "inertia"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w41003> a ontolex:Word ;
+    rdfs:label "관용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f41003> ;
+    kg:japaneseForm "慣用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "かんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41003> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%94%A8> ;
+    kg:jmdictEntry "1212720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s41003-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f41003> a ontolex:Form ;
+    ontolex:writtenRep "관용"@ko, "慣用"@ko-Hani ;
+    ontolex:phoneticRep "과뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s41003-1> a ontolex:LexicalSense ;
+    skos:definition "長い間、習慣的に広く使われて、いつもそのような形で用いること。また、そのように用いること。"@ja ;
+    kg:japaneseEquivalent "慣用"@ja ;
+    kg:englishEquivalent "common usage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w23995> a ontolex:Word ;
+    rdfs:label "관습"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f23995> ;
+    kg:japaneseForm "慣習"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji> ;
+    kg:japaneseReading "かんしゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=23995> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%BF%92> ;
+    kg:jmdictEntry "1212700" ;
+    ontolex:denotes wd:Q367293 ;
+    kg:japaneseLexeme wd:L1828788 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s23995-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f23995> a ontolex:Form ;
+    ontolex:writtenRep "관습"@ko, "慣習"@ko-Hani ;
+    ontolex:phoneticRep "관습"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s23995-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会で古くから受け継がれてきた社会規範や生活方式。"@ja ;
+    kg:japaneseEquivalent "慣習"@ja ;
+    kg:englishEquivalent "custom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w30789> a ontolex:Word ;
+    rdfs:label "관행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f30789> ;
+    kg:japaneseForm "慣行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "かんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30789> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E8%A1%8C> ;
+    kg:jmdictEntry "1212680" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s30789-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f30789> a ontolex:Form ;
+    ontolex:writtenRep "관행"@ko, "慣行"@ko-Hani ;
+    ontolex:phoneticRep "관행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s30789-1> a ontolex:LexicalSense ;
+    skos:definition "社会である物事を行う時、習慣のように従う、古くからのやり方。"@ja ;
+    kg:japaneseEquivalent "慣行"@ja ;
+    kg:englishEquivalent "practice; custom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w41014> a ontolex:Word ;
+    rdfs:label "관용적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f41014> ;
+    kg:japaneseForm "慣用的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんようてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41014> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%94%A8%E7%9A%84> ;
+    kg:jmdictEntry "2836647" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s41014-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f41014> a ontolex:Form ;
+    ontolex:writtenRep "관용적"@ko, "慣用的"@ko-Hani ;
+    ontolex:phoneticRep "과뇽적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s41014-1> a ontolex:LexicalSense ;
+    skos:definition "習慣として長い間使われてきたもの。また、長い間使われてその形に固まったもの。"@ja ;
+    kg:japaneseEquivalent "慣用的"@ja ;
+    kg:englishEquivalent "idiomatic; used commonly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w41007> a ontolex:Word ;
+    rdfs:label "관용적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f41007> ;
+    kg:japaneseForm "慣用的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんようてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41007> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%94%A8%E7%9A%84> ;
+    kg:jmdictEntry "2836647" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s41007-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f41007> a ontolex:Form ;
+    ontolex:writtenRep "관용적"@ko, "慣用的"@ko-Hani ;
+    ontolex:phoneticRep "과뇽적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s41007-1> a ontolex:LexicalSense ;
+    skos:definition "習慣として長い間使われてきたさま。また、長い間使われてその形に固まったさま。"@ja ;
+    kg:japaneseEquivalent "慣用的"@ja ;
+    kg:englishEquivalent "idiomatic; used commonly"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w41006> a ontolex:Word ;
+    rdfs:label "관용어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f41006> ;
+    kg:japaneseForm "慣用語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "かんようご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=41006> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%94%A8%E8%AA%9E> ;
+    kg:jmdictEntry "1811420" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577105> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s41006-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f41006> a ontolex:Form ;
+    ontolex:writtenRep "관용어"@ko, "慣用語"@ko-Hani ;
+    ontolex:phoneticRep "과뇽어"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s41006-1> a ontolex:LexicalSense ;
+    skos:definition "長い間、習慣的によく使われ、特定の意味として定着した言葉。"@ja ;
+    kg:japaneseEquivalent "慣用語"@ja ;
+    kg:englishEquivalent "idiom"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w37011> a ontolex:Word ;
+    rdfs:label "관습법"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f37011> ;
+    kg:japaneseForm "慣習法"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CD5#kanji> ;
+    kg:japaneseReading "かんしゅうほう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37011> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%BF%92%E6%B3%95> ;
+    kg:jmdictEntry "1811430" ;
+    ontolex:denotes wd:Q1479995 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564976> ;
+    kg:japaneseLexeme wd:L1828789 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s37011-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f37011> a ontolex:Form ;
+    ontolex:writtenRep "관습법"@ko, "慣習法"@ko-Hani ;
+    ontolex:phoneticRep "관습뻡"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s37011-1> a ontolex:LexicalSense ;
+    skos:definition "社会生活での習慣や慣行が定着して成立する法。"@ja ;
+    kg:japaneseEquivalent "慣習法"@ja ;
+    kg:englishEquivalent "common law"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w37253> a ontolex:Word ;
+    rdfs:label "관습적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f37253> ;
+    kg:japaneseForm "慣習的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんしゅうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37253> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%BF%92%E7%9A%84> ;
+    kg:jmdictEntry "2831633" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s37253-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f37253> a ontolex:Form ;
+    ontolex:writtenRep "관습적"@ko, "慣習的"@ko-Hani ;
+    ontolex:phoneticRep "관습쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s37253-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会で古くから受け継がれてきた秩序や風習に従ったこと。"@ja ;
+    kg:japaneseEquivalent "慣習的"@ja ;
+    kg:englishEquivalent "being traditional"@en .
+<https://realcdh.github.io/kanjigo-lod/k/6163#w37012> a ontolex:Word ;
+    rdfs:label "관습적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6163#f37012> ;
+    kg:japaneseForm "慣習的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6163#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7FD2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "かんしゅうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=37012> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%85%A3%E7%BF%92%E7%9A%84> ;
+    kg:jmdictEntry "2831633" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6163#s37012-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6163#f37012> a ontolex:Form ;
+    ontolex:writtenRep "관습적"@ko, "慣習的"@ko-Hani ;
+    ontolex:phoneticRep "관습쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6163#s37012-1> a ontolex:LexicalSense ;
+    skos:definition "ある社会で古くから受け継がれてきた秩序や風習に従ったさま。"@ja ;
+    kg:japaneseEquivalent "慣習的"@ja ;
+    kg:englishEquivalent "customary"@en .

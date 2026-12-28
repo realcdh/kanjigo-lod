@@ -1,0 +1,45 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/814B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/814B#kanji> a kg:Kanji ;
+    rdfs:label "腋"@ja ;
+    skos:exactMatch wd:Q109758794 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/814B#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/814B#r1> a kg:SoundPair ;
+    kg:onyomi "エキ"@ja-Kana ;
+    kg:hangul "액"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/814B#w91378> a ontolex:Word ;
+    rdfs:label "액취증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/814B#f91378> ;
+    kg:japaneseForm "腋臭症"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/814B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81ED#kanji>, <https://realcdh.github.io/kanjigo-lod/k/75C7#kanji> ;
+    kg:japaneseReading "えきしゅうしょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=91378> ;
+    ontolex:denotes wd:Q61748012 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/814B#s91378-1> .
+<https://realcdh.github.io/kanjigo-lod/k/814B#f91378> a ontolex:Form ;
+    ontolex:writtenRep "액취증"@ko, "腋臭症"@ko-Hani ;
+    ontolex:phoneticRep "액취쯩 "@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/814B#s91378-1> a ontolex:LexicalSense ;
+    skos:definition "医学で、脇の下などから不快臭を伴う汗が出る症状。「땀 악취증(臭汗症)」の元の用語。"@ja ;
+    kg:japaneseEquivalent "腋臭症"@ja ;
+    kg:englishEquivalent "hircismus; osmidrosis axillae"@en .

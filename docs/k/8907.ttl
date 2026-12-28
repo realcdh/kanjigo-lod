@@ -1,0 +1,448 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8907.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8907#kanji> a kg:Kanji ;
+    rdfs:label "複"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901638 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151700000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8907#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#r1> a kg:SoundPair ;
+    kg:onyomi "フク"@ja-Kana ;
+    kg:hangul "복"@ko ;
+    kg:wordCount 17 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59560> a ontolex:Word ;
+    rdfs:label "복사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59560> ;
+    kg:japaneseForm "複写"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji> ;
+    kg:japaneseReading "ふくしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59560> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E5%86%99> ;
+    kg:jmdictEntry "1501390" ;
+    ontolex:denotes wd:Q1156791 ;
+    kg:japaneseLexeme wd:L1478680 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59560-1>, <https://realcdh.github.io/kanjigo-lod/k/8907#s59560-2>, <https://realcdh.github.io/kanjigo-lod/k/8907#s59560-3> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59560> a ontolex:Form ;
+    ontolex:writtenRep "복사"@ko, "複寫"@ko-Hani ;
+    ontolex:phoneticRep "복싸"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59560-1> a ontolex:LexicalSense ;
+    skos:definition "元のものを他のところにそのまま写しておくこと。"@ja ;
+    kg:japaneseEquivalent "複写"@ja, "コピー"@ja ;
+    kg:englishEquivalent "copy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59560-2> a ontolex:LexicalSense ;
+    skos:definition "文書、絵、写真などを機械を利用して紙などに写し取ること。"@ja ;
+    kg:japaneseEquivalent "複写"@ja, "コピー"@ja ;
+    kg:englishEquivalent "copy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59560-3> a ontolex:LexicalSense ;
+    skos:definition "コンピューターで、同じファイルを作って他のところに移すこと。"@ja ;
+    kg:japaneseEquivalent "複写"@ja, "コピー"@ja ;
+    kg:englishEquivalent "copy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59542> a ontolex:Word ;
+    rdfs:label "복도"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59542> ;
+    kg:japaneseForm "複道"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9053#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59542> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59542-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59542> a ontolex:Form ;
+    ontolex:writtenRep "복도"@ko, "複道"@ko-Hani ;
+    ontolex:phoneticRep "복또"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59542-1> a ontolex:LexicalSense ;
+    skos:definition "建物の中でそれぞれの部屋をつなぐ通路。"@ja ;
+    kg:japaneseEquivalent "廊下"@ja ;
+    kg:englishEquivalent "corridor; hallway"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w601599> a ontolex:Word ;
+    rdfs:label "복사실"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f601599> ;
+    kg:japaneseForm "複写室"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5BA4#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601599> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s601599-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f601599> a ontolex:Form ;
+    ontolex:writtenRep "복사실"@ko, "複寫室"@ko-Hani ;
+    ontolex:phoneticRep "복싸실"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s601599-1> a ontolex:LexicalSense ;
+    skos:definition "コピーをするように仕組まれた部屋。"@ja ;
+    kg:japaneseEquivalent "コピー室"@ja ;
+    kg:englishEquivalent "copy room"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59546> a ontolex:Word ;
+    rdfs:label "복리"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59546> ;
+    kg:japaneseForm "複利"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5229#kanji> ;
+    kg:japaneseReading "ふくり"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59546> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E5%88%A9> ;
+    kg:jmdictEntry "1501470" ;
+    kg:japaneseLexeme wd:L1478675 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59546-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59546> a ontolex:Form ;
+    ontolex:writtenRep "복리"@ko, "複利"@ko-Hani ;
+    ontolex:phoneticRep "봉니"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59546-1> a ontolex:LexicalSense ;
+    skos:definition "元金に利息を加えた合計をまた新元金として計算する利息。"@ja ;
+    kg:japaneseEquivalent "複利"@ja ;
+    kg:englishEquivalent "compound interest"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w60194> a ontolex:Word ;
+    rdfs:label "복합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f60194> ;
+    kg:japaneseForm "複合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "ふくごう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60194> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E5%90%88> ;
+    kg:jmdictEntry "1501320" ;
+    kg:japaneseLexeme wd:L1478673 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s60194-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f60194> a ontolex:Form ;
+    ontolex:writtenRep "복합"@ko, "複合"@ko-Hani ;
+    ontolex:phoneticRep "보캅"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s60194-1> a ontolex:LexicalSense ;
+    skos:definition "2つ以上が合わさって1つになること。また、2つ以上を1つに合わせること。"@ja ;
+    kg:japaneseEquivalent "複合"@ja ;
+    kg:englishEquivalent "compounding; mixing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59579> a ontolex:Word ;
+    rdfs:label "복식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59579> ;
+    kg:japaneseForm "複式"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    kg:japaneseReading "ふくしき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59579> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E5%BC%8F> ;
+    kg:jmdictEntry "1501380" ;
+    kg:japaneseLexeme wd:L1478674 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59579-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59579> a ontolex:Form ;
+    ontolex:writtenRep "복식"@ko, "複式"@ko-Hani ;
+    ontolex:phoneticRep "복씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59579-1> a ontolex:LexicalSense ;
+    skos:definition "テニス・卓球・バドミントンなどで、二人一組になって行う競技。"@ja ;
+    kg:japaneseEquivalent "ダブルス"@ja, "複試合"@ja ;
+    kg:englishEquivalent "doubles"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59572> a ontolex:Word ;
+    rdfs:label "복수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59572> ;
+    kg:japaneseForm "複数"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji> ;
+    kg:japaneseReading "ふくすう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59572> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E6%95%B0> ;
+    kg:jmdictEntry "1501400" ;
+    kg:japaneseLexeme wd:L1478679 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59572-1>, <https://realcdh.github.io/kanjigo-lod/k/8907#s59572-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59572> a ontolex:Form ;
+    ontolex:writtenRep "복수"@ko, "複數"@ko-Hani ;
+    ontolex:phoneticRep "복쑤"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59572-1> a ontolex:LexicalSense ;
+    skos:definition "2以上の数。"@ja ;
+    kg:japaneseEquivalent "複数"@ja ;
+    kg:englishEquivalent "plural; multiple"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59572-2> a ontolex:LexicalSense ;
+    skos:definition "文法で、2以上の人や事物を表す語。または、そのような名詞を受ける動詞・形容詞などの形式。"@ja ;
+    kg:japaneseEquivalent "複数"@ja ;
+    kg:englishEquivalent "plural"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59472> a ontolex:Word ;
+    rdfs:label "복제"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59472> ;
+    kg:japaneseForm "複製"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88FD#kanji> ;
+    kg:japaneseReading "ふくせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59472> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E8%A3%BD> ;
+    kg:jmdictEntry "1501440" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00577068> ;
+    kg:japaneseLexeme wd:L1478677 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59472-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59472> a ontolex:Form ;
+    ontolex:writtenRep "복제"@ko, "複製"@ko-Hani ;
+    ontolex:phoneticRep "복쩨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59472-1> a ontolex:LexicalSense ;
+    skos:definition "もとの物と同じ物を別に作ること。また、そのようにして作ったもの。"@ja ;
+    kg:japaneseEquivalent "複製"@ja, "コピー"@ja ;
+    kg:englishEquivalent "reproduction; replication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59563> a ontolex:Word ;
+    rdfs:label "복사본"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59563> ;
+    kg:japaneseForm "複写本"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59563> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59563-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59563> a ontolex:Form ;
+    ontolex:writtenRep "복사본"@ko, "複寫本"@ko-Hani ;
+    ontolex:phoneticRep "복싸본"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59563-1> a ontolex:LexicalSense ;
+    skos:definition "元本（オリジナル）と同じく写したり、描いたり、印刷して作った本・書類。"@ja ;
+    kg:japaneseEquivalent "複写"@ja, "コピー"@ja ;
+    kg:englishEquivalent "copy; duplicate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59568> a ontolex:Word ;
+    rdfs:label "복사판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59568> ;
+    kg:japaneseForm "複写版"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7248#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59568> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59568-1>, <https://realcdh.github.io/kanjigo-lod/k/8907#s59568-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59568> a ontolex:Form ;
+    ontolex:writtenRep "복사판"@ko, "複寫版"@ko-Hani ;
+    ontolex:phoneticRep "복싸판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59568-1> a ontolex:LexicalSense ;
+    skos:definition "ある事物や絵、文書を書き写すか、印刷して作ったもの。"@ja ;
+    kg:japaneseEquivalent "コピー"@ja, "複写"@ja ;
+    kg:englishEquivalent "copy; duplicate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59568-2> a ontolex:LexicalSense ;
+    skos:definition "（比喩的に）ある対象と様子が酷似している人や物。"@ja ;
+    kg:japaneseEquivalent "コピー"@ja, "複写"@ja, "そっくり"@ja ;
+    kg:englishEquivalent "copy; clone; replication"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w60206> a ontolex:Word ;
+    rdfs:label "복합체"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f60206> ;
+    kg:japaneseForm "複合体"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4F53#kanji> ;
+    kg:japaneseReading "ふくごうたい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60206> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E5%90%88%E4%BD%93> ;
+    kg:jmdictEntry "2397720" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s60206-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f60206> a ontolex:Form ;
+    ontolex:writtenRep "복합체"@ko, "複合體"@ko-Hani ;
+    ontolex:phoneticRep "보캅체"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s60206-1> a ontolex:LexicalSense ;
+    skos:definition "2つ以上の物体が結合して、1つになった物体。"@ja ;
+    kg:japaneseEquivalent "複合体"@ja ;
+    kg:englishEquivalent "complex; compound; composite"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w60209> a ontolex:Word ;
+    rdfs:label "복합적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f60209> ;
+    kg:japaneseForm "複合的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ふくごうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60209> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s60209-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f60209> a ontolex:Form ;
+    ontolex:writtenRep "복합적"@ko, "複合的"@ko-Hani ;
+    ontolex:phoneticRep "보캅쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s60209-1> a ontolex:LexicalSense ;
+    skos:definition "2つ以上が合わさって1つになっていること。"@ja ;
+    kg:japaneseEquivalent "複合的"@ja ;
+    kg:englishEquivalent "complex; multiple"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w60208> a ontolex:Word ;
+    rdfs:label "복합적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f60208> ;
+    kg:japaneseForm "複合的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ふくごうてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60208> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s60208-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f60208> a ontolex:Form ;
+    ontolex:writtenRep "복합적"@ko, "複合的"@ko-Hani ;
+    ontolex:phoneticRep "보캅쩍"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s60208-1> a ontolex:LexicalSense ;
+    skos:definition "二つ以上が合わさって一つになっているさま。"@ja ;
+    kg:japaneseEquivalent "複合的"@ja ;
+    kg:englishEquivalent "combined; complex"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w60197> a ontolex:Word ;
+    rdfs:label "복합어"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f60197> ;
+    kg:japaneseForm "複合語"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji> ;
+    kg:japaneseReading "ふくごうご"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60197> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E5%90%88%E8%AA%9E> ;
+    kg:jmdictEntry "1501330" ;
+    kg:japaneseLexeme wd:L1832669 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s60197-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f60197> a ontolex:Form ;
+    ontolex:writtenRep "복합어"@ko, "複合語"@ko-Hani ;
+    ontolex:phoneticRep "보카버"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s60197-1> a ontolex:LexicalSense ;
+    skos:definition "2つ以上の単語が結合して、新たに作られた単語。"@ja ;
+    kg:japaneseEquivalent "複合語"@ja ;
+    kg:englishEquivalent "compound"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59486> a ontolex:Word ;
+    rdfs:label "복제품"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59486> ;
+    kg:japaneseForm "複製品"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/54C1#kanji> ;
+    kg:japaneseReading "ふくせいひん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59486> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E8%A3%BD%E5%93%81> ;
+    kg:jmdictEntry "1946290" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59486-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59486> a ontolex:Form ;
+    ontolex:writtenRep "복제품"@ko, "複製品"@ko-Hani ;
+    ontolex:phoneticRep "복쩨품"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59486-1> a ontolex:LexicalSense ;
+    skos:definition "もとの物と同じく作った物品。"@ja ;
+    kg:japaneseEquivalent "複製品"@ja ;
+    kg:englishEquivalent "replica; reproduction; copy"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59484> a ontolex:Word ;
+    rdfs:label "복제판"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59484> ;
+    kg:japaneseForm "複製版"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7248#kanji> ;
+    kg:japaneseReading "ふくせいばん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59484> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59484-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59484> a ontolex:Form ;
+    ontolex:writtenRep "복제판"@ko, "複製版"@ko-Hani ;
+    ontolex:phoneticRep "복쩨판"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59484-1> a ontolex:LexicalSense ;
+    skos:definition "絵などの美術品をたくさんの人に紹介するため、もとの物と同じく作ったもの。"@ja ;
+    kg:japaneseEquivalent "複製版"@ja, "コピー"@ja ;
+    kg:englishEquivalent "duplicate"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59481> a ontolex:Word ;
+    rdfs:label "복제물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59481> ;
+    kg:japaneseForm "複製物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "ふくせいぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59481> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59481-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59481> a ontolex:Form ;
+    ontolex:writtenRep "복제물"@ko, "複製物"@ko-Hani ;
+    ontolex:phoneticRep "복쩨물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59481-1> a ontolex:LexicalSense ;
+    skos:definition "もとの物と同じく作った物。"@ja ;
+    kg:japaneseEquivalent "複製物"@ja, "クローン"@ja ;
+    kg:englishEquivalent "reproduction; copy; replica"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w60192> a ontolex:Word ;
+    rdfs:label "복잡성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f60192> ;
+    kg:japaneseForm "複雑性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96D1#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ふくざつせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=60192> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A4%87%E9%9B%91%E6%80%A7> ;
+    kg:jmdictEntry "2670530" ;
+    kg:japaneseLexeme wd:L1832678 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s60192-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f60192> a ontolex:Form ;
+    ontolex:writtenRep "복잡성"@ko, "複雜性"@ko-Hani ;
+    ontolex:phoneticRep "복짭썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s60192-1> a ontolex:LexicalSense ;
+    skos:definition "仕事や感情などが片付け難いほど入り混じっている性質。"@ja ;
+    kg:japaneseEquivalent "複雑性"@ja ;
+    kg:englishEquivalent "complexity; complexness"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8907#w59574> a ontolex:MultiwordExpression ;
+    rdfs:label "복수 명사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8907#f59574> ;
+    kg:japaneseForm "複数名詞"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6570#kanji>, <https://realcdh.github.io/kanjigo-lod/k/540D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A5E#kanji> ;
+    kg:japaneseReading "ふくすうめいし"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=59574> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8907#s59574-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8907#f59574> a ontolex:Form ;
+    ontolex:writtenRep "복수 명사"@ko, "複數名詞"@ko-Hani ;
+    ontolex:phoneticRep ""@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8907#s59574-1> a ontolex:LexicalSense ;
+    skos:definition "2つ以上の人や物を表す名詞。"@ja ;
+    kg:japaneseEquivalent "複数名詞"@ja ;
+    kg:englishEquivalent "plural noun"@en .

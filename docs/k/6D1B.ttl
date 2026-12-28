@@ -1,0 +1,37 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D1B.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/6D1B#kanji> a kg:Kanji ;
+    rdfs:label "洛"@ja ;
+    skos:exactMatch wd:Q109752225 .
+<https://realcdh.github.io/kanjigo-lod/k/6D1B#w68716> a ontolex:Word ;
+    rdfs:label "낙동강"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/6D1B#f68716> ;
+    kg:japaneseForm "洛東江"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/6D1B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6771#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C5F#kanji> ;
+    kg:japaneseReading "なくどんがん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68716> ;
+    ontolex:denotes wd:Q55501 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/6D1B#s68716-1> .
+<https://realcdh.github.io/kanjigo-lod/k/6D1B#f68716> a ontolex:Form ;
+    ontolex:writtenRep "낙동강"@ko, "洛東江"@ko-Hani ;
+    ontolex:phoneticRep "낙똥강"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/6D1B#s68716-1> a ontolex:LexicalSense ;
+    skos:definition "江原道(カンウォンド)の太白(テベク)山から始まって、慶尚南道(キョンサンナムド)と慶尚北道(キョンサンブクド)を経て、南海へ流れ込む川。韓半島で3番目に長い川で、川の下流には肥沃な平野が発達している。"@ja ;
+    kg:japaneseEquivalent "洛東江"@ja ;
+    kg:englishEquivalent "Nakdonggang River"@en .

@@ -1,0 +1,319 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9271.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9271#kanji> a kg:Kanji ;
+    rdfs:label "鉱"@ja ;
+    kg:koreanForm "鑛"@ko-Hani ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q54901320 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050150620000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9271#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "광"@ko ;
+    kg:wordCount 17 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w30970> a ontolex:Word ;
+    rdfs:label "광부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f30970> ;
+    kg:japaneseForm "鉱夫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/592B#kanji> ;
+    kg:japaneseReading "こうふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30970> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E5%A4%AB> ;
+    kg:jmdictEntry "1593030" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s30970-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f30970> a ontolex:Form ;
+    ontolex:writtenRep "광부"@ko, "鑛夫"@ko-Hani ;
+    ontolex:phoneticRep "광ː부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s30970-1> a ontolex:LexicalSense ;
+    skos:definition "鉱山で鉱物を採掘することを職業とする人。"@ja ;
+    kg:japaneseEquivalent "鉱夫"@ja ;
+    kg:englishEquivalent "miner"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w31411> a ontolex:Word ;
+    rdfs:label "광산"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f31411> ;
+    kg:japaneseForm "鉱山"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji> ;
+    kg:japaneseReading "こうざん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31411> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E5%B1%B1> ;
+    kg:jmdictEntry "1282570" ;
+    ontolex:denotes wd:Q820477 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566884> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s31411-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f31411> a ontolex:Form ;
+    ontolex:writtenRep "광산"@ko, "鑛山"@ko-Hani ;
+    ontolex:phoneticRep "광ː산"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s31411-1> a ontolex:LexicalSense ;
+    skos:definition "鉱物を採掘するところ。"@ja ;
+    kg:japaneseEquivalent "鉱山"@ja ;
+    kg:englishEquivalent "mine"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w31426> a ontolex:Word ;
+    rdfs:label "광업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f31426> ;
+    kg:japaneseForm "鉱業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "こうぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31426> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E6%A5%AD> ;
+    kg:jmdictEntry "1282560" ;
+    ontolex:denotes wd:Q44497 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566173> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s31426-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f31426> a ontolex:Form ;
+    ontolex:writtenRep "광업"@ko, "鑛業"@ko-Hani ;
+    ontolex:phoneticRep "광ː업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s31426-1> a ontolex:LexicalSense ;
+    skos:definition "鉱物を採掘したり加工したりする産業。"@ja ;
+    kg:japaneseEquivalent "鉱業"@ja ;
+    kg:englishEquivalent "mining industry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w30811> a ontolex:Word ;
+    rdfs:label "광천"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f30811> ;
+    kg:japaneseForm "鉱泉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CC9#kanji> ;
+    kg:japaneseReading "こうせん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30811> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E6%B3%89> ;
+    kg:jmdictEntry "1282630" ;
+    ontolex:denotes wd:Q1365924 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566710> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s30811-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f30811> a ontolex:Form ;
+    ontolex:writtenRep "광천"@ko, "鑛泉"@ko-Hani ;
+    ontolex:phoneticRep "광ː천"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s30811-1> a ontolex:LexicalSense ;
+    skos:definition "鉱物質をたくさん含んでいる泉。"@ja ;
+    kg:japaneseEquivalent "鉱泉"@ja ;
+    kg:englishEquivalent "mineral spring"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w30720> a ontolex:Word ;
+    rdfs:label "광물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f30720> ;
+    kg:japaneseForm "鉱物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "こうぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30720> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E7%89%A9> ;
+    kg:jmdictEntry "1282650" ;
+    ontolex:denotes wd:Q7946 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566084> ;
+    kg:japaneseLexeme wd:L1833547 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s30720-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f30720> a ontolex:Form ;
+    ontolex:writtenRep "광물"@ko, "鑛物"@ko-Hani ;
+    ontolex:phoneticRep "광ː물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s30720-1> a ontolex:LexicalSense ;
+    skos:definition "金・銀・鉄のような金属を含めた、自然から得られる無機物質。"@ja ;
+    kg:japaneseEquivalent "鉱物"@ja ;
+    kg:englishEquivalent "mineral"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w31414> a ontolex:Word ;
+    rdfs:label "광석"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f31414> ;
+    kg:japaneseForm "鉱石"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/77F3#kanji> ;
+    kg:japaneseReading "こうせき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31414> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E7%9F%B3> ;
+    kg:jmdictEntry "1282620" ;
+    ontolex:denotes wd:Q102798 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566705> ;
+    kg:japaneseLexeme wd:L1833550 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s31414-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f31414> a ontolex:Form ;
+    ontolex:writtenRep "광석"@ko, "鑛石"@ko-Hani ;
+    ontolex:phoneticRep "광ː석"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s31414-1> a ontolex:LexicalSense ;
+    skos:definition "経済的価値がある鉱物が入っている石。"@ja ;
+    kg:japaneseEquivalent "鉱石"@ja ;
+    kg:englishEquivalent "ore"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w30715> a ontolex:Word ;
+    rdfs:label "광맥"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f30715> ;
+    kg:japaneseForm "鉱脈"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8108#kanji> ;
+    kg:japaneseReading "こうみゃく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30715> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E8%84%88> ;
+    kg:jmdictEntry "1282670" ;
+    kg:japaneseLexeme wd:L1833165 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s30715-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f30715> a ontolex:Form ;
+    ontolex:writtenRep "광맥"@ko, "鑛脈"@ko-Hani ;
+    ontolex:phoneticRep "광ː맥"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s30715-1> a ontolex:LexicalSense ;
+    skos:definition "岩石の割れ目に有用鉱物がたくさんくっついている部分。"@ja ;
+    kg:japaneseEquivalent "鉱脈"@ja ;
+    kg:englishEquivalent "mineral vein"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w31413> a ontolex:Word ;
+    rdfs:label "광산촌"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f31413> ;
+    kg:japaneseForm "鉱山村"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C71#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6751#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31413> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s31413-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f31413> a ontolex:Form ;
+    ontolex:writtenRep "광산촌"@ko, "鑛山村"@ko-Hani ;
+    ontolex:phoneticRep "광ː산촌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s31413-1> a ontolex:LexicalSense ;
+    skos:definition "鉱山を中心に作られた村。"@ja ;
+    kg:japaneseEquivalent "鉱山の村"@ja ;
+    kg:englishEquivalent "mining town"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w31227> a ontolex:Word ;
+    rdfs:label "광공업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f31227> ;
+    kg:japaneseForm "鉱工業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "こうこうぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31227> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E5%B7%A5%E6%A5%AD> ;
+    kg:jmdictEntry "2402040" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s31227-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f31227> a ontolex:Form ;
+    ontolex:writtenRep "광공업"@ko, "鑛工業"@ko-Hani ;
+    ontolex:phoneticRep "광ː공업"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s31227-1> a ontolex:LexicalSense ;
+    skos:definition "鉱業と工業。"@ja ;
+    kg:japaneseEquivalent "鉱工業"@ja ;
+    kg:englishEquivalent "mining and manufacturing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w30812> a ontolex:Word ;
+    rdfs:label "광천수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f30812> ;
+    kg:japaneseForm "鉱泉水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6CC9#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "こうせんすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30812> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E6%B3%89%E6%B0%B4> ;
+    kg:jmdictEntry "2853839" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s30812-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f30812> a ontolex:Form ;
+    ontolex:writtenRep "광천수"@ko, "鑛泉水"@ko-Hani ;
+    ontolex:phoneticRep "광ː천수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s30812-1> a ontolex:LexicalSense ;
+    skos:definition "鉱泉から湧き出る水。"@ja ;
+    kg:japaneseEquivalent "鉱泉水"@ja ;
+    kg:englishEquivalent "mineral water"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w30959> a ontolex:Word ;
+    rdfs:label "광물성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f30959> ;
+    kg:japaneseForm "鉱物性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "こうぶつせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30959> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s30959-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f30959> a ontolex:Form ;
+    ontolex:writtenRep "광물성"@ko, "鑛物性"@ko-Hani ;
+    ontolex:phoneticRep "광ː물썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s30959-1> a ontolex:LexicalSense ;
+    skos:definition "鉱物からなること。または、鉱物の性質を持ったもの。"@ja ;
+    kg:japaneseEquivalent "鉱物性"@ja ;
+    kg:englishEquivalent "mineral"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w30961> a ontolex:Word ;
+    rdfs:label "광물질"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f30961> ;
+    kg:japaneseForm "鉱物質"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CEA#kanji> ;
+    kg:japaneseReading "こうぶつしつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=30961> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%89%B1%E7%89%A9%E8%B3%AA> ;
+    kg:jmdictEntry "1719810" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s30961-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f30961> a ontolex:Form ;
+    ontolex:writtenRep "광물질"@ko, "鑛物質"@ko-Hani ;
+    ontolex:phoneticRep "광ː물찔"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s30961-1> a ontolex:LexicalSense ;
+    skos:definition "鉱物を主成分とする物質。または、鉱物の性質を持った物質。"@ja ;
+    kg:japaneseEquivalent "鉱物質"@ja ;
+    kg:englishEquivalent "mineral matter"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9271#w31412> a ontolex:Word ;
+    rdfs:label "광산업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9271#f31412> ;
+    kg:japaneseForm "鉱産業"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9271#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7523#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31412> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9271#s31412-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9271#f31412> a ontolex:Form ;
+    ontolex:writtenRep "광산업"@ko, "鑛産業"@ko-Hani ;
+    ontolex:phoneticRep "광ː사넙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9271#s31412-1> a ontolex:LexicalSense ;
+    skos:definition "鉱物を生産する事業。"@ja ;
+    kg:japaneseEquivalent "鉱山業"@ja ;
+    kg:englishEquivalent "mining industry"@en .

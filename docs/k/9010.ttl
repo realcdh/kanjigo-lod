@@ -1,0 +1,43 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9010.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9010#kanji> a kg:Kanji ;
+    rdfs:label "逐"@ja ;
+    skos:exactMatch wd:Q55814895 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9010#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9010#r1> a kg:SoundPair ;
+    kg:onyomi "チク"@ja-Kana ;
+    kg:hangul "축"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailK ;
+    kg:final "ㄱ" .
+<https://realcdh.github.io/kanjigo-lod/k/9010#w82326> a ontolex:Word ;
+    rdfs:label "축출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9010#f82326> ;
+    kg:japaneseForm "逐出"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9010#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=82326> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9010#s82326-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9010#f82326> a ontolex:Form ;
+    ontolex:writtenRep "축출"@ko, "逐出"@ko-Hani ;
+    ontolex:phoneticRep "축출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9010#s82326-1> a ontolex:LexicalSense ;
+    skos:definition "ある地域や集団などから追い出したり追い払うこと。"@ja ;
+    kg:japaneseEquivalent "追い出し"@ja, "追放"@ja ;
+    kg:englishEquivalent "ousting; expulsion; driving out"@en .

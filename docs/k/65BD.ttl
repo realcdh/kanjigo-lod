@@ -1,0 +1,237 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65BD.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/65BD#kanji> a kg:Kanji ;
+    rdfs:label "施"@ja ;
+    skos:exactMatch wd:Q55765800 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/65BD#r1>, <https://realcdh.github.io/kanjigo-lod/k/65BD#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#r1> a kg:SoundPair ;
+    kg:onyomi "シ"@ja-Kana ;
+    kg:hangul "시"@ko ;
+    kg:wordCount 13 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#r2> a kg:SoundPair ;
+    kg:onyomi "セ"@ja-Kana ;
+    kg:hangul "시"@ko ;
+    kg:wordCount 2 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w65753> a ontolex:Word ;
+    rdfs:label "시행"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f65753> ;
+    kg:japaneseForm "施行"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/884C#kanji> ;
+    kg:japaneseReading "しこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65753> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%BD%E8%A1%8C> ;
+    kg:jmdictEntry "1579510" ;
+    kg:japaneseLexeme wd:L1370426 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s65753-1>, <https://realcdh.github.io/kanjigo-lod/k/65BD#s65753-2> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f65753> a ontolex:Form ;
+    ontolex:writtenRep "시행"@ko, "施行"@ko-Hani ;
+    ontolex:phoneticRep "시ː행"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s65753-1> a ontolex:LexicalSense ;
+    skos:definition "実際に行うこと。"@ja ;
+    kg:japaneseEquivalent "施行"@ja ;
+    kg:englishEquivalent "carrying out"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s65753-2> a ontolex:LexicalSense ;
+    skos:definition "法律や命令などを一般の人に知らせた後、実際にその効力を発生させること。"@ja ;
+    kg:japaneseEquivalent "施行"@ja ;
+    kg:englishEquivalent "enforcement"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w65121> a ontolex:Word ;
+    rdfs:label "시설"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f65121> ;
+    kg:japaneseForm "施設"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji> ;
+    kg:japaneseReading "しせつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65121> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%BD%E8%A8%AD> ;
+    kg:jmdictEntry "1310410" ;
+    kg:japaneseLexeme wd:L1523973 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s65121-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f65121> a ontolex:Form ;
+    ontolex:writtenRep "시설"@ko, "施設"@ko-Hani ;
+    ontolex:phoneticRep "시ː설"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s65121-1> a ontolex:LexicalSense ;
+    skos:definition "ある目的のために建物や道具、機械、装置などの物をつくること。また、そのつくられた物。"@ja ;
+    kg:japaneseEquivalent "施設"@ja ;
+    kg:englishEquivalent "facility; installation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w66068> a ontolex:Word ;
+    rdfs:label "시주"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f66068> ;
+    kg:japaneseForm "施主"@ja ;
+    kg:matchType kg:ShiftedMeaning ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E3B#kanji> ;
+    kg:japaneseReading "せしゅ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=66068> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%BD%E4%B8%BB> ;
+    kg:jmdictEntry "1646270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s66068-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f66068> a ontolex:Form ;
+    ontolex:writtenRep "시주"@ko, "施主"@ko-Hani ;
+    ontolex:phoneticRep "시ː주"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s66068-1> a ontolex:LexicalSense ;
+    skos:definition "仏教で、他人を助ける気持ちで条件なしに寺や僧に金やご飯などを与えること。"@ja ;
+    kg:japaneseEquivalent "布施"@ja ;
+    kg:englishEquivalent "offering; donation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w65836> a ontolex:Word ;
+    rdfs:label "시공"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f65836> ;
+    kg:japaneseForm "施工"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5DE5#kanji> ;
+    kg:japaneseReading "せこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65836> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%BD%E5%B7%A5> ;
+    kg:jmdictEntry "1618920" ;
+    kg:japaneseLexeme wd:L1370432 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s65836-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f65836> a ontolex:Form ;
+    ontolex:writtenRep "시공"@ko, "施工"@ko-Hani ;
+    ontolex:phoneticRep "시ː공"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s65836-1> a ontolex:LexicalSense ;
+    skos:definition "実際、工事をすること。"@ja ;
+    kg:japaneseEquivalent "施工"@ja ;
+    kg:englishEquivalent "construction; building"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w65694> a ontolex:Word ;
+    rdfs:label "시책"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f65694> ;
+    kg:japaneseForm "施策"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7B56#kanji> ;
+    kg:japaneseReading "しさく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=65694> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%BD%E7%AD%96> ;
+    kg:jmdictEntry "1310380" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s65694-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f65694> a ontolex:Form ;
+    ontolex:writtenRep "시책"@ko, "施策"@ko-Hani ;
+    ontolex:phoneticRep "시ː책"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s65694-1> a ontolex:LexicalSense ;
+    skos:definition "国家や行政機関が決めた計画や政策を施すこと。また、その政策。"@ja ;
+    kg:japaneseEquivalent "施策"@ja ;
+    kg:englishEquivalent "policy; measure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w85262> a ontolex:Word ;
+    rdfs:label "시술"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f85262> ;
+    kg:japaneseForm "施術"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8853#kanji> ;
+    kg:japaneseReading "しじゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85262> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%96%BD%E8%A1%93> ;
+    kg:jmdictEntry "1646600" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s85262-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f85262> a ontolex:Form ;
+    ontolex:writtenRep "시술"@ko, "施術"@ko-Hani ;
+    ontolex:phoneticRep "시ː술"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s85262-1> a ontolex:LexicalSense ;
+    skos:definition "病気や傷などを治療するための医学的な処置。また、そのこと。"@ja ;
+    kg:japaneseEquivalent "施術"@ja ;
+    kg:englishEquivalent "medical procedure; surgical procedure"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w85246> a ontolex:Word ;
+    rdfs:label "시상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f85246> ;
+    kg:japaneseForm "施賞"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85246> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s85246-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f85246> a ontolex:Form ;
+    ontolex:writtenRep "시상"@ko, "施賞"@ko-Hani ;
+    ontolex:phoneticRep "시ː상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s85246-1> a ontolex:LexicalSense ;
+    skos:definition "良くできたことや優れた成績を称える賞状・賞品・賞金などを与えること。"@ja ;
+    kg:japaneseEquivalent "授賞"@ja ;
+    kg:englishEquivalent "award"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w85256> a ontolex:Word ;
+    rdfs:label "시설물"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f85256> ;
+    kg:japaneseForm "施設物"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A2D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7269#kanji> ;
+    kg:japaneseReading "しせつぶつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85256> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s85256-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f85256> a ontolex:Form ;
+    ontolex:writtenRep "시설물"@ko, "施設物"@ko-Hani ;
+    ontolex:phoneticRep "시ː설물"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s85256-1> a ontolex:LexicalSense ;
+    skos:definition "ある目的のために作っておいた建物や道具、機械、装置などの物。"@ja ;
+    kg:japaneseEquivalent "施設物"@ja ;
+    kg:englishEquivalent "facility; establishment"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w85249> a ontolex:Word ;
+    rdfs:label "시상대"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f85249> ;
+    kg:japaneseForm "施賞台"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F0#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85249> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s85249-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f85249> a ontolex:Form ;
+    ontolex:writtenRep "시상대"@ko, "施賞臺"@ko-Hani ;
+    ontolex:phoneticRep "시ː상대"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s85249-1> a ontolex:LexicalSense ;
+    skos:definition "競技や試合などで優れた成績を収めた選手が上がって賞をもらう所。"@ja ;
+    kg:japaneseEquivalent "表彰台"@ja, "授賞台"@ja, "受賞台"@ja, "ポディウム"@ja ;
+    kg:englishEquivalent "podium"@en .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#w85250> a ontolex:Word ;
+    rdfs:label "시상식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/65BD#f85250> ;
+    kg:japaneseForm "施賞式"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/65BD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CDE#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85250> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/65BD#s85250-1> .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#f85250> a ontolex:Form ;
+    ontolex:writtenRep "시상식"@ko, "施賞式"@ko-Hani ;
+    ontolex:phoneticRep "시ː상식"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/65BD#s85250-1> a ontolex:LexicalSense ;
+    skos:definition "良くできたことや優れた成績を称える賞状・賞品・賞金などを与える儀式。"@ja ;
+    kg:japaneseEquivalent "授賞式"@ja ;
+    kg:englishEquivalent "awards ceremony"@en .

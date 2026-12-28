@@ -1,0 +1,191 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9999.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/9999#kanji> a kg:Kanji ;
+    rdfs:label "香"@ja ;
+    kg:grade 4 ;
+    skos:exactMatch wd:Q55814485 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210040140660000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/9999#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#r1> a kg:SoundPair ;
+    kg:onyomi "コウ"@ja-Kana ;
+    kg:hangul "향"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/9999#w85817> a ontolex:Word ;
+    rdfs:label "향"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9999#f85817> ;
+    kg:japaneseForm "香"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9999#kanji> ;
+    kg:japaneseReading "こう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85817> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%99> ;
+    kg:jmdictEntry "1956250" ;
+    ontolex:denotes wd:Q273131 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9999#s85817-1>, <https://realcdh.github.io/kanjigo-lod/k/9999#s85817-2> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#f85817> a ontolex:Form ;
+    ontolex:writtenRep "향"@ko, "香"@ko-Hani ;
+    ontolex:phoneticRep "향"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s85817-1> a ontolex:LexicalSense ;
+    skos:definition "葬式や祭祀の時に用いる、火をつけて香りを出すもの。"@ja ;
+    kg:japaneseEquivalent "線香"@ja, "香"@ja ;
+    kg:englishEquivalent "incense"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s85817-2> a ontolex:LexicalSense ;
+    skos:definition "いい匂い。"@ja ;
+    kg:japaneseEquivalent "香り"@ja, "香気"@ja ;
+    kg:englishEquivalent "scent; fragrance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9999#w72483> a ontolex:Word ;
+    rdfs:label "향기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9999#f72483> ;
+    kg:japaneseForm "香気"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9999#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C17#kanji> ;
+    kg:japaneseReading "こうき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=72483> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%99%E6%B0%97> ;
+    kg:jmdictEntry "1283020" ;
+    kg:japaneseLexeme wd:L1083981 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9999#s72483-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#f72483> a ontolex:Form ;
+    ontolex:writtenRep "향기"@ko, "香氣"@ko-Hani ;
+    ontolex:phoneticRep "향기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s72483-1> a ontolex:LexicalSense ;
+    skos:definition "いい匂い。"@ja ;
+    kg:japaneseEquivalent "香り"@ja, "香気"@ja ;
+    kg:englishEquivalent "scent; fragrance"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9999#w73067> a ontolex:Word ;
+    rdfs:label "향수"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9999#f73067> ;
+    kg:japaneseForm "香水"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9999#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C34#kanji> ;
+    kg:japaneseReading "こうすい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=73067> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%99%E6%B0%B4> ;
+    kg:jmdictEntry "1283060" ;
+    ontolex:denotes wd:Q131746 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566753> ;
+    kg:japaneseLexeme wd:L1085502 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9999#s73067-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#f73067> a ontolex:Form ;
+    ontolex:writtenRep "향수"@ko, "香水"@ko-Hani ;
+    ontolex:phoneticRep "향수"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s73067-1> a ontolex:LexicalSense ;
+    skos:definition "身体・衣服などにつける、いい香りのする液体。"@ja ;
+    kg:japaneseEquivalent "香水"@ja ;
+    kg:englishEquivalent "perfume"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9999#w85092> a ontolex:Word ;
+    rdfs:label "향신료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9999#f85092> ;
+    kg:japaneseForm "香辛料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9999#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8F9B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "こうしんりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85092> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%99%E8%BE%9B%E6%96%99> ;
+    kg:jmdictEntry "1283050" ;
+    ontolex:denotes wd:Q42527 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566727> ;
+    kg:japaneseLexeme wd:L1834027 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9999#s85092-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#f85092> a ontolex:Form ;
+    ontolex:writtenRep "향신료"@ko, "香辛料"@ko-Hani ;
+    ontolex:phoneticRep "향신뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s85092-1> a ontolex:LexicalSense ;
+    skos:definition "飲食物に辛味や香気を加える調味料。"@ja ;
+    kg:japaneseEquivalent "香辛料"@ja, "スパイス"@ja ;
+    kg:englishEquivalent "spice; seasoning"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9999#w85084> a ontolex:Word ;
+    rdfs:label "향료"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9999#f85084> ;
+    kg:japaneseForm "香料"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9999#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6599#kanji> ;
+    kg:japaneseReading "こうりょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85084> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%99%E6%96%99> ;
+    kg:jmdictEntry "1283160" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566653> ;
+    kg:japaneseLexeme wd:L1087649 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9999#s85084-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#f85084> a ontolex:Form ;
+    ontolex:writtenRep "향료"@ko, "香料"@ko-Hani ;
+    ontolex:phoneticRep "향뇨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s85084-1> a ontolex:LexicalSense ;
+    skos:definition "芳香を付けるのに用いられる物質。"@ja ;
+    kg:japaneseEquivalent "香料"@ja ;
+    kg:englishEquivalent "spice; herb"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9999#w85083> a ontolex:Word ;
+    rdfs:label "향로"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9999#f85083> ;
+    kg:japaneseForm "香炉"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9999#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7089#kanji> ;
+    kg:japaneseReading "こうろ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85083> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A6%99%E7%82%89> ;
+    kg:jmdictEntry "1283170" ;
+    ontolex:denotes wd:Q1264081 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00566635> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9999#s85083-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#f85083> a ontolex:Form ;
+    ontolex:writtenRep "향로"@ko, "香爐"@ko-Hani ;
+    ontolex:phoneticRep "향노"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s85083-1> a ontolex:LexicalSense ;
+    skos:definition "香をたくための小さい火鉢。"@ja ;
+    kg:japaneseEquivalent "香炉"@ja ;
+    kg:englishEquivalent "censer; incense brazier"@en .
+<https://realcdh.github.io/kanjigo-lod/k/9999#w85100> a ontolex:Word ;
+    rdfs:label "향취"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/9999#f85100> ;
+    kg:japaneseForm "香臭"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/9999#kanji>, <https://realcdh.github.io/kanjigo-lod/k/81ED#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=85100> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/9999#s85100-1> .
+<https://realcdh.github.io/kanjigo-lod/k/9999#f85100> a ontolex:Form ;
+    ontolex:writtenRep "향취"@ko, "香臭"@ko-Hani ;
+    ontolex:phoneticRep "향취"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/9999#s85100-1> a ontolex:LexicalSense ;
+    skos:definition "香ばしい匂い。"@ja ;
+    kg:japaneseEquivalent "香り"@ja, "香気"@ja ;
+    kg:englishEquivalent "fragrance; scent"@en .

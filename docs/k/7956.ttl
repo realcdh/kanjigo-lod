@@ -1,0 +1,195 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7956.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/7956#kanji> a kg:Kanji ;
+    rdfs:label "祖"@ja ;
+    kg:grade 5 ;
+    skos:exactMatch wd:Q2402192 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210050151230000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/7956#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#r1> a kg:SoundPair ;
+    kg:onyomi "ソ"@ja-Kana ;
+    kg:hangul "조"@ko ;
+    kg:wordCount 22 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/7956#w75792> a ontolex:Word ;
+    rdfs:label "조상"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7956#f75792> ;
+    kg:japaneseForm "祖上"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4E0A#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75792> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7956#s75792-1>, <https://realcdh.github.io/kanjigo-lod/k/7956#s75792-2>, <https://realcdh.github.io/kanjigo-lod/k/7956#s75792-3> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#f75792> a ontolex:Form ;
+    ontolex:writtenRep "조상"@ko, "祖上"@ko-Hani ;
+    ontolex:phoneticRep "조상"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75792-1> a ontolex:LexicalSense ;
+    skos:definition "一族で先に生まれて、生きて、亡くなった人。"@ja ;
+    kg:japaneseEquivalent "祖先"@ja, "先祖"@ja ;
+    kg:englishEquivalent "ancestor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75792-2> a ontolex:LexicalSense ;
+    skos:definition "自分が生きている世代以前のすべての世代。"@ja ;
+    kg:japaneseEquivalent "祖先"@ja, "先祖"@ja ;
+    kg:englishEquivalent "ancestor; ancestry"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75792-3> a ontolex:LexicalSense ;
+    skos:definition "何かが新しく発生して発展していく根本になるもの。"@ja ;
+    kg:japaneseEquivalent "祖先"@ja ;
+    kg:englishEquivalent "ancestor"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#w75580> a ontolex:Word ;
+    rdfs:label "조국"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7956#f75580> ;
+    kg:japaneseForm "祖国"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji> ;
+    kg:japaneseReading "そこく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75580> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A5%96%E5%9B%BD> ;
+    kg:jmdictEntry "1396800" ;
+    ontolex:denotes wd:Q642555 ;
+    kg:japaneseLexeme wd:L1262929 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7956#s75580-1>, <https://realcdh.github.io/kanjigo-lod/k/7956#s75580-2> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#f75580> a ontolex:Form ;
+    ontolex:writtenRep "조국"@ko, "祖國"@ko-Hani ;
+    ontolex:phoneticRep "조국"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75580-1> a ontolex:LexicalSense ;
+    skos:definition "祖先からずっと住んできた国。"@ja ;
+    kg:japaneseEquivalent "祖国"@ja ;
+    kg:englishEquivalent "motherland"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75580-2> a ontolex:LexicalSense ;
+    skos:definition "自分の国籍が属している国。"@ja ;
+    kg:japaneseEquivalent "祖国"@ja ;
+    kg:englishEquivalent "one's country"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#w75332> a ontolex:Word ;
+    rdfs:label "조손"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7956#f75332> ;
+    kg:japaneseForm "祖孫"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B6B#kanji> ;
+    kg:japaneseReading "そそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75332> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7956#s75332-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#f75332> a ontolex:Form ;
+    ontolex:writtenRep "조손"@ko, "祖孫"@ko-Hani ;
+    ontolex:phoneticRep "조손"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75332-1> a ontolex:LexicalSense ;
+    skos:definition "祖父母と孫。"@ja ;
+    kg:japaneseEquivalent "祖孫"@ja ;
+    kg:englishEquivalent "grandparent and grandchild"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#w75548> a ontolex:Word ;
+    rdfs:label "조모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7956#f75548> ;
+    kg:japaneseForm "祖母"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    kg:japaneseReading "そぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75548> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A5%96%E6%AF%8D> ;
+    kg:jmdictEntry "1396860" ;
+    kg:japaneseLexeme wd:L1317371 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7956#s75548-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#f75548> a ontolex:Form ;
+    ontolex:writtenRep "조모"@ko, "祖母"@ko-Hani ;
+    ontolex:phoneticRep "조모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75548-1> a ontolex:LexicalSense ;
+    skos:definition "父の母。また、母の母。"@ja ;
+    kg:japaneseEquivalent "祖母"@ja ;
+    kg:englishEquivalent "grandmother"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#w75303> a ontolex:Word ;
+    rdfs:label "조부"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7956#f75303> ;
+    kg:japaneseForm "祖父"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7236#kanji> ;
+    kg:japaneseReading "そふ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75303> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A5%96%E7%88%B6> ;
+    kg:jmdictEntry "1396840" ;
+    kg:japaneseLexeme wd:L1317370 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7956#s75303-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#f75303> a ontolex:Form ;
+    ontolex:writtenRep "조부"@ko, "祖父"@ko-Hani ;
+    ontolex:phoneticRep "조부"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75303-1> a ontolex:LexicalSense ;
+    skos:definition "父の父。また、母の父。"@ja ;
+    kg:japaneseEquivalent "祖父"@ja ;
+    kg:englishEquivalent "grandfather"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#w75581> a ontolex:Word ;
+    rdfs:label "조국애"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7956#f75581> ;
+    kg:japaneseForm "祖国愛"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/56FD#kanji>, <https://realcdh.github.io/kanjigo-lod/k/611B#kanji> ;
+    kg:japaneseReading "そこくあい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75581> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A5%96%E5%9B%BD%E6%84%9B> ;
+    kg:jmdictEntry "1696930" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7956#s75581-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#f75581> a ontolex:Form ;
+    ontolex:writtenRep "조국애"@ko, "祖國愛"@ko-Hani ;
+    ontolex:phoneticRep "조구개"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75581-1> a ontolex:LexicalSense ;
+    skos:definition "祖国を愛する気持ち。"@ja ;
+    kg:japaneseEquivalent "祖国愛"@ja ;
+    kg:englishEquivalent "patriotism"@en .
+<https://realcdh.github.io/kanjigo-lod/k/7956#w75304> a ontolex:Word ;
+    rdfs:label "조부모"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/7956#f75304> ;
+    kg:japaneseForm "祖父母"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/7956#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7236#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6BCD#kanji> ;
+    kg:japaneseReading "そふぼ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75304> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%A5%96%E7%88%B6%E6%AF%8D> ;
+    kg:jmdictEntry "1396850" ;
+    ontolex:denotes wd:Q167918 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01112876> ;
+    kg:japaneseLexeme wd:L1555295 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/7956#s75304-1> .
+<https://realcdh.github.io/kanjigo-lod/k/7956#f75304> a ontolex:Form ;
+    ontolex:writtenRep "조부모"@ko, "祖父母"@ko-Hani ;
+    ontolex:phoneticRep "조부모"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/7956#s75304-1> a ontolex:LexicalSense ;
+    skos:definition "祖父と祖母。"@ja ;
+    kg:japaneseEquivalent "祖父母"@ja ;
+    kg:englishEquivalent "grandparents"@en .

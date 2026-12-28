@@ -1,0 +1,703 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8EE2.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji> a kg:Kanji ;
+    rdfs:label "転"@ja ;
+    kg:koreanForm "顚"@ko-Hani, "轉"@ko-Hani ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874997 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030131350000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8EE2#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#r1> a kg:SoundPair ;
+    kg:onyomi "テン"@ja-Kana ;
+    kg:hangul "전"@ko ;
+    kg:wordCount 52 ;
+    kg:tail kg:TailN ;
+    kg:final "ㄴ" .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74852> a ontolex:Word ;
+    rdfs:label "전복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74852> ;
+    kg:japaneseForm "転覆"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8986#kanji> ;
+    kg:japaneseReading "てんぷく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74852> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%A1%9A%E8%A6%86> ;
+    kg:jmdictEntry "1441340" ;
+    kg:japaneseLexeme wd:L1226495 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74852-1>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74852-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74852> a ontolex:Form ;
+    ontolex:writtenRep "전복"@ko, "顚覆"@ko-Hani ;
+    ontolex:phoneticRep "전ː복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74852-1> a ontolex:LexicalSense ;
+    skos:definition "車や船などがひっくり返ること。"@ja ;
+    kg:japaneseEquivalent "転覆"@ja, "顛覆"@ja ;
+    kg:englishEquivalent "flipping"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74852-2> a ontolex:LexicalSense ;
+    skos:definition "社会体制や政権を打ち倒すこと。"@ja ;
+    kg:japaneseEquivalent "転覆"@ja, "顛覆"@ja ;
+    kg:englishEquivalent "overthrow"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w87231> a ontolex:Word ;
+    rdfs:label "전"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f87231> ;
+    kg:japaneseForm "転"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji> ;
+    kg:japaneseReading "てん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87231> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2> ;
+    kg:jmdictEntry "2670930" ;
+    kg:japaneseLexeme wd:L1221025 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s87231-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f87231> a ontolex:Form ;
+    ontolex:writtenRep "전"@ko, "轉"@ko-Hani ;
+    ontolex:phoneticRep "전ː"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s87231-1> a ontolex:LexicalSense ;
+    skos:definition "文章や詩の内容を起承転結の4段階に分ける際、文章の流れが決定的な方向に変わる3番目の段階。"@ja ;
+    kg:japaneseEquivalent "転"@ja ;
+    kg:englishEquivalent "climax"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74814> a ontolex:Word ;
+    rdfs:label "전임"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74814> ;
+    kg:japaneseForm "転任"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/4EFB#kanji> ;
+    kg:japaneseReading "てんにん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74814> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E4%BB%BB> ;
+    kg:jmdictEntry "1441320" ;
+    kg:japaneseLexeme wd:L1414091 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74814-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74814> a ontolex:Form ;
+    ontolex:writtenRep "전임"@ko, "轉任"@ko-Hani ;
+    ontolex:phoneticRep "저ː님"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74814-1> a ontolex:LexicalSense ;
+    skos:definition "勤務地や業務を他の場所や部署に変えること。"@ja ;
+    kg:japaneseEquivalent "転任"@ja ;
+    kg:englishEquivalent "transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74816> a ontolex:Word ;
+    rdfs:label "전입"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74816> ;
+    kg:japaneseForm "転入"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji> ;
+    kg:japaneseReading "てんにゅう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74816> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%85%A5> ;
+    kg:jmdictEntry "1441300" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74816-1>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74816-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74816> a ontolex:Form ;
+    ontolex:writtenRep "전입"@ko, "轉入"@ko-Hani ;
+    ontolex:phoneticRep "저ː닙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74816-1> a ontolex:LexicalSense ;
+    skos:definition "住んでいた所から新しい所に住所を移してくること。"@ja ;
+    kg:japaneseEquivalent "転入"@ja ;
+    kg:englishEquivalent "moving in"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74816-2> a ontolex:LexicalSense ;
+    skos:definition "新しい会社や学校などに移ってくること。"@ja ;
+    kg:japaneseEquivalent "転入"@ja ;
+    kg:englishEquivalent "transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74000> a ontolex:Word ;
+    rdfs:label "전사"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74000> ;
+    kg:japaneseForm "転写"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5199#kanji> ;
+    kg:japaneseReading "てんしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74000> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%86%99> ;
+    kg:jmdictEntry "1441170" ;
+    kg:japaneseLexeme wd:L1414106 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74000-1>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74000-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74000> a ontolex:Form ;
+    ontolex:writtenRep "전사"@ko, "轉寫"@ko-Hani ;
+    ontolex:phoneticRep "전ː사"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74000-1> a ontolex:LexicalSense ;
+    skos:definition "文章や絵などを写し取ること。"@ja ;
+    kg:japaneseEquivalent "転写"@ja ;
+    kg:englishEquivalent "copying"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74000-2> a ontolex:LexicalSense ;
+    skos:definition "音声を文字にすること。"@ja ;
+    kg:japaneseEquivalent "テープ起こし"@ja ;
+    kg:englishEquivalent "transcription"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75079> a ontolex:Word ;
+    rdfs:label "전출"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75079> ;
+    kg:japaneseForm "転出"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/51FA#kanji> ;
+    kg:japaneseReading "てんしゅつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75079> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%87%BA> ;
+    kg:jmdictEntry "1441200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75079-1>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75079-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75079> a ontolex:Form ;
+    ontolex:writtenRep "전출"@ko, "轉出"@ko-Hani ;
+    ontolex:phoneticRep "전ː출"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75079-1> a ontolex:LexicalSense ;
+    skos:definition "住んでいた所を離れて他の所に移り住むこと。"@ja ;
+    kg:japaneseEquivalent "転出"@ja ;
+    kg:englishEquivalent "leaving; moving out"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75079-2> a ontolex:LexicalSense ;
+    skos:definition "勤務していた職場や学校を出て他に移ること。"@ja ;
+    kg:japaneseEquivalent "転出"@ja ;
+    kg:englishEquivalent "transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74370> a ontolex:Word ;
+    rdfs:label "전근"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74370> ;
+    kg:japaneseForm "転勤"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/52E4#kanji> ;
+    kg:japaneseReading "てんきん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74370> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%8B%A4> ;
+    kg:jmdictEntry "1441120" ;
+    kg:japaneseLexeme wd:L1375604 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74370-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74370> a ontolex:Form ;
+    ontolex:writtenRep "전근"@ko, "轉勤"@ko-Hani ;
+    ontolex:phoneticRep "전ː근"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74370-1> a ontolex:LexicalSense ;
+    skos:definition "勤務地を移すこと。"@ja ;
+    kg:japaneseEquivalent "転勤"@ja ;
+    kg:englishEquivalent "transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75112> a ontolex:Word ;
+    rdfs:label "전향"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75112> ;
+    kg:japaneseForm "転向"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5411#kanji> ;
+    kg:japaneseReading "てんこう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75112> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%90%91> ;
+    kg:jmdictEntry "1441130" ;
+    ontolex:denotes wd:Q385691 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572834> ;
+    kg:japaneseLexeme wd:L1833093 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75112-1>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75112-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75112> a ontolex:Form ;
+    ontolex:writtenRep "전향"@ko, "轉向"@ko-Hani ;
+    ontolex:phoneticRep "전ː향"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75112-1> a ontolex:LexicalSense ;
+    skos:definition "方向を変えること。"@ja ;
+    kg:japaneseEquivalent "転向"@ja ;
+    kg:englishEquivalent "change"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75112-2> a ontolex:LexicalSense ;
+    skos:definition "今まで持っていた思想や理念を変えること。"@ja ;
+    kg:japaneseEquivalent "転向"@ja ;
+    kg:englishEquivalent "change; conversion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74313> a ontolex:Word ;
+    rdfs:label "전매"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74313> ;
+    kg:japaneseForm "転売"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/58F2#kanji> ;
+    kg:japaneseReading "てんばい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74313> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%A3%B2> ;
+    kg:jmdictEntry "1441330" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/034951351> ;
+    kg:japaneseLexeme wd:L1414098 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74313-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74313> a ontolex:Form ;
+    ontolex:writtenRep "전매"@ko, "轉賣"@ko-Hani ;
+    ontolex:phoneticRep "전ː매"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74313-1> a ontolex:LexicalSense ;
+    skos:definition "買った物を他の人に売ること。"@ja ;
+    kg:japaneseEquivalent "転売"@ja, "又売り"@ja ;
+    kg:englishEquivalent "reselling"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75485> a ontolex:Word ;
+    rdfs:label "전가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75485> ;
+    kg:japaneseForm "転嫁"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5AC1#kanji> ;
+    kg:japaneseReading "てんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75485> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%AB%81> ;
+    kg:jmdictEntry "1441060" ;
+    kg:japaneseLexeme wd:L1036253 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75485-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75485> a ontolex:Form ;
+    ontolex:writtenRep "전가"@ko, "轉嫁"@ko-Hani ;
+    ontolex:phoneticRep "전ː가"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75485-1> a ontolex:LexicalSense ;
+    skos:definition "過失や責任などを他人に押し付けること。"@ja ;
+    kg:japaneseEquivalent "転嫁"@ja ;
+    kg:englishEquivalent "passing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75107> a ontolex:Word ;
+    rdfs:label "전학"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75107> ;
+    kg:japaneseForm "転学"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji> ;
+    kg:japaneseReading "てんがく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75107> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%AD%A6> ;
+    kg:jmdictEntry "1704150" ;
+    ontolex:denotes wd:Q11637506 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75107-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75107> a ontolex:Form ;
+    ontolex:writtenRep "전학"@ko, "轉學"@ko-Hani ;
+    ontolex:phoneticRep "전ː학"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75107-1> a ontolex:LexicalSense ;
+    skos:definition "通学していた学校から他の学校に移ること。"@ja ;
+    kg:japaneseEquivalent "転学"@ja, "転校"@ja ;
+    kg:englishEquivalent "transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74741> a ontolex:Word ;
+    rdfs:label "전역"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74741> ;
+    kg:japaneseForm "転役"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F79#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74741> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74741-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74741> a ontolex:Form ;
+    ontolex:writtenRep "전역"@ko, "轉役"@ko-Hani ;
+    ontolex:phoneticRep "저ː녁"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74741-1> a ontolex:LexicalSense ;
+    skos:definition "軍隊で、服務期間が終わって兵役を退いたり任務が変わったりすること。"@ja ;
+    kg:japaneseEquivalent "除隊"@ja, "退役"@ja ;
+    kg:englishEquivalent "discharge; transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w31696> a ontolex:Word ;
+    rdfs:label "전환"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f31696> ;
+    kg:japaneseForm "転換"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji> ;
+    kg:japaneseReading "てんかん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=31696> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E6%8F%9B> ;
+    kg:jmdictEntry "1441080" ;
+    kg:japaneseLexeme wd:L1414103 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s31696-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f31696> a ontolex:Form ;
+    ontolex:writtenRep "전환"@ko, "轉換"@ko-Hani ;
+    ontolex:phoneticRep "전ː환"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s31696-1> a ontolex:LexicalSense ;
+    skos:definition "他の方向や状態に変わったり変えたりすること。"@ja ;
+    kg:japaneseEquivalent "転換"@ja ;
+    kg:englishEquivalent "transition; change"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74727> a ontolex:Word ;
+    rdfs:label "전업"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74727> ;
+    kg:japaneseForm "転業"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/696D#kanji> ;
+    kg:japaneseReading "てんぎょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74727> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E6%A5%AD> ;
+    kg:jmdictEntry "1441110" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00572821> ;
+    kg:japaneseLexeme wd:L1414108 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74727-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74727> a ontolex:Form ;
+    ontolex:writtenRep "전업"@ko, "轉業"@ko-Hani ;
+    ontolex:phoneticRep "저ː넙"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74727-1> a ontolex:LexicalSense ;
+    skos:definition "職業を変えること。"@ja ;
+    kg:japaneseEquivalent "転業"@ja ;
+    kg:englishEquivalent "career change"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w93494> a ontolex:Word ;
+    rdfs:label "전기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f93494> ;
+    kg:japaneseForm "転機"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6A5F#kanji> ;
+    kg:japaneseReading "てんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=93494> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E6%A9%9F> ;
+    kg:jmdictEntry "1441090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s93494-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f93494> a ontolex:Form ;
+    ontolex:writtenRep "전기"@ko, "轉機"@ko-Hani ;
+    ontolex:phoneticRep "전ː기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s93494-1> a ontolex:LexicalSense ;
+    skos:definition "変わり目になるきっかけや時期。"@ja ;
+    kg:japaneseEquivalent "転機"@ja ;
+    kg:englishEquivalent "turning point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74767> a ontolex:Word ;
+    rdfs:label "전용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74767> ;
+    kg:japaneseForm "転用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "てんよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74767> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E7%94%A8> ;
+    kg:jmdictEntry "1441360" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74767-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74767> a ontolex:Form ;
+    ontolex:writtenRep "전용"@ko, "轉用"@ko-Hani ;
+    ontolex:phoneticRep "저ː뇽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74767-1> a ontolex:LexicalSense ;
+    skos:definition "計画通りに使わず、他の用途に使うこと。"@ja ;
+    kg:japaneseEquivalent "転用"@ja ;
+    kg:englishEquivalent "diversion"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74218> a ontolex:Word ;
+    rdfs:label "전과"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74218> ;
+    kg:japaneseForm "転科"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79D1#kanji> ;
+    kg:japaneseReading "てんか"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74218> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E7%A7%91> ;
+    kg:jmdictEntry "1704180" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74218-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74218> a ontolex:Form ;
+    ontolex:writtenRep "전과"@ko, "轉科"@ko-Hani ;
+    ontolex:phoneticRep "전ː꽈"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74218-1> a ontolex:LexicalSense ;
+    skos:definition "所属する学科や部署を変えること。"@ja ;
+    kg:japaneseEquivalent "転科"@ja ;
+    kg:englishEquivalent "changing one's major; transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74807> a ontolex:Word ;
+    rdfs:label "전이"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74807> ;
+    kg:japaneseForm "転移"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/79FB#kanji> ;
+    kg:japaneseReading "てんい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74807> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E7%A7%BB> ;
+    kg:jmdictEntry "1704200" ;
+    kg:japaneseLexeme wd:L1414096 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74807-1>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74807-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74807> a ontolex:Form ;
+    ontolex:writtenRep "전이"@ko, "轉移"@ko-Hani ;
+    ontolex:phoneticRep "저ː니"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74807-1> a ontolex:LexicalSense ;
+    skos:definition "席や位置などを他の所に移すこと。"@ja ;
+    kg:japaneseEquivalent "転移"@ja ;
+    kg:englishEquivalent "change; evolution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74807-2> a ontolex:LexicalSense ;
+    skos:definition "物事が時間の経過とともに変わること。"@ja ;
+    kg:japaneseEquivalent "転移"@ja ;
+    kg:englishEquivalent "change; evolution"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74556> a ontolex:Word ;
+    rdfs:label "전직"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74556> ;
+    kg:japaneseForm "転職"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8077#kanji> ;
+    kg:japaneseReading "てんしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74556> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E8%81%B7> ;
+    kg:jmdictEntry "1441210" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/01059266> ;
+    kg:japaneseLexeme wd:L1414113 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74556-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74556> a ontolex:Form ;
+    ontolex:writtenRep "전직"@ko, "轉職"@ko-Hani ;
+    ontolex:phoneticRep "전ː직"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74556-1> a ontolex:LexicalSense ;
+    skos:definition "職場や職業を変えること。"@ja ;
+    kg:japaneseEquivalent "転職"@ja ;
+    kg:englishEquivalent "career change"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74417> a ontolex:Word ;
+    rdfs:label "전락"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74417> ;
+    kg:japaneseForm "転落"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/843D#kanji> ;
+    kg:japaneseReading "てんらく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74417> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E8%90%BD> ;
+    kg:jmdictEntry "1441370" ;
+    kg:japaneseLexeme wd:L1414101 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74417-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74417> a ontolex:Form ;
+    ontolex:writtenRep "전락"@ko, "轉落"@ko-Hani ;
+    ontolex:phoneticRep "절ː락"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74417-1> a ontolex:LexicalSense ;
+    skos:definition "状態や身分が悪くなったり堕落したりすること。"@ja ;
+    kg:japaneseEquivalent "転落"@ja, "顛落"@ja ;
+    kg:englishEquivalent "reduction"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74850> a ontolex:Word ;
+    rdfs:label "전보"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74850> ;
+    kg:japaneseForm "転補"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/88DC#kanji> ;
+    kg:japaneseReading "てんぽ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74850> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E8%A3%9C> ;
+    kg:jmdictEntry "1704270" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74850-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74850> a ontolex:Form ;
+    ontolex:writtenRep "전보"@ko, "轉補"@ko-Hani ;
+    ontolex:phoneticRep "전ː보"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74850-1> a ontolex:LexicalSense ;
+    skos:definition "同じ職級の中で他の官職や席にかわって任ずること。"@ja ;
+    kg:japaneseEquivalent "転補"@ja ;
+    kg:englishEquivalent "transfer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74817> a ontolex:Word ;
+    rdfs:label "전입자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74817> ;
+    kg:japaneseForm "転入者"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8005#kanji> ;
+    kg:japaneseReading "てんにゅうしゃ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74817> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E5%85%A5%E8%80%85> ;
+    kg:jmdictEntry "2863591" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74817-1>, <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74817-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74817> a ontolex:Form ;
+    ontolex:writtenRep "전입자"@ko, "轉入者"@ko-Hani ;
+    ontolex:phoneticRep "저ː닙짜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74817-1> a ontolex:LexicalSense ;
+    skos:definition "住んでいた所から新しい所に住所を移してきた人。"@ja ;
+    kg:japaneseEquivalent "転入者"@ja ;
+    kg:englishEquivalent "a person moving in"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74817-2> a ontolex:LexicalSense ;
+    skos:definition "新しい会社や学校などに移ってきた人。"@ja ;
+    kg:japaneseEquivalent "転入者"@ja ;
+    kg:englishEquivalent "newcomer"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75108> a ontolex:Word ;
+    rdfs:label "전학생"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75108> ;
+    kg:japaneseForm "転学生"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B66#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75108> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75108-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75108> a ontolex:Form ;
+    ontolex:writtenRep "전학생"@ko, "轉學生"@ko-Hani ;
+    ontolex:phoneticRep "전ː학쌩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75108-1> a ontolex:LexicalSense ;
+    skos:definition "通学していた学校から他の学校に移ってきた生徒。"@ja ;
+    kg:japaneseEquivalent "転校生"@ja ;
+    kg:englishEquivalent "transfer student"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74743> a ontolex:Word ;
+    rdfs:label "전역식"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74743> ;
+    kg:japaneseForm "転役式"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F79#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5F0F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74743> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74743-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74743> a ontolex:Form ;
+    ontolex:writtenRep "전역식"@ko, "轉役式"@ko-Hani ;
+    ontolex:phoneticRep "저ː녁씩"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74743-1> a ontolex:LexicalSense ;
+    skos:definition "軍人が現役を終えて予備役になる時に行われる儀式。"@ja ;
+    kg:japaneseEquivalent "除隊式"@ja ;
+    kg:englishEquivalent "discharge ceremony"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75126> a ontolex:Word ;
+    rdfs:label "전환기"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75126> ;
+    kg:japaneseForm "転換期"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/671F#kanji> ;
+    kg:japaneseReading "てんかんき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75126> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E6%8F%9B%E6%9C%9F> ;
+    kg:jmdictEntry "1704250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75126-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75126> a ontolex:Form ;
+    ontolex:writtenRep "전환기"@ko, "轉換期"@ko-Hani ;
+    ontolex:phoneticRep "전ː환기"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75126-1> a ontolex:LexicalSense ;
+    skos:definition "方向や状態が変わる時期。"@ja ;
+    kg:japaneseEquivalent "転換期"@ja ;
+    kg:englishEquivalent "transition period; turning point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75128> a ontolex:Word ;
+    rdfs:label "전환점"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75128> ;
+    kg:japaneseForm "転換点"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/63DB#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70B9#kanji> ;
+    kg:japaneseReading "てんかんてん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75128> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%BB%A2%E6%8F%9B%E7%82%B9> ;
+    kg:jmdictEntry "2595870" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75128-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75128> a ontolex:Form ;
+    ontolex:writtenRep "전환점"@ko, "轉換點"@ko-Hani ;
+    ontolex:phoneticRep "전ː환쩜"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75128-1> a ontolex:LexicalSense ;
+    skos:definition "方向や状態が変わる契機や時点。"@ja ;
+    kg:japaneseEquivalent "転換点"@ja ;
+    kg:englishEquivalent "turning point"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w600236> a ontolex:MultiwordExpression ;
+    rdfs:label "전입 신고"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f600236> ;
+    kg:japaneseForm "転入申告"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5165#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7533#kanji>, <https://realcdh.github.io/kanjigo-lod/k/544A#kanji> ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=600236> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s600236-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f600236> a ontolex:Form ;
+    ontolex:writtenRep "전입 신고"@ko, "轉入申告"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s600236-1> a ontolex:LexicalSense ;
+    skos:definition "転居後、所轄官庁にその旨を知らせること。また、その書類。"@ja ;
+    kg:japaneseEquivalent "転入届"@ja ;
+    kg:englishEquivalent "move-in report"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74552> a ontolex:Word ;
+    rdfs:label "전지훈련"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74552> ;
+    kg:japaneseForm "転地訓錬"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A13#kanji>, <https://realcdh.github.io/kanjigo-lod/k/932C#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74552> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74552-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74552> a ontolex:Form ;
+    ontolex:writtenRep "전지훈련"@ko, "轉地訓鍊"@ko-Hani ;
+    ontolex:phoneticRep "전ː지훌련"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74552-1> a ontolex:LexicalSense ;
+    skos:definition "スポーツ選手が実力を伸ばすために、環境条件の違う所に行って実施する練習。"@ja ;
+    kg:japaneseEquivalent "キャンプ"@ja, "スプリングキャンプ"@ja ;
+    kg:englishEquivalent "out-of-town training"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w74158> a ontolex:MultiwordExpression ;
+    rdfs:label "전성 어미"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f74158> ;
+    kg:japaneseForm "転成語尾"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6210#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A9E#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C3E#kanji> ;
+    kg:japaneseReading "てんせいごび"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=74158> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s74158-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f74158> a ontolex:Form ;
+    ontolex:writtenRep "전성 어미"@ko, "轉成語尾"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s74158-1> a ontolex:LexicalSense ;
+    skos:definition "動詞や形容詞の語幹に付いて、動詞や形容詞に名詞、連体詞、副詞のような他の品詞の機能を持たせる語尾。"@ja ;
+    kg:japaneseEquivalent "転成語尾"@ja ;
+    kg:englishEquivalent "transformative ending"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#w75123> a ontolex:Word ;
+    rdfs:label "전화위복"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8EE2#f75123> ;
+    kg:japaneseForm "転禍為福"@ja ;
+    kg:matchType kg:NotInJMdict ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8EE2#kanji>, <https://realcdh.github.io/kanjigo-lod/k/798D#kanji>, <https://realcdh.github.io/kanjigo-lod/k/70BA#kanji>, <https://realcdh.github.io/kanjigo-lod/k/798F#kanji> ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75123> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8EE2#s75123-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#f75123> a ontolex:Form ;
+    ontolex:writtenRep "전화위복"@ko, "轉禍爲福"@ko-Hani ;
+    ontolex:phoneticRep "전ː화위복"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8EE2#s75123-1> a ontolex:LexicalSense ;
+    skos:definition "不幸なことがたくみに処理されて、逆に幸福のきっかけになること。"@ja ;
+    kg:japaneseEquivalent "禍を転じて福と為す"@ja ;
+    kg:englishEquivalent "blessing in disguise"@en .

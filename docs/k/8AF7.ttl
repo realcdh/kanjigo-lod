@@ -1,0 +1,107 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AF7.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#kanji> a kg:Kanji ;
+    rdfs:label "諷"@ja ;
+    skos:exactMatch wd:Q109762725 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/8AF7#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#r1> a kg:SoundPair ;
+    kg:onyomi "フウ"@ja-Kana ;
+    kg:hangul "풍"@ko ;
+    kg:wordCount 4 ;
+    kg:tail kg:TailLong ;
+    kg:final "ㅇ" .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#w84458> a ontolex:Word ;
+    rdfs:label "풍자"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AF7#f84458> ;
+    kg:japaneseForm "諷刺"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AF7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/523A#kanji> ;
+    kg:japaneseReading "ふうし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84458> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%AB%B7%E5%88%BA> ;
+    kg:jmdictEntry "1499860" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AF7#s84458-1>, <https://realcdh.github.io/kanjigo-lod/k/8AF7#s84458-2> .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#f84458> a ontolex:Form ;
+    ontolex:writtenRep "풍자"@ko, "諷刺"@ko-Hani ;
+    ontolex:phoneticRep "풍자"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#s84458-1> a ontolex:LexicalSense ;
+    skos:definition "人の欠陥を他の事にかこつけてあざけったり暴露したりして攻撃すること。"@ja ;
+    kg:japaneseEquivalent "風刺"@ja, "諷刺"@ja ;
+    kg:englishEquivalent "satire; innuendo"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#s84458-2> a ontolex:LexicalSense ;
+    skos:definition "文学作品などで、現実の不正や理不尽なことを当てこすったり、あざけりなどの形で表現すること。"@ja ;
+    kg:japaneseEquivalent "風刺"@ja, "諷刺"@ja ;
+    kg:englishEquivalent "satirize; lampoon"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#w84459> a ontolex:Word ;
+    rdfs:label "풍자성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AF7#f84459> ;
+    kg:japaneseForm "諷刺性"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AF7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/523A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6027#kanji> ;
+    kg:japaneseReading "ふうしせい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84459> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AF7#s84459-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#f84459> a ontolex:Form ;
+    ontolex:writtenRep "풍자성"@ko, "諷刺性"@ko-Hani ;
+    ontolex:phoneticRep "풍자썽"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#s84459-1> a ontolex:LexicalSense ;
+    skos:definition "風刺の性格をもつ特性。"@ja ;
+    kg:japaneseEquivalent "風刺性"@ja, "諷刺性"@ja ;
+    kg:englishEquivalent "satire; sarcasm"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#w84461> a ontolex:Word ;
+    rdfs:label "풍자적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AF7#f84461> ;
+    kg:japaneseForm "諷刺的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AF7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/523A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ふうしてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84461> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AF7#s84461-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#f84461> a ontolex:Form ;
+    ontolex:writtenRep "풍자적"@ko, "諷刺的"@ko-Hani ;
+    ontolex:phoneticRep "풍자적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#s84461-1> a ontolex:LexicalSense ;
+    skos:definition "風刺の性格をもつこと。"@ja ;
+    kg:japaneseEquivalent "風刺的"@ja, "諷刺的"@ja ;
+    kg:englishEquivalent "being satirical; being sarcastic"@en .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#w84460> a ontolex:Word ;
+    rdfs:label "풍자적"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/8AF7#f84460> ;
+    kg:japaneseForm "諷刺的"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/8AF7#kanji>, <https://realcdh.github.io/kanjigo-lod/k/523A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7684#kanji> ;
+    kg:japaneseReading "ふうしてき"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:adnominalAdjective ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=84460> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/8AF7#s84460-1> .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#f84460> a ontolex:Form ;
+    ontolex:writtenRep "풍자적"@ko, "諷刺的"@ko-Hani ;
+    ontolex:phoneticRep "풍자적"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/8AF7#s84460-1> a ontolex:LexicalSense ;
+    skos:definition "風刺の性格をもつさま。"@ja ;
+    kg:japaneseEquivalent "風刺的"@ja, "諷刺的"@ja ;
+    kg:englishEquivalent "satirical; sarcastic"@en .

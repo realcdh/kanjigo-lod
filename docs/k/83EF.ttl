@@ -1,0 +1,117 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/83EF.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/83EF#kanji> a kg:Kanji ;
+    rdfs:label "華"@ja ;
+    skos:exactMatch wd:Q55402228 ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/83EF#r1>, <https://realcdh.github.io/kanjigo-lod/k/83EF#r2> .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#r1> a kg:SoundPair ;
+    kg:onyomi "カ"@ja-Kana ;
+    kg:hangul "화"@ko ;
+    kg:wordCount 9 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#r2> a kg:SoundPair ;
+    kg:onyomi "ケ"@ja-Kana ;
+    kg:hangul "화"@ko ;
+    kg:wordCount 1 ;
+    kg:tail kg:TailOpen ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#w87579> a ontolex:Word ;
+    rdfs:label "화교"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83EF#f87579> ;
+    kg:japaneseForm "華僑"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/50D1#kanji> ;
+    kg:japaneseReading "かきょう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87579> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8F%AF%E5%83%91> ;
+    kg:jmdictEntry "1195500" ;
+    ontolex:denotes wd:Q779191 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00564773> ;
+    kg:japaneseLexeme wd:L1021217 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83EF#s87579-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#f87579> a ontolex:Form ;
+    ontolex:writtenRep "화교"@ko, "華僑"@ko-Hani ;
+    ontolex:phoneticRep "화교"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#s87579-1> a ontolex:LexicalSense ;
+    skos:definition "外国に住む中国人。"@ja ;
+    kg:japaneseEquivalent "華僑"@ja ;
+    kg:englishEquivalent "overseas Chinese"@en .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#w87551> a ontolex:Word ;
+    rdfs:label "화씨"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83EF#f87551> ;
+    kg:japaneseForm "華氏"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C0F#kanji> ;
+    kg:japaneseReading "かし"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87551> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8F%AF%E6%B0%8F> ;
+    kg:jmdictEntry "2039850" ;
+    ontolex:denotes wd:Q42289 ;
+    kg:japaneseLexeme wd:L1077240 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83EF#s87551-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#f87551> a ontolex:Form ;
+    ontolex:writtenRep "화씨"@ko, "華氏"@ko-Hani ;
+    ontolex:phoneticRep "화씨"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#s87551-1> a ontolex:LexicalSense ;
+    skos:definition "水の氷点を32度、沸点を212度にしてその間を等分した温度の単位。"@ja ;
+    kg:japaneseEquivalent "華氏"@ja ;
+    kg:englishEquivalent "Fahrenheit"@en .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#w87629> a ontolex:Word ;
+    rdfs:label "화촉"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83EF#f87629> ;
+    kg:japaneseForm "華燭"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/71ED#kanji> ;
+    kg:japaneseReading "かしょく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=87629> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%8F%AF%E7%87%AD> ;
+    kg:jmdictEntry "1195560" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83EF#s87629-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#f87629> a ontolex:Form ;
+    ontolex:writtenRep "화촉"@ko, "華燭"@ko-Hani ;
+    ontolex:phoneticRep "화촉"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#s87629-1> a ontolex:LexicalSense ;
+    skos:definition "密蝋に色をつけて作った、主に結婚式で使われる蝋燭。"@ja ;
+    kg:japaneseEquivalent "華燭"@ja, "花燭"@ja ;
+    kg:englishEquivalent "wedding candle"@en .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#w68878> a ontolex:Word ;
+    rdfs:label "화성"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/83EF#f68878> ;
+    kg:japaneseForm "華城"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/83EF#kanji>, <https://realcdh.github.io/kanjigo-lod/k/57CE#kanji> ;
+    kg:japaneseReading "ふぁそん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=68878> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/83EF#s68878-1> .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#f68878> a ontolex:Form ;
+    ontolex:writtenRep "화성"@ko, "華城"@ko-Hani ;
+    ontolex:phoneticRep "화성"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/83EF#s68878-1> a ontolex:LexicalSense ;
+    skos:definition "朝鮮(チョソン)王朝の正祖(チョンジョ)時代に京畿道(キョンギド)水原(スウォン)市に築かれた城。近代的構造をもち、挙重機のような機械を活用して築いたもので、韓国の築城の技術上、重要な位置を占めている。"@ja ;
+    kg:japaneseEquivalent "華城"@ja ;
+    kg:englishEquivalent "Hwaseong Fortress"@en .

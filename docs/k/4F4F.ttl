@@ -1,0 +1,469 @@
+@prefix kg: <https://realcdh.github.io/kanjigo-lod/vocab#> .
+@prefix k: <https://realcdh.github.io/kanjigo-lod/k/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F4F.ttl> <http://rdfs.org/ns/void#inDataset> <https://realcdh.github.io/kanjigo-lod/#dataset> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://krdict.korean.go.kr/>, <https://www.edrdg.org/> .
+
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji> a kg:Kanji ;
+    rdfs:label "住"@ja ;
+    kg:grade 3 ;
+    skos:exactMatch wd:Q54874411 ;
+    kg:curriculumItem <https://w3id.org/jp-cos/8210030130850000> ;
+    kg:soundPair <https://realcdh.github.io/kanjigo-lod/k/4F4F#r1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#r1> a kg:SoundPair ;
+    kg:onyomi "ジュウ"@ja-Kana ;
+    kg:hangul "주"@ko ;
+    kg:wordCount 42 ;
+    kg:tail kg:TailLong ;
+    kg:final "なし" .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w90778> a ontolex:Word ;
+    rdfs:label "주소"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f90778> ;
+    kg:japaneseForm "住所"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji> ;
+    kg:japaneseReading "じゅうしょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "初級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=90778> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80> ;
+    kg:jmdictEntry "1334080" ;
+    ontolex:denotes wd:Q319608 ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575144> ;
+    kg:japaneseLexeme wd:L1149726 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s90778-1>, <https://realcdh.github.io/kanjigo-lod/k/4F4F#s90778-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f90778> a ontolex:Form ;
+    ontolex:writtenRep "주소"@ko, "住所"@ko-Hani ;
+    ontolex:phoneticRep "주ː소"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s90778-1> a ontolex:LexicalSense ;
+    skos:definition "家や職場、機関などが位置した所の行政区域上の名称。"@ja ;
+    kg:japaneseEquivalent "住所"@ja, "住処"@ja, "アドレス"@ja ;
+    kg:englishEquivalent "address"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s90778-2> a ontolex:LexicalSense ;
+    skos:definition "データが保存されている記憶装置の位置。また、それを表す数字。"@ja ;
+    kg:japaneseEquivalent "アドレス"@ja ;
+    kg:englishEquivalent "address"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w62485> a ontolex:Word ;
+    rdfs:label "주택"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f62485> ;
+    kg:japaneseForm "住宅"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B85#kanji> ;
+    kg:japaneseReading "じゅうたく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=62485> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E5%AE%85> ;
+    kg:jmdictEntry "1334150" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575146> ;
+    kg:japaneseLexeme wd:L1319153 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s62485-1>, <https://realcdh.github.io/kanjigo-lod/k/4F4F#s62485-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f62485> a ontolex:Form ;
+    ontolex:writtenRep "주택"@ko, "住宅"@ko-Hani ;
+    ontolex:phoneticRep "주ː택"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s62485-1> a ontolex:LexicalSense ;
+    skos:definition "人が住居できるように建てた家屋。住居。すまい。すみか"@ja ;
+    kg:japaneseEquivalent "住宅"@ja, "住居"@ja, "住処"@ja ;
+    kg:englishEquivalent "house"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s62485-2> a ontolex:LexicalSense ;
+    skos:definition "集合住宅でなく、1棟に1所帯ずつ住居できるように建てた家屋。"@ja ;
+    kg:japaneseEquivalent "一戸建て"@ja, "戸建て"@ja ;
+    kg:englishEquivalent "house"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w25948> a ontolex:Word ;
+    rdfs:label "주민"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f25948> ;
+    kg:japaneseForm "住民"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji> ;
+    kg:japaneseReading "じゅうみん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=25948> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%B0%91> ;
+    kg:jmdictEntry "1334210" ;
+    kg:japaneseLexeme wd:L1525642 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s25948-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f25948> a ontolex:Form ;
+    ontolex:writtenRep "주민"@ko, "住民"@ko-Hani ;
+    ontolex:phoneticRep "주ː민"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s25948-1> a ontolex:LexicalSense ;
+    skos:definition "一定の地域に住んでいる人。"@ja ;
+    kg:japaneseEquivalent "住民"@ja ;
+    kg:englishEquivalent "resident"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w75186> a ontolex:MultiwordExpression ;
+    rdfs:label "주민 등록증"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f75186> ;
+    kg:japaneseForm "住民登録証"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8A3C#kanji> ;
+    kg:japaneseReading "じゅうみんとうろくしょう"@ja-Hira ;
+    kg:level "中級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75186> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s75186-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f75186> a ontolex:Form ;
+    ontolex:writtenRep "주민 등록증"@ko, "住民登錄證"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s75186-1> a ontolex:LexicalSense ;
+    skos:definition "一定場所に住んでいる住民であることを表す証明書。"@ja ;
+    kg:japaneseEquivalent "住民登録証"@ja ;
+    kg:englishEquivalent "resident registration card"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w24651> a ontolex:Word ;
+    rdfs:label "주거"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f24651> ;
+    kg:japaneseForm "住居"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C45#kanji> ;
+    kg:japaneseReading "じゅうきょ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=24651> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E5%B1%85> ;
+    kg:jmdictEntry "2841455" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s24651-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f24651> a ontolex:Form ;
+    ontolex:writtenRep "주거"@ko, "住居"@ko-Hani ;
+    ontolex:phoneticRep "주ː거"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s24651-1> a ontolex:LexicalSense ;
+    skos:definition "一定の場所に定着して住むこと。また、その家。"@ja ;
+    kg:japaneseEquivalent "住居"@ja ;
+    kg:englishEquivalent "habitation"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w77084> a ontolex:Word ;
+    rdfs:label "주지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f77084> ;
+    kg:japaneseForm "住持"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6301#kanji> ;
+    kg:japaneseReading "じゅうじ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77084> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%8C%81> ;
+    kg:jmdictEntry "1334070" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s77084-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f77084> a ontolex:Form ;
+    ontolex:writtenRep "주지"@ko, "住持"@ko-Hani ;
+    ontolex:phoneticRep "주ː지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s77084-1> a ontolex:LexicalSense ;
+    skos:definition "寺の主僧を務め、責任を持って管理する僧侶。"@ja ;
+    kg:japaneseEquivalent "住職"@ja, "住持"@ja, "住持職"@ja ;
+    kg:englishEquivalent "chief monk"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w77123> a ontolex:Word ;
+    rdfs:label "주택지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f77123> ;
+    kg:japaneseForm "住宅地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "じゅうたくち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77123> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E5%AE%85%E5%9C%B0> ;
+    kg:jmdictEntry "1334170" ;
+    ontolex:denotes wd:Q674950 ;
+    kg:japaneseLexeme wd:L1555851 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s77123-1>, <https://realcdh.github.io/kanjigo-lod/k/4F4F#s77123-2> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f77123> a ontolex:Form ;
+    ontolex:writtenRep "주택지"@ko, "住宅地"@ko-Hani ;
+    ontolex:phoneticRep "주ː택찌"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s77123-1> a ontolex:LexicalSense ;
+    skos:definition "住宅を建てるために適当な地域。"@ja ;
+    kg:japaneseEquivalent "宅地"@ja, "住宅地"@ja ;
+    kg:englishEquivalent "land for housing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s77123-2> a ontolex:LexicalSense ;
+    skos:definition "住宅の集まっている地域"@ja ;
+    kg:japaneseEquivalent "住宅地"@ja ;
+    kg:englishEquivalent "residential area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w77121> a ontolex:Word ;
+    rdfs:label "주택가"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f77121> ;
+    kg:japaneseForm "住宅街"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8857#kanji> ;
+    kg:japaneseReading "じゅうたくがい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77121> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E5%AE%85%E8%A1%97> ;
+    kg:jmdictEntry "1334160" ;
+    kg:japaneseLexeme wd:L1553557 ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s77121-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f77121> a ontolex:Form ;
+    ontolex:writtenRep "주택가"@ko, "住宅街"@ko-Hani ;
+    ontolex:phoneticRep "주ː택까"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s77121-1> a ontolex:LexicalSense ;
+    skos:definition "住宅が多く集まっている地域。"@ja ;
+    kg:japaneseEquivalent "住宅街"@ja ;
+    kg:englishEquivalent "residential area"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w77122> a ontolex:Word ;
+    rdfs:label "주택난"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f77122> ;
+    kg:japaneseForm "住宅難"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5B85#kanji>, <https://realcdh.github.io/kanjigo-lod/k/96E3#kanji> ;
+    kg:japaneseReading "じゅうたくなん"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 6 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=77122> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E5%AE%85%E9%9B%A3> ;
+    kg:jmdictEntry "1334200" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s77122-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f77122> a ontolex:Form ;
+    ontolex:writtenRep "주택난"@ko, "住宅難"@ko-Hani ;
+    ontolex:phoneticRep "주ː탱난"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s77122-1> a ontolex:LexicalSense ;
+    skos:definition "住宅が不足し、住む家を得るのが困難なこと。"@ja ;
+    kg:japaneseEquivalent "住宅難"@ja ;
+    kg:englishEquivalent "housing shortage"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w75838> a ontolex:Word ;
+    rdfs:label "주거지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f75838> ;
+    kg:japaneseForm "住居地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C45#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "じゅうきょち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75838> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E5%B1%85%E5%9C%B0> ;
+    kg:jmdictEntry "2869236" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s75838-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f75838> a ontolex:Form ;
+    ontolex:writtenRep "주거지"@ko, "住居地"@ko-Hani ;
+    ontolex:phoneticRep "주ː거지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s75838-1> a ontolex:LexicalSense ;
+    skos:definition "人が住んでいる所や住んでいた所。"@ja ;
+    kg:japaneseEquivalent "住居地"@ja ;
+    kg:englishEquivalent "residence; residential area; residential site"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w601131> a ontolex:Word ;
+    rdfs:label "주거용"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f601131> ;
+    kg:japaneseForm "住居用"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C45#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7528#kanji> ;
+    kg:japaneseReading "じゅうきょよう"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601131> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s601131-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f601131> a ontolex:Form ;
+    ontolex:writtenRep "주거용"@ko, "住居用"@ko-Hani ;
+    ontolex:phoneticRep "주ː거용"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s601131-1> a ontolex:LexicalSense ;
+    skos:definition "一定の場所に定着して住むために用いられること。また、その建物。"@ja ;
+    kg:japaneseEquivalent "住居用"@ja ;
+    kg:englishEquivalent "residential"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w75837> a ontolex:Word ;
+    rdfs:label "주거비"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f75837> ;
+    kg:japaneseForm "住居費"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5C45#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8CBB#kanji> ;
+    kg:japaneseReading "じゅうきょひ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75837> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E5%B1%85%E8%B2%BB> ;
+    kg:jmdictEntry "2793250" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s75837-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f75837> a ontolex:Form ;
+    ontolex:writtenRep "주거비"@ko, "住居費"@ko-Hani ;
+    ontolex:phoneticRep "주ː거비"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s75837-1> a ontolex:LexicalSense ;
+    skos:definition "家賃や水道料金などのように、家での生活に必要な費用。"@ja ;
+    kg:japaneseEquivalent "住居費"@ja ;
+    kg:englishEquivalent "housing expenses"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w76964> a ontolex:Word ;
+    rdfs:label "주소지"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f76964> ;
+    kg:japaneseForm "住所地"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5730#kanji> ;
+    kg:japaneseReading "じゅうしょち"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76964> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80%E5%9C%B0> ;
+    kg:jmdictEntry "2853964" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s76964-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f76964> a ontolex:Form ;
+    ontolex:writtenRep "주소지"@ko, "住所地"@ko-Hani ;
+    ontolex:phoneticRep "주ː소지"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s76964-1> a ontolex:LexicalSense ;
+    skos:definition "法律文書に記録されている居住場所。"@ja ;
+    kg:japaneseEquivalent "住所地"@ja ;
+    kg:englishEquivalent "place of address"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w76963> a ontolex:Word ;
+    rdfs:label "주소록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f76963> ;
+    kg:japaneseForm "住所録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6240#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "じゅうしょろく"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76963> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80%E9%8C%B2> ;
+    kg:jmdictEntry "1334090" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s76963-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f76963> a ontolex:Form ;
+    ontolex:writtenRep "주소록"@ko, "住所錄"@ko-Hani ;
+    ontolex:phoneticRep "주ː소록"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s76963-1> a ontolex:LexicalSense ;
+    skos:definition "人々の住所や電話番号、メールアドレスなどを書き記しておいたもの。"@ja ;
+    kg:japaneseEquivalent "住所録"@ja, "電話帳"@ja ;
+    kg:englishEquivalent "address book"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w75187> a ontolex:Word ;
+    rdfs:label "주민세"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f75187> ;
+    kg:japaneseForm "住民税"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/7A0E#kanji> ;
+    kg:japaneseReading "じゅうみんぜい"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75187> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%B0%91%E7%A8%8E> ;
+    kg:jmdictEntry "1334220" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575100> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s75187-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f75187> a ontolex:Form ;
+    ontolex:writtenRep "주민세"@ko, "住民稅"@ko-Hani ;
+    ontolex:phoneticRep "주ː민쎄"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s75187-1> a ontolex:LexicalSense ;
+    skos:definition "その地域に住んでいる個人やその地域にある会社、またはそれらの所得に賦課する税金。"@ja ;
+    kg:japaneseEquivalent "住民税"@ja ;
+    kg:englishEquivalent "resident tax"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w76955> a ontolex:Word ;
+    rdfs:label "주생활"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f76955> ;
+    kg:japaneseForm "住生活"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/751F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6D3B#kanji> ;
+    kg:japaneseReading "じゅうせいかつ"@ja-Hira ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 3 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=76955> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E7%94%9F%E6%B4%BB> ;
+    kg:jmdictEntry "1334120" ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s76955-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f76955> a ontolex:Form ;
+    ontolex:writtenRep "주생활"@ko, "住生活"@ko-Hani ;
+    ontolex:phoneticRep "주ː생활"@ko-Hang .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s76955-1> a ontolex:LexicalSense ;
+    skos:definition "人が住む家や住む所に関する生活。"@ja ;
+    kg:japaneseEquivalent "住生活"@ja ;
+    kg:englishEquivalent "housing"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w601133> a ontolex:MultiwordExpression ;
+    rdfs:label "주상 복합"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f601133> ;
+    kg:japaneseForm "住商複合"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5546#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8907#kanji>, <https://realcdh.github.io/kanjigo-lod/k/5408#kanji> ;
+    kg:japaneseReading "じゅうしょうふくごう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 5 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=601133> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s601133-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f601133> a ontolex:Form ;
+    ontolex:writtenRep "주상 복합"@ko, "住商複合"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s601133-1> a ontolex:LexicalSense ;
+    skos:definition "一つの建物に住居地と商店街が一緒にある建物。"@ja ;
+    kg:japaneseEquivalent "住商複合"@ja, "雑居ビル"@ja ;
+    kg:englishEquivalent "residential-commercial complex"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w75183> a ontolex:MultiwordExpression ;
+    rdfs:label "주민 등록"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f75183> ;
+    kg:japaneseForm "住民登録"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji> ;
+    kg:japaneseReading "じゅうみんとうろく"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75183> ;
+    rdfs:seeAlso <https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%B0%91%E7%99%BB%E9%8C%B2> ;
+    kg:jmdictEntry "1334230" ;
+    dct:subject <http://id.ndl.go.jp/auth/ndlsh/00575099> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s75183-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f75183> a ontolex:Form ;
+    ontolex:writtenRep "주민 등록"@ko, "住民登錄"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s75183-1> a ontolex:LexicalSense ;
+    skos:definition "すべての住民を住所地の市・郡・邑などに登録させること。"@ja ;
+    kg:japaneseEquivalent "住民登録"@ja ;
+    kg:englishEquivalent "resident registration"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w75185> a ontolex:MultiwordExpression ;
+    rdfs:label "주민 등록 번호"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f75185> ;
+    kg:japaneseForm "住民登録番号"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/756A#kanji>, <https://realcdh.github.io/kanjigo-lod/k/53F7#kanji> ;
+    kg:japaneseReading "じゅうみんとうろくばんごう"@ja-Hira ;
+    kg:level "上級"@ja ;
+    kg:readableFromGrade 4 ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75185> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s75185-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f75185> a ontolex:Form ;
+    ontolex:writtenRep "주민 등록 번호"@ko, "住民登錄番號"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s75185-1> a ontolex:LexicalSense ;
+    skos:definition "住民登録時に、国家が国民に付与する固有番号。"@ja ;
+    kg:japaneseEquivalent "住民登録番号"@ja ;
+    kg:englishEquivalent "resident registration number"@en .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#w75184> a ontolex:MultiwordExpression ;
+    rdfs:label "주민 등록 등본"@ko ;
+    lime:language "ko" ;
+    ontolex:canonicalForm <https://realcdh.github.io/kanjigo-lod/k/4F4F#f75184> ;
+    kg:japaneseForm "住民登録謄本"@ja ;
+    kg:matchType kg:SameWord ;
+    kg:character <https://realcdh.github.io/kanjigo-lod/k/4F4F#kanji>, <https://realcdh.github.io/kanjigo-lod/k/6C11#kanji>, <https://realcdh.github.io/kanjigo-lod/k/767B#kanji>, <https://realcdh.github.io/kanjigo-lod/k/9332#kanji>, <https://realcdh.github.io/kanjigo-lod/k/8B04#kanji>, <https://realcdh.github.io/kanjigo-lod/k/672C#kanji> ;
+    kg:japaneseReading "じゅうみんとうろくとうほん"@ja-Hira ;
+    kg:level "上級"@ja ;
+    dct:source <https://krdict.korean.go.kr/jpn/dicSearch/SearchView?ParaWordNo=75184> ;
+    ontolex:sense <https://realcdh.github.io/kanjigo-lod/k/4F4F#s75184-1> .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#f75184> a ontolex:Form ;
+    ontolex:writtenRep "주민 등록 등본"@ko, "住民登錄謄本"@ko-Hani .
+<https://realcdh.github.io/kanjigo-lod/k/4F4F#s75184-1> a ontolex:LexicalSense ;
+    skos:definition "住民登録原本のすべてを写して作った証明書類。"@ja ;
+    kg:japaneseEquivalent "住民登録謄本"@ja ;
+    kg:englishEquivalent "resident registration certificate"@en .
